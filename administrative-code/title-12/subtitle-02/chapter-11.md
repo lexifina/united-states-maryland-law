@@ -1,0 +1,29 @@
+# COMAR 12.02.11 - Chapter 11 Inmate Recreational Programs
+
+Code of Maryland Regulations
+
+## Chapter 11 Inmate Recreational Programs
+
+### Administrative History
+
+Effective date: May 27, 1991 (18:10 Md. R. 1117)
+
+### Authority
+
+Correctional Services Article, §2-109(c), Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Recreation Program.
+
+A. The Commissioner shall develop, implement, and maintain a recreational program for the inmate population.
+
+B. The Commissioner shall ensure that an inmate is given the opportunity to participate in as many recreational activities as possible, considering institutional security and control needs.
+
+C. A volunteer may be used at each institution for the recreational program, under the supervision of recreation staff, and in conjunction with the volunteer services program requirements and security regulations.
+
+D. The Commissioner may develop procedures for inmate participation in a community league when consistent with established Division policy and security requirements.
+
+E. A staff member involved with an inmate recreation program may consult with a community-based interest group to provide liaison service for a program, and to ensure community and institutional interaction.
