@@ -1,0 +1,1106 @@
+# Laws of Maryland 2002, Chapter 316
+
+SENATE BILL 455  
+  
+Unofficial Copy   2002 Regular Session  
+C2   (2lr1828)  
+ENROLLED BILL  
+-- Education, Health, and Environmental Affairs/Economic Matters --  
+ 
+Introduced by Senator Pinsky (Chairman, Licensing and Regulatory Affairs 
+ Subcommittee) 
+ 
+Read and Examined by Proofreaders:  
+ 
+_____________________________________________  
+Proofreader.  
+ 
+_____________________________________________  
+Proofreader. 
+Sealed  with  the  Great  Seal  and  presented  to  the  Governor,  for  his  approval  this  
+_____ day of ____________ at ____________________ o'clock, _____M.  
+ 
+_____________________________________________  
+President.  
+ 
+CHAPTER_______  
+  
+   1  AN ACT concerning 
+ 
+   2     Board of Boiler Rules and State Board of Stationary Engineers Board of 
+   3     Examining Engineers  - Sunset Extension and Program Evaluation 
+ 
+   4  FOR the purpose of continuing the Board of Boiler Rules in accordance with the 
+   5   provisions of the Maryland Program Evaluation Act (Sunset Law) by extending 
+   6   to a certain date the termination provisions relating to the statutory and 
+   7   regulatory authority of the Board of Boiler Rules; adding a certain member to  
+   8   the Board of Boiler Rules;  requiring the Board of Boiler Rules to elect its 
+   9   chairman from among its members with the advice and consent of the Secretary; 
+  10   requiring that an evaluation of the Board of Boiler Rules and the statutes and 
+  11   regulations that relate to the Board of Boiler Rules be performed on or before a 
+  12   certain date; continuing the Board of Examining Engineers in accordance with  
+  13   the provisions of the Maryland Program Evaluation Act (Sunset Law) by  
+  14   extending to a certain date the termination provisions relating to the statutory  
+  15   and regulatory authority of the Board of Examining Engineers ; requiring that 
+  16   an evaluation of the Board of Examining Engineers and the statutes and  
+
+ 
+2       S E N A T E  B I L L  4 5 5   
+ 
+   1   regulations that relate to the Board of Examining Engineers be performed on or  
+   2   before a certain date ; establishing the State Board of Stationary Engineers in 
+   3   the Department of Labor, Licensing, and Regulation; providing for the  
+   4   composition, appointment, terms, and compensation of the State Board of  
+   5   Stationary Engineers members; establishing certain powers and duties of the  
+   6   State Board of Stationary Engineers; requiring certain persons to be licensed by  
+   7   the State Board of Stationary Engineers as stationary engineers before  
+   8   performing certain work on heating, air -conditioning, and ventilation 
+   9   equipment in the State; establishing certain education and experience 
+  10   requirements for stationary engineers; establishing certain licensing and license  
+  11   renewal requirements for stationary engineers; establishing certain  
+  12   examination requirements for  stationary engineers; authorizing the State Board 
+  13   of Stationary Engineers to deny a license to an applicant, refuse to renew a  
+  14   license, reprimand a licensee, suspend or revoke a license, or impose certain  
+  15   penalties under certain circu mstances; providing for certain criminal penalties; 
+  16   establishing certain hearing and appeal procedures for stationary engineers;  
+  17   requiring the State Board of Stationary Engineers to adopt certain regulations  
+  18   to provide for the conduct of continuing education courses before renewal of a 
+  19   license; requiring that an evaluation of the State Board of Stationary Engineers  
+  20   and the statutes and regulations that relate to the State Board of Stationary  
+  21   Engineers be performed o n or before a certain date; requiring the State Board of 
+  22   Stationary Engineers to submit a certain report to certain committees of the  
+  23   General Assembly on or before a certain date; repealing the sections of the  
+  24   Public Local Laws of Baltimore City regarding examining engineers; defining  
+  25   certain terms; specifying the terms of the initial members of the State Board of  
+  26   Stationary Engineers; providing for a delayed effective date for certain  
+  27   provi sions of this Act; making certain technical corrections; requiring the Board 
+  28   of Examining Engineers and, as appropriate, the Department of Labor,  
+  29   Licensing, and Regulation, to report to certain committees of the General  
+  30   Assembly on or before a certain date;  and generally relating to the Board of 
+  31   Boiler Rules and the State Board of Stationary Engineers  Board of Examining 
+  32   Engineers . 
+ 
+  33  BY repealing and reenacting, with amendments, 
+  34   Article 48 - Inspections 
+  35   Section 169(c)  169(a) and (c) and 180A 
+  36   Annotated Code of Maryland 
+  37   (1998 Replacement Volume and 2001 Supplement) 
+ 
+  38  BY repealing and reenacting, without amendments, 
+  39   Article 48 - Inspections  
+  40   Section 169(d)  
+  41   Annotated Code of Maryland  
+  42   (1998 Replacement Volume and 2001 Supplement)  
+ 
+  43  BY repealing and reenacting, without amendments, 
+  44   Article - State Government  
+
+ 
+3       S E N A T E  B I L L  4 5 5   
+ 
+   1   Section 8-403(a) 
+   2   Annotated Code of Maryland 
+   3   (1999 Replacement Volume and 2001 Supplement) 
+ 
+   4  BY repealing and reenacting, with amendments, 
+   5   Article - State Government 
+   6   Section 8-403(b)(10) and (23) 
+   7   Annotated Code of Maryland 
+   8   (1999 Replacement Volume and 2001 Supplement) 
+ 
+   9  BY adding to 
+  10   Article - Business Occupations and Professions 
+  11   Section 6.5 -101 through 6.5-502 to be under the new title "Title 6.5. Stationary 
+  12    Engineers"  
+  13   Annotated Code of Maryland  
+  14   (2000 Rep lacement Volume and 2001 Supplement) 
+ 
+  15  BY repealing 
+  16   The Public Local Laws of Baltimore City  
+  17   Section 4 -1 through 4-8, inclusive, and the subtitle "Subtitle 4. Examining 
+  18    Engineers"  
+  19   Article 4 - Public Local Laws of Maryland 
+  20   (1979 Edition and 1997 Supplement, and 2000 Supplement, as amended)  
+ 
+  21  BY repealing and reenacting, with amendments, 
+  22   The Public Local Laws of Baltimore City  
+  23   Section 4-8  
+  24   Article 4 - Public Local Laws of Maryland  
+  25   (1979 Edition and 1997 Supplement, and 2000 Supplement, as amended)  
+ 
+  26   SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+  27  MARYLAND, That the Laws of Maryland read as follows: 
+ 
+  28       A r t i c l e  4 8  -  I n s p e c t i o n s  
+ 
+  29  169. 
+ 
+  30   (a)  There is hereby created within the Division of Labor and Industry a Board  
+  31  of Boiler Rules, referred to hereafter as the "Board", consisting of [9] 11 12 10 
+  32  members, [8] 10 11 9 of whom shall be appointed by the Governor with the advice of 
+  33  the Secretary of Labor, Licensing, and Regulation, and with the advice and consent of 
+  34  the Senate. Among the appointed members of the Board shall be 1 representative of 
+  35  the owners and users of power boilers, 1 representative of owners and users of heating 
+  36  boilers, 1 representative of owners and users of pressure vessels, 1 representative of 
+  37  manufacturers or assemblers of boilers or pressure vessels, 1 representative of a  
+
+ 
+4       S E N A T E  B I L L  4 5 5   
+ 
+   1  company licensed to insure boilers or pressure vessels, 1 mechanical engineer on the 
+   2  faculty of a recognized engineering college within the State, 1 stationary engineer, 1 
+   3  individual who is licensed as a professional engineer and has boiler or pressure vessel 
+   4  experience, 1 REPRESENTATIVE FROM THE ANTIQUE BOILER INDUSTRY, 1 
+   5  REPRESENTATIVE FROM THE MODEL BOILER INDUSTRY, and 1 consumer member. 
+ 
+   6   (c) [The chairman of the Board shall be appointed by the Governor, with the 
+   7  advice of the Secretary, to serve in that capacity at the pleasure of the Governor] 
+   8  FROM AMONG ITS MEMBERS, THE BOARD SHALL ELECT A CHAIRMAN. 
+ 
+   9   (d) Each member of the Board shall be appointed for a term of 4 years to serve  
+  10  until his successor is appointed and qualifies. Of the members first appointed, 2 shall 
+  11  be appointed for a term of 2 years, 2 for a term of 3 years, and 1, the chairman, for a 
+  12  full term of 4 years. The Commissioner of Labor and Industry shall be a member ex 
+  13  officio of the Board but shall have no vote and shall receive no additional 
+  14  compensation for duties performed in connection therewith. Vacancies shall be filled by 
+  15  appointment for the unexpired term. Members of the Board shall not receive an annual 
+  16  salary but shall receive compensation as provided in the budget from time to time for 
+  17  each day or part thereof necessarily spent in the discharge of their official duties and 
+  18  shall, in addition, be reimbursed for their reasonable travel and other expenses in 
+  19  accordance with Standard State Travel Regulations. The exercise or performance of all 
+  20  powers, authority, duties and functions vested in the Board by this subtitle shall be 
+  21  subject to the power and authority of the Secretary of Labor, Licensing, and Regulation 
+  22  as set forth in the Business Regulation Article or elsewhere in the laws of this State. 
+ 
+  23  180A. 
+ 
+  24   The provisions of this subtitle creating the Board of Boiler Rules and relating to 
+  25  the regulation of boilers or pressure vessels and any regulations promulgated under 
+  26  this subtitle are of no effect and may not be enforced after July 1, [2003] 2014. 
+ 
+  27       Article - State Government 
+ 
+  28  8-403. 
+ 
+  29   (a) On or before December 15 of the 2nd year before the evaluation date of a 
+  30  governmental activity or unit, the Legislative Policy Committee, based on a 
+  31  preliminary evaluation, may waive as unnecessary the evaluation required under this 
+  32  section. 
+ 
+  33   (b) Except as otherwise provided in subsection (a) of this section, on or before 
+  34  the evaluation date for the following governmental activities or units, an evaluation 
+  35  shall be made of the following governmental activities or units and the statutes and 
+  36  regulations that relate to the governmental activities or units: 
+ 
+  37    (10) Boiler Rules, Board of (Article 48, § 169 of the Code: July 1, [2002] 
+  38  2013); 
+
+ 
+5       S E N A T E  B I L L  4 5 5   
+ 
+   1    (23) Engineers, STATE  Board of [Examining] STATIONARY([§ 4-1 of the 
+   2  Public Local Laws of Baltimore City: July 1, 2002 2004] § 6.5-502 OF THE BUSINESS 
+   3  OCCUPATIONS AND PROFESSIONS ARTICLE: JULY 1, 2013); 
+ 
+   4       Article 4 - Baltimore City 
+ 
+ 
+ 
+   5  4.8. 
+ 
+   6   The provisions of this subtitle creating the Board of Examining Engineers and  
+   7  relating to the regulation of engineers and any regulations promulgated under this 
+   8  subtitle are of no effect and may not be enforced after July 1, [2003] 2005. 
+ 
+   9   SECTION 2. AND BE IT FURTHER ENACTED, That the Laws of Maryland  
+  10  read as follows: 
+ 
+  11      Article - Business Occupations and Professions 
+ 
+  1 2        T I T L E  6 . 5 .  S T A TIONARY ENGINEERS. 
+ 
+  13       SUBTITLE 1. DEFINITIONS.  
+ 
+  14  6.5-101. 
+ 
+  15   (A)  IN THIS TITLE THE FOLLOWING WORDS HAVE THE MEANINGS INDICATED.  
+ 
+  16   (B)  "BOARD" MEANS THE STATE BOARD OF STATIONARY ENGINEERS.  
+ 
+  17   (C)  "LICENSE" MEANS, UNLESS THE CO NTEXT REQUIRES OTHERWISE, A 
+  18  LICENSE ISSUED BY THE BOARD TO PERFORM THE FUNCTIONS OF A STATIONARY 
+  19  ENGINEER. 
+ 
+  20   (D)  "STATIONARY ENGINEER" MEANS AN INDIVIDUAL THAT STARTS UP,  
+  21  OPERATES, REGULATES, MAINTAINS, AND REPAIRS MACHINERY THAT PROVIDES 
+  22  HEAT, AIR-CONDITIONING, AND VENTILATION IN LARGE BUILDINGS AND 
+  23  COMPLEXES. 
+ 
+  24  6.5-102. 
+ 
+  25   THE PURPOSES OF THIS TITLE ARE TO SAFEGUARD LIFE, HEALTH, AND  
+  26  PROPERTY AND TO PROMOTE THE PUBLIC WELFARE BY REGULATING STATIONARY 
+  27  ENGINEERS IN THE STATE. 
+ 
+  28      SUBTITLE 2. STATE BOARD OF STATIONARY ENGINEERS.  
+ 
+  29  6.5-201. 
+ 
+  30   THERE IS A STATE BOARD OF STATIONARY ENGINEERS IN THE DEPARTMENT.  
+
+ 
+6       S E N A T E  B I L L  4 5 5   
+ 
+   1  6.5-202. 
+ 
+   2   (A)  (1)  THE BOARD CONSISTS OF SEVEN MEMBERS.  
+ 
+   3    (2)  OF THE SEVEN MEMBERS OF THE BOARD:  
+ 
+   4     (I)  THREE SHALL BE STATIONARY ENGINEERS;  
+ 
+   5     (II)  ONE SHALL BE A REPRESENTATIVE FROM THE BOILER  
+   6  MANUFACTURE AND DESIGN INDUSTRY; 
+ 
+   7     (III)  ONE SHALL BE A BOILER OWNER; AND  
+ 
+   8     (IV)  TWO SHALL BE CONSUMER MEMBERS.  
+ 
+   9    (3)  THE GOVERNOR SHALL APPOINT THE MEMBERS WITH THE ADVICE  
+  10  OF THE SECRETARY AND WITH THE ADVICE AND CONSENT OF THE SENATE. 
+ 
+  11   (B)  EACH MEMBER OF THE BOARD SHALL BE:  
+ 
+  12    (1)  A CITIZEN OF THE UNITED STATES; AND  
+ 
+  13    (2)  A RESIDENT OF THE STATE.  
+ 
+  14   (C)  EACH ENGINEER MEMBER OF THE BOARD SHALL:  
+ 
+  15    (1)  HAVE AT LEAST 10 YEARS PRACTICAL EXPERIENCE IN RUNNING  
+  16  STEAM ENGINES, BOILERS, AND APPLIANCES PERTAINING TO STATIONARY AND 
+  17  PORTABLE ENGINES; AND 
+ 
+  18    (2)  HOLD A STATE LICENSE AT ALL TIMES DURING THE MEMBER'S TERM  
+  19  ON THE BOARD. 
+ 
+  20   (D)  BEFORE TAKING OFFICE, EACH APPOINTEE TO THE BOARD SHALL TAKE  
+  21  THE OATH REQUIRED BY ARTICLE I, § 9 OF THE MARYLAND CONSTITUTION. 
+ 
+  22   (E)  (1)  THE TERM OF A MEMBER IS 3 YEARS AND BEGINS ON JULY 1.  
+ 
+  23    (2)  THE TERMS OF MEMBERS ARE STAGGERED AS REQUIRED BY THE  
+  24  TERMS PROVIDED FOR MEMBERS OF THE BOARD ON JULY 1, 2003. 
+ 
+  25    (3)  AT THE END OF A TERM, A MEMBER CONTINUES TO SERVE UNTIL A  
+  26  SUCCESSOR IS APPOINTED AND QUALIFIES. 
+ 
+  27    (4)  A MEMBER WHO IS APPOINTED AFTER A TERM HAS BEGUN SERVES  
+  28  ONLY FOR THE REST OF THE TERM AND UNTIL A SUCCESSOR IS APPOINTED AND 
+  29  QUALIFIES. 
+ 
+  30   (F)  THE GOVERNOR MAY REMOVE A MEMBER FOR INCOMP ETENCE, 
+  31  MISCONDUCT, NEGLECT OF DUTIES, OR OTHER SUFFICIENT CAUSE. 
+
+ 
+7       S E N A T E  B I L L  4 5 5   
+ 
+   1  6.5-203. 
+ 
+   2   (A ) FROM AMONG ITS MEMBERS, THE BOARD SHALL ELECT A CHAIRMAN AND  
+   3  OTHER OFFICERS AS NECESSARY. 
+ 
+   4   (B)  THE MANNER OF ELECTION AND THE TERMS OF OFFICERS SHALL BE AS  
+   5  THE BOARD DETERMINES. 
+ 
+   6   (C)  THE CHIEF BOILER INSPECTOR, OR THE CHIEF BOILER INSPECTOR'S  
+   7  DESIGNEE, SHALL BE AN EX OFFICIO NONVOTING MEMBER OF THE BOARD. 
+ 
+   8  6.5-204. 
+ 
+   9   (A)  A MAJORITY OF THE AUTHORIZED MEMBERSHIP OF THE BOARD IS A  
+  10  QUORUM. 
+ 
+  11   (B)  (1)  THE BOARD SHALL MEET AT LEAST TWICE A YEAR, AT THE TIMES  
+  12  AND PLACES THAT THE BOARD DETERMINES. 
+ 
+  13    (2)  THE BOARD MAY HOLD SPECIAL MEETINGS AS PROVIDED IN ITS  
+  14  BYLAWS. 
+ 
+  15    (3)  NOTICE OF MEETINGS OF THE BOARD SHALL BE GIVEN AS REQUIRED  
+  16  IN ITS BYLAWS. 
+ 
+  17    (4)  THE BOARD SHALL MEET WITH AND CONSULT THE BOARD OF  
+  18  BOILER RULES AS NECESSARY BUT NOT LESS THAN TWO TIMES EACH YEAR. 
+ 
+  19   (C)  A MEMBER OF THE BOARD:  
+ 
+  20    (1)  MAY NOT RECEIVE COMPENSATION; BUT  
+ 
+  21    (2)  IS ENT ITLED TO REIMBURSEMENT FOR EXPENSES UNDER THE 
+  22  STANDARD STATE TRAVEL REGULATIONS, AS PROVIDED IN THE STATE BUDGET. 
+ 
+  23   (D)  THE BOARD MAY EMPLOY A STAFF IN ACCORDANCE WITH THE STATE  
+  24  BUDGET. 
+ 
+  25  6.5-205. 
+ 
+  26   (A)  THE BOARD SHALL ADOPT, B Y REGULATION, A CODE OF ETHICS THAT 
+  27  SHALL BE THE STANDARD OF CONDUCT REQUIRED BY THE BOARD FOR ALL PERSONS 
+  28  LICENSED UNDER THE PROVISIONS OF THIS TITLE. 
+ 
+  29   (B)  THE BOARD SHALL DISTRIBUTE:  
+ 
+  30    (1)  TO EACH APPLICANT FOR A LICENSE, A COPY OF THE MARYLAND  
+  31  STATIONARY ENGINEERS ACT AND THE BOARD'S RULES AND REGULATIONS; AND 
+ 
+  32    (2)  ON EACH RENEWAL OF A LICENSE, TO EACH LICENSEE, A COPY OF  
+  33  ANY AMENDMENTS TO THE MARYLAND STATIONARY ENGINEERS ACT AND THE  
+
+ 
+8       S E N A T E  B I L L  4 5 5   
+ 
+   1  BOARD'S RULES AND REGULATIONS THAT TOOK EFFECT DURING THE 2-YEAR 
+   2  PERIOD ENDING ON THE DATE OF RENEWAL. 
+ 
+   3  6.5-206. 
+ 
+   4   (A)  SUBJECT TO THE STATE BUDGET, THE BOARD MAY EMPLOY AN  
+   5  INVESTIGATIVE STAFF TO: 
+ 
+   6    (1)  INVESTIGATE A COMPLAINT; AND  
+ 
+   7    (2)  PERFORM ANY OTHER RELATED DUTY, AS ASSIGNED BY THE BOARD.  
+ 
+   8   (B)  (1)  THE BOARD MAY ISSUE A SUBPOENA FOR THE ATTENDANCE OF A  
+   9  WITNESS TO TESTIFY OR THE PRODUCTION OF EVIDENCE IN CONNECTION WITH: 
+ 
+  10     (I)  ANY DISCIPLINARY ACTION UNDER § 6.5 -313 OF THIS TITLE; OR 
+ 
+  11     (II)  ANY PROCEEDING BROUGHT FOR AN ALLEGED VIOLATION OF  
+  12  THIS TITLE. 
+ 
+  13    (2)  A SUBPOENA SHALL BE SIGNED BY THE CHAIRMAN AND THE  
+  14  SECRETARY OF THE BOARD AND SEALED. 
+ 
+  15    (3)  IF A PERSON FAILS TO COMPLY WITH A SUBPOENA ISSUED UNDER  
+  16  THIS SUBSECTION, ON PETITION OF THE BOARD, A CIRCUIT COURT MAY COMPEL 
+  17  COMPLIANCE WITH THE SUBPOENA. 
+ 
+  18   (C)  (1)  THE BOARD MAY SUE IN THE NAME OF THE STATE TO ENFORCE ANY  
+  19  PROVISION OF THIS TITLE BY INJUNCTION. 
+ 
+  20    (2)  IN SEEKING AN INJUNCTION UNDER THIS SUBSECTION, THE BOARD  
+  21  IS NOT REQUIRED TO: 
+ 
+  22     (I)  POST BON D; OR 
+ 
+  23     (II)  ALLEGE OR PROVE EITHER THAT:  
+ 
+  2 4       1 .  AN ADEQUATE REMEDY AT LAW DOES NOT EXIST; OR  
+ 
+  2 5       2 .  SUBSTANTIAL OR IRREPARABLE DAMAGE WOULD RESULT  
+  26  FROM THE CONTINUED VIOLATION OF THE PROVISION. 
+ 
+  27    (3)  A MEMBER OF THE BOAR D MAY NOT BE HELD PERSONALLY LIABLE 
+  28  FOR ANY ACTION TAKEN UNDER THIS SUBSECTION IN GOOD FAITH AND WITH 
+  29  REASONABLE GROUNDS. 
+ 
+  30  6.5-207. 
+ 
+  31   (A)  ON REQUEST OF ANY PERSON AND PAYMENT OF A FEE, THE BOARD SHALL  
+  32  CERTIFY THE LICENSING STATUS AND QUALIFICATIONS OF ANY INDIVIDUAL WHO IS 
+  33  THE SUBJECT OF THE REQUEST. 
+
+ 
+9       S E N A T E  B I L L  4 5 5   
+ 
+   1   (B)  EACH CERTIFICATION UNDER THIS SECTION:  
+ 
+   2    (1)  SHALL INCLUDE A STATEMENT OF THE LICENSING STATUS OF THE  
+   3  INDIVIDUAL WHO IS THE SUBJECT OF THE REQUEST; AND 
+ 
+   4    (2)  MAY INCLUDE:  
+ 
+   5     (I)  INFORMATION ABOUT THE EXAMINATION RESULTS AND  
+   6  OTHER QUALIFICATIONS OF THAT INDIVIDUAL; 
+ 
+   7     (II)  INFORMATION ABOUT THE DATES OF ISSUANCE AND RENEWAL  
+   8  OF THE LICENSE OF THAT INDIVIDUAL; 
+ 
+   9     (III)  INFORMATION ABOUT ANY DISCIPLINARY ACTION TAKEN  
+  10  AGAINST THAT INDIVIDUAL; AND 
+ 
+  11     (IV)  IF AUTHORIZED BY THAT INDIVIDUAL, INFORMATION ABOUT  
+  12  ANY COMPLAINT AGAINST THAT INDIVIDUAL. 
+ 
+  13   (C)  THE BOARD SHALL COLLECT A FEE OF $10 FOR EACH CERTIFICATION  
+  14  UNDER THIS SECTION. 
+ 
+  15  6.5-208. 
+ 
+  16   (A)  IN ADDITION TO ANY POWERS SET FORTH ELSEWHERE, THE BOARD MAY  
+  17  ADOPT: 
+ 
+  18    (1)  ANY BYLAW FOR THE CONDUCT OF THE PROCEEDINGS OF THE  
+  19  BOARD; AND 
+ 
+  20    (2)  ANY RULE OR REGULATION TO CARRY OUT THIS TITLE, SUBJECT TO  
+  21  THE LIMITATION UNDER PARAGRAPH (2) OF THIS SUBSECTION. 
+ 
+  22   (B)  IN ADDITION TO ANY DUTIES SET FORTH ELSEWH ERE, THE BOARD SHALL: 
+ 
+  23    (1)  ADMINISTER THIS TITLE;  
+ 
+  24    (2)  KEEP A RECORD OF ITS PROCEEDINGS; AND  
+ 
+  25    (3)  KEEP A FILE ON EACH APPLICANT FOR A LICENSE.  
+ 
+  26  6.5-209. 
+ 
+  27   (A)  THE BOARD SHALL:  
+ 
+  28    (1)  KEEP A LIST OF THE NAMES AND MA ILING ADDRESSES OF ALL 
+  29  LICENSEES; AND 
+ 
+  30    (2)  PROVIDE ANY OTHER PERSON WHO MAKES A REQUEST WITH A COPY  
+  31  OF THE LIST AT A REASONABLE FEE SET BY THE BOARD. 
+
+ 
+10      SENATE BILL 455  
+ 
+   1   (B)  THE BOARD SHALL DISTRIBUTE:  
+ 
+   2    (1)  TO EACH APPLICANT FOR A LICENSE, A COPY OF THE MARYLAND  
+   3  STATIONARY ENGINEERS ACT AND THE BOARD'S RULES AND REGULATIONS; AND 
+ 
+   4    (2)  ON EACH RENEWAL OF A LICENSE OR CERTIFICATE, TO EACH  
+   5  LICENSEE OR CERTIFICATE HOLDER, A COPY OF ANY AMENDMENTS TO THE 
+   6  MARYLAND STATIONARY ENGINEERS ACT AND THE BOARD'S RULES AND 
+   7  REGULATIONS THAT TOOK EFFECT DURING THE 2-YEAR PERIOD ENDING ON THE 
+   8  DATE OF RENEWAL. 
+ 
+   9   (C)  A LICENSEE SHALL DESIGNATE THE LICENSEE'S MAILING ADDRESS AT  
+  10  THE TIME OF ISSUANCE OF THE LICENSE AND ON EACH RENEWAL OF THE LICENSE.  
+  11  6.5-210. 
+ 
+  12   (A)  EXCEPT FOR THE FEES SPECIFICALLY SET BY THIS TITLE, THE BOARD  
+  13  MAY SET THE FEES FOR WHICH THIS TITLE PROVIDES FOR THE ISSUANCE AND 
+  14  RENEWAL OF LICENSES AND ITS OTHER SERVICES. 
+ 
+  15   (B)  EXCEPT AS OTHERWISE PROVIDED BY LAW, THE BOARD SHALL PAY ALL  
+  16  MONEY COLLECTED UNDER THIS TITLE INTO THE GENERAL FUND OF THE STATE. 
+ 
+  17  6.5-211. 
+ 
+  18   ANY PERSON AGGRIEVED BY ANY FINAL ACTION OF THE BOARD MAY TAKE AN 
+  19  APPEAL AS ALLOWED IN §§ 10-222 AND 10-223 OF THE STATE GOVERNMENT ARTICLE.  
+  20  6.5-212. 
+ 
+  21   THE BOARD EXERCISES ITS POWERS, DUTIES, AND FUNCTIONS SUBJECT TO  
+  22  THE AUTHORITY OF THE SECRETARY. 
+ 
+  23       SUBTITLE 3. LICENSING.  
+ 
+  24  6.5-301. 
+ 
+  25   EXCEPT AS OTHERWISE PROVIDED IN THIS TITLE, THE BOARD HAS GENERAL  
+  26  SUPERVISION OF ALL STATIONARY ENGINEERS WITHIN THE STATE. 
+ 
+  27  6.5-302. 
+ 
+  28   (A)  TO QUALIFY FOR A LICENSE, AN APPLICANT SHALL BE AN INDIVIDUAL  
+  29  WHO MEETS THE REQUIREMENTS OF THIS SECTION. 
+ 
+  30   (B)  THE APPLICANT SHALL BE OF GOOD CHARACTER AND REPUTATION.  
+ 
+  31   (C)  THE APPLICANT SHALL MEET THE EDUCATIONAL AND EXPERIENCE  
+  32  REQUIREMENTS AND SHALL PASS AN EXAMINATION AS REQUIRED UNDER § 6.5-305 
+  33  OF THIS SUBTITLE. 
+
+ 
+11      SENATE BILL 455  
+ 
+   1  6.5-303. 
+ 
+   2   (A)  IN ADDITION TO THE OTHER QUALIFICATIONS FOR A LICENSE SET FORTH  
+   3  IN THIS SUBTITLE, AN APPLICANT SHALL QUALIFY UNDER THIS SECTION BY 
+   4  MEETING THE EDUCATIONAL AND EXPERIENCE REQUIREMENTS SET FORTH IN 
+   5  SUBSECTION (B) OF THIS SECTION. 
+ 
+   6   (B)  (1)  AN APPLICANT FOR THE FIRST GRADE STATIONARY ENGINEER'S  
+   7  EXAMINATION QUALIFIES UNDER THIS SECTION IF THE APPLICANT POSSESSES AT 
+   8  LEAST ONE OF THE FOLLOWING QUALIFICATIONS: 
+ 
+   9     (I)  A SECOND GRADE STATIONARY ENGINEER LICENSE FOR 1 YEAR  
+  10  OR MORE AND EMPLOYMENT FOR AT LEAST 12 MONTHS (1,750 WORKING HOURS) IN 
+  11  THE OPERATION OF HIGH PRESSURE BOILERS; 
+ 
+  12     (II)  5  YEARS OR MORE OPERATING EXPERIENCE IN A PLANT THAT 
+  13  GENERATES A MINIMUM OF 17,250 POUNDS OF STEAM PER HOUR; 
+ 
+  14     (III)  A DEGREE IN MECHANICAL ENGINEERING FROM AN  
+  15  ACCREDITED UNIVERSITY OR COLLEGE, AND 6 MONTHS OR MORE OF PRACTICAL 
+  16  EXPERIENCE; OR 
+ 
+  17     (IV)  A VALID MARINE ENGINEER'S CERTIFICATE OR A CHIEF PETTY  
+  18  OFFICER'S CERTIFICATE FROM THE UNITED STATES NAVY, WITH STEAM BOILER 
+  19  ENGINEER TRAINING. 
+ 
+  20    (2)  AN APPLICANT FOR A SECOND GRADE STATIONARY ENGINEER'S  
+  21  EXAMINATION QUALIFIES UNDER THIS SECTION IF THE APPLICANT POSSESSES AT 
+  22  LEAST ONE OF THE FOLLOWING QUALIFICATIONS: 
+ 
+  23     (I)  EMPLOYMENT FOR AT LEAST 24 MONTHS (3,500 WORKING  
+  24  HOURS) IN A POWER PLANT UNDER THE DIRECT SUPERVISION OF A LICENSED FIRST 
+  25  GRADE STATIONARY ENGINEER; 
+ 
+  26     (II)  EMPLOYMENT AS A THIRD GRADE STATIONARY ENGINEER FOR  
+  27  1 YEAR OR MORE; OR 
+ 
+  28     (III)  A VALID MARINE ENGINEER'S CERTIFICATE OR CHIEF PETTY  
+  29  OFFICER'S CERTIFICATE FROM THE UNITED STATES NAVY. 
+ 
+  30    (3)  AN APPLICANT FOR A THIRD OR FOURTH GRADE STATIONARY  
+  31  ENGINEER'S EXAMINATION QUALIFIES UNDER THIS SECTION IF THE APPLICANT 
+  32  SHOWS EXPERIENCE IN THE OPERATION OF OR EXPERIENCE AROUND A PLANT OR 
+  33  MACHINERY. 
+ 
+  34   (C)  AN APPLICANT  FOR ANY EXAMINATION MAY SUBSTITUTE 2 YEARS OF 
+  35  EDUCATION IN A TRADE OR VOCATIONAL SCHOOL FOR 1 YEAR OF PRACTICAL 
+  36  EXPERIENCE. 
+
+ 
+12      SENATE BILL 455  
+ 
+   1  6.5-304. 
+ 
+   2   (A)  AN APPLICANT FOR A LICENSE SHALL:  
+ 
+   3    (1)  SUBMIT TO THE BOA RD: 
+ 
+   4     (I)  AN APPLICATION ON THE FORM THAT THE BOARD PROVIDES;  
+   5  AND 
+ 
+   6     (II)  ANY RELEVANT DOCUMENT THAT THE BOARD REQUIRES; AND  
+ 
+   7    (2)  PAY TO THE BOARD OR THE BOARD'S DESIGNEE AN EXAMINATION  
+   8  FEE SET BY THE BOARD IN AN AMOUNT NOT TO EXCEED THE COST OF THE 
+   9  REQUIRED EXAMINATIONS. 
+ 
+  10   (B)  AN APPLICATION SHALL BE MADE UNDER OATH.  
+ 
+  11   (C)  IF THE BOARD FINDS THAT AN APPLICATION FORM AND THE  
+  12  ACCOMPANYING DOCUMENTATION DO NOT DEMONSTRATE THAT THE APPLICANT 
+  13  MEETS THE REQUIREMENTS FOR A LICENSE UNDER THIS SUBTITLE, THE BOARD 
+  14  MAY REQUIRE THE APPLICANT TO SUBMIT ADDITIONAL INFORMATION OR 
+  15  DOCUMENTATION. 
+ 
+  16  6.5-305. 
+ 
+  17   (A)  THE BOARD SHALL EXAMINE ALL ENGINEERS WHO AR E 18 YEARS OLD OR 
+  18  OLDER AND WHO APPLY AND QUALIFY FOR EXAMINATION. 
+ 
+  19   (B)  THE BOARD PERIODICALLY SHALL GIVE THE EXAMINATIONS REQUIRED  
+  20  UNDER THIS SUBTITLE TO QUALIFIED APPLICANTS AT THE TIMES AND PLACES THAT 
+  21  THE BOARD DETERMINES. 
+ 
+  22   (C)  THE BOARD SHALL GIVE EACH QUALIFIED APPLICANT NOTICE OF THE  
+  23  TIME AND PLACE OF EXAMINATION. 
+ 
+  24   (D)  THE BOARD SHALL DETERMINE THE SUBJECTS, SCOPE, AND FORM OF AND  
+  25  METHOD OF GRADING AND PASSING SCORES FOR EXAMINATIONS GIVEN UNDER 
+  26  THIS SUBTITLE. 
+ 
+  27  6.5-306. 
+ 
+  28   (A)  THE BOARD MAY USE A TESTING SERVICE TO ADMINISTER THE  
+  29  EXAMINATIONS REQUIRED UNDER THIS SUBTITLE. 
+ 
+  30   (B)  IF THE BOARD USES A TESTING SERVICE, THE TESTING SERVICE, SUBJECT  
+  31  TO THE REQUIREMENTS SET BY THE BOARD, MAY: 
+ 
+  32    (1)  SET THE TIME AND PLACE OF EXAMINATIONS;  
+ 
+  33    (2)  GIVE QUALIFIED APPLICANTS NOTICE OF THE TIME AND PLACE OF  
+  34  EXAMINATIONS; 
+
+ 
+13      SENATE BILL 455  
+ 
+   1    (3)  CHARGE AN EXAMINATION FEE NOT  TO EXCEED THE COST OF 
+   2  ADMINISTERING THE EXAMINATION; AND 
+ 
+   3    (4)  FURNISH ANY OTHER INFORMATION THAT THE BOARD MAY  
+   4  REQUIRE THE TESTING SERVICE TO PROVIDE. 
+ 
+   5  6.5-307. 
+ 
+   6   (A)  (1)  IF AN APPLICANT FAILS AN EXAMINATION GIVEN UNDER THIS  
+   7  SUBTITLE, THE BOARD SHALL MAIL NOTICE OF THE FAILURE TO THE APPLICANT. 
+ 
+   8    (2)  THE NOTICE REQUIRED UNDER THIS SUBSECTION SHALL BE MAILED  
+   9  TO THE ADDRESS THAT THE APPLICANT LAST GAVE TO THE BOARD. 
+ 
+  10   (B)  (1)  THE BOARD SHALL CONFIRM THE TEST SCORE OF ANY APPLICANT  
+  11  WHO FAILS AN EXAMINATION GIVEN UNDER THIS SUBTITLE IF THE APPLICANT: 
+ 
+  12     (I)  SUBMITS A WRITTEN REQUEST TO THE BOARD IN ACCOR DANCE 
+  13  WITH ITS REGULATIONS; AND 
+ 
+  14     (II)  PAYS TO THE BOARD THE FEE SET BY THE BOARD.  
+ 
+  15    (2)  THE BOARD SHALL ADOPT REGULATIONS THAT SET PROCEDURES  
+  16  FOR CONFIRMATION OF TEST SCORES UNDER THIS SUBSECTION. 
+ 
+  17   (C)  SUBJECT TO THIS SECTION, IF AN APPLICANT FAILS AN EXAMINA TION 
+  18  GIVEN UNDER THIS SUBTITLE, THE APPLICANT MAY RETAKE THE EXAMINATION. 
+ 
+  19  6.5-308. 
+ 
+  20   (A)  IF AN APPLICANT QUALIFIES FOR A LICENSE UNDER THIS SUBTITLE, THE  
+  21  BOARD SHALL SEND THE APPLICANT A NOTICE THAT STATES THAT: 
+ 
+  22    (1)  THE AP PLICANT HAS QUALIFIED FOR A LICENSE; AND 
+ 
+  23    (2)  ON RECEIPT OF A REASONABLE LICENSE FEE SET BY THE BOARD,  
+  24  THE BOARD SHALL ISSUE A LICENSE TO THE APPLICANT. 
+ 
+  25   (B)  ON PAYMENT OF THE LICENSE FEE, THE BOARD SHALL ISSUE A LICENSE  
+  26  TO EACH APPLICANT WHO MEETS THE REQUIREMENTS OF THIS SUBTITLE. 
+ 
+  27   (C)  THE BOARD SHALL INCLUDE ON EACH LICENSE THAT THE BOARD ISSUES:  
+ 
+  28    (1)  THE FULL NAME OF THE LICENSEE; AND  
+ 
+  29    (2)  THE REGISTRATION NUMBER ASSIGNED BY THE BOARD TO THE  
+  30  LICENSEE. 
+ 
+  31   (D)  SUBJECT TO ANY REGULATION THAT THE BOARD ADOPTS, IT SHALL  
+  32  REPLACE ANY LOST, MUTILATED, OR DESTROYED LICENSE CERTIFICATE ON: 
+
+ 
+14      SENATE BILL 455  
+ 
+   1    (1)  REQUEST OF THE LICENSEE; AND  
+ 
+   2    (2)  PAYMENT OF THE REPLACE MENT FEE SET BY THE BOARD, NOT 
+   3  EXCEEDING $30. 
+ 
+   4  6.5-309. 
+ 
+   5   (A)  WHILE A LICENSE IS IN EFFECT, IT AUTHORIZES THE LICENSEE TO  
+   6  PERFORM THE FUNCTIONS OF A STATIONARY ENGINEER. 
+ 
+   7   (B)  EACH LICENSEE SHALL DISPLAY THE STATIONARY ENGINEER LICENSE,  
+   8  INCLUDING A PHOTOGRAPH OF THE LICENSEE, CONSPICUOUSLY IN THE LICENSEE'S 
+   9  PRINCIPAL PLACE OF BUSINESS. 
+ 
+  10  6.5-310. 
+ 
+  11   TO QUALIFY FOR RENEWAL OF A LICENSE UNDER THIS SUBTITLE, A  LICENSEE 
+  12  SHALL PROVIDE TO THE BOARD ADEQUATE EVIDENCE THAT THE LICENSEE MEETS 
+  13  THE MINIMUM CONTINUING EDUCATION REQUIREMENTS ESTABLISHED BY THE 
+  14  BOARD. 
+ 
+  15  6.5-311. 
+ 
+  16   (A)  EXCEPT AS PROVIDED IN SUBSECTION (E) OF THIS SECTION, AND UNLESS  
+  17  A LICENSE IS RENEWED FOR A 2-YEAR TERM AS PROVIDED IN THIS SECTION, THE 
+  18  LICENSE EXPIRES EVERY OTHER YEAR ON THE ANNIVERSARY OF THE DATE OF 
+  19  ISSUANCE OF THE LICENSE. 
+ 
+  20   ( B) (1)  AT LEAST 1 MONTH BEFORE A LICENSE EXPIRES, THE BOARD SHALL  
+  21  MAIL TO THE LICENSEE, AT THE LAST KNOWN ADDRESS OF THE LICENSEE: 
+ 
+  22     (I)  A RENEWAL APPLICATION FORM; AND  
+ 
+  23     (II)  A NOTICE THAT STATES:  
+ 
+  2 4       1 .  THE DATE ON WHICH THE CURRENT LICENSE EXPIRES; 
+ 
+  2 5       2 .  THE DATE BY WHICH THE BOARD MUST RECEIVE THE  
+  26  RENEWAL APPLICATION FOR THE RENEWAL TO BE ISSUED AND MAILED BEFORE THE 
+  27  LICENSE EXPIRES; AND 
+ 
+  2 8       3 .  THE AMOUNT OF THE RENEWAL FEE.  
+ 
+  29    (2)  THE FAILUR E OF A LICENSEE TO RECEIVE THE NOTICE FOR WHICH 
+  30  THIS SUBSECTION PROVIDES DOES NOT PREVENT THE LICENSE FROM EXPIRING AS 
+  31  SPECIFIED UNDER SUBSECTION (A) OF THIS SECTION. 
+ 
+  32   (C)  BEFORE A LICENSE EXPIRES, THE LICENSEE PERIODICALLY MAY RENEW  
+  33  IT FOR AN ADDITIONAL 2-YEAR TERM, IF THE LICENSEE: 
+ 
+  34    (1)  OTHERWISE IS ENTITLED TO BE LICENSED;  
+
+ 
+15      SENATE BILL 455  
+ 
+   1    (2)  PAYS TO THE BOARD A REASONABLE RENEWAL FEE SET BY THE  
+   2  BOARD; AND 
+ 
+   3    (3)  SUBMITS TO THE BOARD A RENEWAL APPLICATION ON THE FORM  
+   4  THAT THE BOARD PROVIDES. 
+ 
+   5   (D)  (1)  THE BOARD SHALL RENEW THE LICENSE OF AND ISSUE A RENEWAL  
+   6  CERTIFICATE TO EACH LICENSEE WHO MEETS THE REQUIREMENTS OF THIS 
+   7  SECTION. 
+ 
+   8    (2)  THE BOARD SHALL INCLUDE ON EACH RENEWAL CERTIFICATE THAT  
+   9  THE BOARD ISSUES: 
+ 
+  10     (I)  THE DATE ON WHICH THE CURRENT LICENSE EXPIRES; AND  
+ 
+  11     (II)  THE SIGNATURES OF THE CHAIRMAN AND SECRETARY OF THE  
+  12  BOARD. 
+ 
+  13   (E)  THE SECRETARY MAY  DETERMINE THAT LICENSES ISSUED UNDER THIS 
+  14  SUBTITLE SHALL EXPIRE ON A STAGGERED BASIS. 
+ 
+  15  6.5-312. 
+ 
+  16   (A)  THE BOARD SHALL REINSTATE THE LICENSE OF AN INDIVIDUAL WHO,  
+  17  FOR ANY REASON, HAS FAILED TO RENEW THE LICENSE IF THE INDIVIDUAL: 
+ 
+  18    (1)  APPLIES TO THE BOARD FOR REINSTATEMENT WITHIN 2 YEARS  
+  19  AFTER THE LICENSE EXPIRES; 
+ 
+  20    (2)  MEETS THE RENEWAL REQUIREMENTS OF § 6.5 -311 OF THIS 
+  21  SUBTITLE AND PAYS TO THE BOARD ALL PAST-DUE RENEWAL FEES; AND 
+ 
+  22    (3)  EXCEPT AS O THERWISE PROVIDED IN SUBSECTION (C) OF THIS 
+  23  SECTION, PAYS TO THE BOARD A REINSTATEMENT FEE OF $100, IN ADDITION TO ALL 
+  24  PAST-DUE RENEWAL FEES. 
+ 
+  25   (B)  (1)  IF AN INDIVIDUAL HAS FAILED TO RENEW A LICENSE FOR ANY  
+  26  REASON AND THEN APPLIES TO THE BOARD FOR REINSTATEMENT MORE THAN 2 
+  27  YEARS AFTER THE LICENSE HAS EXPIRED, THE BOARD MAY: 
+ 
+  28     (I)  REQUIRE THE INDIVIDUAL TO REAPPLY FOR A LICENSE IN THE  
+  29  SAME MANNER AS AN APPLICANT APPLIES FOR AN ORIGINAL LICENSE UNDER THIS 
+  30  SUBTITLE; OR 
+ 
+  31     (II)  SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION, REINSTATE  
+  32  THE LICENSE. 
+ 
+  33    (2)  THE BOARD MAY REINSTATE A LICENSE UNDER PARAGRAPH (1)(II)  
+  34  OF THIS SUBSECTION ONLY IF THE INDIVIDUAL: 
+
+ 
+16      SENATE BILL 455  
+ 
+   1     ( I) MEETS THE RENEWAL REQUIREMENTS OF § 6.5 -311 OF THIS 
+   2  SUBTITLE AND PAYS TO THE BOARD ALL PAST-DUE RENEWAL FEES; 
+ 
+   3     (II)  IF REQUIRED BY THE BOARD, STATES REASONS WHY  
+   4  REINSTATEMENT SHOULD BE GRANTED; AND 
+ 
+   5     (III)  EXCEPT AS OTHERWISE PROVIDED IN SUBSECTION (C) OF THIS  
+   6  SECTION, PAYS TO THE BOARD A REINSTATEMENT FEE OF $100, IN ADDITION TO ALL 
+   7  PAST-DUE RENEWAL FEES. 
+ 
+   8   (C)  THE BOARD MAY WAIVE A REINSTATEMENT FEE FOR A LICENSEE WHO  
+   9  PROVIDES EVIDENCE SATISFACTORY TO THE BOARD THAT THE LICENSEE DID NOT 
+  10  OPERATE, MAINTAIN, OR REPAIR MACHINERY AS A STATIONARY ENGINEER DURING 
+  11  THE TIME THE LICENSE LAPSED. 
+ 
+  12  6.5-313. 
+ 
+  13   (A)  (1)  SUBJECT TO THE HEARING PROVISIONS OF § 6.5 -315 OF THIS 
+  14  SUBTITLE, THE BOARD, ON THE AFFIRMATIVE VOTE OF A MAJORITY OF ITS MEMBERS 
+  15  THEN SERVING, MAY DENY A LICENSE TO ANY APPLICANT, REPRIMAND ANY 
+  16  LICENSEE, OR SUSPEND OR REVOKE A LICENSE IF: 
+ 
+  17     (I)  THE APPLICANT OR LICENSEE FRAUDULENTLY OR  
+  18  DECEPTIVELY OBTAINS OR ATTEMPTS TO OBTAIN A LICENSE FOR THE APPLICANT OR 
+  19  LICENSEE OR FOR ANOTHER; 
+ 
+  20     (II)  THE APPLICANT OR LICENSEE FRAUDULENTLY OR  
+  21  DECEPTIVELY USES A LICENSE; 
+ 
+  22     (III)  UNDER THE LAWS OF THE UNITED STATES OR  OF ANY STATE, 
+  23  THE APPLICANT OR LICENSEE IS CONVICTED OF: 
+ 
+  2 4       1 .  A FELONY; OR  
+ 
+  2 5       2 .  A MISDEMEANOR THAT IS DIRECTLY RELATED TO THE  
+  26  FITNESS AND QUALIFICATION OF THE APPLICANT OR LICENSEE TO PRACTICE 
+  27  ENGINEERING; 
+ 
+  28     (IV)  THE APPLICANT OR LICENSEE IS GUILTY OF GROSS  
+  29  NEGLIGENCE, INCOMPETENCE, OR MISCONDUCT WHILE IN CHARGE OF AN ENGINE 
+  30  OR BOILER; 
+ 
+  31     (V)  THE APPLICANT OR LICENSEE KNOWINGLY VIOLATES ANY  
+  32  PROVISION OF THE CODE OF ETHICS ADOPTED BY THE BOARD; 
+ 
+  33     (VI)  THE APPLICANT WAS UNDER THE INFLUENCE OF DRUGS OR  
+  34  ALCOHOL WHILE OPERATING AN ENGINE, BOILER, OR OTHER TYPE OF POWER 
+  35  EQUIPMENT; OR 
+
+ 
+17      SENATE BILL 455  
+ 
+   1     (VII)  THE APPLICANT OR LICENSEE KNOWINGLY VIOLATES AN Y 
+   2  PROVISION OF THIS TITLE. 
+ 
+   3    (2)  (I)  INSTEAD OF OR IN ADDITION TO REPRIMANDING A LICENSEE  
+   4  OR SUSPENDING OR REVOKING A LICENSE UNDER THIS SUBSECTION, THE BOARD 
+   5  MAY IMPOSE A PENALTY NOT EXCEEDING $5,000 FOR EACH VIOLATION. 
+ 
+   6     (II)  TO DETERMINE THE AMOUNT OF THE PENALTY IMPOSED  
+   7  UNDER THIS SUBSECTION, THE BOARD SHALL CONSIDER: 
+ 
+   8       1 .  THE SERIOUSNESS OF THE VIOLATION;  
+ 
+   9       2 .  THE HARM CAUSED BY THE VIOLATION;  
+ 
+  1 0       3 .  THE GOOD FAITH OF THE LICENSEE; AND  
+ 
+  1 1       4 .  ANY HISTORY OF PREVIOUS VIOLATIONS BY THE  
+  12  LICENSEE. 
+ 
+  13    (3)  THE BOARD SHALL PAY ANY PENALTY COLLECTED UNDER THIS  
+  14  SUBSECTION INTO THE GENERAL FUND OF THE STATE. 
+ 
+  15   (B)  THE BOARD SHALL CONSIDER THE FOLLOWING FACTS IN THE GR ANTING, 
+  16  DENIAL, RENEWAL, SUSPENSION, OR REVOCATION OF A LICENSE OR THE 
+  17  REPRIMAND OF A LICENSEE WHEN AN APPLICANT OR LICENSEE IS CONVICTED OF A 
+  18  FELONY OR MISDEMEANOR DESCRIBED IN SUBSECTION (A)(1)(III) OF THIS SECTION: 
+ 
+  19    (1)  THE NAT URE OF THE CRIME; 
+ 
+  20    (2)  THE RELATIONSHIP OF THE CRIME TO THE ACTIVITIES AUTHORIZED  
+  21  BY THE LICENSE; 
+ 
+  22    (3)  WITH RESPECT TO A FELONY, THE RELEVANCE OF THE CONVICTION  
+  23  TO THE FITNESS AND QUALIFICATION OF THE APPLICANT OR LICENSEE TO 
+  24  PRACTICE ENGINEERING; 
+ 
+  25    (4)  THE LENGTH OF TIME SINCE THE CONVICTION; AND  
+ 
+  26    (5)  THE BEHAVIOR AND ACTIVITIES OF THE APPLICANT OR LICENSEE  
+  27  BEFORE AND AFTER THE CONVICTION. 
+ 
+  28  6.5-314. 
+ 
+  29   (A)  SUBJECT TO THE PROVISIONS OF THIS SECTION, THE BOARD SHALL  
+  30  COMMENCE PROCEEDINGS UNDER § 6.5-313 OF THIS SUBTITLE ON A COMPLAINT 
+  31  MADE TO THE BOARD BY A MEMBER OR ANY OTHER PERSON. 
+ 
+  32   (B)  (1)  A COMPLAINT SHALL:  
+ 
+  33     (I)  BE IN WRITING;  
+
+ 
+18      SENATE BILL 455  
+ 
+   1     (II)  STATE SPECIFICALLY THE FACTS ON WHICH THE COMPLAINT  
+   2  IS BASED; AND 
+ 
+   3     (III)  BE SUBMITTED TO THE SECRETARY OF THE BOARD.  
+ 
+   4    (2)  IF THE COMPLAINT IS MADE BY ANY PERSON OTHER THAN A  
+   5  MEMBER OF THE BOARD, THE COMPLAINT SHALL BE MADE UNDER OATH BY THE 
+   6  PERSON WHO SUBMITS THE COMPLAINT. 
+ 
+   7   (C)  IF THE BOARD FINDS THAT A COMPLAINT ALLEGES FACTS THAT ARE  
+   8  ADEQUATE GROUNDS FOR ACTION UNDER § 6.5-313 OF THIS SUBTITLE, THE BOARD 
+   9  SHALL ACT ON THE COMPLAINT AS PROVIDED UNDER § 6.5-315 OF THIS SUBTITLE. IF 
+  10  THE BOARD DOES NOT MAKE THAT FINDING, IT SHALL DISMISS THE COMPLAINT. 
+ 
+  11  6.5-315. 
+ 
+  12   (A)  (1)  EXCEPT AS OTHERWISE PROVIDED IN § 10 -226 OF THE STATE 
+  13  GOVERNMENT ARTICLE, BEFORE THE BOARD TAKES ANY FINAL ACTION UNDER § 
+  14  6.5-313 OF THIS SUBTITLE, IT SHALL GIVE THE INDIVIDUAL AGAINST WHOM THE 
+  15  ACTION IS CONTEMPLATED AN OPPORTUNITY FOR A HEARING BEFORE THE BOARD. 
+ 
+  16    (2)  A HEARING SHALL BE SE T WITHIN A REASONABLE TIME, NOT 
+  17  EXCEEDING 6 MONTHS, AFTER THE BOARD BRINGS CHARGES AGAINST A LICENSEE. 
+ 
+  18   (B)  THE BOARD SHALL GIVE NOTICE AND HOLD THE HEARING IN  
+  19  ACCORDANCE WITH TITLE 10, SUBTITLE 2 OF THE STATE GOVERNMENT ARTICLE. 
+ 
+  20   (C)  THE BOARD MAY ADMINISTER OATHS IN CONNECTION WITH ANY  
+  21  PROCEEDING UNDER THIS SECTION. 
+ 
+  22   (D)  AT LEAST 30 DAYS BEFORE THE HEARING, THE HEARING NOTICE AND A  
+  23  COPY OF THE COMPLAINT SHALL BE: 
+ 
+  24    (1)  SERVED PERSONALLY ON THE INDIVIDUAL ; OR 
+ 
+  25    (2)  MAILED TO THE LAST KNOWN ADDRESS OF THE INDIVIDUAL.  
+ 
+  26   (E)  THE INDIVIDUAL MAY BE REPRESENTED AT THE HEARING BY COUNSEL.  
+ 
+  27   (F)  IF, AFTER DUE NOTICE, THE INDIVIDUAL AGAINST WHOM THE ACTION IS  
+  28  CONTEMPLATED FAILS OR REFUSES TO APPEAR, THE BOARD MAY HEAR AND 
+  29  DETERMINE THE MATTER. 
+ 
+  30  6.5-316. 
+ 
+  31   (A)  SUBJECT TO ANY REGULATION THAT THE BOARD ADOPTS, IT MAY  
+  32  REINSTATE A LICENSE THAT HAS BEEN REVOKED. 
+ 
+  33   (B)  A LICENSE MAY BE REINSTATED UNDER THIS SECTION ONLY ON:  
+
+ 
+19      SENATE BILL 455  
+ 
+   1    (1)  THE AFFIRMATIVE VOTE OF A MAJORITY OF THE MEMBERS OF THE  
+   2  BOARD THEN SERVING; AND 
+ 
+   3    (2)  PAYMENT TO THE BOARD OF A REINSTATEMENT FEE OF $100.  
+ 
+   4     SUBTITLE 4. PROHIBITED ACTS; DISCIPLINARY ACTIONS; PENALTIES.  
+ 
+   5  6.5-401. 
+ 
+   6   EXCEPT AS OTHERWISE PROVIDED IN THIS TITLE, A PERSON MAY NOT  
+   7  PERFORM, ATTEMPT TO PERFORM, OR OFFER TO PERFORM THE FUNCTIONS OF A 
+   8  STATIONARY ENGINEER IN THE STATE UNLESS LICENSED BY THE BOARD. 
+ 
+   9  6.5-402. 
+ 
+  10   A PERSON MAY NOT:  
+ 
+  11    (1)  USE OR ATTEMPT TO USE THE LICENSE OF ANOTHER INDIVIDUAL;  
+  12  OR 
+ 
+  13    (2)  IMPERSONATE ANOTHER INDIVIDUAL WHO HOLDS A LICENSE.  
+ 
+  14  6.5-403. 
+ 
+  15   A PERSON MAY NOT GIVE FALSE INFORMATION TO THE BOARD IN AN ATTEMPT  
+  16  TO OBTAIN A LICENSE. 
+ 
+  17  6.5-404. 
+ 
+  18   EXCEPT AS OTHERWISE PROVIDED UNDER THIS SECTION, AN INDIVIDUAL  
+  19  WHOSE LICENSE HAS BEEN SUSPENDED OR REVOKED UNDER § 6.5-313 OF THIS TITLE 
+  20  MAY NOT PERFORM THE FUNCTIONS OF A STATIONARY ENGINEER IN ANY MANNER.  
+  21  6.5-405. 
+ 
+  22   AN INDIVIDUAL WHO IS AUTHORIZED TO PERFORM THE FUNCTIONS OF A  
+  23  STATIONARY ENGINEER MAY NOT PRACTICE OR OFFER TO PRACTICE ENGINEERING 
+  24  IN THOSE AREAS OF ENGINEERING IN WHICH THE INDIVIDUAL IS NOT COMPETENT 
+  25  TO PRACTICE. 
+ 
+  26  6.5-406. 
+ 
+  27   (A)  A PERSON WHO VIOLATES ANY PROVISION OF THIS TITLE IS GUILTY OF A  
+  28  MISDEMEANOR AND ON CONVICTION IS SUBJECT TO A FINE NOT EXCEEDING $500 OR 
+  29  IMPRISONMENT NOT EXCEEDING 6 MONTHS OR BOTH. 
+ 
+  30   (B)  (1)  THE BOARD MAY IMPOSE ON A PERSON WHO VIOLATES ANY  
+  31  PROVISION OF THIS TITLE A PENALTY NOT EXCEEDING $5,000 FOR EACH VIOLATION. 
+ 
+  32    (2)  IN SETTING THE AMOUNT OF THE PENALTY, THE BOARD SHALL  
+  33  CONSIDER: 
+
+ 
+20      SENATE BILL 455  
+ 
+   1     (I)  THE SERIOUSNESS OF THE VIOLATION;  
+ 
+   2     (II)  THE HARM CAUSED BY THE VIOLATION;  
+ 
+   3     (III)  THE GOOD FAITH OF THE VIOLATOR;  
+ 
+   4     (IV)  ANY HISTORY OF PREVIOUS VIOLATIONS BY THE VIOLATOR;  
+   5  AND 
+ 
+   6     (V)  ANY OTHER RELEVANT FACTORS.  
+ 
+   7    (3)  THE BOARD SHALL PAY ANY PENALTY COLLECTED UNDER THIS  
+   8  SUBSECTION INTO THE GENERAL FUND OF THE STATE. 
+ 
+   9       SUBTITLE 5. SHORT TITLE.  
+ 
+  10  6.5-501. 
+ 
+  11   THIS TITLE MAY BE CITED AS THE "MARYLAND STATIONARY ENGINEERS ACT".  
+ 
+  12  6.5-502. 
+ 
+  13   SUBJECT TO THE EVALUATION AND REESTABLISHMENT PROVISIONS OF THE  
+  14  MARYLAND PROGRAM EVALUATION ACT, THIS TITLE AND ALL REGULATIONS 
+  15  ADOPTED UNDER THIS TITLE SHALL TERMINATE AND BE OF NO EFFECT AFTER JULY 
+  16  1, 2014. 
+ 
+  17   SECTION 3. AND BE IT FURTHER ENACTED, That Section(s) 4 -1 through 
+  18  4-8, inclusive, and the subtitle "Subtitle 4. Examining Engineers" of Article 4 - 
+  19  Baltimore City of the Code of Public Local Laws of Maryland be repealed. 
+ 
+  20   SECTION 4. AND BE IT FURTHER ENACTED, That the terms of the initial  
+  21  members of the State Board of Stationary Engineers shall expire as follows: 
+ 
+  22    (1)  two members in 2004;  
+ 
+  23    (2)  two members in 2005; and  
+ 
+  24    (3)  three members in 2006.  
+ 
+  25   SECTION 5. AND BE IT FURTHER ENACTED, That on July 1, 2003, all the  
+  26  functions, powers, duties, equipment, assets, liabilities, records, and employees of the 
+  27  Board of Examining Engineers shall be transferred to the State Board of Stationary 
+  28  Engineers. 
+ 
+  29   SECTION 6. AND BE IT FURTHER ENACTED, That an individual  who holds 
+  30  a license issued by the Board of Examining Engineers on July 1, 2003 may qualify for 
+  31  the same grade license issued by the State Board of Stationary Engineers without 
+  32  meeting the education, experience, and examination requirements of Title 6.5, 
+  33  Subtitle 3 of the Business Occupations and Professions Article if the individual 
+  34  qualifies for the license before the expiration of the individual's license. 
+
+ 
+21      SENATE BILL 455  
+ 
+   1   SECTI ON 7. AND BE IT FURTHER ENACTED, That an individual who holds 
+   2  a license issued by the Board of Examining Engineers on July 1, 2003, in all respects, 
+   3  shall be considered licensed by the State Board of Stationary Engineers and, subject 
+   4  to the provisions of this Act, for the remainder of the term of the individual's license. 
+   5  On expiration of the individual's license, the individual may qualify for renewal of a 
+   6  license under § 6.5-311 of the Business Occupations and Professions Article as if the 
+   7  individual has held a license issued by the Board of Examining Engineers. 
+ 
+   8   SECTION 8. AND BE IT FURTHER ENACTED, That if an individual holds a  
+   9  license issued by the Board of Examining Engineers after July 1, 2003 and the 
+  10  individual fails to timely renew the license, the individual may qualify for 
+  11  reinstatement of the license under § 6.5-312 of the Business Occupations and 
+  12  Professions Article as if the individual had held a license issued by the State Board of 
+  13  Stationary Engineers. 
+ 
+  14   SECTION 9. AND BE IT FURTHER ENACTED, That an individual who has  
+  15  completed or partially completed any education, experience, or examination 
+  16  requirements for a license to be issued by the Board of Examining Engineers prior to 
+  17  July 1, 2003 shall be considered to have completed or partially completed the same 
+  18  requirement for a license issued by the State Board of Stationary Engineers. 
+ 
+  19   SECTION 10. AND  BE IT FURTHER ENACTED, That the State Board of 
+  20  Stationary Engineers shall report to the Senate Education, Health, and 
+  21  Environmental Affairs Committee and the House Economic Matters Committee, on or 
+  22  before December 31, 2004, in accordance with § 2-1246 of the State Government 
+  23  Article, assessing the appropriateness of the fees charged to licensees and the ability 
+  24  of the Board to be self-sufficient given the greater workload. 
+ 
+  25   SECTION 11. AND BE IT FURTHER ENACTED, That Sections 2, 3, and 4 of  
+  26  this Act shall take effect July 1, 2003. 
+ 
+  27   SECTION 12. AND BE IT FURTHER ENACTED, That, except as provided in  
+  28  Section 11 of this Act, this Act shall take effect July 1, 2002. 
+ 
+  29   SECTION 2.  AND BE IT FURTHER ENACTED, That the Board of Examining  
+  30  Engineers and, as appropriate, the Department of Labor, Licensing, and Regulation 
+  31  shall report to the Senate Education, Health, and Environmental Affairs Committee 
+  32  and the House Economic Matters Committee on or before October 1, 2003, in 
+  33  accordance with § 2-1246 of the State Government Article, on the proposed structure 
+  34  and implementation of a statewide Stationary Engineer Licensing Program. 
+ 
+  35   SECTION 3.  AND BE IT FURTHER ENACTED, That this Act shall take  
+  36  effect July 1, 2002. 
+
+ 
+22      SENATE BILL 455
