@@ -1,0 +1,33 @@
+# COMAR 09.25.02 - Chapter 02 Registration of Weights and Measures
+
+Code of Maryland Regulations
+
+## Chapter 02 Registration of Weights and Measures
+
+### Administrative History
+
+Effective date: October 24, 1994 (21:21 Md. R. 1814)
+
+### Authority
+
+Business Regulation Article §§ 12-103 and 12-302 (a)( 3 )(iv), Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Definition.
+
+“Weight and measure” has the meaning stated in Agriculture Article, §11-101, Annotated Code of Maryland .
+
+---
+
+Code of Maryland Regulations
+
+## .02 Registration Required.
+
+A. A licensed dealer shall register with the Department of Agriculture any weights and measures which are used in buying from, selling to, or trading commercially with the public, any secondhand precious metal object.
+
+B. Registration with the Department of Agriculture shall be in accordance with Agriculture Article, §§ 11-204 .1—11-204.7, Annotated Code of Maryland.
+
+C. A licensed dealer shall display the registration conspicuously in the place of business of the licensee.
