@@ -1,0 +1,222 @@
+# Chapter 82 (2007) — Alcohol and Drug Abuse Administration – State Drug and Alcohol Abuse Council Needs Assessment
+
+MARTIN O’MALLEY, Governor Ch. 82 
+– 1 –
+CHAPTER 82 
+(House Bill 850) 
+AN ACT concerning 
+Alcohol and Drug Abuse Administration – State Drug and Alcohol Abuse
+Council Needs Assessment 
+FOR the purpose of requiring the Alcohol and Drug Abuse Administration to conduct a
+certain needs assessment; requiring the Administration to submit the needs
+assessment to the State Drug and Alcohol Abuse Council; establishing the State
+Drug and Alcohol Abuse Council in the Office of the Governor; providing for the
+membership of the Council; requiring the Governo r to designate the chair of the
+Council; providing for the terms of the members of the Council; specifying the
+terms of the initial members of the Council; authorizing members of the Council
+to receive a certain reimbursement; providing that a majority of the voting
+members of the Council is a quorum; authorizing the Council to adopt certain
+procedures and consult with State agencies; authorizing the chair to designate
+certain individuals to serve on a committee or task force of the Council;
+requiring the C ouncil to meet at a least four times a year; providing for the
+purpose and duties of the Council; requiring the Office of the Governor to
+designate staff for the Council; and generally relating to the Alcohol and Drug
+Abuse Administration and the State Dru g and Alcohol Abuse Council a needs
+assessment for prevention, diagnosis, and treatment of drug misuse and alcohol
+misuse in the State .
+BY repealing and reenacting, with amendments, 
+Article – Health – General 
+Section 8 –204 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2006 Supplement) 
+BY adding to 
+Article – Health – General 
+Section 8 –6D –01 through 8 –6D –06 to be under the new subtitle “Subtitle 6D. 
+State Drug and Alcohol Abuse Council” 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2006 Supplement) 
+
+Ch. 82 2007 LAWS OF MARYLAND 
+– 2 –
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Health – General 
+8–204. 
+(a) The Director is responsible for carrying out the powers, duties, and
+responsibilities of the Administration. 
+(b) In addition to the powers set forth elsewhere in this title, the Director
+may: 
+(1) Within the amounts made available by appropriation, gift, or
+grant, make any agreement or joint financial arrangement to do or have done
+anyt hing necessary, desirable, or proper to carry out the purposes of this title; and 
+(2) Within the amounts made available by appropriation, employ a
+staff. 
+(c) In addition to the duties set forth elsewhere in this title, the Director
+shall: 
+(1) Adopt regulations to carry out the provisions of this title, including
+provisions setting reasonable fees for the issuance and renewal of certification for
+those programs certified to perform medication –assisted treatment; 
+(2) [Survey and analyze the ] EVERY 3 YEARS , CONDUCT AN
+ASSESSMENT OF THE needs of the State for prevention, diagnosis, and treatment of
+drug misuse or alcohol misuse THAT IDENTIFIES THE FINANCIAL AND TREATM ENT
+NEEDS OF EACH JURISD ICTION AND OF EACH D RUG TREATMENT PROGRA M
+OPERATED BY THE STA TE ;
+(3) SUBMIT THE NEEDS ASSE SSMENT CONDUCTED UND ER 
+PARAGRAPH (2) OF THIS SUBSECTION TO THE STATE DRUG AND ALCOHOL 
+ABUSE COUNCIL ;
+[(3) ] (4) Submit each report that the Secretary, Governor, or General
+Assembly requests; 
+
+MARTIN O’MALLEY, Governor Ch. 82 
+– 3 –
+[(4) ] (5) Gather and dissem inate statistics and other information on
+drug misuse and alcohol misuse and drug misuse and alcohol misuse services; 
+[(5) ] (6) Work cooperatively and coordinate with other State agencies
+and advisory bodies in carrying out the provisions of this title; and 
+[(6) ] (7) Do anything necessary or proper to carry out the scope of
+this title. 
+SUBTITLE 6D. STATE DRUG AND ALCOHOL ABUSE COUNCIL .
+8–6D –01. 
+THERE IS A STATE DRUG AND ALCOHOL ABUSE COUNCIL IN THE OFFICE 
+OF THE GOVERNOR .
+8–6D –02. 
+(A) (1) THE COUNCIL CONSISTS OF T HE FOLLOWING VOTING 
+MEMBERS :
+(I) TWO MEMBERS OF THE SENATE OF MARYLAND ,
+APPOINTED BY THE PRESIDENT OF THE SENATE ;
+(II ) TWO MEMBERS OF THE MARYLAND HOUSE OF 
+DELEGATES , APPOINTED BY THE SPEAKER OF THE HOUSE ;
+(III ) THE SECRETA RY OF HEALTH AND MENTAL HYGIENE ,
+OR THE SECRETARY ’S DESIGNEE ;
+(IV ) THE SECRETARY OF PUBLIC SAFETY AND 
+CORRECTIONAL SERVICES , OR THE SECRETARY ’S DESIGNEE ;
+(V) THE SECRETARY OF JUVENILE SERVICES , OR THE 
+SECRETARY ’S DESIGNEE ;
+(VI ) THE SECRETARY OF HUMAN RESOURCES , OR THE 
+SECRETARY ’S DESIGNEE ;
+(VII ) THE SECRETARY OF BUDGET AND MANAGEMENT , OR 
+THE SECRETARY ’S DESIGNEE ;
+
+Ch. 82 2007 LAWS OF MARYLAND 
+– 4 –
+(VIII ) THE STATE SUPERINTENDENT OF SCHOOLS , OR THE 
+SUPERINTENDENT ’S DESIGNEE ;
+(IX ) THE SPECIAL SECRETARY OF THE GOVERNOR ’S
+OFFICE FOR CHILDREN , OR THE SPECIAL SECRETARY ’S DESIGNEE ;
+(X) THE EXECUTIVE DIRECTOR OF THE GOVERNOR ’S
+OFFICE OF CRIME CONTROL AND PREVENTION , OR THE EXECUTIVE 
+DIRECTOR ’S DESIGNEE ;
+(XI ) TWO REPRESENTATIVES O F THE MARYLAND 
+JUDICIARY , A DISTRICT COURT JUDGE , AND A CIRCUIT COURT JUDGE ,
+APPOINTED BY THE GOVERNOR AFTER NOMINA TION OF THE CHIEF JUDGE OF 
+THE COURT OF APPEALS ; AND 
+(XII ) UP TO SEVEN MEMBERS W ITH RELEVANT INTERES T OR 
+EXPERTISE , APPOINTED BY THE GOVERNOR .
+(2) THE COUNCIL CONSISTS OF T HE FOLLOWING NONVOTIN G
+MEMBERS :
+(I) THE DIRECTOR OF THE ALCOHOL AND DRUG ABUSE 
+ADMINISTRATION OF THE DEPARTMENT OF HEALTH AND MENTAL HYGIENE ;
+(II ) THE DIRECTOR OF MENTAL HYGIENE OF THE 
+DEPARTMENT OF HEALTH AND MENTAL HYGIENE ;
+(III ) THE DIRECTOR OF THE DIVISION OF PAROLE AND 
+PROBATION OF THE DEPARTMENT OF PUBLIC SAFETY AND CORRECTIONAL 
+SERVICES ; AND
+(IV ) THE ASSISTANT SECRETARY FOR TREATMENT 
+SERVICES OF THE DEPARTMENT OF PUBLIC SAFETY AND CORRECTIONAL 
+SERVICES .
+(B) THE GOVERNOR SHALL DESIG NATE A CHAIR FROM AM ONG THE 
+VOTING MEMBERS OF TH E COUNCIL .
+8–6D –03. 
+
+MARTIN O’MALLEY, Governor Ch. 82 
+– 5 –
+(A) (1) MEMBERS APPOINTED BY THE GOVERNOR UNDER
+§ 8–6D –02( A)(1)( XII ) OF THIS SUBTITLE :
+(I) SERVE FOR A 3–YEAR TERM ;
+(II ) MAY SERVE FOR A MAXIM UM OF TWO CONSECUTIV E
+TERMS ; AND 
+(III ) SERVE AT THE PLEASURE OF THE GOVERNOR .
+(2) THE TERMS OF MEMBERS APPOINTED BY THE GOVERNOR 
+UNDER § 8–6D –02( A)(1)( XII ) OF THIS TITLE ARE S TAGGERED AS REQUIRED BY 
+THE TERMS PROVIDED F OR MEMBERS OF THE COUNCIL ON OCTOBER 1, 2007. 
+(B) A MEMBER OF THE COUNCIL :
+(1) MAY NOT RECEIVE COMPE NSATION AS A MEMBER OF THE 
+COUNCIL ; BUT 
+(2) IS ENTITLED TO REIMBU RSEMENT FOR EXPENSES UNDER THE 
+STANDARD STATE TRAVEL REGULATIONS , AS PROVIDED IN THE STATE 
+BUDGET .
+(C) (1) A MAJORITY OF THE VOT ING MEMBERS OF T HE COUNCIL IS A 
+QUORUM .
+(2) (I) THE COUNCIL MAY ADOPT PRO CEDURES NECESSARY TO 
+DO BUSINESS , INCLUDING THE CREAT ION OF COMMITTEES OR TASK FORCES .
+(II ) WITH THE CONSENT OF T HE COUNCIL , THE CHAIR MAY 
+DESIGNATE ADDITIONAL INDIVIDU ALS WITH RELEVANT EX PER TISE TO SERVE
+ON A COMMITTEE OR TASK FORCE .
+(3) THE COUNCIL MAY CONSULT W ITH STATE AGENCIES TO 
+COMPLETE THE DUTIES OF THE COUNCIL .
+(4) THE COUNCIL SHALL MEET AT LEAST FOUR TIMES A YEAR .
+8–6D –04. 
+
+Ch. 82 2007 LAWS OF MARYLAND 
+– 6 –
+THE PURPOSE OF THE COUNCIL IS TO :
+(1) DEVELOP A COMPREHENSIVE , COORDINATED , AND 
+COLLABORATIVE APPROA CH TO THE USE OF STATE AND LOCAL RESOU RCES FOR 
+PREVENTION , INTERVENTION , AND TREATMENT OF DR UG AND ALCOHOL ABUSE 
+AMONG THE CITIZENS O F THE STATE ;
+(2) PROMOTE THE COORDINAT ED PLANNING AND DELI VERY OF 
+STATE DRUG AND ALCOHOL ABUSE PREVENTION , INTERVENTION , EVALUATION ,
+AND TREATMENT RESOUR CES ; AND 
+(3) PROMOTE COLLABORATION AND COORDINATION BY STATE 
+SUBSTANCE ABUSE PROG RAMS WITH LOCAL DRUG AND ALCOHOL ABUSE 
+COUNCILS , LOCAL HEALTH SYSTEM S, AND PRIVATE DRUG AND ALCOHOL ABUSE 
+SERVICES PROVIDERS .
+8–6D –05. 
+THE COUNCIL SHALL :
+(1) IDENTIFY , DEVELOP , AND RECOMMEND THE 
+IMPLEMENTATION OF CO MPREHENSIVE SYSTEMIC IMPROVEMENTS IN ALC OHOL 
+AND DRUG ABUSE PREVE NTION , INTERVENTION , AND TREATMENT SERVI CES IN 
+THE STATE IN COORDINATION WITH STATE AND LOCAL CRIME PREVENTION 
+AND HEALTH PROGRAMS ;
+(2) PREPARE AND ANNUALLY UPDATE A 2–YEAR PLAN :
+(I) ESTABLISHING PRIORITI ES AND STRATEGIES FO R THE 
+DELIVERY AND FUNDING OF STATE DRUG AND ALCOHO L PREVENTION ,
+INTERVENTION , AND TREATMENT SERVICES IN COORDINATION WITH THE 
+NEEDS ASSESSMENT PRO VIDED BY THE ALCOHOL AND DRUG ABUSE 
+ADMINISTRATION , THE GOVERNOR ’S CRIMINAL JUSTICE S TRATEGY , AND THE 
+CRIMINAL JUSTICE SYS TEM ; AND 
+(II ) INCLUDING BEST PRACTI CES AND PROGRAMS ,
+RECOMMENDATI ONS FOR COORDINATION AND COLLABORATION W ITH LOCAL 
+AND PRIVATE PROGRAMS , AND EMERGING NEEDS FOR STATE SUBSTANCE 
+ABUSE PREVENTION , INTERVENTION , AND TREATMENT SERVI CES ;
+
+MARTIN O’MALLEY, Governor Ch. 82 
+– 7 –
+(3) REPORT THE PLAN PREPA RED UNDER ITEM (2) OF THIS 
+SECTION TO THE GOVERNOR AND , IN AC CORDANCE WITH § 2–1246 OF THE 
+STATE GOVERNMENT ARTICLE , THE GENERAL ASSEMBLY , ON OR BEFORE 
+AUGUST 1 OF EACH YEAR ;
+(4) REVIEW PLANS SUBMITTE D BY LOCAL DRUG AND ALCOHOL 
+ABUSE COUNCILS AND I DENTIFY , DEVELOP , AND IMPLEMENT METHO DS FOR 
+COORDINATING THE STR AT EGIES AND PRIORITIES IDENTIFIED IN THE LOCAL 
+PLANS WITH THE STATE PLAN ; AND
+(5) (I) COORDINATE WITH THE GOVERNOR ’S GRANTS OFFICE 
+IN EFFORTS TO SEEK F UNDS FROM APPROPRIAT E SOURCES FOR DRUG A ND 
+ALCOHOL ABUSE PREVEN TION , INTERVENTION , AND TREATMENT SERVI CES ;
+(II ) ADVISE LOCAL DRUG AND ALCOHOL ABUSE COUNC ILS 
+OF FUNDING OPPORTUNI TIES ; AND 
+(III ) RECEIVE , REVIEW , AND SERVE AS A REPO SITORY FOR 
+STUDIES AND EVALUATI ONS OF STATE AND LOCAL SUBST ANCE ABUSE 
+PROGRAMS AND OTHER R ELEVANT MATERIALS AN D MAKE THE I NFORMATION 
+AVAILABLE TO STATE AND LOCAL AGENC IES .
+8–6D –06. 
+THE OFFICE OF THE GOVERNOR SHALL DESIGN ATE THE STAFF FOR TH E
+COUNCIL .
+SECTION 2. AND BE IT FURTHER ENACTED, That the terms of the
+appointed members of the State Advisory Drug and Alcohol Abuse Council established
+under Section 1 of this Act shall expire as follows: 
+(1) four in 2010; and 
+(2) three in 2011.
+SECTION 3. 2. AND BE IT FURTHER ENACTED, That this Act shall take
+effect October 1, 2007.
+Approved by the Governor, April 10, 2007 .
