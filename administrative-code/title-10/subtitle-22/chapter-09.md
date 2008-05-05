@@ -1,0 +1,175 @@
+# COMAR 10.22.09 - Chapter 09 Resource Coordination Program Service Plan
+
+Code of Maryland Regulations
+
+## Chapter 09 Resource Coordination Program Service Plan
+
+### Administrative History
+
+Effective date: August 25, 1986 (13:17 Md. R. 1922)
+
+——————
+
+Chapter, Services Coordination Programs for Mentally Retarded and Nonretarded Developmentally Disabled Individuals, repealed and new chapter, Resource Coordination Program Service Plan, adopted effective July 26, 1999 (26:15 Md. R. 1148)
+
+Regulation .03D adopted effective May 5, 2008 (35:9 Md. R. 897)
+
+Regulation .04A amended effective May 5, 2008 (35:9 Md. R. 897)
+
+Regulation .05A amended effective May 5, 2008 (35:9 Md. R. 897)
+
+Regulation .05D adopted effective May 5, 2008 (35:9 Md. R. 897)
+
+Regulation .06A amended effective May 5, 2008 (35:9 Md. R. 897)
+
+### Authority
+
+Health-General Article, §§7-903 and 7-904, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Additional Regulatory Compliance.
+
+In addition to this chapter, a person who provides resource coordination to an individual shall comply with the following regulations of this subtitle:
+
+A. COMAR 10.22.01 ;
+
+B. COMAR 10.22.02 , except COMAR 10.22.02.05 , .06, .07, .11, .12, and .14E(1)(d);
+
+C. COMAR 10.22.03 ;
+
+D. COMAR 10.22.04 ; and
+
+E. COMAR 10.22.05 .
+
+---
+
+Code of Maryland Regulations
+
+## .02 Rationale.
+
+A. Resource coordination is provided by a resource coordinator.
+
+B. The resource coordinator assists individuals in obtaining the best quality and most appropriate services and supports within available resources.
+
+C. The resource coordinator is responsible to individuals and their families for providing assistance in implementing individual choice, addressing individual satisfaction, and assuring that an individual's needs and preferences are addressed.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Scope.
+
+A. Resource coordination may be provided to individuals determined eligible for services from the Administration, including individuals on the waiting list.
+
+B. Resource coordination may only be provided by licensees who do not provide direct services to individuals.
+
+C. The level and intensity of resource coordination may vary according to the individual's needs and desire for resource coordination.
+
+D. In the State residential center, a resource coordinator shall be provided for all individuals for the purpose of participating in the development of the written plan of habilitation.
+
+---
+
+Code of Maryland Regulations
+
+## .04 Functions of the Resource Coordination Licensee.
+
+The resource coordination licensee shall carry out the following functions:
+
+A. Determine an individual's needs, preferences, desires, satisfaction, and the most integrated setting appropriate to meet the individual's needs;
+
+B. Assist the individual through planning in choosing goals and outcomes, the services needed to accomplish these goals and outcomes, and the establishment of realistic time frames for meeting these goals and outcomes;
+
+C. Broker services in consultation with the regional office to obtain generic services, services funded by the Administration, and natural supports;
+
+D. Advocate for the individual to assure that the individual's rights are protected and the individual's needs and preferences are considered;
+
+E. Monitor and act as a third-party advocate for implementation of the IP; and
+
+F. If requested by the Administration, provide utilization review of services being provided to individuals.
+
+---
+
+Code of Maryland Regulations
+
+## .05 Responsibilities of the Resource Coordinator.
+
+A. The resource coordinator is responsible for:
+
+(1) Ensuring that each individual receives an IP that is designed to meet the individual's needs, preferences, desires, goals, and outcomes in the most integrated setting appropriate to meet the individual's needs and in the most cost effective manner;
+
+(2) Documenting that the IP is being implemented as designed;
+
+(3) Communicating information with the Administration in an effort to achieve a responsive service delivery system;
+
+(4) Assisting the individual in applying for services; and
+
+(5) Providing education to individuals and their families concerning:
+
+(a) The range of most integrated setting service and support options that may be appropriate to meet the individual's needs;
+
+(b) How to access services, and
+
+(c) How to coordinate and advocate for services.
+
+B. Resource coordinators shall have personal knowledge of each individual served and make every effort to effectively accommodate the individual's needs and preferences.
+
+C. Resource coordinators shall personally meet with each individual served, at least every 6 months, in an effort to effectively meet the individual's needs and preferences.
+
+D. In the State residential center, the resource coordinator shall:
+
+(1) Ensure that communication devices and techniques, including the use of sign language, as appropriate, are used to facilitate the involvement of the individual in the development of the written plan of habilitation;
+
+(2) Recommend the most integrated setting appropriate to meet the individual's needs; and
+
+(3) Conduct an annual update on the status and progress toward addressing and resolving the barriers to receiving services and supports in the most integrated setting.
+
+---
+
+Code of Maryland Regulations
+
+## .06 Staffing and Training.
+
+A. A resource coordinator shall have the skills necessary to:
+
+(1) Determine the most integrated setting appropriate to meet the individual's needs;
+
+(2) Coordinate planning meetings;
+
+(3) Negotiate and resolve conflicts;
+
+(4) Assist individuals in gaining access to services and supports;
+
+(5) Coordinate services; and
+
+(6) Monitor the provision of services to individuals.
+
+B. The resource coordination licensee shall ensure through appropriate documentation that the resource coordinator receives training in:
+
+(1) Fundamental rights;
+
+(2) Communication skills;
+
+(3) Specific disabilities of the individuals the resource coordinator serves;
+
+(4) Development of the IP;
+
+(5) Facilitating individual choice;
+
+(6) Determining individual satisfaction; and
+
+(7) Developing opportunities for individuals to establish relationships, friendships, and connections in the community.
+
+---
+
+Code of Maryland Regulations
+
+## .07 Setting.
+
+To the extent feasible, individuals may select:
+
+A. Their own resource coordinator; and
+
+B. The time, place, and frequency of meetings.
