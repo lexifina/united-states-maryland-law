@@ -1,0 +1,82 @@
+# Chapter 569 (2008) — Garrett County – Alcoholic Beverages – Class B Beer and Light Wine License
+
+Ch. 569 
+– 1 –
+CHAPTER 569 
+(Senate Bill 221) 
+AN ACT concerning 
+Garrett County – Alcoholic Beverages – Class B Beer and Light Wine License
+FOR the purpose of establishing a Class B beer and light wine license in Garrett
+County; authorizing the Board of License Commiss ioners to issue the license for
+use in certain bona fide hotels, motels, inns, or restaurants; authorizing the
+Board to issue a license without or with a catering option; specifying the
+privileges of licenses without and licenses with a catering option; pr oviding for
+certain issuing and annual fees; authorizing the Board to adopt certain
+regulations; defining a certain term; and generally relating to alcoholic
+beverages in Garrett County. 
+BY repealing and reenacting, with amendments, 
+Article 2B – Alcoh olic Beverages 
+Section 5–201(m) 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2007 Supplement) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article 2B – Alcoholic Beverages 
+5–201. 
+(m) (1) This [section does not apply ] SUBSECTION APPLIES ONLY in
+Garrett County. 
+(2) IN THIS SUBSECTION , “LICENSE ” MEANS A CLASS B BEER AND
+LIGHT WINE LICENSE .
+(3) T HE BOARD OF LICENSE COMMISSIONERS MAY ISSU E A
+CLASS B BEER AND LIGHT WINE LICENSE FOR USE IN :
+(I) A BONA FIDE HOTEL , MOTEL , OR INN THAT :
+1. IS AN ESTABLISHMENT T HAT ACCOMMODATES
+THE PUBLIC ;
+
+Ch. 569 MARTIN O’MALLEY, Governor 
+– 2 –
+2. PROVIDES SERVICES ORD INARILY FOUND IN
+HOTELS , MOTELS , OR INNS ;
+3. IS EQUIPPED WITH AT L EAST 10 BED ROOMS FOR
+PUBLIC ACCOMMODAT ION ; AND 
+4. HAS A LOBBY WITH A RE GISTRATION AND MAIL
+DESK AND SEATING FAC ILITIES ; OR 
+(II ) A RESTAURANT THAT :
+1. HAS A SEATING CAPACIT Y AT TABLES , NOT
+INCLUDING SEATS AT B ARS OR COUNTERS , FOR AT LEAST 20 PERSONS ; AND 
+2. CAN PREPARE AND SE RVE FULL –COURSE MEALS
+FOR AT LEAST 20 PERSONS AT ONE SEAT ING .
+(4) T HE BOARD OF LICENSE COMMISSIONERS MAY ISS UE A
+LICENSE WITH OUT OR WITH A CATERING OPTION .
+(5) A HOLDER OF A LICENSE WITHOUT A CATERING OPTION MAY 
+SELL :
+(I) ALL ALCOHOLIC BEVERAG ES FOR CONSUMPTION ON 
+THE LICENSED PREMISES ; AND 
+(II ) BREWED BEVERAGES FOR CONSUMPTION OFF THE
+LICENSED PREMISES .
+(6) ( I) IN ADDITION TO EXERCI SING THE PRIVILEGES STATED
+IN PARAGRAPH (5) OF THIS SUBSECTION , A HOLDER OF A LICENSE WITH A 
+CATERING OPTIO N MAY KEEP FOR SALE AND SEL L BEER AND WINE FOR
+CONSUMPTION AT EVENT S THAT THE HOLDER CA TERS OFF THE LICENSE D
+PREMISES .
+(II ) TO EXERCISE THE CATER ING OPTION , A HOLDER OF A
+LICENSE :
+1. SHALL PROVIDE FOOD IF THE HOLDER PROVIDES 
+ALCOHOLIC BEVERAGES AT A CATERED EVENT OFF THE LICENSED PREMIS ES ;
+AND 
+
+Ch. 569 
+– 3 –
+2. MAY EXERCISE THE CATE RING OPTION ONLY
+DURING THE HOURS AND DAYS THAT ARE ALLOW ED UNDER THE LICENSE .
+(7) F OR A LICENSE WITHOUT A CATERING OPTION :
+(I) THE ISSUING FEE IS $350; AND 
+(II ) THE AN NUAL FEE IS $350. 
+(8) F OR A LICENSE WITH A CATERING OPTION :
+(I) THE ISSUING FEE IS $475; AND 
+(II ) THE ANNUAL FEE IS $475. 
+(9) T HE BOARD OF LICENSE COMMISSIONERS MAY ADO PT
+REGULATIONS TO CARRY OUT THIS SUBSECTION .
+SECTION 2. AND BE IT FURTHE R ENACTED, That this Act shall take effect
+July 1, 2008. 
+Approved by the Governor, May 22, 2008.
