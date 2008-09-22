@@ -1,0 +1,75 @@
+# COMAR 33.02.02 - Chapter 02 Biennial and Other Meetings
+
+Code of Maryland Regulations
+
+## Chapter 02 Biennial and Other Meetings
+
+### Administrative History
+
+Effective date:
+
+Regulations .01 — .03 adopted as an emergency provision effective February 1, 2000 (27:5 Md. R. 579): adopted permanently effective April 17, 2000 (27:7 Md. R. 707)
+
+Regulation .03B amended as an emergency provision effective July 23, 2008 (35:17 Md. R. 1483); amended permanently effective September 22, 2008 (35:19 Md. R. 1717)
+
+### Authority
+
+Election Law Article, §2-102(b)(4), 2-104, and 2-202(b), Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Statewide Biennial Meeting.
+
+A. General. A Statewide biennial meeting shall be held, as provided in Election Law Article, Annotated Code of Maryland , to instruct local board members, election directors, counsel to local boards, and others on the proper conduct of elections.
+
+B. Mandatory Attendees. Unless excused as provided in this regulation, each of the following is required to attend the Statewide biennial meeting:
+
+(1) All local board members;
+
+(2) All election directors;
+
+(3) All counsel to local boards;
+
+(4) Any other individual designated by the State Board or the State Administrator; and
+
+(5) Any other individual designated by a local board or an election director.
+
+C. Excused Absences—by State Administrator. The State Administrator may excuse the attendance of an individual described in §B(1)—(4) of this regulation only:
+
+(1) On written request; and
+
+(2) For one of the following reasons:
+
+(a) Death in the individual's immediate family,
+
+(b) Serious illness of the individual, or
+
+(c) Similar good cause shown to the satisfaction of the State Administrator.
+
+D. Excused Absences—by Election Director. An election director may excuse the attendance of an individual described in §B(5) of this regulation in accordance with the regulations of the local board.
+
+E. Local Counsel. Counsel to local boards shall make every effort to clear their calendars to avoid a conflict with the meeting.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Monthly Training Sessions for Directors.
+
+A. Administrator May Establish. The State Administrator may hold meetings to train election directors in the duties and responsibilities of their positions and to educate them on emerging technologies and practices in elections administration.
+
+B. Mandatory Attendees. Unless excused by the State Administrator, all election directors shall attend these meetings.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Other Training Sessions.
+
+The State Administrator may also require:
+
+A. Election directors and staff to attend training sessions in a specified area, such as candidacy, campaign finance, and voter registration; and
+
+B. Election directors or their designees to conduct training sessions on specified topics, such as voter registration.
