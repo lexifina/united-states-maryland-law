@@ -1,0 +1,487 @@
+# Chapter 201 (2008) — Pharmacy Benefits Managers – Registration
+
+Ch. 201 
+– 1 –
+CHAPTER 201 
+(Senate Bill 722) 
+AN ACT concerning 
+Pharmacy Benefits Managers – Registration
+FOR the purpose of requiring a person pharmacy benefits manager to register with
+the Maryland Insurance Commissioner before the person acts as or represents
+itsel f as a pharmacy benefits manager providing pharmacy benefits
+management services in the State; exempting certain managed care
+organizations, insurers, nonprofit health service plans, and health maintenance
+organizations, and affiliates, subsidiaries, or ot her related entities of certain
+insurers, nonprofit health service plans, and health maintenance organizations
+from certain provisions of this Act under certain circumstances; requiring an
+applicant for registration to file an application on a certain form and pay to the
+Commissioner a certain fee; requiring the Commissioner to register certain
+applicants pharmacy benefits managers ; providing for the expiration and
+renewal of a registration; prohibiting a pharmacy benefits manager from taking
+certain action s; authorizing the Commissioner to deny, suspend, or revoke a
+registration or refuse to renew a registration under certain circumstances and
+subject to certain hearing provisions; authorizing the Commissioner, if a
+registration is suspended or revoked, to permit the continued operation of a
+pharmacy benefits manager for a certain period of time under certain
+circumstances; requiring a pharmacy benefits manager to register as a third
+party administrator or a private review agent under certain circumstances;
+requiring a certain pharmacy benefits manager to pay and adjust claims
+according to certain statutory requirements; prohibiting an insurer, a nonprofit
+health service plan, or a health maintenance organization a purchaser from
+entering into an agreement wi th a pharmacy benefits manager that has not
+registered with the Commissioner; requiring authorizing the Commissioner to
+conduct a certain examination in accordance with certain provisions of law;
+requiring a pharmacy benefits manager to maintain certain bo oks and records
+for a certain period and in accordance with certain standards; requiring the
+Commissioner to adopt certain regulations on or before a certain date; 
+authorizing the Commissioner to issue a certain order; authorizing an order of
+the Commissio ner to be served in a certain manner under certain
+circumstances; providing that a request for a hearing on a certain order does not
+stay a certain portion of the order; authorizing the Commissioner to file a
+certain petition in circuit court; authorizing the Commissioner to recover certain
+fees and costs under certain circumstances; providing certain penalties; altering
+the definition of a “nonresident pharmacy” to include a pharmacy benefits
+manager under certain provisions of law; requiring a nonresident pharmacy to
+meet certain requirements; making certain provisions of law applicable to
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 2 –
+health maintenance organizations; allowing a certain person to continue to act
+as a pharmacy benefits manager without registering with the Commissioner
+under certain cir cumstances; defining certain terms; and generally relating to
+regulation and registration of pharmacy benefits managers. 
+BY adding to 
+Article – Insurance 
+Section 15 –1601 through 15 –1613 15 –1609 to be under the new subtitle
+“Subtitle 16. Pharmacy Benefits Managers” 
+Annotated Code of Maryland 
+(2006 Replacement Volume and 2007 Supplement) 
+BY adding to 
+Article – Health – General 
+Section 19 –706(ppp) 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2007 Supplement) 
+BY repealing and reenacting, wit h amendments, 
+Article – Health Occupations 
+Section 12 –101(m) and 12 –403(e) and (f) 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2007 Supplement) 
+BY repealing and reenacting, without amendments, 
+Article – Health Occupations 
+Section 12 –403(a) , (b)(17), (d), and (g) 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2007 Supplement) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Insurance 
+SUBTITLE 16. PHARMACY BENEFI TS MANAGERS .
+15 –1601. 
+(A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE THE MEANINGS
+INDICATED .
+(B) “BENEFICIARY ” MEANS AN INDIVIDUAL WHO RECEIVES
+PRESCRIPTION DRUG CO VERAGE OR BENEFITS F ROM A PURCHASER .
+
+Ch. 201 
+– 3 –
+(C) “ERISA ” HAS THE MEANING STA TED IN § 8–301 OF THIS ARTICLE .
+(B) (1) “P HARMACY BENEFITS MAN AGEMENT SERVICES ” MEANS THE 
+ADMINISTRATION OR MA NAGEMENT OF PRESCRIP TION DRUG BENEFITS .
+(2) “P HARMACY BENEFITS MAN AGEMENT SERVICES ” INCLUDES :
+(I) PROCUREMENT OF PRESC RIPTION DRUGS AT A 
+NEGOTIATED RATE F OR DISPENSATION WITH IN THE STATE ;
+(II ) PROCESSING OF PRESCR IPTION DRUG CLAIMS ;
+(III ) ADMINISTRATION OF PA YMENTS RELATED TO 
+PRESCRIPTION DRUG CL AIMS ; AND 
+(IV ) NEGOTIATING OR ENTER ING INTO CONTRACTUAL 
+ARRANGEMENTS WITH PH ARMACIES OR PHARMACI STS .
+(D) “NONPROFIT HEALTH MAIN TENANCE ORGANIZATION ” HAS THE
+MEANING STATED IN § 6–121( A) OF THIS ARTICLE .
+(E) (1) “PHARMACY BENEFITS MAN AGEMENT SERVICES ” MEANS :
+(I) THE PROCUREMENT OF P RESCRIPTION DRUGS AT A
+NEGOTIATED RATE FOR DISPENSATION WITHIN THE STATE TO BENEFICIARIE S;
+(II ) THE ADMINISTRATION O R MANAGEMENT OF
+PRESCRIPTION DRUG CO VERAGE PROVIDED BY A PURCHASER FOR
+BENEFICIARIES ; AND 
+(III ) ANY OF THE FOLLOWING SERVICES PROVIDED W ITH
+REGARD TO THE ADMINI STRATION OF PRESCRIP TION DRUG COVERAGE :
+1. MAIL SERVICE PHARMAC Y;
+2. CLAIMS PROCESSING , RETAIL NETWORK
+MANAGEMENT , AND PAYMENT OF CLAI MS TO PHARMACIES FOR PRESCRIPTION
+DRUGS DISPENSED TO B ENEFICIARIES ;
+3. CLINICAL FORMULARY D EVELOPMENT AND
+MANAGEMENT SERVICES ;
+4. REBATE CONT RACTING AND ADMINIST RATION ;
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 4 –
+5. PATIENT COMPLIANCE , THERAPEUTIC
+INTERVENTION , AND GENERIC SUBSTIT UTION PROGRAMS ; OR 
+6. DISEASE MANAGEMENT P ROGRAMS .
+(2) “PHARMACY BENEFITS MAN AGEMENT SERVICES ” DOES NOT
+INCLUDE ANY SERVICE PROVIDED BY A NONPRO FIT HEALTH MAINTENANCE
+ORGANIZATION THAT OP ERATES AS A GROUP MO DEL , PROVIDED THAT THE
+SERVICE :
+(I) IS PROVIDED SOLELY T O A MEMBER OF THE NO NPROFIT
+HEALTH MAINTENANCE O RGANIZATION ; AND 
+(II ) IS FURNISHED THROUGH THE INTERNAL PHARMA CY
+OPERATIONS OF THE N ONPROFIT HEALTH MAIN TENANCE ORGANIZATION .
+(C) (F) “P HARMACY BENEFITS MAN AGER ” MEANS A PERSON THAT 
+PERFORMS PHARMACY BE NEFITS MANAGEMENT SE RVICES .
+(D) (1) “U TILIZATION REVIEW ” HAS THE MEANING STA TED IN
+§ 15 –10B –01 OF THIS TITLE .
+(2) “U TILIZATION RE VIEW ” INCLUDES :
+(I) DRUG UTILIZATION MAN AGEMENT ;
+(II ) DRUG UTILIZATION REV IEW SERVICES ; AND 
+(III ) STEP PROTOCOL THERAP Y MANAGEMENT .
+(G) (1) “PURCHASER ” MEANS THE STATE EMPLOYEE AND RETIREE
+HEALTH AND WELFARE BENEFITS PROGRAM , AN INSURER , A NO NPROFIT
+HEALTH SERVICE PLAN , OR A HEALTH MAINTEN ANCE ORGANIZATION TH AT :
+(I) PROVIDES PRESCRIPTIO N DRUG COVERAGE OR
+BENEFITS IN THE STATE ; AND 
+(II ) ENTERS INTO AN AGREE MENT WITH A PHARMACY 
+BENEFITS MANAGER FOR THE PROVISION OF PH ARMACY BENEFITS
+MANA GEMENT SERVICES .
+(2) “PURCHASER ” DOES NOT INCLUDE A PERSON THAT PROVIDES 
+PRESCRIPTION DRUG CO VERAGE OR BENEFITS T HROUGH PLANS SUBJECT TO
+ERISA AND DOES NOT PROVID E PRESCRIPTION DRUG COVERAGE OR BENEFITS 
+
+Ch. 201 
+– 5 –
+THROUGH INSURANCE , UNLESS THE PERSON I S A MULTIPLE EMPLOYER
+WELFARE ARRANGEMENT AS DEFINED IN § 514( B)(6)( A)( II ) OF ERISA. 
+15 –1602. 
+(A) THE PROVISIONS OF THI S SUBTITLE DO NOT AP PLY TO A MANAGED 
+CARE ORGANIZATION AU THORIZED BY TITLE 15, SUBTITLE 1 OF THE HEALTH –
+GENERAL ARTICLE .
+(B) THE PROVISIONS O F THIS SUBTITLE DO N OT APPLY TO AN INSUR ER ,
+A NONPROFIT HEALTH S ERVICE PLAN , OR A HEALTH MAINTEN ANCE 
+ORGANIZATION OR AN A FFILIATE , SUBSIDIARY , OR OTHER RELATED EN TITY OF 
+AN INSURER , A NONPROFIT HEALTH SERVICE PLAN , OR A HEALTH 
+MAINTENANCE ORGANIZA TION ACTI NG OR REPRESENTING I TSELF AS A 
+PHARMACY BENEFITS MA NAGER IF :
+(1) THE INSURER , NONPROFIT HEALTH SE RVICE PLAN , OR 
+HEALTH MAINTENANCE O RGANIZATION OR THE A FFILIATE , SUBSIDIARY , OR 
+OTHER RELATED ENTITY OF THE INSURER , NONPROFIT HEALTH SE RVICE PLAN ,
+OR HEALT H MAINTENANCE ORGANI ZATION DIRECTLY OFFE RS OR PROVIDES 
+PHARMACY BENEFITS MA NAGEMENT SERVICES ; AND 
+(2) THE PHARMACY BENEFIT S MANAGEMENT SERVICE S ARE 
+OFFERED OR PROVIDED ONLY TO ENROLLEES , SUBSCRIBERS , OR INSUREDS 
+WHO ALSO ARE COVERED BY HEALTH BENEFITS OFFERED OR PROVIDED B Y THE 
+INSURER , NONPROFIT HEALTH SE RVICE PLAN , OR HEALTH MAINTENAN CE 
+ORGANIZATION .
+15 –1603. 
+(A) A PERSON PHARMACY BENEFITS MA NAGER SHALL REGISTER WITH
+THE COMMISSIONER BEFORE THE PERSON ACTS AS OR RE PRESENTS ITSELF AS
+A PHARMACY BENEF ITS MANAGER IN THE STATE BEFORE PROVIDING
+PHARMACY BENEFITS MA NAGEMENT SERVICES IN THE STATE TO PURCHASERS .
+(B) AN APPLICANT FOR REGI STRATION SHALL :
+(1) FILE WITH THE COMMISSIONER AN APPLI CATION ON THE
+FORM THAT THE COMMISSIONER PROVIDES ; AND 
+(2) PAY TO THE COMMISSIONER A REGIST RATION FEE SET BY TH E
+COMMISSIONER .
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 6 –
+(C) THE COMMISSIONER SHALL RE GISTER EACH APPLICAN T THAT 
+MEETS THE REQUIREMEN TS ESTABLISHED BY TH E COMMISSIONER BY 
+REGULATION SUBJECT TO THE PROVIS IONS OF § 15 –1604 OF THIS SUBTITLE ,
+THE COMMISSIONER SHALL RE GISTER EACH PHARMACY BENEFITS MANAGER
+THAT MEETS THE REQUI REMENTS OF THIS SECT ION .
+15 –1604. 
+(A) A REGISTRATION EXPIRE S AT THE END OF EVER Y OTHER JUNE 30, 
+UNLESS IT IS RENEWED AS PROVIDED IN THIS SECTION .
+15 –1603. 
+(A) A PHARMACY BE NEFITS MANAGER REGIS TRATION EXPIRES ON T HE
+ANNIVERSARY DATE THA T OCCURS ON THE DATE 2 YEARS FOLLOWING THE 
+DATE THE COMMISSIONER ISSUED T HE REGISTRATION , UNLESS IT IS RENEWE D
+AS PROVIDED UNDER TH IS SECTION .
+(B) BEFORE A REGISTRATION EXPIRES , THE REGISTRA NT MAY RENEW 
+IT FOR AN ADDITIONAL 2–YEAR TERM , IF THE REGISTRANT A PHARMACY
+BENEFITS MANAGER MAY RENEW ITS REGISTRAT ION FOR AN ADDITIONA L
+2–YEAR TERM , IF THE PHARMACY BEN EFITS MANAGER :
+(1) OTHERWISE IS ENTITLE D TO BE REGISTERED ;
+(2) FILES WITH THE COMMISSIONER A RENEWA L APPLICATION
+ON THE FORM THAT THE COMMISSIONER REQUIRES ; AND 
+(3) PAYS TO THE COMMISSIONER A RENEWA L FEE SET BY THE
+COMMISSIONER .
+(C) AN APPLICATION FOR RE NEWAL OF A PHARMACY BENEFITS
+MANAGER REGISTRATION SHALL B E CONSIDERED TIMELY IF MADE IN A TIMELY
+MANNER IF IT IS POSTMARKED ON OR BEF ORE JUNE 30 OF THE YEAR OF THE
+RENEWAL THE DATE THE PHARMAC Y BENEFITS MANAGER ’S REGISTRATION
+EXPIRES .
+(D) SUBJECT TO THE PROVIS IONS OF § 15 –1604 OF THIS SUBTITLE , THE
+COMMISSIONER SHALL RE NEW THE R EGISTRATION OF EACH PHARMACY
+BENEFITS MANAGER THA T MEETS THE REQUIREM ENTS OF THIS SECTION .
+15 –1604. 
+
+Ch. 201 
+– 7 –
+(A) SUBJECT TO THE HEARIN G PROVISIONS OF TITLE 2 OF THIS
+ARTICLE , THE COMMISSIONER MAY DENY A REGISTRATION TO A PHARMACY
+BENEFITS MANAGER APP LICANT OR RE FUSE TO RENEW , SUSPEND , OR REVOKE
+THE REGISTRATION OF A PHARMACY BENEFITS MANAGER IF THE PHARM ACY
+BENEFITS MANAGER , OR AN OFFICER , DIRECTOR , OR EMPLOYEE OF THE
+PHARMACY BENEFITS MA NAGER :
+(1) KNOWINGLY MAKES A MATERIAL MI SSTATEMENT OR
+MISREPRESENTATION I N AN APPLICATION FOR REGISTRATION ;
+(2) FRAUDULENTLY OR DECE PTIVELY OBTAINS OR A TTEMPTS TO
+OBTAIN A REGISTRATIO N;
+(3) IN CONNECTION WITH T HE ADMINISTRATION OF PHARMACY
+BENEFITS MANAGEMENT SERVICES , COMMITS FRAUD OR EN GAGES IN ILLEGAL
+OR DISHONEST ACTI VITIES ; OR 
+(4) VIOLATES ANY PROVISI ON OF THIS SUBTITLE OR A
+REGULATION ADOPTED U NDER THIS SUBTITLE .
+(B) THIS SECTION DOES NOT LIMIT ANY OTHER REG ULATORY
+AUTHORITY OF THE COMMISSIONER UNDER TH IS ARTICLE .
+15 –1605. 
+A PHARMACY BENEFITS M ANAGER MAY NOT SHIP , MAIL , OR DELIVER
+PRESCRIPTION DRUGS O R DEVICES TO A PERSO N IN THE STATE THROUGH A
+NONRESIDENT PHARMACY UNLESS THE NONRESID ENT PHARMACY HOLDS A 
+PERMIT ISSUED IN ACC ORDANCE WITH THE PRO VISIONS OF § 12 –403 OF THE
+HEALTH OCCUPATIONS ARTICLE .
+15 –1605. 
+A PHARMACY BENEFITS M ANAGER MAY NOT :
+(1) VIOLATE ANY PROVISIO N OF THIS ARTICLE AP PLICABLE TO 
+THE PHARMACY BENEFIT S MANAGER ;
+(2) VIOLATE ANY REGULATI ON ADOPTED UNDER THI S ARTICLE 
+APPLICABLE TO THE PH ARMACY BENEFITS MANA GER ;
+(3) KNOWINGLY FAIL TO C OMPLY WITH ANY ORDER OF THE 
+COMMISSIONER ;
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 8 –
+(4) OBTAIN OR ATTEMPT TO OBTAIN A REGISTRATI ON BASED ON 
+INACCURATE INFORMATI ON ;
+(5) FRAUDULENTLY OR DECE PTIVELY OBTAIN OR US E A 
+REGISTRATION ;
+(6) FAIL TO PROTECT THE CONFIDENTIALITY OF M EDICAL 
+RECORDS IN A CCORDANCE WITH APPLI CABLE STATE AND FEDERAL LAW S; OR 
+(7) ACT AS A PHARMACY BE NEFITS MANAGER WITHO UT FIRST 
+REGISTERING WITH THE COMMISSIONER .
+15 –1606. 
+(A) SUBJECT TO THE HEARIN G PROVISIONS OF TITLE 2 OF THIS 
+ARTICLE , THE COMMISSIONER MAY DENY , SUSPEND , OR REVOKE A 
+REGISTRATION OR REFU SE TO RENEW A REGIST RATION IF THE APPLIC ANT OR 
+REGISTRANT VIOLATES ANY PROVISION OF § 15 –1605 OF THIS SUBTITLE .
+(B) IF THE REGISTRATION O F A PHARMACY BENEFIT S MANAGER IS 
+SUSPENDED OR REVOKED , THE COMMISSIONER , TO PROTECT THE INTERESTS 
+OF BENEFICIARIES AND PHARMACIES AND PHAR MACISTS , MAY PERMIT THE 
+CONTINUED OPERATION OF THE PHARMACY BENE FITS MANAGER FOR A 
+LIMITED PERIOD , NOT TO EXCEED 60 DAYS , UNDER CONDITIONS AN D
+RESTRICTIONS DETERMI NED BY THE COMMISSIONER .
+(A) WHENEVE R THE COMMISSIONER CONSIDER S IT ADVISABLE , THE
+COMMISSIONER MAY EXAM INE THE AFFAIRS , TRANSACTIONS , ACCOUNTS , AND
+RECORDS OF A REGISTE RED PHARMACY BENEFIT S MANAGER .
+(B) THE EXAMINATION SHALL BE CONDUCTED IN ACC ORDANCE WITH §
+2–207 OF THIS ARTICLE .
+(C) THE EXPENSE OF THE EX AMINATION SHALL BE P AID IN
+ACCORDANCE WITH § 2–208 OF THIS ARTICLE .
+(D) THE REPORTS OF THE EX AMINATION AND INVEST IGATION SHALL BE
+ISSUED IN ACCORDANCE WITH § 2–209 OF THIS ARTICLE .
+15 –1607. 
+
+Ch. 201 
+– 9 –
+(A) A PHARMACY BENEFITS M ANAGER SHALL RE GISTER WITH THE 
+COMMISSIONER AS A THI RD PARTY ADMINISTRAT OR UNDER TITLE 8, SUBTITLE 
+3 OF THIS ARTICLE IF THE PHARMACY BENEFIT S MANAGER :
+(1) PROCESSES PRESCRIPTI ON DRUG CLAIMS ; OR 
+(2) ADMINISTERS PAYMENTS RELATED TO PRESCRIP TION DRUG 
+CLAIMS .
+(B) A P HARMACY BENEFITS MAN AGER THAT PROCESSES PRESCRIPTION 
+DRUG CLAIMS OR ADMIN ISTERS PAYMENTS RELA TED TO PRESCRIPTION DRUG 
+CLAIMS SHALL :
+(1) PAY CLAIMS IN ACCORD ANCE WITH § 15 –1005 OF THIS TITLE ;
+AND 
+(2) ADJUST CLAIMS IN ACC ORDANCE WITH § 15 –1008 OF THIS 
+TITLE .
+15 –1608. 
+A PHARMACY BENEFITS M ANAGER THAT CONDUCTS UTILIZATION REVIEW 
+SHALL OBTAIN FROM TH E COMMISSIONER A CERTIF ICATE OF REGISTRATIO N AS 
+A PRIVATE REVIEW AGE NT UNDER SUBTITLE 10B OF THIS TITLE .
+15 –1609. 
+AN INSURER , A NONPROFIT HEALTH SERVICE PLAN , OR A HEALTH 
+MAINTENANCE ORGANIZA TION MAY NOT ENTER I NTO AN AGREEMENT WIT H A 
+PHARMACY BENEFITS MA NAGER THAT HAS NOT R EGISTERED WITH THE 
+COMMISSIONER .
+15 –1610. 
+(A) WHENEVER THE COMMISSIONER CONSIDER S IT ADVISABLE , THE 
+COMMISSIONER SHALL EX AMINE THE AFFAIRS , TRANSACTIONS , ACCOUNTS ,
+RECORDS , AND ASSETS OF EACH PHARMACY BENEFITS MA NAGER .
+(B) THE EXAMINATION SHALL BE CONDUCTED IN ACC ORDANCE WITH §
+2–207 OF THIS ARTICLE .
+(C) THE EXPENSE OF THE EX AMINATION SHALL BE P AID IN 
+ACCORDANCE WITH § 2–208 OF TH IS ARTICLE .
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 10 –
+(D) THE REPORTS OF THE EX AMINATION AND INVEST IGATION SHALL BE 
+ISSUED IN ACCORDANCE WITH § 2–209 OF THIS ARTICLE .
+15 –1611. 
+A PHARMACY BENEFITS M ANAGER SHALL MAINTAI N ADEQUATE BOOKS 
+AND RECORDS ABOUT EA CH PURCHASER FOR WHI CH THE PHARMACY BEN EFITS 
+MANAGER PROVIDES PHA RMACY BENEFITS MANAG EMENT SERVICES :
+(1) IN ACCORDANCE WITH P RUDENT STANDARDS OF RECORD 
+KEEPING ;
+(2) FOR THE DURATION OF THE AGREEMENT BETWEE N THE 
+PHARMACY BENEFITS MA NAGER AND THE PURCHA SER ; AND 
+(3) FOR 3 YEARS AFTER THE PHARMACY BENEFITS MA NAGER 
+CEASES TO PROVIDE PH ARMACY BENEFITS MANA GEMENT SERVICES TO T HE 
+PURCHASER .
+15 –1612. 
+ON OR BEFORE APRIL 1, 2009, THE COMMISSIONER SHALL AD OPT 
+REGULATIONS TO IMPLE MENT THIS SUBTITLE .
+15 –1613. 
+IN ADDITION TO THE PE NALTIES AUTHOR IZED BY § 15 –1606 OF THIS 
+SUBTITLE , THE COMMISSIONER MAY ASSE SS A CIVIL PENALTY N OT EXCEEDING 
+$10,000 FOR EACH VIOLATION OF THIS SUBTITLE .
+A PHARMACY BENEFITS M ANAGER SHALL MAINTAI N ADEQUATE BOOKS
+AND RECORDS ABOUT EA CH PURCHASER FOR WHI CH THE PHARMACY B ENEFITS
+MANAGER PROVIDES PHA RMACY BENEFITS MANAG EMENT SERVICES :
+(1) IN ACCORDANCE WITH P RUDENT STANDARDS OF RECORD
+KEEPING ;
+(2) FOR THE DURATION OF THE AGREEMENT BETWEE N THE
+PHARMACY BENEFITS MA NAGER AND THE PURCHA SER ; AND 
+(3) FOR 3 YEARS AFTER TH E PHARMACY BENEFITS MANAGER
+CEASES TO PROVIDE PH ARMACY BENEFITS MANA GEMENT SERVICES FOR THE
+PURCHASER .
+
+Ch. 201 
+– 11 –
+15 –1608. 
+(A) IF THE COMMISSIONER DETERMIN ES THAT A PHARMACY B ENEFITS
+MANAGER HAS VIOLATED ANY PROVISION OF TH IS SUBTITLE OR ANY
+REGULATION ADOPTED U ND ER THIS SUBTITLE , THE COMMISSIONER MAY ISSU E
+AN ORDER THAT REQUIR ES THE PHARMACY BENE FITS MANAGER TO :
+(1) CEASE AND DESIST FRO M THE IDENTIFIED VIO LATION AND
+FURTHER SIMILAR VIOL ATIONS ;
+(2) TAKE SPECIFIC AFFIRM ATIVE ACTION TO CORR ECT THE
+VIOLATION ; OR 
+(3) MAKE RESTITUTION OF MONEY , PROPERTY , OR OTHER ASSETS
+TO A PERSON THAT HAS SUFFERED FINANCIAL INJURY BECAUSE OF TH E
+VIOLATION .
+(B) (1) AN ORDER OF THE COMMISSIONER ISSUED U NDER THIS
+SECTION MAY BE SERVE D ON A PHARMACY BENE FITS MANAGER THAT IS 
+REGI STERED UNDER THIS SU BTITLE IN THE MANNER PROVIDED IN § 2–204 OF
+THIS ARTICLE .
+(2) AN ORDER OF THE COMMISSIONER ISSUED U NDER THIS
+SECTION MAY BE SERVE D ON A PHARMACY BENE FITS MANAGER THAT IS NOT
+REGISTERED UNDER THI S SUBTITLE IN THE MA NNER PROVIDED IN § 4–206 OR §
+4–207 OF THIS ARTICLE FOR SERVICE ON AN UNAUT HORIZED INSURER THAT 
+DOES AN ACT OF INSUR ANCE BUSINESS IN THE STATE .
+(3) A REQUEST FOR A HEARI NG ON ANY ORDER ISSU ED UNDER
+THIS SECTION DOES NO T STAY THAT PORTION OF THE ORDER THAT RE QUIRES
+THE PHA RMACY BENEFITS MANAG ER TO CEASE AND DESI ST FROM CONDUCT
+IDENTIFIED IN THE OR DER .
+(4) THE COMMISSIONER MAY FILE A PETITION IN THE C IRCUIT
+COURT OF ANY COUNTY TO ENFORCE AN ORDER ISSUED UNDER THIS SE CTION ,
+WHETHER OR NOT A HEA RING HAS BEEN REQUES TED OR , I F REQUESTED ,
+WHETHER OR NOT A HEA RING HAS BEEN HELD .
+(5) IF THE COMMISSIONER PREVAILS IN AN ACTION BROUGH T
+UNDER THIS SECTION , THE COMMISSIONER MAY RECO VER , FOR THE USE OF
+THE STATE , REASONABLE ATTORNEY ’S FEES AND THE COSTS OF THE ACTION .
+(C) IN ADDIT ION TO ANY OTHER ENF ORCEMENT ACTION TAKE N BY THE
+COMMISSIONER UNDER TH IS SECTION , THE COMMISSIONER MAY IMPO SE A
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 12 –
+CIVIL PENALTY NOT EX CEEDING $10,000 FOR EACH VIOLATION OF THIS
+SUBTITLE .
+(D) THIS SECTION DOES NOT LIMIT ANY OTHER REG ULATORY
+AUTHORITY OF THE COMMISSIONER UNDER TH IS ARTICLE .
+15 –1609. 
+A PURCHASER MAY NOT E NTER INTO AN AGREEME NT WITH A PHARMACY
+BENEFITS MANAGER THA T HAS NOT REGISTERED WITH THE COMMISSIONER .
+Article – Health – General 
+19 –706. 
+(PPP ) THE PROVISIONS OF TITLE 15, SUBTITLE 16 OF THE INSURANCE
+ARTICLE APPLY TO HEAL TH MAINTENANCE ORGAN IZATIONS .
+Article – Health Occupations 
+12 –101. 
+(m) (1) “Nonresident pharmacy” means a pharmacy located outside this
+State that, in the normal course of business, as determined by the Board, ship s, mails,
+or delivers drugs or devices to a person in this State pursuant to a prescription. 
+(2) “N ONRESIDENT PHARMACY ” INCLUDES A PHARMACY 
+BENEFITS MANAGER , LOCATED WITHIN OR O UTSIDE THIS STATE , THAT IS 
+REGULATED UNDER TITLE 15, SUBTITLE 16 OF THE INSU RANCE ARTICLE , IF 
+THE PHARMACY BENEFIT S MANAGER SHIPS , MAILS , OR DELIVERS DRUGS O R
+DEVICES TO A PERSON IN THIS STATE PURSUANT TO A P RESCRIPTION .
+12 –403. 
+(a) This section does not require a nonresident pharmacy to violate the laws
+or regulations of the s tate in which it is located. 
+(b) Except as otherwise provided in this section, a pharmacy for which a
+pharmacy permit has been issued under this title: 
+(17) With regard to a prescription drug that is delivered in this State by
+the United States mail, a common carrier, or a delivery service and is not personally
+hand delivered directly to a patient or to the agent of the patient at the residence of
+the patient or at another location designated by the patient, shall: 
+
+Ch. 201 
+– 13 –
+(i) Provide a general written not ice in each shipment of a
+prescription drug that alerts a consumer that, under certain circumstances, a
+medication’s effectiveness may be affected by exposure to extremes of heat, cold, or
+humidity; and 
+(ii) Provide a specific written notice in each sh ipment of a
+prescription drug that provides a consumer with a toll –free or local consumer access
+telephone number accessible during regular hours of operation, which is designed to
+respond to consumer questions pertaining to medications;
+(d) A nonreside nt pharmacy shall hold a pharmacy permit issued by the
+Board. 
+(e) (1) In order to obtain a pharmacy permit from the Board, a
+nonresident pharmacy , TO THE EXTENT APPLI CABLE , shall: 
+(i) Submit an application to the Board on the form that the
+Board requ ires;
+(ii) Pay to the Board an application fee set by the Board; 
+(iii) Submit a copy of the most recent inspection report resulting
+from an inspection conducted by the regulatory or licensing agency of the state in
+which the nonresident pharmacy i s located; and 
+(iv) On the required permit application, identify the name and
+current address of an agent located in this State officially designated to accept service
+of process. 
+(2) A nonresident pharmacy shall report a change in the name or
+addre ss of the resident agent in writing to the Board 30 days prior to the change.
+(f) A nonresident pharmacy , TO THE EXTENT APPLI CABLE , shall: 
+(1) Comply with the laws of the state in which it is located; 
+(2) On an annual basis and within 30 days afte r a change of office,
+corporate officer, or pharmacist, disclose to the Board the location, names, and titles of
+all principal corporate officers and all pharmacists who are dispensing prescriptions
+for drugs or devices to persons in this State; 
+(3) Com ply with all lawful directions and requests for information
+from the regulatory or licensing agency of the state in which it is located and all
+requests for information made by the Board pursuant to this section; 
+
+Ch. 201 MARTIN O’MALLEY, Governor 
+– 14 –
+(4) Maintain at all times a valid, unexp ired permit to conduct a
+pharmacy in compliance with the laws of the state in which it is located; 
+(5) Maintain its records of prescription drugs or devices dispensed to
+patients in this State so that the records are readily retrievable; 
+(6) During i ts regular hours of operation, but not less than 6 days a
+week, and for a minimum of 40 hours per week, provide toll –free telephone service to
+facilitate communication between patients in this State and a pharmacist who has
+access to the patient’s prescrip tion records; 
+(7) Disclose its toll –free telephone number on a label affixed to each
+container of drugs or devices; 
+(8) Comply with the laws of this State relating to the confidentiality of
+prescription records if there are no laws relating to the co nfidentiality of prescription
+records in the state in which the nonresident pharmacy is located; [and ]
+(9) Comply with the requirements of subsection (b)(17) of this section ;
+AND 
+(10) REQUIRE EACH EMPLOYEE OR CONTRACTOR TO BE LICENSED 
+TO PRACTICE PHA RMACY IF THE EMPLOYE E OR CONTRACTOR PRAC TICES 
+PHARMACY FOR OR ON B EHALF OF THE NONRESI DENT PHARMACY .
+(g) Subject to the hearing provisions of § 12 –411 of this subtitle, if a
+pharmacy or a nonresident pharmacy is operated in violation of this section, the Board
+may suspend the applicable pharmacy permit until the pharmacy complies with this
+section. 
+SECTION 2. AND BE IT FURTHER ENACTED, That a person acting as a
+pharmacy benefits manager in the State on the effective date of this Act may continue
+to act as a pharmacy benefits manager in the State without being registered with the
+Maryland Insurance Commissioner, as required under Section 1 of this Act, if the
+person: 
+(1) registers with the Commissioner on or before July 1, 2009; and 
+(2) complies wit h all other applicable provisions of this Act. 
+SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect
+October 1, 2008. 
+Approved by the Governor, April 24, 2008.
