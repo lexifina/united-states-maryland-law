@@ -1,0 +1,118 @@
+# Chapter 256 (2008) — Hereditary and Congenital Disorders – Newborn Screening
+
+Ch. 256 
+– 1 –
+CHAPTER 256 
+(House Bill 216) 
+AN ACT concerning 
+Hereditary and Congenital Disorders – Newborn Screening 
+FOR the purpose of establishing in the Department of Health and Mental Hygiene a
+certain system for screening newborn infants for hereditary and conge nital
+disorders; establishing the Department’s public health laboratory as the sole
+laboratory authorized to perform the screening tests; requiring the Department
+to establish protocols for obtaining specimens for testing; requiring the
+Department to deter mine the screening tests to be performed; authorizing
+postscreening testing by certain licensed laboratories under certain
+circumstances; authorizing the Secretary of Health and Mental Hygiene to
+delegate certain newborn screening under certain circumstanc es; requiring the
+Department to adopt certain regulations; requiring the Department to conduct a
+certain study; requiring the Department to submit a certain report to certain
+committees of the General Assembly on or before a certain date; providing for a
+delayed effective date of this Act; and generally relating to the screening and
+evaluation of newborn infants for hereditary and congenital disorders. 
+BY adding to 
+Article – Health – General 
+Section 13 –111 and 13 –112 
+Annotated Code of Maryland 
+(2005 Rep lacement Volume and 2007 Supplement) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Health – General 
+13 –111. 
+(A) THE DEPARTMENT SHALL ESTA BLISH A COORDINATED STATEWIDE
+SYSTEM FOR SCR EENING ALL NEWBORN I NFANTS IN THE STATE FOR CERTAIN
+HEREDITARY AND CONGE NITAL DISORDERS ASSO CIATED WITH SEVERE
+PROBLEMS OF HEALTH O R DEVELOPMENT , EXCEPT WHEN THE PAR ENT OR
+GUARDIAN OF THE NEWB ORN INFANT OBJECTS .
+(B) EXCEPT AS PROVIDED IN § 13 –112 OF THI S SUBTITLE , THE
+DEPARTMENT ’S PUBLIC HEALTH LABO RATORY IS THE SOLE L ABORATORY
+AUTHORIZED TO PERFOR M TESTS ON SPECIMENS FROM NEWBORN INFANT S
+
+Ch. 256 MARTIN O’MALLEY, Governor 
+– 2 –
+COLLECTED TO SCREEN FOR HEREDITARY AND C ONGENITAL DISORDERS AS
+DETERMINED UNDER SUB SECTION (D)(2) OF THIS SECTION .
+(C) THE SYSTEM FOR NEWBOR N SCREENING SHALL IN CLUDE :
+(1) LABORATORY TESTING AN D THE REPORTING OF T EST
+RESULTS ; AND 
+(2) FOLLOW –UP ACTIVITIES TO FAC ILITATE THE RAPID
+IDENTIFICATION AND T REATMENT OF AN AFFEC TED CHILD .
+(D) IN CONSULTATION WITH THE STATE ADVISORY COUNCIL ON
+HEREDITARY AND CONGENITAL DISORDERS , THE DEPARTMENT SHALL :
+(1) ESTABLISH PROTOCOLS F OR A HEALTH CARE PRO VIDER TO
+OBTAIN AND DELIVER T EST SPECIMENS TO THE DEPARTMENT ’S PUBLIC
+HEALTH LABORATORY ;
+(2) DETERMINE THE SCREENI NG TESTS TH AT THE
+DEPARTMENT ’S PUBLIC HEALTH LABO RATORY IS REQUIRED T O PERFORM ;
+(3) MAINTAIN A COORDINATE D STATEWIDE SYSTEM F OR
+NEWBORN SCREENING TH AT CARRIES OUT THE P URPOSE DESCRIBED IN
+SUBSECTION (C) OF THIS SECTION THA T INCLUDES :
+(I) COMMUNICATING THE RES ULTS OF SCREENING TES TS
+TO THE HEALTH CARE P ROVIDER OF THE NEW BORN NEWBORN INFANT ;
+(II ) LOCATING NEWBORN INFA NTS WITH ABNORMAL TE ST
+RESULTS ;
+(III ) SHARING NEWBORN SCREE NING INFORMATION
+BETWEEN HOSPITALS , HEALTH CARE PROVIDE RS , TREATMENT CENTERS , AN D
+LABORATORY PERSONNEL ; AND 
+(IV ) DELIVERING NEEDED CLI NICAL , DIAGNOSTIC , AND
+TREATMENT INFORMATIO N TO HEALTH CARE PRO VIDERS , PARENTS , AND
+CAREGIVERS ; AND 
+(4) ADOPT REGULATIONS THA T SET FORTH THE STAN DARDS AND
+REQUIREMENTS FOR NEW BORN SCREENING FOR H EREDITARY AND
+CONGENITAL DISORDERS THAT ARE REQUIRED U NDER THIS SUBTITLE ,
+INCLUDING :
+
+Ch. 256 
+– 3 –
+(I) PERFORMING NEWBORN SC REENING TESTS ;
+(II ) COORDINATING THE REPO RTING , FOLLOW –UP , AND
+TREATMENT ACTIVITIES WITH PARENTS , CAREGIVERS , AND HEALTH CARE
+PROVIDERS ; A ND 
+(III ) ESTABLISHING FEES FOR NEWBORN SCREENING T HAT
+DO NOT EXCEED AN AMO UNT SUFFICIENT TO CO VER THE ADMINISTRATI VE ,
+LABORATORY , AND FOLLOW –UP COSTS ASSOCIATED WITH THE PERFORMANCE 
+OF SCREENING TESTS U NDER THIS SUBTITLE .
+13 –112. 
+(A) THE SECRETARY M AY CONTRACT OR DELEG ATE THE SCREENING
+REQUIRED UNDER § 13 –111 OF THIS SUBTITLE TO ANOTHER ENTITY WITH THE
+APPROVAL OF THE STATE ADVISORY COUNCIL ON HEREDITARY AND
+CONGENITAL DISORDERS .
+(B) SUBJECT TO SUBSECTION (C) OF THIS SECTION , A LABORATORY
+OTHER THA N THE DEPARTMENT ’S PUBLIC HEALTH LABO RATORY MAY PERFORM
+POSTSCREENING COMPLEMENTARY CONFIRMATORY OR DIAGNOSTIC TESTS ON
+NEWBORN INFANTS FOR HEREDITARY AND CONGE NITAL DISORDERS .
+(C) BEFORE OFFERING OR PE RFORMING A POSTSCREE NING TEST ON A
+NEWBORN INFANT FO R HEREDITARY AND CON GENITAL DISORDERS UN DER
+SUBSECTION (A) OF THIS SECTION , A LABORATORY SHALL :
+(1) OBTAIN AND MAINTAIN A LICENSE ISSUED BY T HE
+SECRETARY AS REQUIRED BY TITLE 17 OF THIS ARTICLE ; AND 
+(2) MEET ALL THE STANDARD S AND REQUIREMENTS F OR A
+LABORATORY TO PERFORM TESTS ON NEWBORN IN FANTS FOR HEREDITARY AND
+CONGENITAL DISORDERS THAT ARE ESTABLISHE D BY THE SECRETARY .
+SECTION 2. AND BE IT FURTHER ENACTED, That: 
+(a) The Department of Health and Mental Hygiene shall study whether a
+coordinated s tatewide system for screening newborn infants in the State for certain
+hereditary and congenital disorders should be applied to all newborn infants in the
+State. 
+(b) The Department shall report, in accordance with § 2 –1246 of the State
+Government Article , to the Senate Finance Committee and the House Health and
+
+Ch. 256 MARTIN O’MALLEY, Governor 
+– 4 –
+Government Operations Committee on the conclusions from the study required under
+subsection (a) of this section on or before December 1, 2008. 
+SECTION 3. AND BE IT FURTHER ENACTED, That Section 1 of this Act
+shall take effect January 1, 2009.
+SECTION 2. 4. AND BE IT FURTHER ENACTED, That , except as provided in
+Section 3 of this Act, this Act shall take effect October 1, 2008 June 1, 2009 .
+Approved by the Governor, April 24, 2008.
