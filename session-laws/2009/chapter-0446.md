@@ -1,0 +1,160 @@
+# Chapter 446 (2009) — Washington County – Property Tax Deferral – Seniors Relief
+
+Ch. 446 
+– 1 –
+CHAPTER 446 
+(House Bill 1184) 
+AN ACT concerning 
+Washington County – Property Tax Deferral – Seniors Relief 
+FOR the purpose of authorizing the governing body of Washington County or the
+governing body of a municipal corporation in Washington County to gr ant, by
+law, a tax credit against the county or municipal corporation property tax
+imposed on certain real property under certain circumstances; authorizing the
+county or municipal corporation to provide, by law, for the amount of the credit
+and certain ot her provisions to carry out the credit; requiring the county or
+municipal corporation to consult with the Department of Assessments and
+Taxation as certain provisions are developed; authorizing the governing body of
+Washington County to provide, by law, a certain payment deferral of the county
+property tax for certain residential real property owned by individuals who are
+at least 65 years of age; requiring the governing body of Washington County
+under certain circumstances to specify the duration and certa in amounts,
+restrictions, and income eligibility requirements for the payment deferral;
+requiring the payment of certain deferred property taxes under certain
+circumstances; requiring the governing body of Washington County under
+certain circumstances to p rovide certain information in a taxpayer’s annual
+property tax bill; requiring that a payment deferral be authorized by a certain
+written agreement to be recorded in certain land records; providing for a certain
+lien attachment under certain circumstances; requiring the governing body of
+Washington County to provide certain notification under certain circumstances;
+providing for the application of this Act; providing for the termination of certain
+provisions of this Act; and generally relating to property t ax deferrals relief in
+Washington County for certain residential real property.
+BY adding to 
+Article – Tax – Property 
+Section 9–323(f) and 10 –204.5 
+Annotated Code of Maryland 
+(2007 Replacement Volume and 2008 Supplement) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Tax – Property 
+9–323. 
+
+Ch. 446 MARTIN O’MALLEY, Governor 
+– 2 –
+(F) (1) IN THIS SUBSECTION , “TAXABLE ASSESSMENT ” MEANS THE
+ASSESSMENT ON WHICH THE COUNTY PROPERTY TAX RATE WAS IMPOSED IN
+THE PRECEDING TAXABL E YEAR , ADJUSTED BY THE PHA SED –IN ASSESSMENT
+INCREASE RESULTING F ROM A REVALUATION UN DER § 8–104( C)(1)( III ) OF THIS
+ARTICLE , LESS THE AMOUNT OF ANY ASSESSMENT ON WH ICH A PROPERTY TAX
+CREDIT UNDER THIS SU BSECTION IS GRANTED .
+(2) THE GOVERNING BODY OF WAS HINGTON COUNTY OR THE
+GOVERNING BODY OF A MUNICIPAL CORPORATIO N IN WASHINGTON COUNTY
+MAY GRANT , BY LAW , A TAX CREDIT AGAINS T THE COUNTY OR MUNI CIPAL
+CORPORATION PROPERTY TAX IMPOSED ON RESI DENTIAL REAL PROPERT Y:
+(I) THAT IS NOT A DWELLI NG AS DEFINED I N § 9–105 OF
+THIS TITLE ; AND
+(II ) FOR WHICH THE CURREN T YEAR ’S TAXABLE
+ASSESSMENT EXCEEDS T HE PRIOR YEAR ’S TAXABLE ASSESSMENT BY MORE
+THAN THE APPLICABLE CREDIT PERCENTAGE ES TABLISHED BY THE
+GOVERNING BODY UNDER PARAGRAPH (3) OF THIS SUBSECTION .
+(3 ) THE GOVERNING BODY OF WASHINGTON COUNTY OR THE
+GOVERNING BODY OF A MUNICIPAL CORPORATIO N IN WASHINGTON COUNTY
+MAY PROVIDE , BY LAW , FOR :
+(I) THE APPLICABLE CREDI T PERCENTAGE FOR PUR POSES
+OF PARAGRAPH (2)( II ) OF THIS SUBSECTION ;
+(II ) THE AMOUNT OF THE TAX CREDIT UNDER THIS
+SUBSECTION ;
+(III ) ADDITIONAL ELIGIBILI TY CRITERIA FOR THE TAX
+CREDIT UNDER THIS SU BSECTION ;
+(IV ) REGULATIONS AND PROC EDURES FOR THE
+APPLICATION AND UNIF ORM PROCESSING OF RE QUESTS FOR THE TAX C REDIT ;
+AND 
+(V) ANY OTHER P ROVISION NECESSARY T O CARRY OUT THE
+CREDIT UNDER THIS SU BSECTION .
+(4) THE GOVERNING BODY OF WASHINGTON COUNTY OR THE
+GOVERNING BODY OF A MUNICIPAL CORPORATIO N IN WASHINGTON COUNTY
+
+Ch. 446 
+– 3 –
+SHALL CONSULT WITH T HE DEPARTMENT AS THEY DE VELOP THE PROVISIONS 
+UNDER PA RAGRAPH (3) OF THIS SUBSECTION .
+SECTION 2. AND BE IT FURTHER ENACTED, That the Laws of Maryland
+read as follows:
+Article – Tax – Property 
+10 –204.5. 
+(A) NOTWITHSTANDING SUBTITLE 1 OF THIS TITLE , THE GOVERNING
+BODY OF WASHINGTON COUNTY MAY AUTHORIZE , BY LAW , A PAYMENT
+DEFERRAL OF THE COUN TY PROPERTY TAX FOR RESIDENTIAL REAL PRO PERTY
+OCCUPIED AS THE PRIN CIPAL RESIDENCE OF T HE OWNER .
+(B) AN OWNER IS ELIGIBLE FOR A PAYMENT DEFERR AL UNDER
+SUBSECTION (A) OF THIS SECTION IF THE OWNER OR AT LEAS T ONE OF TH E
+OWNERS :
+(1) HAS RESIDED IN THE D WELLING FOR A PERIOD OF AT LEAST 5
+CONSECUTIVE YEARS ;
+(2) IS AT LEAST 65 YEARS OF AGE ; AND 
+(3) MEETS THE INCOME AND AGE ELIGIBILITY REQUIRE MENTS
+DETERMINED UNDER SUB SECTION (C) OF THIS SECTION .
+(C) IF THE GOVERN ING BODY OF WASHINGTON COUNTY AUTHORIZES A
+PAYMENT DEFERRAL UND ER THIS SECTION , THE GOVERNING BODY SHALL
+SPECIFY :
+(1) THE AMOUNT OF THE TA X THAT MAY BE DEFERR ED , NOT
+EXCEEDING THE INCREA SE IN THE COUNTY PRO PERTY TAX FROM THE D ATE THE
+TAXPAYER ELECTS TO DEFER THE PAYMENT OF THE TAX ;
+(2) THE DURATION OF THE PAYMENT DEFERRAL UND ER
+SUBSECTION (A) OF THIS SECTION ;
+(3) RESTRICTIONS ON THE AMOUNT OF THE REAL P ROPERTY
+ELIGIBLE FOR A PAYME NT DEFERRAL , EXCEPT THAT THE AMO UNT OF ELIGIBLE 
+PROPERTY MAY NOT BE LESS THAN THE DWELLIN G AND CURTILAGE , AS
+DETERMINED BY THE SU PERVISOR ;
+
+Ch. 446 MARTIN O’MALLEY, Governor 
+– 4 –
+(4) THE RATE OF INTEREST , NOT EXCEEDING AN AN NUAL RATE
+OF 3%, TO BE PAID ON THE C OUNTY PROPERTY TAX P AYMENT FROM THE DUE
+DATE WITHOUT A DEFER RAL UNTIL THE DATE T HAT THE COUNTY PROPE RT Y
+TAX IS PAID ;
+(5) THAT ANY MORTGAGEE O R BENEFICIARY UNDER A DEED OF
+TRUST BE ENTITLED TO RECEIVE NOTICE OF T HE DEFERRAL AND OF T HE
+AMOUNT OF TAX TO BE DEFERRED ; AND 
+(6) THE LEVEL OF INCOME TO DETERMINE ELIGIBI LITY FOR THE
+PAYMENT DEFERRAL .
+(D) THE COUNTY PROPERTY TAX THAT IS DEFERRED UN DER THIS
+SECTION AND ANY INTE REST SPECIFIED IN SU BSECTION (C)(4) OF THIS SECTION
+ARE DUE :
+(1) WHEN THE DEFERRAL EN DS AS SPECIFIED IN S UBSECTION
+(C)(2) OF THIS SECTION ;
+(2) WHEN THE ELIGIBLE OW NER DIES ; OR 
+(3) IMMEDIATELY ON TRANS FER OF OWNERSHIP OF THE
+PROPERTY FOR WHICH T HE PROPERTY TAX HAS BEEN DEFERRED .
+(E) THE GOVERNING BODY OF WASHINGTON COUNTY SHALL SPECIFY
+THE CUMULATIVE AMOUN T OF THE DEFERRAL AN D RELATED INTEREST I N THE
+TAXPAYER ’S ANNUAL PROPERTY T AX BILL .
+(F) (1) A LIEN SHALL ATTACH T O THE PROPERTY IN TH E AMOUNT OF
+ALL DEFERRED TAXES A ND INTEREST .
+(2) THE LIEN SHALL REMAIN ATTACHED UNTIL THE DEFERRED
+TAXES AND INTEREST A RE PAID .
+(G) (1) THE GOVERNING BODY OF WASHINGTON COUNTY SHALL
+AUTHORIZE THE DEFERRAL BY WRI TTEN AGREEMENT .
+(2) THE AGREEMENT SHALL R EFLECT THE TERMS AND 
+CONDITIONS OF THE DE FERRAL , INCLUDING NOTICE OF THE LIEN .
+(3) THE AGREEMENT SHALL B E RECORDED IN THE LA ND
+RECORDS OF THE COUNT Y.
+
+Ch. 446 
+– 5 –
+(H) PENALTIES MAY NOT BE CHARGED DURI NG THE PERIOD OF THE 
+DEFERRAL ON ANY TAX PAYMENTS DEFERRED UN DER THIS SECTION .
+(I) IN EACH ANNUAL PROPER TY TAX BILL , THE GOVERNING BODY OF
+WASHINGTON COUNTY SHALL PROVIDE NOTICE OF , AND SPECIFY THE DET AILS
+OF ELIGIBILITY FOR , A PAYMENT DEFERRAL UNDER THI S SECTION .
+SECTION 3. AND BE IT FURTHER ENACTED, That Section 1 of this Act shall
+be applicable to all taxable years beginning after June 30, 2009, but before July 1,
+2012. Section 1 of this Act shall remain effective for a period of 3 years and 1 month
+and, at the end of June 30, 2012, with no further action required by the General
+Assembly, Section 1 of this Act shall be abrogated and of no further force and effect.
+SECTION 2. 4. AND BE IT FURTHER ENACTED, That Section 2 of this Act
+shall take effect June 1, 2009, and shall be applicable to all taxable years beginning
+after June 30, 2009.
+SECTION 5. AND BE IT FURTHER ENACTED, That, subject to Sections 3 and
+4 of this Act, this Act shall take effect June 1, 2009.
+Approved by the Governor, May 7, 2009.
