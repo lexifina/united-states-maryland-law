@@ -1,0 +1,504 @@
+# Chapter 520 (2009) — College Textbook Competition and Affordability Act of 2009
+
+Ch. 520 
+– 1 –
+CHAPTER 520 
+(Senate Bill 183) 
+AN ACT concerning 
+College Textbook Competition and Affordability Act of 2009
+FOR the purpose of requiring certain institutions of higher education to develop and
+implement informational campaigns, certain textbook adoption processes, 
+certain procedures relating to certain disclosures and certain affirmations 
+acknowledgments , and certain best practices processes; requiring certain
+institutions to develop a certain process for the affirmation and 
+acknowledgment by certain fac ulty of certain information; requiring certain
+publishers to disclose certain information in certain formats relating to certain
+prices, certain textbook –related information, certain content revisions, and 
+certain other formats , and certain variances in pr ice ; requiring , subject to a
+certain exception, certain publishers and certain bookstores to provide and sell
+certain textbooks and certain supplemental material in a certain manner and to
+work with certain faculty members to find certain alternatives unde r certain
+circumstances; requiring certain textbooks and certain supplemental material
+to be available in certain packages; requiring certain institutions to provide
+certain information to certain bookstores under certain circumstances, subject
+to certain notifications and certain conditions ; requiring certain institutions to
+make certain information available by posting it on certain websites on or
+before a certain time subject to a certain extension under certain circumstances ;
+prohibiting certain institu tions from encouraging or promoting the creation or
+sale of certain types of textbooks; requiring certain institutions to allow certain
+bookstores to advertise and have certain access to certain students under
+certain circumstances; providing for a certain exception to the provisions of this
+Act; providing for the construction of this Act; requiring certain institutions to
+make certain reports to the Maryland Higher Education Commission regarding
+certain analyses of certain textbook prices and certain other information on or
+before a certain date; requiring the Commission to compile certain reports and
+forward the compilation to the Governor and the General Assembly on or before
+a certain date; requiring certain institutions to report to the Maryland Higher
+Education Commission regarding certain efforts to lower the cost of certain
+textbooks , and certain policies developed in accordance with this Act , and
+certain recommendations ; requiring the Commission, in consultation with
+certain stakeholders, to conduct certain feasibility studies on or before a certain
+date and report to the Governor and the General Assembly on or before a certain
+date ; requiring the University System of Maryland to conduct a certain study
+regarding certain business models and report the results of the study to the
+Board of Regents and the General Assembly; defining certain terms; and
+generally relating to the sale of college textbooks.
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 2 –
+BY adding to 
+Article – Education 
+Section 15 –112 
+Annotated Code of Maryland 
+(2008 Replacement Volum e) 
+Preamble 
+WHEREAS, In 2005, the federal Government Accountability Office (GAO)
+reported that during the period of December 1986 through December 2004, college
+textbook prices increased 186% and inflation increased only 72%; and 
+WHEREAS, The textbook market is supply –driven rather than demand –driven
+and consequently offers consumers (students) no role in determining price, format, or
+quality of the product; and 
+WHEREAS, The State of Maryland has passed legislative initiatives to control
+the cost of tuition but not to control the cost of textbooks; now, therefore, 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Education 
+15 –112. 
+(A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE TH E
+MEANINGS INDICATED .
+(2) (I) “B OOKSTORE ” MEANS ANY ENTITY TH AT OFFERS BOOKS
+OR OTHER COURSE MATE RIALS FOR SALE AND IS LICENSED BY T HE
+COMPTROLLER UNDER TITLE 11, SUBTITLE 7 OF THE TAX – GENERAL
+ARTICLE .
+(II ) “B OOKSTORE ” INCLUDES CAMPUS BOO KSTORES A ND
+ONLINE VENDORS .
+(3) (I) “B UNDLE ” MEANS ONE OR MORE C OLLEGE TEXTBOOKS
+OR OTHER SUPPLEMENTA L MATERIAL THAT ARE PACKAGED TOGETHER TO BE
+SOLD AS COURSE MATER IALS FOR ONE PRICE .
+(II ) “B UNDLE ” DOES NOT INCLUDE SI NGLE , CUSTOM , OR 
+INTEGRATED OR CUSTOM , CUSTOM , OR INTEGRATED TEXTBOOKS .
+
+Ch. 520 
+– 3 –
+(4) “C AMPUS BOOKSTORE ” MEANS A BOOKSTORE U NDER THE
+JURISDICTION OF AN I NSTITUTION OF HIGHER EDUCATION .
+(5) (I) “C USTOM TEXTBOOK ” MEANS A COLLEGE TEX TBOOK
+THAT IS COMPILED BY A PUBLISHER AT THE D IRECTION OF A FACULT Y M EMBER
+OR OTHER PERSON OR A DOPTING ENTITY IN CH ARGE OF SELECTING CO URSE
+MATERIALS AT AN INST ITUTION OF HIGHER ED UCATION .
+(II ) “C USTOM TEXTBOOK ” INCLUDES ORIGINAL
+INSTRUCTOR MATERIAL , PREVIOUSLY COPYRIGH TED MATERIAL , OR 
+COPYRIGHTED THIRD –PARTY MATERIAL , OR ELEMENTS UNIQUE T O A SPECIFIC
+INSTITUTION , SUCH AS COMMEMORATIV E EDITIONS .
+(III ) “C USTOM TEXTBOOK ” DOES NOT INCLUDE PU RELY
+AESTHETIC CHANGES TO A COLLEGE TEXTBOOK WHEN COMPARED WITH A 
+PRIOR EDITION OF A C OLLEGE TEXTBOOK SUCH AS COMMEMORATIVE ED ITION S.
+(6) “I NTEGRATED TEXTBOOK ” MEANS A COLLEGE TEX TBOOK 
+THAT IS COMBINED WIT H:
+(I) MATERIALS DEVELOPED B Y A THIRD PARTY AND THAT ,
+BY THIRD –PARTY CONTRACTUAL AG REEMENT , MAY NOT BE OFFERED BY 
+PUBLISHERS SEPARATEL Y FROM THE COLLEGE T EXTBOOK WITH WHICH T HE 
+MATERIALS ARE COMBIN ED ; OR 
+(II ) OTHER MATERIALS THAT ARE SO INTERRELATED WITH 
+THE CONTENT OF THE C OLLEGE TEXTBOOK THAT THE SEPARATION OF T HE 
+COLLEGE TEXTBOOK FRO M THE OTHER MATERIAL S WOULD RENDER THE 
+COLLEGE TEXTBOOK UNU SABLE FOR ITS INTEND ED PURPOS E.
+(6) “INTEGRATED TEXTBOOK ” MEANS A COLLEGE TEX TBOOK
+THAT IS COMBINED WIT H:
+(I) MATERIALS DEVELOPED B Y A THIRD PARTY AND THAT ,
+BY THIRD –PARTY CONTRACTUAL AG REEMENT , MAY NOT BE OFFERED BY
+PUBLISHERS SEPARATEL Y FROM THE COLLEGE T EXTBOOK WITH WHICH T HE
+MATERIALS ARE COMBIN ED ; OR 
+(II ) OTHER MATERIALS THAT ARE SO INTERRELATED WITH
+THE CONTENT OF THE C OLLEGE TEXTBOOK THAT THE SEPARATION OF T HE
+COLLEGE TEXTBOOK FRO M THE OTHER MATERIAL S WOULD RENDER THE
+COLLEGE TEXTBOOK UNU SABLE FOR ITS INTEND ED PURPOS E.
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 4 –
+(7) (6) (7) “ISBN” MEANS THE UNIQUE INTERNATIONAL
+STANDARD BOOK NUMBER ASSIGNED TO A COLLEGE TEXTBOOK COURSE
+MATERIAL THAT IS USED BY PUBL ISHERS TO IDENTIFY E ACH TEXTBOOK 
+EDITION AND PRINTING OF A COLLEG E TEXTBOOK OTHER COURSE MATERIA L,
+INCLUDING BUN DLES .
+(7) (8) “P RICE ” MEANS THE PRICE AT WHICH THE PUBLISHER
+WOULD MAKE THE COLLE GE TEXTBOOK OR SUPPL EMENTAL MATERIAL
+AVAILABLE TO A BOOKS TORE , OR AND , IF AVAILABLE , THE PRICE AT WHICH THE
+PUBLISHER WOULD MAKE THE COLLEGE TEXTBOO K OR SUPPLEMENTAL
+MATERI AL AVAILABLE TO THE PUBLIC , OR BOTH .
+(8) (9) “S UBSTANTIAL CONTENT ” MEANS A PART OF A
+COLLEGE TEXTBOOK , SUCH AS NEW CHAPTER S, NEW MATERIAL COVERI NG
+ADDITIONAL ERAS OF T IME , NEW THEMES , OR NEW SUBJECT MATT ER .
+(9) (10) (I) “S UPPLEMENTAL MATERIAL ” MEANS 
+EDUCATIONAL MATERIAL DEVELOPED TO ACCOMP ANY A COLLEGE TEXTBO OK
+THAT IS NOT BEING US ED AS A COMPONENT OF AN INTEGRATED TEXTB OOK 
+THAT IS NOT BEING US ED AS A COMPONENT OF AN INTEGRATED TEXTB OOK .
+(II ) “S UPPLEMENTAL MATERIAL ” INCLUDES PRINTED
+MATERIALS AND ELECTRONIC MATERIAL S SUCH AS COMPUTER D ISKS AND WEB
+ACCESS CODES .
+(10) (11) “T EXTBOOK ” INCLUDES CUSTOM TEX TBOOKS TO THE
+MAXIMUM EXTENT PRACT ICABLE .
+(B) THIS SECTION DOES NOT APPLY TO THE OVERSE AS PROGRAMS OF
+THE UNIVERSITY OF MARYLAND UNIVERSITY COL LEGE .
+(C) EACH PUBLIC INSTITUTI ON OF HIGHER EDUCATI ON IN THE STATE
+SHALL DEVELOP AND IM PLEMENT :
+(1) AN INFORMATIONAL CAMP AIGN TO ASSIST FACUL TY AND
+MAKE THEM AWARE OF T EXTBOOK –RELATED ISSUES , INCLUDING :
+(I) WHOLESALE PRICE AND S UGGESTED RETAIL PRI CES , IF 
+ANY , THE PRICE OF COLLEGE TEXTBOOKS AND OF SUPPLEMENTAL MATERIAL ;
+(II ) VARIANCES IN WHOLESAL E PRICE AND SUGGESTE D
+RETAIL PRICES , IF ANY , PRICE OF BUNDLED AND UNBUN DLED COURSE 
+
+Ch. 520 
+– 5 –
+MATERIALS THE EXISTENCE OF VARI ANCES IN PRICE OF BU NDLED AND
+UNBUNDLE D COURSE MATERIALS ;
+(III ) SUBSTANTIAL CONTENT R EVISIONS MADE BETWEE N
+THE CURRENT EDITION OF A COLLEGE TEXTBOO K OR SUPPLEMENTAL
+MATERIAL AND THE PRE VIOUS EDITION OF THE COLLEGE TEXTBOOK OR 
+SUPPLEMENTAL MATERIA L AS REPORTED TO THE INSTITUTION UNDER
+SUBSE CTION (E) OF THIS SECTION ; AND 
+(IV ) WHICH TEXTBOOKS ARE I NTEGRATED TEXTBOOKS AND
+ARE THEREFORE NOT SU BJECT TO SUBSECTION (F)(3) OF THIS SECTION , AS
+REPORTED BY THE PUBL ISHER UNDER SUBSECTI ON (E) OF THIS SECTION ; AND 
+(IV ) (V) THE FISCAL IMPACT TO STUDENTS OF THE HIGH
+COST OF COLLEGE TEXT BOOKS ;
+(2) A COLLEGE TEXTBOOK AD OPTION PROCESS THAT INCLUDES 
+THE PROVISION OF INF ORMATION TO INSTITUT IONS AND CAMPUS BOOK STORES 
+REGARDING THE AVAILA BILITY AND SUGGESTED RETAIL PRICES OF NE W
+CURRENT EDITIONS , USED CURRENT EDITIONS , NEW PREVIOUS EDITIO NS , AND 
+USED PREVIOUS EDITIO NS OF COLLEGE TEXTBO OKS AND SUPPLEMENTAL 
+MATERIAL ;
+(3) (2) A PROCEDURE BY WHICH BOOKSTORES AND STUDE NTS
+ARE MADE AWARE OF TH E INFORMATION REQUIR ED TO BE DISCLOSED U NDER
+SUBSECTION (G) OF THIS SECTION ; AND 
+(4) (3) A BEST –PRACTICES PROCESS FO R FACULTY IN
+SELECTING COLLEGE TE XTBOOKS AND SUPPLEME NTAL MATERIAL THAT :
+(I) ENSURES EARLY ADOPTIO N OF COLLEGE TEXTBOO KS
+AND SUPPLEMENTAL MAT ERIAL ;
+(II ) ENCOURAGES THE MAXIMU M USAGE OF USED C OLLEGE
+TEXTBOOKS AND OF PRE VIOUS EDITIONS OF CO LLEGE TEXTBOOKS , WHEN
+POSSIBLE ;
+(III ) FOR UNDERGRADUATE COL LEGE TEXTBOOKS , ENSURES
+THAT THE MAJORITY OF THE ASSIGNED MATERI AL WILL BE USED IN T HE
+COURSE UNLESS IT WOU LD BE IN THE STUDENT ’S FINANCIAL INTERE ST TO
+PURCHASE SEPARATE MA TERIALS ; AND 
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 6 –
+(IV ) ENSURES THAT FACULTY ARE AWARE OF VARIOUS 
+OUTLETS FOR THE SUPP LY OF COLLEGE TEXTBO OKS AND SUPPLEMENTAL 
+MATERIAL .
+(D) (1) EACH PUBLIC INSTITUTI ON OF HIGHER EDUCATI ON SHALL
+DEVELOP A PROCESS BY WHICH FACULTY MEMBERS AFFIRM AND 
+ACKNOWLEDGE THE INFO RMATION UNDER PARAGR APH (2) OF THIS
+SUBSECTION .
+(2) BEFORE IDENTIFYING SELECTING A COLLEGE TEXTBOOK O R
+SUPPLEMENTAL MATERIA L AND BEFORE TRANSMI TTING THE SELECTION TO A
+CAMPUS BOOKSTORE , PROVIDING THE SELEC TION TO A NY OTHER BOOKSTORE ,
+OR POSTING THE SELEC TION ON THE WEBSITE OF THE PUBLIC INSTIT UTION OF
+HIGHER EDUCATION , A FACULTY MEMBER SH ALL ACKNOWLEDGE :
+(I) 1. IF SELECTING A DIFFER ENT COLLEGE TEXTBOOK 
+FROM A DIFFERENT PUB LISHER , AFFIRM AND ACKNOWLEDGE THE COST OF THE
+NEW SELECTION VERSUS THE COST OF THE PRE VIOUS SELECTION ; OR 
+(II ) 2. IF SELECTING A CURREN T EDITION OF A COLLE GE
+TEXTBOOK , AFFIRM AND ACKNOWLEDGE :
+1. A. THE DIFFERENCES IN SU BSTANTIAL CONTENT
+BETWEEN THE CURRENT EDITION OF THE TEXTB OOK AND T HE PREVIOUS
+EDITION OF THE TEXTB OOK AS REPORTED BY THE P UBLISHER UNDER
+SUBSECTION (E) OF THIS SECTION ;
+2. B. THAT THE USE OF THE C URRENT EDITION IS
+JUSTIFIED APPROPRIATE DUE TO A MATERIAL CH ANGE IN SUBSTANTIAL
+CONTENT BETWEEN THE CURRENT EDITION AND THE PREVIOUS EDITION ;
+3. C. THE DIFFERENCE IN PRI CE BETWEEN THE
+CURRENT EDITION OF T HE TEXTBOOK AND THE PREVIOUS EDITION OF THE
+TEXTBOOK ; AND 
+4. D. THAT THE PREVIOUS EDI TION OF THE TEXTBOOK 
+MAY BE AVAILABLE TO STUDENTS AT A LOWER PRICE VIA THE US ED BOOK
+MARKET ;
+(II ) THAT AN INTEGRATED TE XTBOOK IS NOT SUBJEC T TO
+SUBSECTION (F)(3) OF THIS SECTION ;
+
+Ch. 520 
+– 7 –
+(III ) THAT SUPPLEMENTAL MAT ERIAL INCLUDED IN A
+BUNDLE IS INTENDED F OR USE IN THE COURSE .
+(E) (1) A PUBLISHER WHO THAT SELLS COLLEGE TEXTBO OKS O R
+SUPPLEMENTAL MATERIA L AND PROVIDES INFOR MATION REGARDING A
+COLLEGE TEXTBOOK OR SUPPLEMENTAL MATERIA L TO A FACULTY MEMBE R,
+OTHER ADOPTING ENTIT Y IN CHARGE OF SELEC TING COURSE MATERIAL S, OR
+THE ADMINISTRATION O F AN INSTITUTION OF HIGHER EDUCATION SHA LL
+DIS CLOSE WITH THIS INFO RMATION , IN WRITING , BY PAPER OR ELECTRO NIC
+MEANS :
+(I) THE PRICE AT WHICH THE PUBLISH ER WOULD MAKE 
+THE OF THE COLLEGE TEXTBOOK OR SUPPLEMENTAL MATERIA L AVAILABLE TO
+A BOOKSTORE AND THE PR ICE AT WHICH THE PUB LISHER WOULD MAKE TH E
+COL LEGE TEXTBOOK OR SUP PLEMENTAL MATERIAL A VAILABLE DIRECTLY TO 
+THE PUBLIC ;
+(II ) THE TITLE , AUTHOR , PUBLISHER , EDITION , CURRENT
+AND THREE PREVIOUS C OPYRIGHT DATES , PUBLICATION DATE WH EN
+AVAILABLE , AND ISBN OF THE COLLEGE TEXT BOOK AND SUPPLEMENTA L
+MATERIAL , BOTH AS BUNDLED AND UNBUNDLED ITEMS ;
+(III ) SUBSTANTIAL CONTENT R EVISIONS MADE BETWEE N
+THE CURRENT EDITION OF THE COLLEGE TEXTB OOK OR SUPPLEMENTAL 
+MATERIAL AND THE PRE VIOUS EDITION OF THE COLLEGE TEXTBOOK OR 
+SUPPLEMENTAL MATERIA L EXPRESSED AS AN ITEM IZED LIST ;
+(IV ) OTHER AVAILABLE FORMA TS FOR THE COLLEGE
+TEXTBOOK OR SUPPLEME NTAL MATERIAL SUCH A S PAPERBACK OR UNBOU ND ;
+AND 
+(V) VARIANCES IN PRICE , IF ANY , BETWEEN BUNDLED AND 
+UNBUNDLED ITEMS A LIST OF TEXTBOOKS T HAT ARE CLASSIFIED A S
+INTEGRATED TEX TBOOKS .
+(2) EACH INSTITUTION OF H IGHER EDUCATION IN T HE STATE
+SHALL DEVELOP A PROC ESS BY WHICH FACULTY MEMBERS ACKNOWLEDGE 
+HAVING BEEN INFORMED OF THE DISCLOSURES REQUIRED UNDER PARAG RAPH
+(1) OF THIS SUBSECTION AND THE IMPACT THAT THE HIGH COST OF COL LE GE
+TEXTBOOKS AND SUPPLE MENTAL MATERIAL HAS ON STUDENTS .
+(F) (1) A EXCEPT AS PROVIDED IN PARAGRAPH (4) OF THIS
+SUBSECTION , A PUBLISHER AND A CAMP US BOOKSTORE SHALL P ROVIDE AND
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 8 –
+SELL COLLEGE TEXTBOO KS AND SUPPLEMENTAL MATERIAL IN THE SAME 
+MANNER AS SELECTED AND ORDERED BY FACU LTY MEMBERS .
+(2) (I) IF A COLLEGE TEXTBOOK OR SUPPLEMENTAL MAT ERIAL
+IS UNAVAILABLE AS OR DERED , THE PUBLISHER AND T HE CAMPUS BOOKSTORE
+SHALL WORK WITH THE FACULTY MEMBER TO FI ND ALTERNATIVES .
+(II ) A PUBLISHER COLLABORA TING WITH A CAMPUS
+BOOKSTORE AND A FACU LTY MEMBER UNDER SUB PARAGRAPH (I) OF THIS
+PARAGRAPH SHALL PROV IDE WHOLESALE PRICES AND SUGGESTED RETAIL 
+PRICES , IF ANY , PRICE INFORMATION FOR ALTERNATIVE COLL EGE TEXTBOOKS
+AND SUPPLEMENTAL MAT ERIAL .
+(3) A PUBLISHER THAT SELL S A COLLEGE TEXTBOOK A ND ANY
+SUPPLEMENTAL MATERIA L ACCOMPANYING THE C OLLEGE TEXTBOOK IN A 
+BUNDLE SHALL ALSO MA KE AVAILABLE THE COL LEGE TEXTBOOK AND TH E
+SUPPLEMENTAL MATERIA L AS SEPARATE AND UN BUNDLED ITEMS , EACH
+SEPARATELY PRICED .
+(4) (I) SUBJECT TO SUBPA RAGRAPH (II ) OF THIS PARAGRAPH 
+WITH THE PERMISSION O F A FACULTY MEMBER , A CAMPUS BOOKSTORE MAY
+SELL COLLEGE TEXTBOO KS AND SUPPLEMENTAL MATERIAL IN A DIFFER ENT
+MANNER THAN AS SELEC TED AND ORDERED BY F ACULTY MEMBERS FOR T HE
+PURPOSE OF PROVIDING USED COLLEGE TEXTBOOKS , PRIOR EDITIONS , OR
+OTHER LOWER –COST OPTIONS TO STUD ENTS .
+(II ) IF A CAMPUS BOOKSTORE SELLS COLLEGE TEXTB OOKS
+OR SUPPLEMENTAL MATE RIAL AS AUTHORIZED U NDER SUBPARAGRAPH (I) OF 
+THIS PARAGRAPH , THE CAMPUS BOOKSTOR E SHALL CLEARLY MARK THE
+FACULTY MEMBER ’S ACTUAL SELECTION I N CONTRAST WITH THE CAMPUS
+BOOKSTORE ’S ALTERNATIVE PRODUC T SUGGESTION .
+(G) (1) (I) SUBJECT TO PARAGRAPH (4) OF THIS SUBSECTION 
+SUBPARAGRAPH (II ) OF THIS PARAGRAPH , ON THE REQUEST OF A BOO KSTORE ,
+AN INSTITUTION OF HI GHER EDUCAT ION SHALL PROVIDE TH E INFORMATION
+LISTED UNDER PARAGRA PH (2) (3) OF THIS SUBSECTION T O A BOOKSTORE BY
+THE EARLIER OF :
+1. WITHIN 1 WEEK OF A FACULTY M EMBER ’S
+SELECTION OF A COLLE GE TEXTBOOK OR SUPPL EMENTAL MATERIAL AND 
+TRANSMISSION TO A CA MPUS BOOKSTOR E; OR
+
+Ch. 520 
+– 9 –
+2. WHEN THE SELECTION BY A FACULTY MEMBER OF 
+A COLLEGE TEXTBOOK O R SUPPLEMENTAL MATER IAL IS FINALIZED .
+(II ) A BOOKSTORE THAT OBTA INS INFORMATION UNDE R
+SUBPARAGRAPH (I)1 OF THIS PARAGRAPH M AY NOT MAKE THE INFO RMATION
+AVAILABLE TO STUDENT S OR MEMBERS OF THE PUBL IC UNTIL THE
+INFORMATION IS MADE AVAILABLE TO THE BOO KSTORE IN ACCORDANCE WITH
+PARAGRAPH (2) OF THIS SUBSECTION . AS SOON AS A FACULTY MEMBER
+IDENTIFIES A COLLEGE TEXTBOOK OR SUPPLEMENTAL MATERIA L AND
+TRANSMITS THE SELECTION TO A CAMPU S BOOKSTORE .
+(2) THE INFORMATION PROVI DED UNDER PARAGRAPH (1) OF 
+THIS SUBSECTION SHAL L INCLUDE THE :
+(I) TITLE ;
+(II ) AUTHOR ;
+(III ) PUBLISHER ;
+(IV ) EDITION ;
+(V) COPYRIGHT DATE AND PU BLICATION DATE WHEN 
+AVAILABLE ;
+(VI ) ISBN; AND 
+(VII ) ANTICIPATED ENROLLMEN T FOR THE COURSE .
+(3) (2) (I) AN INSTITUTION OF HIG HER EDUCATION SHALL
+MAKE THE INFORMATION LISTED UNDER PARAGR APH (2) (3) OF THIS
+SUBSECTION AVAILABLE TO BOOKSTORES , STUDENTS , AND THE REST OF THE 
+PUBLIC BY POSTING TH E INFORMA TION ON ITS WEBSITE BY THE EARLIER OF :
+1. SUBJECT TO PARAGRAPH (4) PARAGRAPHS (4) 
+AND (5) OF THIS SUBSECTION , 1 WEEK 3 WEEKS FOLLOWING THE PROVISION OF
+INFORMATION UNDER PARAGRAPH (1) OF THIS SUBSECTION SELECTION BY A
+FACULTY MEMBER OF A COLLEGE TEXTB OOK OR SUPPLEMENTAL MATERIAL ; OR 
+2. WHEN A CAMPUS BOOKSTO RE PLACES A FINAL 
+ORDER FOR A COLLEGE TEXTBOOK OR SUPPLEME NTAL MATERIAL WHEN THE
+SELECTION BY A FACUL TY MEMBER OF A COLLE GE TEXTBOOK OR
+SUPPLEMENTAL MATERIA L IS FINALIZED .
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 10 –
+(II ) IN ADDITION T O THE INFORMATION PO STED UNDER
+SUBPARAGRAPH (I) OF THIS PARAGRAPH , AN INSTITUTION SHAL L POST ON ITS
+WEBSITE :
+1. WHETHER SUPPLEMENTAL MATERIAL IS
+REQUIRED OR ONLY SUG GESTED BY FACULTY ; AND 
+2. WHETHER A PREVIOUS ED ITION OF AN ASSIGNED 
+COLLEGE TEXTB OOK WILL SUFFICE .
+(3) THE INFORMATION MADE AVAILABLE UNDER PARA GRAPHS (1) 
+AND (2) OF THIS SUBSECTION SHALL INCLUDE THE :
+(I) TITLE ;
+(II ) AUTHOR ;
+(III ) PUBLISHER ;
+(IV ) EDITION ;
+(V) COPYRIGHT DATE AND PU BLICATION DATE , WHEN
+AVAILABLE ;
+(VI ) ISBN; AND 
+(VII ) ANTICIPATED ENROLLMEN T FOR THE COURSE .
+(4) (I) AN INSTITUTION OF HIG HER EDUCATION SHALL
+INFORM A BOOKSTORE THAT MAKES A REQUEST UNDER PARAGRAPH (1) OF THIS 
+SUBSECTION AND , STUDENTS , OR MEMBERS OF THE P UBLIC WHO ACCESS THE 
+WE BSITE OF THE INSTITU TION UNDER PARAGRAPH (3) (2) OF THIS SUBSECTION
+IF THE SELECTION OF A THE PARTICULAR COLLEGE TEXTBOOK , SUPPLEMENTAL
+MATERIAL , OR BUNDLE HAS NOT B EEN FINALIZED BY THE FACULTY MEMBER .
+(II ) IN ADDITION TO THE DI SCLOSURE MADE UNDER
+SUBP ARAGRAPH (I) OF THIS PARAGRAPH , AN INSTITUTION , CAMPUS
+BOOKSTORE , OR OTHER BOOKSTORE THAT OFFERS A COLLEG E TEXTBOOK OR
+SUPPLEMENTAL MATERIA L FOR SALE PRIOR TO THE SELECTION BEING
+FINALIZED SHALL PROVIDE A:
+1. A CAVEAT REGARDING THE POTENTIAL
+CONSEQUEN CES OF PURCHASING A THE PARTICULAR COLLEGE TEXTBOOK ,
+
+Ch. 520 
+– 11 –
+SUPPLEMENTAL MATERIA L, OR BUNDLE PRIOR TO THE SELECTION BEING
+FINALIZED .; AND 
+2. THE RETURN POLICY OF THE CAMPUS BOOKSTORE 
+OR OTHER BOOKSTORE , AS APPROPRIATE .
+(5) (I) NOTWITHSTANDING PARAG RAPHS (1) AND (2) OF THIS
+SUBSECTION , UPON REQUEST TO AN INSTITUTION , AN EXTENSION OF TIM E MAY
+BE GRANTED TO A FACU LTY MEMBER FROM THE REQUIREMENT TO POST THE
+SELECTION OF A COLLE GE TEXTBOOK OR SUPPL EMENTAL MATERIAL PRI OR TO
+THE SELECTION BEING FINALIZED .
+(II ) THE EXTENSION GRANTED UNDER SUBPARAGRAPH (I)
+OF THIS PARAGRAPH SH ALL BE APPROVED BY T HE FACULTY DEPARTMENT
+CHAIR AND THE DEAN OR DIVISION HEAD OF THE INSTITUTI ON .
+(III ) THE EXTENSION SHALL I NCLUDE A WRITTEN
+STATEMENT OF EXPLANA TION FOR THE EXTENSI ON .
+(IV ) AN INSTITUTION SHALL POST THE WRITTEN STA TEMENT
+ON ITS WEBSITE INSTE AD OF THE SELECTION , AS APPROPRIATE .
+(H) A PUBLIC INSTITUTION OF HIGHER EDUCATION MAY NOT
+ENCOURAGE OR PROMOTE THE CREATION OR SAL E OF COLLEGE TEXTBOO KS
+THAT CONSIST OF PURE LY AESTHETIC CHANGES T O A PRIOR EDITION OF A
+COLLEGE TEXTBOOK SUC H AS A COMMEMORATIVE EDITION .
+(H) (I) ON THE REQUEST OF A B OOKSTORE , IF A PUBLIC INSTITU TION 
+OF HIGHER EDUCATION ALLOWS A CAMPUS BOOK STORE TO :
+(1) ADVERTISE OR SUBMIT A DVERTISING FOR INCL USION IN 
+ORIENTATION PACKETS , IN OTHER PRINT MATE RIAL , OR ON THE WEBSITE O F
+THE INSTITUTION , THEN THE INSTITUTIO N SHALL ALLOW OTHER BOOKSTORES 
+TO ADVERTISE OR SUBM IT ADVERTISING FOR T HE SAME INCLUSION ; AND 
+(2) ACCESS STUDENTS AS PA RT OF A PRESENTATION O R TOUR 
+FOR A STUDENT GROUP OR A GROUP OF POTENT IAL STUDENTS , THEN THE 
+INSTITUTION SHALL AL LOW OTHER BOOKSTORES TO HAVE THE SAME AC CESS 
+TO STUDENTS .
+(I) (J) (I) THIS SECTION MAY NOT BE CONSTRUED TO SUPE RSEDE THE
+INSTITUTIONAL AUTONO MY OR ACADEMIC FREED OM OF FACULTY MEMBERS
+INVOLVED IN THE SELE CTION OF COLLEGE TEX TBOOKS AND SUPPLEMEN TAL
+MATERIAL .
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 12 –
+SECTION 2. AND BE IT FURTHER ENACTED, That: 
+(a) On or before November 1, 2010, the University System of Maryland, St.
+Mary’s College of Maryland, Morgan State University, and the Maryland Association
+of Community Colleges shall submit reports to the Maryland Higher Education
+Commission, including a scientific and data –driven analysis of college textbook prices
+at the constituent or member institutions, as appro priate, efforts to lower the cost of
+textbooks for their students, and recommendations for statewide policy initiatives that
+will further ameliorate the high cost of undergraduate and graduate education as
+impacted by textbook prices; and 
+(b) On or befor e December 1, 2010, the Maryland Higher Education
+Commission shall compile the reports required under paragraph (a) of this section and
+shall forward a copy of the compilation to the Governor and, in accordance with § 
+2–1246 of the State Government Article , the General Assembly. 
+SECTION 3. 2. AND BE IT FURTHER ENACTED, That , on :
+(a) On or before December 1, 2010 2011 , each public institution of higher
+education in the State shall report to the Governor and, in accordance with § 2 –1246 of
+the State Gover nment Article, the General Assembly, Maryland Higher Education
+Commission regarding efforts to lower the cost of textbooks for their students, students
+and the “best –practices” process developed under § 15 –112(c)(4) 15 –112(c)(3) of the
+Education Article, a s enacted by Section 1 of this Act , and recommendations for
+statewide policy initiatives that will further ameliorate the high cost of undergraduate
+and graduate education as impacted by textbook prices .
+SECTION 4. 3. AND BE IT FURTHER ENACTED, That: 
+(a) (b) On or before December 1, 2011, the Maryland Higher Education 
+Commission, in consultation with the University System of Maryland, St. Mary’s
+College of Maryland, Morgan State University, the Maryland Association of
+Community Colleges, and the Marylan d Independent College and University
+Association, shall conduct a feasibility study regarding: 
+(1) the establishment of one or more textbook rental programs in
+Maryland that would allow students to lease textbooks on a per book, per credit hour,
+or per course basis, including an analysis of start –up costs and funding options such as
+private sector donations and grants; and 
+(2) the establishment of a statewide digital marketplace for college
+textbooks and supplemental material including: 
+
+Ch. 520 
+– 13 –
+(i) an ana lysis of the infrastructure, technology, and support
+services necessary to allow institutions, students, faculty, bookstores, publishers, and
+other stakeholders to interact efficiently; and 
+(ii) a consideration of digital rights management capabilities 
+and transactional processes needed for both fee –based and no –cost content ; and 
+(3) the accessibility of the digital marketplace and any and all
+electronic textbooks and supplemental material to blind and print –disabled students
+and faculty members .
+(b) (c) On or before December 31, 2011, the Maryland Higher Education 
+Commission shall :
+(1) compile the reports required under paragraph (a) of this section;
+and 
+(2) submit to the Governor and, in accordance with § 2 –1246 of the
+State Government Artic le, the General Assembly, the compilation, the results of the
+feasibility studies conducted under paragraph (a) (b) of this section , and make 
+recommendations regarding textbook rental programs and , the establishment of a
+digital marketplace including cost estimates to the Governor and, in accordance with §
+2–1246 of the State Government Article, the General Assembly, , and statewide policy
+initiatives that will further ameliorate the high cost of undergraduate and graduate
+education as impacted by textbook p rices based on information gathered under
+subsection (a) of this section. 
+SECTION 5. 4. 3. AND BE IT FURTHER ENACTED, That: 
+(a) The University System of Maryland, under the direction of the Board of
+Regents, shall conduct a study of changes that the Un iversity System of Maryland and
+its constituent institutions can make to their business models regarding textbook
+assignments and textbook purchasing in order to reduce the cost of textbooks to
+students while preserving and enhancing the quality of educati onal materials
+available to students. Principles underlying this review shall include: 
+(1) the protection of academic freedom; 
+(2) the promotion of competition among publishers, bookstores, and
+other textbook vendors; 
+(3) the empowerment of facult y and students to access information
+about options which will strengthen their market power; and 
+(4) the exploration of: 
+
+Ch. 520 MARTIN O’MALLEY, Governor 
+– 14 –
+(i) alternative approaches used in other universities, states,
+and countries; 
+(ii) new technologies; and
+(iii) legal st ructures. 
+(b) The study conducted under subsection (a) of this section shall include, but
+not be limited to, an exploration of: 
+(1) using the market power of faculty and students to drive down
+prices; 
+(2) strategies to increase the use of used text books; 
+(3) the creation of textbook rental programs; 
+(4) increasing faculty awareness of textbook costs and options for
+reducing textbook costs; 
+(5) minimizing the impact of publishers’ “planned obsolescence”
+marketing strategies; and 
+(6) cost –effective substitution of content –licensing for textbook
+purchasing ; and 
+(7) ensuring that any and all electronic textbooks and supplemental
+material shall be accessible to blind and print –disabled students and faculty members .
+(c) On or before Decemb er 1, 2010, the University System of Maryland shall
+submit to the Board of Regents and, in accordance with § 2 –1246 of the State
+Government Article, the General Assembly, the results of the study required under
+subsection (a) of this section. 
+(d) Nothing contained in this section bars the University System of
+Maryland from implementing changes consistent with its intent before December 1,
+2010. 
+SECTION 6. 5. 4. AND BE IT FURTHER ENACTED, That this Act shall take
+effect July 1, 2009.
+Approved by the Go vernor, May 19, 2009.
