@@ -1,0 +1,125 @@
+# Chapter 400 (2009) — Baltimore City – Medical Assistance Programs – Eligibility and Enrollment Information Mailings to Students
+
+Ch. 400 
+– 1 –
+CHAPTER 400 
+(House Bill 500) 
+AN ACT concerning 
+Baltimore City – Medical Assistance Programs – Eligibility and Enrollment
+Information Mailings to Students
+FOR the purpose of requiring the State Department of Education Baltimore City
+Public School System and Baltimore HealthCare Access the Department of
+Health and Mental Hygiene to enter into an agreement regarding the disclosure
+of certain information; specifying certain terms for the required agreement;
+requiring the Department Baltimore City Public Sch ool System to make certain
+disclosures to parents or guardians whose students are applying for enrolled in 
+the National School Lunch Program on or before a certain date each year ;
+requiring the Department Baltimore City Public School System to disclose
+cer tain information regarding certain students in Baltimore City to Baltimore
+HealthCare Access the Department on or before a certain date each year ;
+requiring Baltimore HealthCare Access the Department to send eligibility and
+enrollment information regarding the Maryland Medical Assistance Program
+and the Maryland Children’s Health Program to parents or guardians of certain
+students in Baltimore City who are eligible for enrolled in the National School
+Lunch Program on or before a certain date each year ; requ iring Baltimore
+HealthCare Access the Department to report to the General Assembly on or
+before a certain date; providing for the termination of this Act; and generally
+relating to eligibility and enrollment information mailings regarding certain
+medical a ssistance programs to students in Baltimore City.
+BY adding to 
+Article – Education 
+Section 7 –606 
+Annotated Code of Maryland 
+(2008 Replacement Volume) 
+BY adding to 
+Article – Health – General 
+Section 15 –305 
+Annotated Code of Maryland 
+(2005 Replacem ent Volume and 2008 Supplement)
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Education Health – General 
+
+Ch. 400 MARTIN O’MALLEY, Governor 
+– 2 –
+7–606. 15 –305. 
+(A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE 
+MEANING S INDICATED .
+(2) “BHCA” MEANS BALTIMORE HEALTH CARE ACCESS , WHICH 
+IS A QUASI –PUBLIC AGENCY OF THE BALTIMORE CITY HEALTH DEPARTMENT .
+(3) “MCHP” MEANS THE MARYLAND CHILDREN ’S HEALTH 
+PROGRAM .
+(4) “P ROGRAM ” MEANS THE MARYLAND MEDICAL ASSISTANCE 
+PROGRAM .
+(B) (A) ON OR BEFORE AUGUST 1 OF EACH YEAR , THE DEPARTMENT 
+BALTIMORE CITY PUBLIC SCHOOL SYSTEM SHALL ENTER INTO A W RITTEN
+AGREEMENT WITH BALTIMORE HEALTH CARE ACCESS THE DEPARTMENT 
+THAT :
+(1) REQUIRES THE DEPARTMENT , IN CONJUNCTION WITH THE
+BALTIMORE CITY PUBLIC SCHOOL SYSTEM , TO DISCLOSE THE NAM E, ADDRESS ,
+AND ELIGIBILITY INFO RMATION OF EACH STUD ENT IN BALTIMORE CITY WHO
+APPLIES FOR IS ENROLLED IN THE NATIONAL SCHOOL LUNCH PROGRAM TO
+BHCA THE DEPARTMENT UNLESS THE PARENT OR GUARDIAN ELECTS NOT TO
+HAVE THE INFORMATION DIS CLOSED ;
+(2) REQUIRES BHCA THE DEPARTMENT TO SEND ELIGIBILITY
+AND ENROLLMENT INFOR MATION REGARDING THE PROGRAM AND MCHP THE
+MARYLAND CHILDREN ’S HEALTH PROGRAM TO THE PARENT OR GUA RDIAN OF
+EVERY STUDENT WHOSE INFORMATION IS DISCL OSED T O BHCA THE
+DEPARTMENT AND WHO IS NOT ENROLLED IN THE PROGRAM OR THE
+MARYLAND CHILDREN ’S HEALTH PROGRAM ;
+(3) SPECIFIES THAT BHCA THE DEPARTMENT SHALL USE THE
+DISCLOSED INFORMATIO N ONLY TO SEND ELIGI BILITY AND ENROLLMEN T
+INFORMATION REGARDIN G THE PROGRAM AND MCHP THE MARYLAND
+CHILDREN ’S HEALTH PROGRAM ;
+(4) DESCRIBES HOW THE DIS CLOSED INFORMATION W ILL BE
+PROTECTED FROM UNAUT HORIZED USE OR DISCL OSURE ; AND 
+
+Ch. 400 
+– 3 –
+(5) DESCRIBES THE PENALTI ES FOR UNAUTHORIZED USE OR
+DISCLOSURE ; AND 
+(6) IS SIGNED BY BOTH THE PRESIDENT OF BHCA AND THE 
+SECRETARY .
+(C) (B) ON OR BEFORE THE FIRST FRIDAY IN OCTOBER NOVEMBER 1
+OF EACH YEAR , THE DEPARTMENT , IN CONJUNCTION WITH THE BALTIMORE
+CITY PUBLIC SCHOOL SYSTEM , SHALL NOTIFY , IN WRITING , EACH PARENT OR
+GUARDIAN IN BALTIMORE CITY WHOSE STUDENT IS APPLYING FOR ENROLLED
+IN THE NATIONAL SCHOOL LUNCH PROGRAM THAT :
+(1) THE NAME , ADDRESS , AND ELIGIBILITY INF ORMATION
+PROVIDED ON THE APPL ICATION WILL BE DISC LOSED TO BHCA THE
+DEPARTMENT UNLESS THE PARENT OR GUARDIAN ELECTS NOT TO HAVE T HE
+INFORMATION DISCLOSE D;
+(2) THE PARENT OR GUARDIA N IS NOT REQUIRED TO CONSENT TO
+DISCLOSURE ;
+(3) THE INFORMATION WILL BE USED ONLY TO SEND ELIGIBILITY
+AND ENROLLMENT INFOR MATION REGARDING THE PROGRAM AND MCHP THE
+MARYLAND CHILDREN ’S HEALTH PROGRAM TO THE PARENT OR GUA RDIAN ;
+AND 
+(4) THE DECISION OF THE P ARENT OR GUARDIAN WI LL NOT
+AFFECT THE STUDENT ’S ELIGIBILITY FOR TH E NATIONAL SCHOOL LUNCH
+PROGRAM .
+(D) ON OR BEFORE OCTOBER 31 OF EACH YEAR , THE DEPARTMENT 
+SHALL DISCLOSE THE I NFORMATION REFERRED TO IN SUBSECTION (B)(1) OF 
+THIS SECTION TO BHCA. 
+(E) (C) ON OR BEFORE DECEMBER 31 OF EACH YEAR , BHCA THE
+DEPARTMENT SHALL SEND ELIGIBILI TY AND ENROLLMENT IN FORMATION
+REGARDING THE PROGRAM AND MCHP THE MARYLAND CHILDREN ’S HEALTH
+PROGRAM TO PARENTS AND GU ARDIANS IN ACCORDANC E WITH SUBSECTION
+(B)(2) (A)(2) OF THIS SECTION .
+(F) (D) ON OR BEFORE JUNE 30, 2011, BHCA THE DEPARTMENT 
+SHALL REPORT TO THE GENERAL ASSEMBLY , IN ACCORDANCE WITH § 2–1246 
+OF THE STATE GOVERNMENT ARTICLE , ON THE EFFECTIVENES S OF THE
+EL IGIBILITY AND ENROLL MENT INFORMATION MAI LINGS , INCLUDING , IN TOTAL
+AMOUNTS AND AMOUNTS BROKEN OUT BY SCHOOL YEAR , THE NUMBER OF
+
+Ch. 400 MARTIN O’MALLEY, Governor 
+– 4 –
+PARENTS AND GUARDIAN S RECEIVING THE ELIG IBILITY AND ENROLLME NT
+INFORMATION AND THE NUMBER OF STUDENTS A ND PARENTS WHO WERE
+ENROL LED IN THE PROGRAM OR MCHP THE MARYLAND CHILDREN ’S HEALTH
+PROGRAM AS A RESULT OF THE R EQUIREMENTS OF THIS SECTION .
+SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect
+July 1, 2009. It shall remain effective for a period of 2 years and, at the end of June 30,
+2011, with no further action required by the General Assembly, this Act shall be
+abrogated and of no further force and effect. 
+Approved by the Governor, May 7, 2009.
