@@ -1,0 +1,371 @@
+# Chapter 683 (2009) — Health Insurance – Discrimination or Rebates – Bona Fide Wellness Programs – Incentives
+
+Ch. 68 3
+– 1 –
+CHAPTER 683 
+(Senate Bill 638) 
+AN ACT concerning 
+Health Insurance – Discrimination or Rebates – Bona Fide Wellness
+Programs – Incentives 
+FOR the purpose of altering the conditions under which it is not discrimination or a
+rebate for authorizing an insur er, a nonprofit health service plan, a health
+maintenance organization, or a dental plan organization to provide reasonable
+incentives for participation in a bona fide wellness program under certain
+circumstances ; providing that it is not discrimination or a rebate for a carrier to
+provide reasonable incentives for participation in a bona fide wellness program
+if the bona fide wellness program satisfies certain requirements; authorizing a
+carrier to condition an incentive for a bona fide wellness program on an
+individual satisfying a standard that is related to a health factor under certain
+circumstances; providing that a bona fide wellness program shall be construed
+in a certain manner if certain conditions are met; providing that an incentive
+may not be co nstrued in a certain manner unless certain conditions are met; 
+establishing requirements for certain alternative standards or waivers of
+certain standards; authorizing the use of certain language to satisfy certain
+requirements; authorizing the Maryland In surance Commissioner to request a
+review of a bona fide wellness program; requiring the expense of the review to
+be paid in a certain manner; altering the conditions under which it is not
+discrimination or a rebate for a carrier to provide reasonable incen tives for
+participation in a bona fide wellness program; making certain provisions
+applicable to health maintenance organizations; defining certain terms; altering
+certain definitions; and generally relating to exceptions to prohibitions against
+discrimina tion or rebates for incentives for participation in bona fide wellness
+programs offered with health insurance.
+BY adding to 
+Article – Health – General 
+Section 19 –706(ttt) 
+Annotated Code of Maryland 
+(2005 Replacement Volume and 2008 Supplement )
+BY ad ding to 
+Article – Insurance 
+Section 15 –509 
+Annotated Code of Maryland 
+(2006 Replacement Volume and 2008 Supplement)
+
+Ch. 683 MARTIN O’MALLEY, Governor 
+– 2 –
+BY repealing and reenacting, without amendments, 
+Article – Insurance 
+Section 15 –10A –01(a), 15 –1201(a) and 27 –210(a) 
+Annotated Code of Maryland 
+(2006 Replacement Volume and 2008 Supplement) 
+BY repealing and reenacting, with amendments, 
+Article – Insurance 
+Section 15 –10A –01(b)(1), 15 –1201(r), and 27 –210(h) 
+Annotated Code of Maryland 
+(2006 Replacement Volume and 2008 Supplement) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Health – General 
+19 –706. 
+(TTT ) THE PROVISIONS OF § 15 –509 OF THE INSURANCE ARTICLE APPLY
+TO HEALTH MAINTENANC E ORGANIZATIONS .
+Article – Insurance 
+15 –509. 
+(A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE
+MEANINGS INDICATED .
+(2) “BONA FIDE WELLNESS PR OGRAM ” MEANS A PROGRAM THA T
+IS DESIGNED TO :
+(I) PROMOTE HEALTH OR PR EVENT OR DETECT DISE ASE OR
+ILLNESS ;
+(II ) REDUCE OR AVOID POOR CLINICAL OUTCO MES ;
+(III ) PREVENT COMPLICATION S FROM MEDICAL
+CONDITIONS ;
+(IV ) PROMOTE HEALTHY BEHA VIORS ; OR 
+(V) PREVENT AND CONTROL INJURY .
+(3) “CARRIER ” MEANS :
+
+Ch. 68 3
+– 3 –
+(I) AN INSURER ;
+(II ) A NONPROFIT HEALTH S ERVICE PLAN ;
+(III ) A HEALTH MAINTENANCE O RGANIZATION ; OR 
+(IV ) A DENTAL PLAN ORGANI ZATION .
+(4) “HEALTH FACTOR ” MEANS , IN RELATION TO AN I NDIVIDUAL ,
+ANY OF THE FOLLOWING HEALTH STATUS –RELATED FACTORS :
+(I) HEALTH STATUS ;
+(II ) MEDICAL CONDITION ;
+(III ) CLAIMS EXP ERIENCE ;
+(IV ) RECEIPT OF HEALTH CA RE ;
+(V) MEDICAL HISTORY ;
+(VI ) EVIDENCE OF INSURABI LITY ; OR 
+(VII ) DISABILITY .
+(5) “INCENTIVE ” MEANS :
+(I) A DISCOUNT OF A PREM IUM OR CONTRIBUTION ;
+(II ) A WAIVER OF ALL OR P ART OF A COST –SHARING
+MEC HANISM , SUCH AS DEDUCTIBLES , COPAYMENTS , OR COINSURANCE ;
+(III ) THE ABSENCE OF A SUR CHARGE ;
+(IV ) THE VALUE OF A BENEF IT THAT OTHERWISE WO ULD
+NOT BE PROVIDED UNDE R THE POLICY OR CONT RACT ; OR 
+(V) A REBATE AS PERMITTE D UNDER § 27 –210 OF THIS
+ARTIC LE .
+(B) (1) A CARRIER MAY PROVIDE REASONABLE INCENTIV ES TO AN
+INDIVIDUAL WHO IS AN INSURED , A SUBSCRIBER , OR A MEMBER FOR
+
+Ch. 683 MARTIN O’MALLEY, Governor 
+– 4 –
+PARTICIPATION IN A B ONA FIDE WELLNESS PR OGRAM OFFERED BY THE 
+CARRIER IF :
+(I) THE CARRIER DOES NOT MAKE PARTICIPATION IN THE
+BONA FIDE WELLNESS PROGR AM A CONDITION OF CO VERAGE UNDER A POLIC Y
+OR CONTRACT ;
+(II ) PARTICIPATION IN THE BONA FIDE WELLNESS
+PROGRAM IS VOLUNTARY AND A PENALTY IS NO T IMPOSED ON AN INSU RED ,
+SUBSCRIBER , OR MEMBER FOR NONPA RTICIPATION ;
+(III ) THE CARRIER D OES NOT MARKET THE B ONA FIDE
+WELLNESS PROGRAM IN A MANNER THAT REASON ABLY COULD BE CONSTR UED
+TO HAVE AS ITS PRIMA RY PURPOSE THE PROVI SION OF AN INCENTIVE OR
+INDUCEMENT TO PURCHA SE COVERAGE FROM THE CARRIER ; AND 
+(IV ) THE BONA FIDE WELLNE SS PROGRAM DOES NOT
+CONDITION AN INCENTI VE ON AN INDIVIDUAL SATISFYING A STANDAR D THAT IS
+RELATED TO A HEALTH FACTOR .
+(2) NOTWITHSTANDING PARAG RAPH (1)( IV ) OF THIS
+SUBSECTION , A CARRIER MAY CONDI TION AN INCENTIVE FO R A BONA FIDE
+WELLNESS PROGRAM ON AN INDIVIDUAL SATISF YING A STANDARD THAT IS
+RELATED TO A HEALTH FACTOR IF :
+(I) 1. ALL INCENTIVES FOR P ARTICIPATION IN THE
+BONA FIDE WELLNESS P ROGRAM DO NOT EXCEED 20% OF THE COST OF
+EMPLOYEE –ONLY COVERAGE UNDER THE PLAN ; OR 
+2. WHEN THE PLAN PROVID ES COVERAGE FOR
+FAMI LY MEMBERS , ALL INCENTIVES FOR PARTICIPATION IN THE BONA FIDE
+WELLNESS PROGRAM DO NOT EXCEED 20% OF THE COST OF THE COVERAGE IN
+WHICH THE FAMILY MEM BERS ARE ENROLLED ;
+(II ) THE BONA FIDE WELLNE SS PROGRAM IS REASON ABLY
+DESIGNED TO PROMOTE HEALTH OR PREVE NT DISEASE , AS PROVIDED UNDER
+SUBSECTION (C) OF THIS SECTION ;
+(III ) THE BONA FIDE WELLNE SS PROGRAM GIVES
+INDIVIDUALS ELIGIBLE FOR THE BONA FIDE W ELLNESS PROGRAM THE
+OPPORTUNITY TO QUALI FY FOR THE INCENTIVE UNDER THE BONA FIDE 
+WELLNESS PROGRAM AT LEAST ONCE A YEAR ;
+
+Ch. 68 3
+– 5 –
+(IV ) THE BONA FIDE WELLNE SS PROGRAM IS AVAILA BLE TO
+ALL SIMILARLY SITUAT ED INDIVIDUALS ; AND 
+(V) INDIVIDUALS ARE PROV IDED A REASONABLE
+ALTERNATIVE STANDARD OR A WAIVER OF THE STANDARD AS REQUIRED UNDER
+SUBSECTION (D)(1) OF THIS SECTION .
+(C) A BONA FIDE WELLNESS PROGRAM SHALL BE CON STRUED TO BE
+REASONABLY DESIGNED TO PROMOTE HEALTH OR PREVENT DISEASE IF THE
+BONA FIDE WELLNESS P ROGRAM :
+(1) HAS A REASONABLE CHA NCE OF IMPROVING THE HEALTH OF
+OR PREVENTING DISEAS E IN PARTICIPATING I NDIVI DUALS ;
+(2) IS NOT OVERLY BURDEN SOME ;
+(3) IS NOT A SUBTERFUGE FOR DISCRIMINATING B ASED ON A
+HEALTH FACTOR ; AND 
+(4) IS NOT HIGHLY SUSPEC T IN THE METHOD CHOS EN TO
+PROMOTE HEALTH OR PR EVENT DISEASE .
+(D) (1) A CARRIER SHALL PROVI DE A REASONABLE ALTE RNATIVE
+STANDARD , OR A WAIVER OF THE OTHERWISE APPLICABLE STANDARD , FOR
+OBTAINING THE INCENT IVE FOR ANY INDIVIDU AL FOR WHOM IT IS :
+(I) UNREASONABLY DIFFICU LT DUE TO A MEDICAL
+CONDITION TO SATISFY THE OTHERWISE APPLI CABLE STANDARD ; OR 
+(II ) MEDICALLY INADVISABLE TO ATTE MPT TO SATISFY THE
+OTHERWISE APPLICABLE STANDARD .
+(2) A CARRIER MAY SEEK VE RIFICATION , SUCH AS A STATEMENT 
+FROM AN INDIVIDUAL ’S HEALTH CARE PROVID ER , THAT A HEALTH FACTO R
+MAKES IT UNREASONABL Y DIFFICULT OR MEDIC ALLY INADVISABLE FOR T HE
+INDIVIDUAL TO SATISF Y OR ATTEMPT TO SATI SFY THE OTHERWISE AP PLICABLE
+STANDARD .
+(3) (I) A CARRIER SHALL DISCL OSE THE AVAILABILITY OF A
+REASONABLE ALTERNATI VE STANDARD OR A WAI VER OF THE OTHERWISE 
+APPLICABLE STANDARD IN ALL POLICY FORMS PERTAINING TO T HE BONA FIDE
+WELLNESS PROGRAM .
+
+Ch. 683 MARTIN O’MALLEY, Governor 
+– 6 –
+(II ) A CARRIER MAY MEET TH E DISCLOSURE
+REQUIREMENTS OF THIS PARAGRAPH BY USING THE FOLLOWING LANGUA GE OR
+SUBSTANTIALLY SIMILA R LANGUAGE :
+“IF IT IS UNREASONABLY DIFFICULT DUE TO A MEDICAL CONDITION FO R
+YOU TO ACHIEVE THE STANDARDS FOR THE I NCENTIVE UNDER THIS PROGRAM ,
+OR IF IT IS MEDICALL Y INADVISABLE FOR YO U TO ATTEMPT TO ACHI EVE THE
+STANDARDS FOR THE IN CENTIVE UNDER THIS P ROGRAM , CALL US AT (INSERT
+TELEPHONE NUMBER ), AND WE WILL WORK WI TH YOU TO DEVELOP AN OTHER
+WAY TO Q UALIFY FOR THE INCEN TIVE .”.
+(E) (1) IN DETERMINING IF A C ARRIER ’S BONA FIDE WELLNESS 
+PROGRAM MEETS THE RE QUIREMENTS OF THIS S ECTION , THE COMMISSIONER
+MAY REQUEST A REVIEW OF THE BONA FIDE WE LLNESS PROGRAM BY AN 
+INDEPENDENT REVIEW O RGANIZATION FROM THE LI ST COMPILED UNDER §
+15 –10A –05( B) OF THIS TITLE .
+(2) THE EXPENSE OF THE RE VIEW OF THE BONA FID E WELLNESS
+PROGRAM BY AN INDEPE NDENT REVIEW ORGANIZ ATION SHALL BE PAID BY THE
+CARRIER , IN THE MANNER PROVI DED UNDER § 15 –10A –05( H) OF THIS TITLE .
+15 –10A –01. 
+(a) In this subtitle the following words have the meanings indicated. 
+(b) (1) “Adverse decision ” means :
+(I) a utilization review determination by a private review agent,
+a carrier, or a health care provider acting on behalf of a carrier that: 
+[(i) ] 1. a proposed or delivered health care service covered
+under the member’s contract is or was not medically necessary, appropriate, or
+efficient; and 
+[(ii) ] 2. may result in noncoverage of the health care service ;
+OR 
+(II ) A DENIAL BY A CARRIE R O F A REQUEST BY A MEM BER
+FOR AN ALTERNATIVE S TANDARD OR A WAIVER OF A STANDARD TO SAT ISFY THE
+REQUIREMENTS OF A BO NA FIDE WELLNESS PRO GRAM UNDER § 15 –509 OF THIS
+TITLE .
+15 –1201.
+
+Ch. 68 3
+– 7 –
+(a) In this subtitle the following words have the meanings indicated. 
+(r) “Wellness benefit ” means a benefit [offered as a rider to a health benefit
+plan that provides coverage for a program or activity ] that: 
+(1) [is designed to: 
+(i) prevent or detect disease or illness; 
+(ii) reduce or avoid poor clinical outcomes; 
+(iii) prevent complications from medical conditions; or 
+(iv) promote healthy behaviors and lifestyle choices; ] INCLUDES
+A BONA FIDE WELLNESS PROGRAM AS DEFINED IN § 15 –509 OF THIS TITLE ; and 
+(2) complies with regulations adopted by the Commissio n.
+27 –210. 
+(a) Sections 27 –208 and 27 –209 of this subtitle may not be construed to
+include within the definition of discrimination or rebates any of the practices set forth
+in this section. 
+(h) (1) (i) In this subsection the following words have the meanings
+indicated. 
+(ii) “Bona fide wellness program” means a program that is
+designed to: 
+1. PROMOTE HEALTH OR prevent or detect disease or
+illness; 
+2. reduce or avoid poor clinical outcomes; 
+3. prevent complications from medical condit ions; or 
+4. promote healthy behaviors and lifestyle choices. 
+(iii) “Carrier” means: 
+1. an insurer; 
+2. a nonprofit health service plan; 
+3. a health maintenance organization; or 
+
+Ch. 683 MARTIN O’MALLEY, Governor 
+– 8 –
+4. a dental plan organization. 
+(IV ) “H EALTH FAC TOR ” MEANS , IN RELATION TO AN 
+INDIVIDUAL , ANY OF THE FOLLOWIN G HEALTH STATUS –RELATED FACTORS :
+1. HEALTH STATUS ;
+2. MEDICAL CONDITION ;
+3. CLAIMS EXPERIENCE ;
+4. RECEIPT OF HEALTH CA RE ;
+5. MEDICAL HISTORY ;
+6. GENETIC INFORMATION ;
+7. EVIDENCE OF INSURABI LITY ; OR 
+8. DISABILITY .
+(V) “I NCENTIVE ” MEANS :
+1. A DISCOUNT OR REBATE OF A PREMIUM OR 
+CONTRIBUTION ;
+2. A WAIVER OF ALL OR P ART OF A COST –SHARING 
+MECHANISM , SUCH AS DEDUCTIBLES , COPAYMENTS , OR COINSURANCE ;
+3. THE ABSENCE OF A SUR CHARGE ; OR 
+4. THE VALUE OF A BENEF IT THAT WOULD 
+OTHERWISE NOT BE PRO VIDED UNDER THE POLI CY OR CONTRACT .
+(H) (1) IN THIS SUBSECTION , “BONA FIDE WELLNESS P ROGRAM ” HAS
+THE MEANING STATED I N § 15 –509 OF THIS ARTICLE .
+(2) It is not discrimination or a rebate for a carrier to provide
+reasonable incentives to an individual who is an insured, a subscriber, or a member for
+participation in a bona fide wellness program offered by the carrier if: 
+(i) the carrier does not make p articipation in the bona fide
+wellness program a condition of coverage under a policy or contract; 
+
+Ch. 68 3
+– 9 –
+(ii) participation in the bona fide wellness program is voluntary
+and a penalty is not imposed on an insured, subscriber, or member for
+nonparticipation; 
+[(iii) an insured, subscriber, or member is not required to achieve
+any specific outcome in order to receive an incentive for participation in the bona fide
+wellness program; and ]
+[(iv) ] (III ) the carrier does not market the bona fide wellness
+pro gram in a manner that reasonably could be construed to have as its primary
+purpose the provision of an incentive or inducement to purchase coverage from the
+carrier ; AND 
+(IV ) 1. THE BONA FIDE WELLNE SS PROGRAM DOES NOT 
+CONDITION AN INCENTI VE ON AN INDIV IDUAL SATISFYING A S TANDARD THAT IS 
+RELATED TO A HEALTH FACTOR ; OR 
+2. A. THE BONA FIDE WELLNE SS PROGRAM DOES 
+CONDITION AN INCENTI VE ON AN INDIVIDUAL SATISFYING A STANDAR D THAT IS 
+RELATED TO A HEALTH FACTOR ;
+B. THE USE OF THE HEALT H FACTOR IS NOT 
+OTHERWISE PROHIBITED BY LAW ; AND 
+C. THE BONA FIDE WELLNE SS PROGRAM MEETS THE 
+REQUIREMENTS OF PARA GRAPH (3) OF THIS SUBSECTION IN ACCORDANCE
+WITH § 15 –509 OF THIS ARTICLE .
+[(3) Any incentive offered for participation in a bona fide wellness
+program :
+(i) shall be reasonably related to the bona fide wellness
+program; and 
+(ii) may not have a value that exceeds any limit established in
+regulations adopted by the Commissioner. ]
+(3) AS PROVIDED UNDER PAR AGRAPH (2) OF THIS SUBSECTION , A 
+BONA FID E WELLNESS PROGRAM M AY CONDITION AN INCE NTIVE ON AN 
+INDIVIDUAL SATISFYIN G A STANDARD THAT IS RELATED TO A HEALTH FACTOR 
+IF :
+(I) 1. ANY INCENTIVE FOR PA RTICIPATION IN THE B ONA 
+FIDE WELLNESS PROGRA M, COUPLED WITH THE IN CENTIVE FOR OTHER BO NA 
+
+Ch. 683 MARTIN O’MALLEY, Governor 
+– 10 –
+FIDE WELLNES S PROGRAMS WITH RESP ECT TO THE POLICY OR CONTRACT THAT 
+REQUIRE SATISFACTION OF A STANDARD RELAT ED TO A HEALTH FACTO R, DOES 
+NOT EXCEED 20% OF THE COST OF EMPL OYEE –ONLY COVERAGE UNDER THE 
+PLAN ; OR 
+2. WHEN THE PLAN PROVID ES COVERAGE FOR A 
+SPOUSE OR DEPEN DENT CHILDREN , THE INCENTIVE FOR P ARTICIPATION IN 
+THE BONA FIDE WELLNE SS PROGRAM DOES NOT EXCEED 20% OF THE COST OF 
+THE COVERAGE IN WHIC H THE EMPLOYEE AND T HE SPOUSE OR DEPENDE NT 
+CHILDREN ARE ENROLLE D;
+(II ) THE BONA FIDE WELLNE SS PROGRAM IS REASON ABLY 
+DESIGNED TO PROMOTE HEALTH OR PREVENT DI SEASE , AS PROVIDED UNDER 
+PARAGRAPH (4) OF THIS SUBSECTION ;
+(III ) THE BONA FIDE WELLNE SS PROGRAM GIVES 
+INDIVIDUALS ELIGIBLE FOR THE BONA FIDE W ELLNESS PROGRAM THE 
+OPPORTUNITY TO QUALI FY FOR THE INCENTIVE UNDER THE BONA FIDE 
+WELLNESS PROGRAM AT LEAST ONCE A YEAR ;
+(IV ) SUBJECT TO PARAGRAPH (5) OF THIS SUBSECTION , THE 
+BONA FIDE WELLNESS P ROGRAM IS AVAILABLE TO ALL SIMILARLY SIT UATED 
+INDIVIDUALS ; AND 
+(V) THE CARRIER DISCLOSE S IN ALL POLICY OR C ONTRACT 
+MATERIALS DESCRIBING THE TERM S OF THE BONA FIDE W ELLNESS PROGRAM 
+THE AVAILABILITY OF A REASONABLE ALTERNA TIVE STANDARD OR THE 
+POSSIBILITY OF A WAI VER OF THE OTHERWISE APPLICABLE STANDARD , AS 
+PROVIDED UNDER PARAG RAPHS (5) AND (6) OF THIS SUBSECTION .
+(4) A BONA FI DE WELLNESS PROGRAM SHALL BE CONSTRUED T O
+BE REASONABLY DESIGN ED TO PROMOTE HEALTH OR PREVENT DISEASE IF THE 
+BONA FIDE WELLNESS P ROGRAM :
+(I) HAS A REASONABLE CHA NCE OF IMPROVING THE 
+HEALTH OF OR PREVENT ING DISEASE IN PARTI CIPATING INDIVIDUALS ; AND 
+(II ) 1. IS NOT OVERLY BURDEN SOME ;
+2. IS NOT A SUBTERFUGE FOR DISCRIMINATING 
+BASED ON A HEALTH FA CTOR ; AND 
+
+Ch. 68 3
+– 11 –
+3. IS NOT HIGHLY SUSPEC T IN THE METHOD CHOS EN 
+TO PROMOTE HEALTH OR PREVENT DISEASE .
+(5) (I) AN INCENTIVE MAY NOT BE CONSTRUED TO BE 
+AVAIL ABLE TO ALL SIMILARL Y SITUATED INDIVIDUA LS FOR A PERIOD UNLE SS 
+THE BONA FIDE WELLNE SS PROGRAM ALLOWS A REASONABLE ALTERNATI VE 
+STANDARD , OR A WAIVER OF THE OTHERWISE APPLICABLE STANDARD , FOR 
+OBTAINING THE INCENT IVE FOR ANY INDIVIDU AL FOR WHOM , FOR THAT 
+PERI OD , IT IS :
+1. UNREASONABLY DIFFICU LT DUE TO A MEDICAL 
+CONDITION TO SATISFY THE OTHERWISE APPLI CABLE STANDARD ; OR 
+2. MEDICALLY INADVISABL E TO ATTEMPT TO 
+SATISFY THE OTHERWIS E APPLICABLE STANDAR D.
+(II ) A CARRIER MAY SEEK VE RIFICATION , SUCH AS A 
+STATEMENT FROM AN IN DIVIDUAL ’S HEALTH CARE PROVID ER , THAT A HEALTH 
+FACTOR MAKES IT UNRE ASONABLY DIFFICULT O R MEDICALLY INADVISA BLE 
+FOR THE INDIVIDUAL T O SATISFY OR ATTEMPT TO SATISFY THE OTHE RWISE 
+APPLICABLE STANDARD .
+(6) THE FOLLOWING LANGUAG E, OR SUB STANTIALLY SIMILAR 
+LANGUAGE , MAY BE USED TO SATI SFY THE REQUIREMENTS OF PARAGRAPH 
+(3)( V) OF THIS SUBSECTION :
+“I F IT IS UNREASONABLY DIFFICULT DUE TO A MEDICAL CONDITION FO R
+YOU TO ACHIEVE THE S TANDARDS FOR THE INC ENTIVE UNDER THIS PR OGRAM ,
+OR IF IT IS ME DICALLY INADVISABLE FOR YOU TO ATTEMPT T O ACHIEVE THE 
+STANDARDS FOR THE IN CENTIVE UNDER THIS P ROGRAM , CALL US AT (INSERT 
+TELEPHONE NUMBER ), AND WE WILL WORK WI TH YOU TO DEVELOP AN OTHER 
+WAY TO QUALIFY FOR T HE INCENTIVE .”. 
+[(4) ] (7) The Commissioner shall adopt regulations to implement the
+provisions of this subsection. 
+SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect
+October 1, 2009. 
+Approved by the Governor, May 19, 2009.
