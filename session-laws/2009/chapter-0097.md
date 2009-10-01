@@ -1,0 +1,109 @@
+# Chapter 97 (2009) — Insurance – Slavery Era Insurance Policies – Reporting
+
+Ch. 97 
+– 1 –
+CHAPTER 97 
+(Senate Bill 751) 
+AN ACT concerning 
+Insurance – Slavery Era Insurance Policies – Reporting
+FOR the purpose of requiring certain insurers to provide the Maryland Insurance
+Commissioner with a report , on or before a certain date, of certain in formation
+about certain slaveholder insurance policies issued during the slavery era , and a
+copy of certain documents that relate to the information ; authorizing a holding
+company to designate an insurer in the holding company to be a reporting
+insurer on behalf of the member insurers of the holding company; requiring the
+Commissioner to adopt regulations that specify the form and content of a
+certain report on or before a certain date ; requiring the Commissioner to issue a
+certain report on or before a cer tain date ; requiring a certain report to contain
+certain names and include copies of certain documents ; requiring a certain
+report to be made available to the public; requiring the Commissioner to make a
+copy of a certain report available on a certain webs ite; requiring the
+Commissioner to provide a copy of a certain report to the Governor and the
+General Assembly; requiring a copy of a certain report to be maintained at a
+certain location; defining certain terms; and generally relating to the reporting
+of slavery era insurance policies.
+BY adding to 
+Article – Insurance 
+Section 30 –101 through 30 –103 to be under the new title “Title 30. Slavery Era
+Insurance Policy Reporting”
+Annotated Code of Maryland 
+(2006 Replacement Volume and 2008 Supplement)
+SE CTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Insurance
+TITLE 30. SLAVERY ERA INSURANCE POLICY REPORTING .
+30 –101. 
+(A) IN THIS TITLE THE FOL LOWING WORDS HAVE TH E MEANINGS
+INDICATED .
+
+Ch. 97 MA RTIN O’MALLEY, Governor 
+– 2 –
+(B) “R EPORTING INSURER ” MEANS AN INSURER TH AT IS A MEMBER OF
+A HOLDING COMPANY TH AT HAS BEEN DESIGNAT ED BY THE HOLDING CO MPANY
+AS RESPONSIBLE FOR S UBMITTING A REPORT U NDER § 30 –102 OF THIS TITLE
+ON BEHALF OF THE INS URER AND OTHER INSUR ERS IN THE HOLDING COMPANY .
+(C) “S LAVE ” MEANS AN INDIVIDUAL :
+(1) WHO HAD NO FREEDOM O F ACTION ;
+(2) WHOSE PERSON AND SER VICES WERE WHOLLY UN DER THE
+CONTROL OF ANOTHER ;
+(3) WHO WAS IN A STATE O F ENFORCED COMPULSOR Y SERVICE
+TO ANOTHER ; AND
+(4) WHO COULD NOT LE GALLY LEAVE ENFORCED COMPULSORY
+SERVICE TO ANOTHER O N THE INDIVIDUAL ’S OWN INITIATIVE DUR ING THE
+INDIVIDUAL ’S LIFETIME BEFORE TH E END OF THE SLAVERY ERA .
+(D) “S LAVEHOLDER ” MEANS :
+(1) AN OWNER OF A SLAVE ;
+(2) AN OWNER OF A COMMER CIAL ENTERPRISE T HAT USED THE
+SERVICES OF A SLAVE ;
+(3) AN OWNER OF A VESSEL OR OTHER MEANS OF T RANSPORTING
+SLAVES ; OR 
+(4) A PERSON DEALING IN THE PURCHASE , SALE , OR FINANCING
+OF THE BUSINESS OF S LAVES AND SLAVERY .
+(E) “S LAVEHOLDER INSURANCE POLICY ” MEANS A POLICY ISSUED TO
+OR FOR THE BENEFIT O F A SLAVEHOLDER TO I NSURE THE SLAVEHOLDE R
+AGAINST INJURY TO A SLAVE OR THE DEATH O F A SLAVE .
+(F) “S LAVERY ERA ” MEANS YEARS PRIOR T O 1865. 
+30 –102. 
+(A) AN ON OR BEFORE OCTOBER 1, 2011, AN INSURER AUTHORIZED T O
+DO BUSINE SS IN THE STATE SHALL PROVIDE T HE COMMISSIONER WITH :
+
+Ch. 97 
+– 3 –
+(1) A REPORT OF INFORMAT ION IN THE RECORDS O F THE
+INSURER ABOUT EACH S LAVEHOLDER INSURANCE POLICY ISSUED IN TH E STATE 
+BY THE INSURER , OR ANY PREDECESSOR OF THE INSURER , DURING THE
+SLAVERY ERA ; AND 
+(2) A COPY OF EACH DOCUM ENT IN THE INSURER ’S RECORDS
+THAT RELATES TO THE INFORMATION PROVIDED UNDER ITEM (1) OF THIS
+SUBSECTION .
+(B) A HOLDING COMPANY MAY DESIGNATE ONE INSUR ER IN THE
+HOLDING COMPANY TO B E A REPORTING INSURE R ON BEHALF OF THE M EMBER
+INS URERS OF THE HOLDING COMPANY .
+(C) THE ON OR BEFORE JANUARY 1, 2010, THE COMMISSIONER SHALL
+ADOPT REGULATIONS TH AT SPECIFY THE FORM AND CONTENT OF THE R EPORT
+REQUIRED UNDER THIS SECTION .
+30 –103. 
+(A) (1) THE ON OR BEFORE APRIL 1, 2012, THE COMMISSION ER
+SHALL ISSUE A REPORT ON THE INFORMATION PROVIDED TO THE
+COMMISSIONER UNDER § 30 –102 OF THIS TITLE .
+(2) THE REPORT REQUIRED U NDER THIS SECTION SH ALL :
+(I) CONTAIN THE NAMES OF ANY SLAVEHOLDERS OR SLAVES
+PROVIDED UNDER § 30 –102 OF THIS TITLE ; AND 
+(II ) INCLUDE A COPY OF EA CH DOCUMENT PROVIDED TO
+THE COMMISSIONER UNDER § 30 –102 OF THIS TITLE .
+(B) (1) THE REPORT REQUIRED U NDER THIS SECTION SH ALL BE
+MADE AVAILABLE TO TH E PUBLIC .
+(2) THE COMMISSIONER SHALL MA KE A COPY OF THE REP ORT
+AVAILABLE O N THE WEBSITE OF THE ADMINISTRATION .
+(C) THE COMMISSIONER SHALL PR OVIDE A COPY OF THE REPORT
+REQUIRED UNDER THIS SECTION TO THE GOVERNOR AND , IN ACCORDANCE
+WITH § 2–1246 OF THE STATE GOVERNMENT ARTICLE , THE GENERAL
+ASSEMBLY .
+(D) A COPY OF THE REPORT SHALL BE MAINTAINED A T THE THURGOOD
+MARSHALL LAW LIBRARY AT THE UNIVERSITY OF MARYLAND SCHOOL OF LAW .
+
+Ch. 97 MA RTIN O’MALLEY, Governor 
+– 4 –
+SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect
+October 1, 2009.
+Approved by the Governor, April 14, 2009.
