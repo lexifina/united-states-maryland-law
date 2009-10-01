@@ -1,0 +1,364 @@
+# Chapter 633 (2009) — Caroline County Board of Education – Election and Appointment of Members – Referendum
+
+Ch. 633 
+– 1 –
+CHAPTER 633 
+(Senate Bill 964) 
+AN ACT concerning 
+Caroline County Board of Education – Election and Appointment of Members
+– Referendum
+FOR the purpose of requiring that the certain members of the Caroline County Board
+of Education be elected; requiring that certain members of the Caroline County
+Board of Education be appointed by the Governor with the advice and consent of
+the Senate; establishing a procedure for the election of certain members of the
+county board; specifying that the certain members be elected by certain
+districts; specifying elected member qualifications; establishing qualifications
+for certain student members; providing that certain high schools in Caroline
+County have representation through a student member of the county board;
+provid ing for the appointment of certain members by the Governor with the
+advice and consent of the Senate; specifying certain criteria for the Governor
+with regard to the appointment of certain members; providing for the
+nomination and selection of certain stud ent members; establishing a certain
+term of office for the elected members; specifying the initial terms of the elected 
+members and staggering their terms; providing a procedure for filling a vacancy 
+certain vacancies on the county board; requiring the cou nty board to conduct
+certain interviews and publish certain notices when filling a vacancy; providing
+for the removal of certain members under certain circumstances; providing for
+the election of the president and vice president of the county board; provid ing
+for the compensation and expenses of the certain members of the county board;
+requiring the county board to meet at certain intervals; providing that the
+terms of certain appointed members of the county board shall expire on a
+certain date; making a st ylistic change; submitting this Act to a referendum of
+the legally qualified voters of Caroline County; and generally relating to the
+Caroline County Board of Education and the election and appointment of its
+members. 
+BY repealing and reenacting, with ame ndments, 
+Article – Education 
+Section 3–114(a) 3–108(a) and 3 –114 
+Annotated Code of Maryland 
+(2008 Replacement Volume) 
+BY adding to 
+Article – Education 
+Section 3 –3A –01 through 3 –3A –06 to be under the new subtitle “Subtitle 3A.
+Caroline County” 
+
+Ch. 633 MARTIN O’MALLEY, Governor 
+– 2 –
+Annota ted Code of Maryland 
+(2008 Replacement Volume) 
+SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF
+MARYLAND, That the Laws of Maryland read as follows: 
+Article – Education 
+3–108. 
+(a) (1) Except [for the Baltimore City Board of School Commissioners
+established under § 3 –108.1 of this subtitle, counties listed in § 3 –114 of this subtitle,
+and subject to the provisions of § 3 –110 of this subtitle with respect to the Anne
+Arundel County Board of Education ] AS PROVIDED IN PARA GRAPH (2) OF THIS
+SUBSECTION , the Governor shall appoint the members of each county board from the
+residents of that county. 
+(2) THE MEMBERS OF THE FO LLOWING COUNTY BOARD S OF
+EDUCATION SHALL BE S ELECTED AS FOLLOWS :
+(I) THE BALTIMORE CITY BOARD OF SCHOOL
+COMMISSIONERS IN ACCO RDA NCE WITH § 3–108.1 OF THIS SUBTITLE ;
+(II ) THE CAROLINE COUNTY BOARD OF EDUCATION IN
+ACCORDANCE WITH § 3–3A –02 OF THIS TITLE ;
+(III ) THE ANNE ARUNDEL COUNTY BOARD OF EDUCATION
+IN ACCORDANCE WITH § 3–110 OF THIS SUBTITLE ; AND
+(IV ) THE COUNTY BOAR DS OF EDUCATION IN T HE COUNTIES
+LISTED IN § 3–114 OF THIS SUBTITLE IN ACCORDANCE WITH THE PROVISIONS
+OF THAT SECTION .
+3–114. 
+(a) In the following counties, the members of the county board shall be 
+elected: 
+(1) Allegany; 
+(2) Calvert; 
+(3) CAROLI NE ;
+[(3) ] (4) Carroll; 
+
+Ch. 633 
+– 3 –
+[(4) ] (5) Cecil; 
+[(5) ] (6) Charles; 
+[(6) ] (7) Dorchester; 
+[(7) ] (8) Frederick; 
+[(8) ] (9) Garrett; 
+[(9) ] (10) Howard; 
+[(10) ] (11) Kent; 
+[(11) Prince George’s; 
+(12) Montgomery; ]
+(12) MONTGOMERY ;
+(13) PRINCE GEORGE ’S;
+[(13) ] (14) Queen Anne’s; 
+[(14) ] (15) St. Mary’s; 
+[(15) ] (16) Somerset; 
+[(16) ] (17) Talbot; 
+[(17) ] (18) Washington; and 
+[(18) ] (19) Worcester. 
+(3) Carroll; 
+(4) Cecil; 
+(5) Charles; 
+(6) Dorchester; 
+(7) Fred erick; 
+
+Ch. 633 MARTIN O’MALLEY, Governor 
+– 4 –
+(8) Garrett; 
+(9) Howard; 
+(10) Kent; 
+(11) Prince George’s; 
+(12) Montgomery; 
+(13) Queen Anne’s; 
+(14) St. Mary’s; 
+(15) Somerset; 
+(16) Talbot; 
+(17) Washington; and 
+(18) Worcester. 
+(B) IN CAROLINE COUNTY , IN ACCORDANCE WITH SUBTITLE 3A OF
+THIS TITLE , THE MEMBERS OF THE COUNTY BOARD SHALL B E A COMBINATION
+OF MEMBERS WHO ARE E LECTED AND APPOINTED .
+[(b) ] (C) An individual subject to the authority of the county board may not
+serve as a member of the county board. At the ti me of filing a certificate of candidacy
+for election to a county board, a person shall certify to the local board of supervisors of
+election whether or not he is subject to the authority of the county board. The
+Governor shall not issue a commission of ele ction to a person who has certified
+affirmatively and who is elected to a county board until the member –elect offers proof
+that he is no longer subject to the authority of the county board. 
+[(c) ] (D) The election of the county boards shall be held as pro vided in
+Subtitles 2 through 14 of this title and the Election Law Article.
+SUBTITLE 3A. CAROLINE COUNTY .
+3–3A –01. 
+(A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE THE MEANINGS
+INDICATED .
+
+Ch. 633 
+– 5 –
+(B) “A PPOINTED MEMBER ” MEANS ONE OF THE THREE TWO VOTING
+MEMBER S APPOINTED BY THE GOVERNOR , WITH THE ADVICE AND CONSENT OF
+THE SENATE , UNDER § 3–3A –02( B)(2) § 3–3A –02( B)(3)( I)1 OF THIS SUBTITLE .
+(B) (C) “B OARD OF EDUCATION DI STRICT ” OR “DISTRICT ” MEANS A
+GEOGRAPHIC AREA OF CAROLINE COUNTY IN WHICH AN EL ECTED MEMBER OF
+THE CAROLINE COUNTY BOARD OF EDUCATION MUST BE A L EGAL RESIDENT .
+(C) (D) (1) “E LECTED MEMBER ” MEANS ONE OF THE FIVE THREE 
+NONPARTISAN VOTING M EMBERS OF THE CAROLINE COUNTY BOARD OF
+EDUCATION ELECTED BY THE VOTER S OF CAROLINE COUNTY .
+(2) “E LECTED M EMBER ” DOES NOT INCLUDE TH E NONVOTING
+STUDENT MEMBERS SELE CTED UNDER § 3–3A –02( F) OF THIS SUBTITLE .
+3–3A –02. 
+(A) THE CAROLINE COUNTY BOARD OF EDUCATION CONSISTS OF FIVE :
+(1) FIVE THREE ELECTED MEMBERS ;
+(2) THREE TWO APPOINTED MEMBERS ; AND 
+(3) TWO NONVOTING STUDENT MEMBERS .
+(B) (1) ONE ELECTED MEMBER SH ALL BE ELECTED FROM EACH OF
+THE FIVE THREE BOARD OF EDUCATION DISTRICTS ESTABLISHE D IN CAROLINE
+COUNTY .
+(2) AN ELECTED MEMBER SHA LL BE :
+(I) A RESIDENT OF THE DIS TRICT FROM WHICH THE 
+MEMBE R IS ELECTED ; AND 
+(II ) ELECTED ONLY BY THE V OTERS OF THAT DISTRI CT .
+(3) (I) 1. THREE TWO APPOINTED MEMBERS SHALL BE
+APPOINTED BY THE GOVERNOR , WITH THE ADVICE AND CONSENT OF THE
+SENATE , FROM THE COUNTY AT –LARGE .
+2. EACH APPOINTED MEMBER SHALL B E A RESIDENT
+OF THE COUNTY .
+
+Ch. 633 MARTIN O’MALLEY, Governor 
+– 6 –
+(II ) IN APPOINTING MEMBERS TO THE COUNTY BOARD , THE
+GOVERNOR SHALL ENSURE , TO THE EXTENT PRACT ICABLE , THAT THE TOTAL
+MAKEUP OF THE COUNTY BOARD REFLECTS GEND ER , ETHNIC , AND RACIAL
+DIVERSITY .
+(C) (1) THE BOARD OF EDUCATIO N DISTRICTS SHALL :
+(I) BE ESTABLISHED BY THE COUNTY COMMISSIONERS OF
+CAROLINE COUNTY ; AND 
+(II ) BE SUBSTANTIALLY EQUA L IN POPULATION AND
+REAPPORTIONED ON THE BASIS OF EACH DECEN NIAL CENSUS OF THE UNITED
+STATES .
+(2) REAPPORTIONED DISTRIC TS SHALL BE COME EFFECTIVE FOR
+THE TERM OF OFFICE C OMMENCING AFTER THE FIRST REGULAR PRIMAR Y
+ELECTION HELD AT LEA ST 15 MONTHS AFTER THE OF FICIAL REPORT ON
+POPULATION IS RECEIV ED BY THE STATE FROM THE BUREAU OF THE CENSUS .
+(D) (1) AS APPLICABLE FOR THA T BOARD OF EDUC ATION DISTRICT ,
+AT THE GENERAL ELECT ION THE BALLOT SHALL PROVIDE THE VOTER W ITH THE
+CHOICE TO CAST A VOT E “F OR ” A CANDIDATE FOR ELE CTION FROM THAT
+DISTRICT .
+(2) AFTER THE ELECTION RE SULTS ARE CERTIFIED , THE STATE
+BOARD OF ELECTIONS SHALL DECLA RE FOR EAC H DISTRICT WHETHER A 
+CANDIDATE HAS BEEN E LECTED .
+(E) (1) AN INDIVIDUAL ELECTED TO THE COUNTY BOARD SHALL BE
+AT LEAST 21 YEARS OLD AND A REG ISTERED VOTER AND RE SIDENT OF
+CAROLINE COUNTY FOR AT LEAST 3 YEARS .
+(2) A MEMBER MAY NOT CONT INUE AS A MEMBER OF THE COUNTY
+BOARD IF THE MEMBER :
+(I) NO LONGER RESIDES IN THE BOARD OF EDUCATI ON
+DISTRICT THAT THE ME MBER IS DESIGNATED T O REPRESENT ; OR 
+(II ) IS NOT A REGISTERED V OTER OF CAROLINE COUNTY .
+(3) AN INDIVIDUAL EMPLOYE D BY , OR UNDER THE DIRECT ION OF ,
+THE COUNTY BOARD OR THE CAROLINE COUNTY SUPERINTENDENT OF
+SCHOOLS IS NOT ELIGIB LE TO SERVE ON THE C OUNTY BOARD .
+
+Ch. 633 
+– 7 –
+(F) (1) A STUDENT MEMBER OF T HE COUNTY BOARD SHAL L:
+(I) BE A REGULARLY ENROLL ED ELEVENTH OR TWELF TH
+GRADE STUDENT OF GOO D CHARACTER AND I N GOOD STANDING IN A CAROLINE
+COUNTY PUBLIC HIGH SC HOOL DURING THE STUD ENT ’S TERM IN OFFICE ;
+(II ) BE SELECTED IN THE ST UDENT ’S TENTH OR ELEVENTH
+GRADE IN ACCORDANCE WITH PARAGRAPH (3) OF THIS SUBSECTION ; AND 
+(III ) 1. SERVE FOR A TERM OF 1 YEAR ; AND 
+2. IF THE STUDENT IS IN THE TWELFTH GRADE ,
+CONTINUE TO SERVE AF TER GRADUATION AND U NTIL A SUCCESSOR IS
+SELECTED AND QUALIFI ES .
+(2) EACH HIGH SCHOOL IN T HE COUNTY SHALL BE R EPRESENTED
+BY A STUDENT MEMBER OF THE COUNTY BOARD .
+(3) (I) FOR NOMINATI ON TO THE COUNTY BOA RD , THE
+STUDENT BODY SHALL S UBMIT TO THE PRINCIP AL OF THE HIGH SCHOO L A LIST
+OF NOMINEES THAT CON TAINS THE NAMES OF E LIGIBLE STUDENTS .
+(II ) THE PRINCIPAL OF THE HIGH SCHOOL SHALL SE LECT
+THE STUDENT MEMBER F ROM THE LIST OF NOMI NEES S UBMITTED TO THE
+PRINCIPAL UNDER SUBP ARAGRAPH (I) OF THIS PARAGRAPH .
+(4) IF A VACANCY IN THE P OSITION OF STUDENT M EMBER
+OCCURS DURING THE TE RM OF A STUDENT MEMB ER , THE PRINCIPAL OF TH E
+HIGH SCHOOL REPRESEN TED ON THE COUNTY BO ARD SHALL SELECT ANO THER
+STUD ENT MEMBER USING THE METHOD SET FORTH UN DER PARAGRAPH (3) OF
+THIS SUBSECTION .
+(F) (G) (1) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION ,
+EACH ELECTED MEMBER SERVES FOR A TERM OF 4 YEARS BEGINNING ON THE
+FIRST MONDAY IN DECEMBER AFTER THE ME MBER ’S ELECTION AND UNTIL A
+SUCCESSOR IS ELECTED AND QUALIFIES .
+(2) THE INITIAL TERMS OF THE ELECTED MEMBERS ARE
+STAGGERED AS FOLLOWS :
+(I) THE THREE TWO MEMBERS ELECTED TO THE COUNTY
+BOARD AT THE GENERAL ELECTION IN NOVEMBER 2012 WHO RECEIVE THE
+
+Ch. 633 MARTIN O’MALLEY, Governor 
+– 8 –
+HIGHEST NUMBER OF VOTES CAST FROM AMON G THE SUCCESSFUL CAN DIDATES
+AT THAT ELECTION SHA LL SERVE FOR A TERM OF 4 YEARS ; AND 
+(II ) THE TWO MEMBERS MEMBER ELECTED TO THE COUN TY
+BOARD AT THE GENERAL ELECTION IN NOVEMBER 2012 WHO RECEIVE 
+RECEIVES THE LEAST NUMBER OF VOTES CAST FROM AMONG THE SUCC ESSFUL
+CANDIDATES AT THAT E LECTION SHALL SERVE FOR A TERM OF 2 YEARS .
+(G) (H) (1) IN THE EVENT OF A VAC ANCY OF AN ELECTED MEMBER 
+ON THE COUNTY BOARD DUE TO DEATH , RESIGNATION , DISQUALIFICATION , OR
+REMOVAL , THE REMAINING ELECTED VOTING MEMBERS SHALL SELECT A
+QUALIFIED INDIVIDUAL TO FILL THE VACANCY FOR THE REMAINDER O F THE
+TERM OF THE VACATING MEMBER AND UNTIL A SUCCESSOR IS ELECTED AND
+QUALIFIES .
+(2) AN INDIVIDUAL APPOINT ED TO FILL A VACANCY FOR AN
+ELECTED MEMBER SHALL BE A RESIDENT OF THE SAME BOARD O F EDUCATION
+DISTRICT AS THAT OF THE VACATING MEMBER .
+(3) BEFORE FILLING A VACA NCY FOR AN ELECTED M EMBER , THE
+REMAINING ELECTED VOTING MEMBERS OF THE COUNT Y BOARD SHALL
+CONDUCT AN INTERVIEW OF EACH APPLICANT A T AN OPEN MEETING .
+(4) (I) THE COUNTY BOARD SHAL L PUBLISH A LIST OF THE
+NAMES OF THE APPLICA NTS FOR A VACANCY ON THE COUNTY BOARD AT LEAST 2
+WEEKS BEFORE THE INT ERVIEW OF THE FIRST APPLICANT IS SCHEDUL ED TO
+OCCUR .
+(II ) THE COUNTY BOARD SHAL L CAUSE PUBLIC NOTIC E OF
+THE DATE , TIME , AND LOCATION OF THE INTERVIEW FOR EACH APPLICANT TO
+BE PUBLISHED :
+1. AT LEAST 2 WEEKS BEFORE THE IN TERVIEW IS
+SCHEDULED TO OCCUR ; AND 
+2. IN THE SAME MANNER AS PUBLIC NOTICE OF A
+REGULAR MEETING OF T HE COUNTY BOARD IS P UBLISHED .
+(5) THE COUNTY BOARD IS NOT REQUIRED TO CONDUCT
+DISCUSSIONS OF THE A PPLICANTS OR MAKE TH E FINAL SELECTION OF THE
+ELECTED MEMBER TO FI LL THE VACANCY AT AN OPEN MEETING .
+
+Ch. 633 
+– 9 –
+(I) (1) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION , EACH
+APPOINTED MEMBER SER VES FOR A TERM O F 4 YEARS BEGINNING ON THE FIRST
+MONDAY IN DECEMBER 2012. 
+(2) THE INITIAL TERMS OF THE APPOINTED MEMBER S ARE
+STAGGERED AS FOLLOWS :
+(I) ONE APPOINTED MEMBER SHALL SERVE FOR A TE RM OF
+6 YEARS ; AND 
+(II ) ONE APPOINTED MEMBER SHALL SERVE FOR A TE RM O F
+4 YEARS .
+(3) IN THE EVENT OF A VAC ANCY OF AN APPOINTED MEMBER DUE
+TO DEATH , RESIGNATION , DISQUALIFICATION , OR REMOVAL , THE GOVERNOR
+SHALL APPOINT ANOTHE R INDIVIDUAL TO COMP LETE THE TERM OF THE 
+VACATING APPOINTED M EMBER .
+3–3A –03. 
+(A) WITH THE APPR OVAL OF THE GOVERNOR , THE STATE BOARD MAY
+REMOVE ANY MEMBER OF THE COUNTY BOARD FO R ANY OF THE FOLLOWI NG
+REASONS :
+(1) IMMORALITY ;
+(2) MISCONDUCT IN OFFICE ;
+(3) INCOMPETENCY ; OR 
+(4) WILLFUL NEGLECT OF DU TY .
+(B) BEFORE REMOVING A MEM BER , THE STATE BOARD SHALL SEND
+THE MEMBER A COPY OF THE CHARGES AGAINST THE MEMBER AND GIVE THE
+MEMBER AN OPPORTUNIT Y WITHIN 10 DAYS TO REQUEST A H EARING .
+(C) IF THE MEMBER REQUEST S A HEARING WITHIN T HE 10 –DAY
+PERIOD :
+(1) (I) THE STATE BOARD PROMPTLY SHALL HOLD A
+HEARING ; BUT 
+(II ) A HEARING MAY NOT BE SET WITHIN 10 DAYS AFTER
+THE STATE BOARD SENDS THE MEMBE R A NOTICE OF THE HE ARING ; AND 
+
+Ch. 633 MARTIN O’MALLEY, Governor 
+– 10 –
+(2) THE MEMBER SHALL HAVE AN OPPORTUNITY TO B E HEARD
+PUBLICLY BEFORE THE STATE BOARD IN THE MEMBER ’S OWN DEFENSE , IN
+PER SON OR BY COUNSEL .
+(D) A MEMBER REMOVED UNDE R THIS SECTION HAS T HE RIGHT TO A DE
+NOVO REVIEW OF THE R EMOVAL BY THE CIRCUIT COURT FOR CAROLINE
+COUNTY .
+3–3A –04. 
+(A) AT ITS FIRST MEETING IN DECEMBER OF EACH YEAR , THE ELECTED 
+VOTING MEMBERS OF THE COUNT Y BOARD SHALL ELECT A PRESIDENT AND
+VICE PRESIDENT FROM AMONG ITS MEMBERS .
+(B) IN THE EVENT OF A VAC ANCY IN THE OFFICE O F PRESIDENT OR
+VICE PRESIDENT OF TH E COUNTY BOARD , THE ELECTED VOTING MEMBERS OF
+THE COUNTY BOARD SHA LL ELECT A NEW OFFIC ER TO FILL THE VACANCY
+WITHIN 30 DAYS AFTER THE VACA NCY OCCURS .
+3–3A –05. 
+(A) THE PRESIDENT OF THE COUNTY BOARD IS ENTI TLED TO RECEIVE
+$4,000 ANNUALLY AS COMPENS ATION , AND THE OTHER VOTIN G MEMBERS ARE
+ENTITLED TO RECEIVE $3,500 EACH ANNUALLY AS CO MPENSATION .
+(B) AS PROVIDED IN THE CAROLINE COUNTY BUDGET , EACH ELECTED 
+VOTING MEMBER IS ENTITLED T O AN ALLOWANCE FOR T RAVEL AND OTHER
+EXPENSES .
+(C) AN ELECTED A VOTING MEMBER IS NOT ELIGIB LE FOR ANY FRINGE
+BENEFIT PROVIDED BY THE CAROLINE COUNTY PUBLIC SCHOOL SYSTEM , THE
+CAROLINE COUNTY BOARD OF EDUCATION , OR THE COUNTY COMMISSIONERS
+OF CAROLINE COUNTY , INCLUDING :
+(1) HEALTH INSURANCE ;
+(2) LIFE INSURANCE ; AND 
+(3) A PENSION .
+3–3A –06. 
+(A) THE COUNTY BOARD SHAL L MEET AT LEAST ONCE EACH MONTH .
+
+Ch. 633 
+– 11 –
+(B) (1) EACH MEETI NG OF THE COUNTY BOA RD SHALL BE
+CONDUCTED IN ACCORDA NCE WITH THE PROVISI ONS OF THE MARYLAND OPEN
+MEETINGS ACT , TITLE 10, SUBTITLE 5 OF THE STATE GOVERNMENT ARTICLE .
+(2) THE COUNTY BOARD MAY AVAIL ITSELF OF ANY EXCLUSION
+AUTHORIZED UNDER THE MARYLAND OPE N MEETINGS ACT .
+SECTION 2. AND BE IT FURTHER ENACTED, That, notwithstanding the
+provisions of this Act, the terms of the appointed members of the Caroline County
+Board of Education in office on the effective date of this Act shall expire at the end of
+De cember 2, 2012. 
+SECTION 3. AND BE IT FURTHER ENACTED, That before this Act becomes
+effective it shall first be submitted to a referendum of the legally qualified voters of
+Caroline County at the general election to be held in November of 2010. The County 
+governing body and the Caroline County Board of Elections shall do those things
+necessary and proper to provide for and hold the referendum required by this section.
+There shall be printed on the ballot to be used at this election the title of this Act an d
+underneath the title, on separate lines, a square or box opposite the words “For a
+Board of Education Elected by the Voters of Caroline County Elected in Part by the
+Voters of Caroline County (3 members) and Appointed in Part by the Governor (2
+members) ” and a corresponding square box opposite the words “For a Board of
+Education Appointed by the Governor”. A voter may choose only one of the methods of
+selection. If a majority of the votes cast on the question are “For a Board of Education
+Elected by the V oters of Caroline County Elected in Part by the Voters of Caroline
+County (3 members) and Appointed in Part by the Governor (2 members) ”, the
+provisions of this Act shall become effective on the 30th day following the official
+canvass of votes for the refe rendum. 
+SECTION 4. AND BE IT FURTHER ENACTED, That, subject to the provisions
+of Section 3 of this Act and for the sole purpose of providing for the referendum
+required by Section 3 of this Act, this Act shall take effect October 1, 2009.
+Approved by t he Governor, May 19, 2009.
