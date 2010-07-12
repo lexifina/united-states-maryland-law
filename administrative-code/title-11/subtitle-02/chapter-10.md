@@ -1,0 +1,43 @@
+# COMAR 11.02.10 - Chapter 10 Employee Performance Appraisal
+
+Code of Maryland Regulations
+
+## Chapter 10 Employee Performance Appraisal
+
+### Administrative History
+
+Effective date: January 18, 1993 (20:1 Md. R. 27)
+
+Regulation .02G amended effective July 12, 2010 (37:14 Md. R. 938)
+
+### Authority
+
+Transportation Article, §§ 2-102 and 2-103 .4, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Standards.
+
+The Secretary shall establish standards for the evaluation of attendance, work quantity, work quality, and any other pertinent factors of employee performance, and may amend these standards as may be necessary from time to time.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Appraisals.
+
+A. The appointing authority or the appointing authority's designee shall ensure that written appraisals of the performance of all Career Service, Commission Plan, and Executive Service employees working under the jurisdiction of the appointing authority or the appointing authority's designee be made at least once each year.
+
+B. The performance appraisal shall be made by the employee's immediate supervisor, whenever practicable, and shall be reviewed and approved by the next level of supervision.
+
+C. The performance appraisal may be reviewed by the appointing authority or the appointing authority's designee.
+
+D. The employee's immediate supervisor shall discuss the performance appraisal with the employee.
+
+E. Less-than-standard appraisals shall be reported to the appointing authority or the appointing authority's designee.
+
+F. An employee may appeal a performance appraisal or denial of salary increase in accordance with COMAR 11.02.09 .
+
+G. An employee with a written performance appraisal rating equivalent to overall “meets standards” or higher may only grieve the evaluation up to Step Two of the grievance procedure outlined in COMAR 11.02.09 .
