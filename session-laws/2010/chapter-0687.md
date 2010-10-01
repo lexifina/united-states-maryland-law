@@ -1,0 +1,82 @@
+# Chapter 687 (2010) — Domestic Violence – Domestic Violence Central Repository
+
+Martin O'Malley, Governor Ch. 687 
+ 
+– 1 – 
+Chapter 687 
+(House Bill 625) 
+ 
+AN ACT concerning 
+ 
+Domestic Violence – Domestic Violence Central Repository  
+ 
+FOR the purpose of requiring the Administrative Office of the Courts to maintain a 
+Domestic Violence Central Repository; requiring that the Central Repository 
+store certain domestic violence orders issued in the State; establishing the 
+purposes of the Cent ral Repository; defining a certain term; and generally 
+relating to domestic violence and the Domestic Violence Central Repository.  
+ 
+BY adding to 
+ Article – Family Law 
+Section 4–512 
+ Annotated Code of Maryland  
+ (2006 Replacement Volume and 200 9 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows:  
+ 
+Article – Family Law 
+ 
+4–512. 
+ 
+ (A) IN THIS SECTION , “CENTRAL REPOSITORY” MEANS THE DOMESTIC 
+VIOLENCE CENTRAL REPOSITORY. 
+ 
+ (B) THE ADMINISTRATIVE OFFICE OF THE COURTS SHALL MAINTAIN  A 
+DOMESTIC VIOLENCE CENTRAL REPOSITORY. 
+ 
+ (C) (1) THE CENTRAL REPOSITORY SHALL STOR E THE FOLLOWING  
+DOMESTIC VIOLENCE ORDERS ISSUED IN THE STATE: 
+ 
+   (I) INTERIM PROTECTIVE ORDERS; 
+ 
+   (II) TEMPORARY PROTECTIVE ORDERS; 
+ 
+   (III) FINAL PROTECTIVE ORDERS; 
+ 
+   (IV) PEACE ORDERS ISSUED UNDER TITLE 3, SUBTITLE 15 
+OF THE COURTS ARTICLE; AND 
+
+Ch. 687 2010 LAWS OF MARYLAND   
+ 
+– 2 – 
+ 
+   (V) EXCEPT AS PROVIDED I N PARAGRAPH (2) OF THIS 
+SUBSECTION, PEACE ORDERS ISSUED UNDER TITLE 3, SUBTITLE 8A OF THE 
+COURTS ARTICLE. 
+ 
+  (2) A PEACE ORDER ISSUED U NDER TITLE 3, SUBTITLE 8A OF 
+THE COURTS ARTICLE SHALL BE STOR ED ONLY DURING THE T ERM OF THE 
+PEACE ORDER. 
+ 
+ (D) THE PURPOSES OF THE CENTRAL REPOSITORY ARE TO: 
+ 
+  (1) PROVIDE IMMEDIATE AC CESS TO DOMESTIC VIO LENCE 
+ORDERS BY JUDGES, COURT PERSONNEL, AND LAW ENFORCEMENT AGENCIES;  
+ 
+  (2) IMPROVE THE COURTS ’ ABILITY TO RESPOND E FFECTIVELY, 
+PROMPTLY, AND IN A COORDINATED MANNER TO DOMESTIC VIOLENCE CASES;  
+ 
+  (3) ELIMINATE CONFLICTING OR SIMUL TANEOUS DOMESTIC 
+VIOLENCE ORDERS BY I MPROVING COMMUNICATI ON BETWEEN THE DISTRICT 
+COURT AND THE CIRCUIT COURTS; 
+ 
+  (4) ENHANCE THE ENFORCEA BILITY OF DOMESTIC V IOLENCE 
+ORDERS BY LAW ENFORCEMENT AGENCIES; AND 
+ 
+  (5) FACILITATE SERVICE OF DOMESTIC VIOLENCE ORDERS. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2010. 
+ 
+Approved by the Governor, May 20, 2010.
