@@ -1,0 +1,106 @@
+# Chapter 309 (2010) — Credit Card Blacklisting Prevention Act
+
+Martin O'Malley, Governor Ch. 309 
+ 
+– 1 – 
+Chapter 309 
+(Senate Bill 523) 
+ 
+AN ACT concerning 
+ 
+Credit Card Blacklisting Prevention Act  
+ 
+FOR the purpose of prohibiting a person from including or enforcing certain provisions 
+in certain consumer credit contracts; providing that a provision included in a 
+consumer credit contract in violation of certain provisions of this Act is void and 
+unenforceable; permitting certain information to be used to detect or prevent 
+certain fraudulent activity; providing that a violation of this Act is an unfair or 
+deceptive trade practice within the meaning of the Maryland Consumer 
+Protection Act and is subject t o certain enforcement and penalty provisions; 
+defining certain terms; and generally relating to consumer credit contracts.  
+ 
+BY adding to 
+ Article – Commercial Law 
+Section 14–1322 
+ Annotated Code of Maryland  
+ (2005 Replacement Volume and 2009 Supplement)  
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows:  
+ 
+Article – Commercial Law  
+ 
+14–1322. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE 
+MEANINGS INDICATED. 
+ 
+  (2) “CONSUMER” MEANS A PURCHASER , LESSEE, OR RECIPIENT 
+OF CONSUMER GOODS, CONSUMER SERVICES, OR CONSUMER CREDIT. 
+ 
+  (3) “CONSUMER CREDIT  CONTRACT” MEANS A WRITTEN 
+AGREEMENT FOR THE PR OVISION OF CONSUMER CREDIT BETWEEN A PER SON 
+AND A CONSUMER WHO RESIDES IN THE STATE. 
+ 
+  (4) “CONSUMER CREDIT”, “CONSUMER GOODS”, AND “CONSUMER 
+SERVICES” MEAN, RESPECTIVELY, CREDIT, GOODS, AND SERVICES THAT AR E 
+PRIMARILY FOR PERSONAL, HOUSEHOLD, OR FAMILY PURPOSES. 
+ 
+
+Ch. 309 2010 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (5) “PROHIBITED RISK FACTOR” MEANS THE IDENTITY OF: 
+ 
+   (I) A PERSON FROM WHOM A C ONSUMER LAWFU LLY 
+OBTAINS CONSUMER CREDIT, CONSUMER GOODS, OR CONSUMER SERVICES; OR 
+ 
+   (II) A PERSON WHO MAKES OR HOLDS A MORTGAGE LOA N 
+ON A CONSUMER’S HOME. 
+ 
+ (B) A PERSON MAY NOT INCLU DE OR ENFORCE A PROV ISION IN A 
+CONSUMER CREDIT CONT RACT, WITHOUT THE CONSUMER ’S PRI OR WRITTEN 
+CONSENT, THAT: 
+ 
+  (1) TRIGGERS A DEFAULT UN DER THE CONSUMER CRE DIT 
+CONTRACT BASED ON A PROHIBITED RISK FACTOR; OR 
+ 
+  (2) AUTHORIZES A PARTY TO  THE CONSUMER CREDIT CONTRACT 
+TO USE A PROHIBITED RISK FACTOR FOR THE PURPOSE OF: 
+ 
+   (I) ACCELERATING A PAYMENT OWED UNDER  THE 
+CONSUMER CREDIT CONTRACT; 
+ 
+   (II) INCREASING THE INTERE ST RATE PAYABLE UNDE R THE 
+CONSUMER CREDIT CONTRACT; 
+ 
+   (III) REDUCING THE CREDIT L IMIT AVAILABLE UNDER  THE 
+CONSUMER CREDIT CONTRACT; OR 
+ 
+   (IV) ALTERING A TERM OF TH E CONSUMER CREDIT 
+CONTRACT IN ANY OTHER MANNER ADVERSE TO THE CONSUMER.  
+ 
+ (C) A PROVISION INCLUDED I N A CONSUMER CREDIT  CONTRACT IN 
+VIOLATION OF SUBSECT ION (B) OF THIS SECTION IS V OID AND 
+UNENFORCEABLE. 
+ 
+ (D) SUBSECTION (B) OF THIS SECTION DOES  NOT PROHIBIT  A PERSON 
+FROM USING INFORMATI ON TO DETECT OR PREV ENT FRAUDULENT ACTIV ITY IN 
+CONNECTION WITH THE PROVISION OF CONSUMER CREDIT. 
+ 
+ (E) A VIOLATION OF THIS SECTION IS: 
+ 
+  (1) AN UNFAIR OR DECEPTIV E TRADE PRACTICE WIT HIN THE 
+MEANING OF TITLE 13 OF THIS ARTICLE; AND 
+ 
+
+ Martin O'Malley, Governor Ch. 309 
+ 
+– 3 – 
+  (2) SUBJECT TO THE PENALT Y AND ENFORCEMENT PR OVISIONS 
+CONTAINED IN TITLE 13 OF THIS ARTICLE. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2010. 
+ 
+Approved by the Governor, May 4, 2010.
