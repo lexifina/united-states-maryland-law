@@ -1,0 +1,174 @@
+# Chapter 624 (2011) — Alcoholic Beverages – Anne Arundel County – Entertainment Facility
+
+MARTIN O'MALLEY, Governor Ch. 624 
+ 
+– 1 – 
+Chapter 624 
+(Senate Bill 367) 
+ 
+AN ACT concerning 
+ 
+Alcoholic Beverages – Anne Arundel County – Entertainment Facility 
+ 
+FOR the purpose of authorizing the Board of License Commissioners of Anne Arundel 
+County to issue a certain entertainment facility license to certain persons for 
+certain purposes; providing for the scope of the entertainment facility license; 
+authorizing the Board to issue a certain entertainment concessionaire license to 
+certain persons for certain purposes; providing for the scope of the 
+entertainment concessionaire license; providing that beer, wine, and liquor sold 
+under an entertainment facility licens e or an entertainment concessionaire 
+license may be taken into and consumed anywhere in the entertainment facility; 
+specifying that the licenses authorize the playing of music and dancing; 
+providing that certain provisions relating to a special Sunday license do not 
+apply to an entertainment facility license or an entert ainment concessionaire 
+license; providing for the annual fees and payment date for the licenses; 
+providing for the application to certain persons of certain penalties and 
+sanctions for violations occurring on certain premises; defining certain terms; 
+and g enerally relating to alcoholic beverages and entertainment facilities in 
+Anne Arundel County.  
+ 
+BY repealing and reenacting, without amendments, 
+ Article 2B – Alcoholic Beverages 
+Section 8–202(a) 
+ Annotated Code of Maryland 
+ (2005 Replacement Volume and 2010 Supplement) 
+ 
+BY adding to 
+ Article 2B – Alcoholic Beverages 
+Section 8–202(k) 
+ Annotated Code of Maryland 
+ (2005 Replacement Volume and 2010 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article 2B – Alcoholic Beverages 
+Section 9–102(h) 
+ Annotated Code of Maryland 
+ (2005 Replacement Volume and 2010 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+
+Ch. 624 2011 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+Article 2B – Alcoholic Beverages 
+ 
+8–202. 
+ 
+ (a) This section applies only in Anne Arundel County. 
+ 
+ (K) (1) (I) IN THIS SUBSECTION TH E FOLLOWING WORDS HA VE 
+THE MEANINGS INDICATED. 
+ 
+   (II) “CONCESSIONAIRE” MEANS A LESSEE , SUBLESSEE, OR 
+ANY OTHER OPERATOR OF AN ESTABLISHMENT THAT: 
+ 
+    1. ENGAGES IN THE DAILY SALE OF BEER, WINE, AND 
+LIQUOR ON ITS PREMIS ES FOR CONSUMPTION A NYWHERE IN AN 
+ENTERTAINMENT FACILITY; AND 
+ 
+    2. IS OPERATED AS A CONC ESSION ADJACENT TO 
+BUT INDEPENDENT OF THE ENTERTAINMENT FACILITY. 
+ 
+   (III) “ENTERTAINMENT FACILITY” MEANS A FACILITY THA T 
+HOLDS A LICENSE UNDER TITLE 9, SUBTITLE 1A OF THE STATE GOVERNMENT 
+ARTICLE. 
+ 
+  (2) (I) THERE IS AN ENTERTAINMENT FACILITY LICENSE. 
+ 
+   (II) THE BOARD MAY ISSUE AN EN TERTAINMENT FACILITY 
+LICENSE FOR AN ENTER TAINMENT FACILITY TH AT CONTAINS ONE OR M ORE 
+RESTAURANTS FOOD SERVI CE FACILITIES , BARS, OR LOUNGES, OR OTHER  
+ESTABLISHMENTS THAT ARE ASSOCIATED WITH AND SUPPORT PART OF  THE 
+OPERATION OF THE ENTERTAINMENT FACILITY. 
+ 
+   (III) THE ENTERTAINMENT FAC ILITY LICENSE MAY SHALL 
+BE ISSUED TO AN INDI VIDUAL OR ENTITY THA T OWNS AN ENTERTAINMENT 
+FACILITY AND HOLDS A  LICENSE UNDER TITLE 9, SUBTITLE 1A OF THE STATE 
+GOVERNMENT ARTICLE. 
+ 
+   (IV) AN APPLICANT FOR AN E NTERTAINMENT FACILIT Y 
+LICENSE NEED NOT MEE T ANY LOCATION , VOTING, OR RESIDENCY 
+REQUIREMENTS. 
+ 
+   (V) AN ENTERTAINMENT FACI LITY LICENSE AUTHORIZ ES 
+THE HOLDER TO SELL B EER, WINE, AND LIQUOR ON ANY PR EMISES OF THE 
+ENTERTAINMENT FACILI TY THAT IS NOT COVER ED BY AN ENTERTAINME NT 
+
+ MARTIN O'MALLEY, Governor Ch. 624 
+ 
+– 3 – 
+CONCESSIONAIRE LICEN SE FOR CONSUMPTION A NYWHERE IN THE 
+ENTERTAINMENT FACILITY. 
+ 
+  (3) (I) THERE IS AN ENT ERTAINMENT CONCESSIO NAIRE 
+LICENSE. 
+ 
+   (II) THE BOARD MAY ISSUE AN EN TERTAINMENT 
+CONCESSIONAIRE LICEN SE TO A CONCESSIONAI RE AT OPERATING IN 
+CONJUNCTION WITH AN ENTERTAINMENT FACILITY. 
+ 
+   (III) THE ENTERTAINMENT CON CESSIONAIRE LICENSE 
+AUTHORIZES THE HOLDER TO SELL BEER, WINE, AND LIQUOR ON THE PREMISES 
+OF THE CONCESSIONAIR E FOR CONSUMPTION AN YWHERE IN THE 
+ENTERTAINMENT FACILITY. 
+ 
+  (4) (I) THE ANNUAL FEE FOR AN  ENTERTAINMENT FACILI TY 
+LICENSE IS $7,500 $15,000. 
+ 
+   (II) THE ANNUAL FEE FOR AN  ENTERTAINMENT 
+CONCESSIONAIRE LICENSE IS $5,000. 
+ 
+   (III) THE ANNUAL LICENSE FE ES SHALL BE PAID ON MAY 1 
+TO THE BOARD. 
+ 
+  (5) (I) BEER, WINE, AND LIQUOR THAT IS P URCHASED 
+ANYWHERE IN  AN ENTERTAINMENT FAC ILITY MAY BE TRANSPO RTED AND 
+CONSUMED ANYWHERE IN THE ENTERTAINMENT FACILITY AN ENTERTAINMENT 
+FACILITY LICENSE AND  A CONCESSIONAIRE LIC ENSE DO NOT PERMIT  
+OFF–SALES OFF–SALE PRIVILEGE IS NO T CONFERRED BY AN EN TERTAINMENT 
+FACILITY LICENSE OR AN ENTERTAINMENT CONCESSIONAIRE LICENSE. 
+ 
+   (II) BEER, WINE, AND LIQUOR PURCHASED  UNDER AN 
+ENTERTAINMENT FACILI TY LICENSE OR A AN ENTERTAINMENT  
+CONCESSIONAIRE LICENSE MAY BE TAKEN INTO  AND CONSUMED ANYWHERE IN 
+AN ENTERTAINMENT FACILITY. 
+ 
+  (6) AN ENTERTAINMENT FACI LITY LICENSE AND AN 
+ENTERTAINMENT CONCESSIONAIRE LICEN SE AUTHORIZE THE PLA YING OF 
+MUSIC AND DANCING IN THEIR RESPECTIVE LICENSED PREMISES. 
+ 
+  (7) SUBSECTION (D) OF THIS SECTION , RELATING TO SPECIAL 
+SUNDAY LICENSES , DOES NOT APPLY TO A LICENSE ISSUED UNDER  THIS 
+SUBSECTION. 
+ 
+
+Ch. 624 2011 LAWS OF MARYLAND  
+ 
+– 4 – 
+  (8) AN ENTERTA INMENT FACILITY LICE NSE OR AN 
+ENTERTAINMENT CONCESSIONAIRE LICENSE MAY NOT BE COUNTED AS A CLASS 
+B OR CLASS H LICENSE FOR PURPOSES OF § 9–102(H–1) OF THIS ARTICLE. 
+ 
+  (9) THE LICENSES AND HOLDERS ARE SUBJECT TO ALL LAWS AND 
+REGULATIONS APPLICAB LE TO THE SA LE OF ALCOHOLIC BEVE RAGES NOT 
+INCONSISTENT WITH THIS SUBSECTION. 
+ 
+  (10) ANY PENALTY OR OTHER SANCTION THAT IS IMP OSED FOR A 
+VIOLATION OF A REGUL ATION OF THE BOARD ON THE LICENSED  PREMISES OF 
+THE HOLDER OF AN ENT ERTAINMENT CONCESSIONAIRE LICENSE SHALL APPLY 
+TO THE CONCESSIONAIRE THAT THE BOARD DETERMINES TO B E RESPONSIBLE 
+FOR THE VIOLATION. 
+ 
+9–102. 
+ 
+ (h) The provisions of subsection (a) of this section do not apply in Anne 
+Arundel County to licenses issued under this article for premises operated as resort 
+complexes OR ENTERTAINMENT FAC ILITIES, INCLUDING ENTERTAINM ENT 
+CONCESSIONS. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+June 1, 2011.  
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 29, 2011.
