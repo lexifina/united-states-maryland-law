@@ -1,0 +1,91 @@
+# Chapter 488 (2011) — Prince George’s County Public Schools – Funding Accountability and Transparency Act
+
+MARTIN O'MALLEY, Governor Ch. 488 
+ 
+– 1 – 
+Chapter 488 
+(Senate Bill 493) 
+ 
+AN ACT concerning 
+ 
+Prince George’s County Public Schools – Funding Accountability and 
+Transparency Act 
+ 
+FOR the purpose of requiring the Prince George’s  County Board of Education to 
+develop and operate a certain Web site that includes certain information about 
+certain payments; specifying certain parameters of the Web site; defining 
+certain terms; and generally relating to the development and operation of  a 
+searchable Web site by the Prince George’s County Board of Education. 
+ 
+BY adding to 
+ Article – Education 
+Section 5–117 
+ Annotated Code of Maryland 
+ (2008 Replacement Volume and 2010 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+5–117. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE 
+MEANINGS INDICATED. 
+ 
+  (2) (I) “PAYEE” MEANS ANY PARTY WHO RECEIVES FROM THE 
+PRINCE GEORGE’S COUNTY BOARD OF EDUCATION AN AGGREGATE PAYMENT 
+OF $25,000 IN A FISCAL YEAR. 
+ 
+   (II) “PAYEE” DOES NOT INCLUDE: 
+ 
+    1. A PRINCE GEORGE’S COUNTY PUBLIC SCHOOL 
+EMPLOYEE WITH RESPECT TO THE EMPLOYEE’S COMPENSATION; OR 
+ 
+    2. A PRINCE GEORGE’S COUNTY PUBLIC SCHOOL 
+RETIREE WITH RESPECT TO THE RETIREE’S RETIREMENT ALLOWANCE. 
+ 
+
+Ch. 488 2011 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (3) “SEARCHABLE WEB SITE ” MEANS A WEB SITE CREATED IN 
+ACCORDANCE WITH THIS  SECTION THAT DISPLAY S AND SEARCHES PAYME NT 
+DATA OF THE PRINCE GEORGE’S COUNTY BOARD OF EDUCATION. 
+ 
+ (B) ON OR BEFORE JANUARY 1, 2013, THE PRINCE GEORGE’S COUNTY 
+BOARD OF EDUCATION SHALL DEVELOP AND OPERATE A SIN GLE SEARCHABLE 
+WEB SITE ACCESSIBLE TO THE PUBLIC AT NO COST THROUGH THE INTERNET. 
+ 
+ (C) THE SEARCHABLE WEB SITE SHALL CONTAI N PRINCE GEORGE’S 
+COUNTY BOARD OF EDUCATION PAYMENT DATA INCLUDING: 
+ 
+  (1) THE NAME OF A PAYEE RECEIVING A PAYMENT; 
+ 
+  (2) THE LOCATION OF A PAYEE BY ZIP CODE; AND 
+ 
+  (3) THE AMOUNT OF A PAYMENT. 
+ 
+ (D) THE SEARCHABLE WEB SITE SHALL ALLOW THE USER TO: 
+ 
+  (1) SEARCH DATA FOR FISCAL YEAR 2012 AND EACH FISCAL YEAR 
+THEREAFTER; AND 
+ 
+  (2) SEARCH BY THE FOLLOWING DATA FIELDS: 
+ 
+   (I) A PAYEE RECEIVING A PAYMENT; AND 
+ 
+   (II) THE ZIP CODE OF A PAYEE RECEIVING A PAYMENT. 
+ 
+ (E) THIS SECTION MAY NOT BE CONSTRUED TO REQU IRE THE 
+DISCLOSURE OF INFORM ATION THAT IS CONFID ENTIAL UNDER FEDERAL , 
+STATE, OR LOCAL LAW. 
+ 
+ (F) THIS SECTION SHALL BE  KNOWN AND MAY BE CIT ED AS THE 
+“PRINCE GEORGE’S COUNTY PUBLIC SCHOOLS FUNDING ACCOUNTABILITY 
+AND TRANSPARENCY ACT”. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+July 1, 2011. 
+ 
+Approved by the Governor, May 19, 2011.
