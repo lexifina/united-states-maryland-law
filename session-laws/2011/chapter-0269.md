@@ -1,0 +1,1696 @@
+# Chapter 269 (2011) — Real Estate Appraisal Management Companies – Registration and Regulation State Commission of Real Estate Appraisers and Home Inspectors – Special Fund and Registration and Regulati
+
+MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 1 – 
+Chapter 269 
+(Senate Bill 658) 
+ 
+AN ACT concerning 
+ 
+Real Estate Appraisal Management Companies – Registration and Regulation 
+ 
+State Commission of Real Estate Appraisers and Home Inspectors – Special 
+Fund and Registration and Regulation of Real Estate Appraisal Management 
+Companies 
+ 
+FOR the purpose of requiring certain persons to register as appraisal management 
+companies with the State Commission of Real Estate Appraisers and Home 
+Inspectors; requiring an appraisal management company’s registration to 
+include certain information in a  certain form; establishing that a registration is 
+valid for a certain period of time; requiring the Commission to collect a certain 
+national registry fee from appraisal management companies; requiring a person 
+applying for registration to complete a certa in consent to service of process; 
+requiring the Commission to set certain fees by regulation; requiring the 
+Commission to publish a certain fee schedule; requiring the Commission to pay 
+certain fees to the Comptroller; requiring the Comptroller to distribu te certain 
+fees to a certain fund; prohibiting a person applying for registration from being 
+owned by certain persons; requiring the owner of an appraisal management 
+company to meet certain requirements; requiring a certain individual to serve 
+as a main contact for communication between the Commission and an appraisal 
+management company; prohibiting an appraisal management company from 
+engaging in certain activities relating to employees; requiring an appraisal 
+management company to verify that an appraiser  is a competent appraiser 
+before assigning certain work; requiring certain individuals that perform an 
+appraisal review to hold a certain license or certificate; prohibiting an appraisal 
+management company from entering into certain agreements with an appr aiser 
+in conjunction with federally related transactions unless the company verifies 
+certain qualifications; requiring a person applying for registration to make a 
+certain certification concerning its record keeping; requiring an appraisal 
+management compa ny to retain certain records for a certain period of time; 
+prohibiting an appraisal management company from handling certain fees and 
+certain compensation in a certain manner; requiring an appraisal management 
+company to ensure that appraisals are conducte d in a certain manner; 
+prohibiting an individual working on behalf of an appraisal management 
+company from engaging in certain activities; requiring an appraisal 
+management company to inform the Commission when the company has a 
+reasonable basis to believe  that an appraiser is behaving in a certain manner; 
+designating certain conduct as unprofessional; requiring an appraisal 
+management company to pay an appraiser for certain work within a certain 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 2 – 
+period of time under certain circumstances; prohibiting an ap praisal 
+management company from changing a completed appraisal report in a certain 
+manner; establishing guidelines for the use of an appraiser’s digital signature or 
+seal; requiring the Commission to issue certain registration numbers; requiring 
+the Commission to publish an annual list of appraisal management companies; 
+requiring an appraisal management company to disclose certain registration 
+information in a certain manner; prohibiting an appraisal management 
+company from taking certain actions relative t o an appraiser under certain 
+circumstances without providing certain notice and opportunity to respond; 
+authorizing an appraiser that is removed from an appraisal panel for certain 
+reasons to file a certain complaint with the Commission for certain review;  
+requiring the Commission to adjudicate a complaint within a certain period of 
+time; establishing certain grounds for denying a registration or reprimanding, 
+suspending, or revoking the registration of an appraisal management company; 
+establishing certain penalties; altering provisions relating to commencement of 
+Commission proceedings and hearings; authorizing the Commission to adopt 
+certain regulations; altering the membership of the State Commission of Real 
+Estate Appraisers and Home Inspectors; establishing an appraisal management 
+company hearing board; requiring the referral of certain matters to the appraisal 
+management company hearing board;  requiring that a certain evaluation of the 
+law and regulations concerning the registration and regulation of re al estate 
+appraisal management companies be performed on or before a certain date; 
+establishing the Appraisal Management Company  State Commission of Real 
+Estate Appraisers and Home Inspectors  Fund as a special, nonlapsing fund in 
+the Department of Labor, Licensing, and Regulation; requiring that the Fund be 
+used for certain purposes; providing for an audit of the Fund; requiring the 
+Secretary of Labor, Licensing, and Regulation, or a designee of the Secretary, to 
+administer the Fund; requiring the Secretary , in consultation with the 
+Commission, to calculate annually certain costs; requiring authorizing the 
+Commission to set certain fees, based on certain calculations , beginning on a 
+certain date ; prohibiting certain fees from increasing more than a certain 
+amount each year; requiring the Commission to publish a certain fee schedule; 
+repealing a provision of law requiring the Commission to pay certain money into 
+the General Fund of the State; requiring the Commission to pay certain fees to 
+the Comptroller begi nning on a certain date; requiring the Comptroller to 
+distribute certain fees to the Fund; requiring any unspent  and unencumbered 
+portion of the Fund in excess of a certain amount to revert to the General Fund 
+at the end of each fiscal year; crediting cert ain earnings to the General Fund; 
+altering, establishing, and specifying the use of certain fees; requiring that 
+certain fees in effect on a certain date shall remain in full force and effect until 
+certain other fees are adopted and made effective; requiri ng certain fees to 
+approximate the cost of regulating certain professions;  defining certain terms; 
+and generally relating to the registration and regulation of real estate appraisal 
+management companies and the State Commission of Real Estate Appraisers 
+and Home Inspectors.  
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 3 – 
+BY adding to 
+ Article – Business Occupations and Professions 
+Section 16–210.2 and 16 –217; 16–5B–01 through 16–5B–19 16–5B–18 to be 
+under the new subtitle “Subtitle 5B. Real Estate Appraisal Management 
+Companies”; and 16–701.2 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Business Occupations and Professions 
+Section 16–601 16–202, 16–211(a), 16–303(a)(2), 16 –308(c)(2), 16 –310(3),  
+16–3A–03, 16 –3A–05(2), 16 –3A–07(c)(2), 16 –3A–08(a)(3), 16 –505(2),  
+16–510(c)(2), 16 –512(3), 16 –5A–01(b)(5), 16 –5A–04(b)(1)(ii), 16 –601, and 
+16–602 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume) 
+ 
+BY repealing 
+ Article – Business Occupations and Professions 
+Section 16–217 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume) 
+ 
+BY adding to 
+ Article – Business Regulation 
+Section 2–106.7 and 2–106.8 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume and 2010 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Government 
+Section 8–403(b) 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2010 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Business Occupations and Professions 
+ 
+16–202. 
+ 
+ (a) (1) The Commission consists of 15 members. 
+ 
+  (2) Of the 15 members of the Commission: 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 4 – 
+   (i) at least 2 shall be certified general real estate appraisers; 
+ 
+   (ii) 2 shall be certified general real estate appraisers, certified 
+residential real estate appraisers, or licensed real estate appraisers; 
+ 
+   (iii) 2 shall be representatives of a financial institution who are 
+not certified or licensed real estate appraisers or home inspectors; 
+ 
+   (iv) 1 shall be a licensed home inspector who is a member of the 
+American Society of Home Inspectors (ASHI); 
+ 
+   (v) 1 shall be a licensed home inspector who is a member of the 
+National Association of Home Inspectors; 
+ 
+   (vi) 2 shall be licensed home inspectors wit hout regard to 
+affiliation with or membership in any society or association; [and] 
+ 
+   (vii) [5] 4 shall be consumer members; AND 
+ 
+   (VIII) 1 SHALL BE A REPRESENT ATIVE OF AN APPRAISA L 
+MANAGEMENT COMPANY REGISTERED UNDER SUBTITLE 5B OF THIS TITLE. 
+ 
+  (3) The Governor shall: 
+ 
+   (i) appoint the members with the advice of the Secretary and 
+with the advice and consent of the Senate; and 
+ 
+   (ii) consider demographic and geographic diversity when 
+making appointments to the Commission. 
+ 
+ (b) Each member of the Commission shall be a citizen of the State. 
+ 
+ (c) (1) Each consumer member of the Commission: 
+ 
+   (i) shall be a member of the general public; 
+ 
+   (ii) may not be a licensee, holder of a certificate, or otherwise be 
+subject to regulation by the Commission; 
+ 
+   (iii) may not be required to meet the qualifications for the 
+professional members of the Commission; and 
+ 
+   (iv) may not, within 1 year before appointment, have had a 
+financial interest in or have received compensation from a person regulated by the 
+Commission. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 5 – 
+  (2) While a member of the Commission, a consumer member may not: 
+ 
+   (i) have a financial interest in or receive compensation from a 
+person regulated by the Commission; or 
+ 
+   (ii) grade any examination given by or for the Commission. 
+ 
+ (d) Before taking office, each appointee to the Commission shall take the 
+oath required by Article I, § 9 of the Maryland Constitution. 
+ 
+ (e) (1) The term of a member is 3 years. 
+ 
+  (2) The terms of members are staggered as required by the terms 
+provided for members of the Commission on January 1, 1991. 
+ 
+  (3) At the end of a term, a member continues to serve until a successor 
+is appointed and qualifies. 
+ 
+  (4) A member who is appointed after a term has begun serves only for 
+the rest of the term and until a successor is appointed and qualifies. 
+ 
+  (5) A member may not serve for more than 2 consecutive 3 –year 
+terms. 
+ 
+ (f) The Governor may remove a member for incompetence or misconduct. 
+ 
+16–210.2. 
+ 
+ (A) THE COMMISSION SHALL ESTA BLISH AN APPRAISAL M ANAGEMENT 
+COMPANY HEARING BOARD.  
+ 
+ (B) (1) THE HEARING BOARD CON SISTS OF THREE MEMBE RS OF THE 
+COMMISSION, APPOINTED BY THE COMMISSION. 
+ 
+  (2) OF THE THREE POSITION S ON THE APPRAISAL M ANAGEMENT 
+COMPANY HEARING BOARD: 
+ 
+   (I) ONE SHALL BE A REPRE SENTATIVE OF A FINAN CIAL 
+INSTITUTION; 
+ 
+   (II) ONE SHALL BE A CONSUMER MEMBER; AND 
+ 
+   (III) ONE SHALL BE A REPRE SENTATIVE OF AN APPR AISAL 
+MANAGEMENT COMPANY. 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 6 – 
+ (C) FROM AMONG THE MEMBER S OF THE HEARING BOA RD, THE 
+COMMISSION SHALL DESIGNATE A CHAIR. 
+ 
+16–211. 
+ 
+ (a) The Commission shall refer to the Hearing Board for a hearing any matter 
+for which a hearing may be required under § 16 –701, [or] § 16–701.1, OR § 16–701.2 
+of this title.  
+ 
+[16–217. 
+ 
+ Except as otherwise provided by law, the Commission shall pay all money 
+collected under this title into the General Fund of the State.]  
+ 
+16–217. 
+ 
+ (A) (1) BEGINNING ON JULY 1, 2011, THE COMMISSION MAY SET BY  
+REGULATION REASONABLE FEES FOR ITS SERVICES. 
+ 
+  (2) THE FEES CHARGED SHALL BE: 
+ 
+   (I) SET SO AS TO PRODUCE  FUNDS TO APPROXIMATE  THE 
+COST OF MAINTAINING THE COMMISSION; AND 
+ 
+   (II) BASED ON THE CALCULA TIONS PERFORMED BY T HE 
+SECRETARY OF LABOR, LICENSING, AND REGULATION UNDER § 2–106.8 OF THE 
+BUSINESS REGULATION ARTICLE. 
+ 
+ (B) THE COMMISSION SHALL PUBLISH THE FEE SCHEDULE  SET BY THE 
+COMMISSION. 
+ 
+ (C) (1) BEGINNING ON JULY 1, 2011, THE COMMISSION SHALL PAY 
+ALL FEES COLLECTED UNDER THIS TITLE TO THE COMPTROLLER. 
+ 
+  (2) THE COMPTROLLER SHALL DIS TRIBUTE THE FEES TO THE 
+STATE COMMISSION OF REAL ESTATE APPRAISERS AND HOME INSPECTORS 
+FUND ESTABLISHED IN § 2–106.7 OF THE BUSINESS REGULATION ARTICLE. 
+ 
+16–303. 
+ 
+ (a) An applicant for a license shall: 
+ 
+  (2) pay to the Commission [an application] A fee [of $75] SET BY THE 
+COMMISSION. 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 7 – 
+ 
+16–308. 
+ 
+ (c) Before a license expires, the licensee periodically may renew it for an 
+additional 3–year term, if the licensee: 
+ 
+  (2) pays to the Commission a renewal fee [of $125 ] SET BY THE 
+COMMISSION; and 
+ 
+16–310. 
+ 
+ The Commission shall reinstate the license of a real estate appraiser who has 
+failed to renew the license, if the real estate appraiser: 
+ 
+  (3) in addition to the renewal fee required under § 16 –308 of this 
+subtitle, pays to the Commission a reinstatement fee [of $25 ] SET BY THE 
+COMMISSION. 
+ 
+16–3A–03. 
+ 
+ [Effective July 1, 2002, an] AN applicant for a home inspector license shall: 
+ 
+  (1) have completed a minimum of 72 hours of an on –site training 
+course approved by a national home inspection organization and the Commission that 
+at a minimum requires suc cessful completion of the National Home Inspector 
+Examination or its equivalent as determined by the Commission; 
+ 
+  (2) have a high school diploma or its equivalent; 
+ 
+  (3) have insurance as required under § 16–4A–04 of this title; 
+ 
+  (4) submit to the Com mission an application on the form that the 
+Commission provides; and 
+ 
+  (5) pay to the Commission an application fee [of $50 ] SET BY THE 
+COMMISSION. 
+ 
+16–3A–05. 
+ 
+ If an applicant qualifies for a home inspector license under this title, the 
+Commission shall send the applicant a notice that states: 
+ 
+  (2) the Commission will issue the home inspector license to an 
+applicant upon receipt of a license fee [not to exceed $400] SET BY THE COMMISSION. 
+ 
+16–3A–07. 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 8 – 
+ 
+ (c) Before a license expires, the licensee may renew  it for an additional  
+2–year term, if the licensee: 
+ 
+  (2) pays to the Commission a renewal fee [not to exceed $400] SET BY 
+THE COMMISSION; 
+ 
+16–3A–08. 
+ 
+ (a) The Commission shall reinstate the license of an individual who has 
+failed to renew a license for any reason if the individual: 
+ 
+  (3) in addition to the renewal fee required under § 16 –3A–07 of this 
+subtitle, pays to the Commission a reinstatement fee [of $50 ] SET BY THE 
+COMMISSION. 
+ 
+16–505. 
+ 
+ An applicant for a certificate shall: 
+ 
+  (2) pay to the Commission an application fee [of $100 ] SET BY THE 
+COMMISSION. 
+ 
+16–510. 
+ 
+ (c) Not earlier than 120 days and not later than 30 days before a certificate 
+expires, the certificate holder may renew it for an additional 3 –year term, if the 
+certificate holder: 
+ 
+  (2) pays to the Commission a renewal fee [of $125 ] SET BY THE 
+COMMISSION; and 
+ 
+16–512. 
+ 
+ The Commission shall reinstate the certificate of a real estate appraiser who 
+has failed to renew the certificate during the regular term of the  certificate or the 
+grace period, if the real estate appraiser: 
+ 
+  (3) in addition to the renewal fee required under § 16 –511 of this 
+subtitle, pays to the Commission a reinstatement fee [of $25 ] SET BY THE 
+COMMISSION. 
+ 
+16–5A–01. 
+ 
+ (b) An applicant for a real estate appraiser trainee license shall: 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 9 – 
+ 
+  (5) pay to the Commission an application fee [of $75 ] SET BY THE 
+COMMISSION. 
+ 
+16–5A–04. 
+ 
+ (b) (1) Before a real estate appraiser trainee license expires, the licensee 
+may renew the license for one additional 3–year term if the licensee: 
+ 
+   (ii) pays to the Commission a renewal fee [of $75] SET BY THE 
+COMMISSION; and  
+ 
+SUBTITLE 5B. REAL ESTATE APPRAISAL MANAGEMENT COMPANIES. 
+ 
+16–5B–01. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “APPRAISAL MANAGEMENT COMPANY” MEANS A THIRD PARTY 
+AUTHORIZED BY A CRED ITOR OF A CONSUMER C REDIT TRANSACTION SECURED 
+BY A CONSUMER ’S PRINCIPAL DWELLING , OR BY AN UNDERWRITER  OF OR 
+OTHER PRINCIPAL IN T HE SECONDARY MORTGAG E MARKETS, THAT DIRECTLY 
+OR INDIRECTLY PROVIDES APPRAISAL MANAGEMENT SERVICES IN CONNECTION 
+WITH VALUING PROPERT IES COLLATERALIZING MORTGAGE LOANS OR 
+MORTGAGES INCORPORATED IN A SECURITIZATION. 
+ 
+ (C) “APPRAISER” MEANS A LICENSED REA L ESTATE APPRAISER O R A 
+CERTIFIED REAL ESTATE APPRAISER. 
+ 
+ (D) “APPRAISER PANEL ” MEANS A NETWORK OF L ICENSED OR 
+CERTIFIED APPRAISERS  WHO ARE INDEPENDENT CONTRACTORS TO THE 
+APPRAISAL MANAGEMENT COMPANY. 
+ 
+ (E) (1) “APPRAISAL REVIEW” MEANS THE ACT OF DEV ELOPING AND 
+COMMUNICATING AN OPI NION ABOUT THE QUALI TY OF ANO THER APPRAISER’S 
+WORK THAT WAS PERFORMED AS PART OF AN APPRAISER ASSIGNMENT.  
+ 
+  (2) “APPRAISAL REVIEW ” DOES NOT INCLUDE AN EXAMINATION 
+OF AN APPRAISAL FOR GRAMMATICAL, TYPOGRAPHICAL, OR OTHER SIMILAR 
+ERRORS THAT DO NOT MAKE A SUBSTANTIVE VALUATION CHANGE. 
+ 
+ (F) “COMPETENT APPRAISER ” MEANS AN APPRAISER T HAT SATISFIES 
+EACH PROVISION OF THE COMPETENCY RULE OF THE UNIFORM STANDARDS OF 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 10 – 
+PROFESSIONAL PRACTICE FOR A SPECIF IC APPRAISAL ASSIGNMENT THAT THE 
+APPRAISER HAS RECEIV ED, OR MAY RECEIVE , FROM AN APPRAISAL 
+MANAGEMENT COMPANY. 
+ 
+ (G) “CONTROLLING PERSON” MEANS: 
+ 
+  (1) AN OWNER , OFFICER, OR DIRECTOR OF AN AP PRAISAL 
+MANAGEMENT COMPANY; 
+ 
+  (2) AN INDIVIDUAL EMPLOY ED, APPOINTED, OR AUTHORIZED BY 
+AN APPRAISAL MANAGEM ENT COMPANY THAT HAS  THE AUTHORITY TO ENT ER 
+INTO: 
+ 
+   (I) A CONTRACTUAL RELATI ONSHIP WITH OTHER PE RSONS 
+FOR THE PERFORMANCE OF APPRAISAL MANAGEMENT SERVICES; AND  
+ 
+   (II) AGREEMENTS WITH APPR AISERS FOR THE 
+PERFORMANCE OF APPRAISALS; OR 
+ 
+  (3) AN INDIVIDUAL WHO PO SSESSES THE POWER TO  DIRECT OR 
+CAUSE THE DIRECTION OF THE MAN AGEMENT OR POLICIES OF AN APPRAISAL 
+MANAGEMENT COMPANY. 
+ 
+ (H) “PROVIDE APPRAISAL MAN AGEMENT SERVICES ” MEANS TO , 
+DIRECTLY OR INDIRECTLY, ON BEHALF OF A LENDE R, FINANCIAL INSTITUTION, 
+CLIENT, OR OTHER PERSON IN C ONJUNCTION WITH A CO NSUMER CREDIT 
+TRANSACTION THAT IS SECURED BY A CONSUMER’S PRIMARY DWELLING: 
+ 
+  (1) ADMINISTER AN APPRAISAL PANEL; 
+ 
+  (2) RECRUIT, RETAIN, OR SELECT APPRAISERS; 
+ 
+  (3) VERIFY LICENSING OR CERTIFICATION, NEGOTIATE FEES AND 
+SERVICE LEVEL EXPECT ATIONS, AND REVIEW THE QUALIFICATIONS O F 
+PERSONS WHO ARE PART OF, OR WHO WISH TO BECOME PART OF, AN APPRAISER 
+PANEL; 
+ 
+  (4) CONTRACT WITH APPRAI SERS TO PERFORM APPR AISAL 
+ASSIGNMENTS; 
+ 
+  (5) RECEIVE AN ORDER FOR  AN APPRAISAL FROM ON E PERSON, 
+AND DELIVER THE ORDER FOR THE APPRAISAL TO AN APPRAISER THAT IS PART 
+OF AN APPRAISER PANEL FOR COMPLETION; 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 11 – 
+ 
+  (6) MANAGE THE PROCESS O F HAVING AN APPRAISA L 
+PERFORMED, INCLUDING THE FOLLOWING ADMINISTRATIVE DUTIES: 
+ 
+   (I) RECEIVING APPRAISAL ORDERS AND REPORTS; 
+ 
+   (II) SUBMITTING COMPLETE D APPRAISAL REPORTS TO 
+CREDITORS AND UNDERWRITERS; 
+ 
+   (III) COLLECTING FEES FROM  CREDITORS AND 
+UNDERWRITERS FOR SERVICES PROVIDED; AND  
+ 
+   (IV) REIMBURSING APPRAISERS FOR SERVICES PERFORMED; 
+ 
+  (7) TRACK AND DETERMINE THE STATUS OF ORDERS  FOR 
+APPRAISALS; 
+ 
+  (8) CONDUCT QUALITY CONT ROL OF A COMPLETED A PPRAISAL 
+PRIOR TO THE DELIVER Y OF THE APPRAISAL T O THE PERSON THAT OR DERED 
+THE APPRAISAL; OR 
+ 
+  (9) PROVIDE A COMPLETED APPRAISAL PERFORMED BY AN 
+APPRAISER TO A CLIENT. 
+ 
+16–5B–02. 
+ 
+ THIS SUBTITLE DOES NOT APPLY TO: 
+ 
+  (1) A PERSON THAT EXCLUS IVELY EMPLOYS APPRAI SERS ON AN 
+EMPLOYER–EMPLOYEE BASIS FOR THE PERFORMANCE OF APPRAISALS; OR 
+ 
+  (2) AN ENTITY THAT IS A SUBSIDIARY OWNED AND  CONTROLLED 
+BY A FINANCIAL INSTI TUTION AND REGULATED  BY A FEDERAL FINANCI AL 
+INSTITUTION REGULATORY AGENCY.  
+ 
+16–5B–03. 
+ 
+ (A) A PERSON SHALL REGISTE R WITH THE COMMISSION BEFORE THE  
+PERSON: 
+ 
+  (1) ENGAGES OR ATTEMPTS TO ENGAGE IN BUSINES S AS AN 
+APPRAISAL MANAGEMENT COMPANY; 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 12 – 
+  (2) PROVIDES OR ATTEMPTS  TO PROVIDE APPRAISAL  
+MANAGEMENT SERVICES; OR 
+ 
+  (3) ADVERTISES OR REPRES ENTS THE PERSON TO B E AN 
+APPRAISAL MANAGEMENT COMPANY. 
+ 
+ (B) THE REGISTRATION REQU IRED UNDER SUBSECTIO N (A) OF THIS 
+SECTION SHALL INCLUDE: 
+ 
+  (1) THE NAME OF THE PERSON SEEKING REGISTRATION; 
+ 
+  (2) THE BUSINESS ADDRESS  OF THE PERSON SEEKIN G 
+REGISTRATION; 
+ 
+  (3) THE PHONE CONTACT IN FORMATION OF THE PER SON 
+SEEKING REGISTRATION; 
+ 
+  (4) IF THE PERSON SEEKIN G REGISTRATION IS NO T A 
+CORPORATION THAT IS DOMICILED IN THE STATE, THE NAME AND CONTACT  
+INFORMATION FOR THE COMPANY’S AGENT FOR SERVICE OF  PROCESS IN THIS 
+STATE;  
+ 
+  (5) THE NAME , ADDRESS, AND CONTACT INFORMAT ION OF ANY 
+INDIVIDUAL OR ANY CO RPORATION, PARTNERSHIP, OR OTHER BUSINESS 
+ENTITY THAT OWNS 10% OR MORE OF THE PERSON SEEKING REGISTRATION;  
+ 
+  (6) A CERTIFICATION THAT THE PERSON SEEKING REGISTRATION 
+WILL VERIFY THAT A P ERSON BEING ADDED TO  THE APPRAISER PANEL OF THE 
+APPRAISAL MANAGEMENT  COMPANY HOLDS A AN APPROPRIATE  LICENSE OR 
+CERTIFICATION IN GOO D STANDING IN THE STATE UNDER THIS SUBT ITLE FOR 
+THE PURPOSE OF PERFORMING REAL ESTATE APPRAISALS;  
+ 
+  (7) A CERTIFICATION THAT THE PERSON SEEKING REGISTRATION 
+REQUIRES APPRAISERS COMPLETING APPRAISALS AT ITS REQUEST TO COMPLY 
+WITH THE UNIFORM STANDARDS OF PROFESSIONAL APPRAISAL PRACTICE, 
+INCLUDING THE REQUI REMENTS FOR GEOGRAPH IC AND PRODUCT 
+COMPETENCE;  
+ 
+  (8) A CERTIFICATION THAT THE PERSON SEEKING REGISTRATION 
+WILL REQUIRE APPRAISALS TO BE CONDUCTED INDEPENDENTLY AS REQUIRED 
+BY THE APPRAISAL IND EPENDENCE STANDARDS UNDER SECTION 129E OF THE 
+TRUTH IN LENDING ACT, INCLUDING THE REQUIR EMENTS OF PAYMENT OF  A 
+REASONABLE AND CUSTO MARY FEE TO APPRAISE RS WHEN THE APPRAISA L 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 13 – 
+MANAGEMENT COMPANY I S PROVIDING SERVICES  FOR A CONSUMER CREDI T 
+TRANSACTION SECURED BY THE PRINCIPAL DWELLING OF A CONSUMER; 
+ 
+  (9) A CERTIFICATION THAT THE PERSON SEEKING REGISTRATION 
+MAINTAINS A DETAILED RECORD OF EACH SERVICE REQUEST THAT IT RECEIVES 
+AND THE APPRAISER TH AT PERFORMS THE RESI DENTIAL REAL ESTATE 
+APPRAISAL SERVICES FOR THE PERSON UNDER § 16–5B–09 OF THIS SUBTITLE; 
+ 
+  (10) AN IRREVOCA BLE UNIFORM CONSENT TO SERVICE OF 
+PROCESS IN ACCORDANCE WITH § 16–5B–04(C) OF THIS SUBTITLE; AND 
+ 
+  (11) ANY OTHER INFORMATIO N THAT THE COMMISSION 
+REASONABLY REQUIRES TO IMPLEMENT THIS SUBTITLE. 
+ 
+ (C) IF THE REGISTRATION PROCESS REQUIRED UNDER SUBSECTION (A) 
+OF THIS SECTION HAS NOT BEEN ESTABLISHED AS OF THE EFFECTIVE DATE OF 
+THIS SUBTITLE, AN APPRAISAL MANAGEM ENT COMPANY MAY , WITHOUT BEING 
+REGISTERED UNDER THI S SUBTITLE , CONTINUE TO PROVIDE APPRAISAL 
+MANAGEMENT SERVICES IN ACCORDANCE WITH T HIS SUBTITLE FOR  120 DAYS 
+AFTER A REGISTRATION PROCESS BECOMES AVAILABLE. 
+ 
+ (D) AN APPRAISAL MANAGEME NT COMPANY THAT HAS SUBMITTED A 
+COMPLETE APPLICATION FOR REGISTRATION UND ER SUBSECTION (B) OF THIS 
+SECTION MAY CONTINUE  TO PROVIDE APPRAISAL  MANAGEMENT SERVICES IN 
+ACCORDANCE WITH THIS SUBTIT LE UNTIL THE COMMISSION MAKES A FI NAL 
+DECISION TO APPROVE OR DENY THE COMPANY ’S APPLICATION FOR 
+REGISTRATION UNDER THIS SUBTITLE.  
+ 
+16–5B–04. 
+ 
+ (A) AN APPLICANT FOR REGISTRATION AS AN APPRAISAL MANAGEMENT 
+COMPANY SHALL  SUBMIT TO THE COMMISSION AN APPLICA TION ON A FORM 
+REQUIRED BY THE COMMISSION. 
+ 
+ (B) A REGISTRATION ISSUED UNDER THIS SUBTITLE IS VALID FOR 1 
+YEAR.  
+ 
+ (C) A PERSON APPLYING FOR REGISTRATION AS AN A PPRAISAL 
+MANAGEMENT COMPANY S HALL COMPLETE AN IRR EVOCABLE UNIFORM 
+CONSENT TO SERVICE OF PROCESS, AS REQUIRED BY THE COMMISSION.  
+ 
+ (D) THE COMMISSION SHALL COLL ECT FROM EACH APPRAI SAL 
+MANAGEMENT COMPANY T HE AMOUNT DETERMINED  BY THE APPRAISAL 
+SUBCOMMITTEE TO BE A NATIONAL REGISTRY FE E FOR EACH APPRAISER  ON 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 14 – 
+THE APPRAISER PANEL OF AN APPRAISAL MANAGEM ENT COMPANY UNDER  
+SECTION 1109(A)(4) OF THE FEDERAL FINANCIAL INSTITUTIONS REFORM, 
+RECOVERY, AND ENFORCEMENT ACT OF 1989, AS AMENDED BY THE  
+DODD–FRANK WALL STREET REFORM AND CONSUMER PROTECTION ACT OF 
+2010.  
+ 
+ (E) (1) (D) THE COMMISSION MAY SET BY  REGULATION REASONABL E 
+FEES FOR REGISTERING  APPRAISAL MANAGEMENT  COMPANIES UNDER THIS  
+SUBTITLE. 
+ 
+  (2) THE FEES SHALL BE: 
+ 
+   (I) SET SO AS TO PRODUCE  FUNDS TO APPROXIMATE  THE 
+COST OF ADMINISTERING THIS SUBTITLE; AND 
+ 
+   (II) BASED ON CALCULATIONS PERFORM ED BY THE  
+SECRETARY OF LABOR, LICENSING, AND REGULATION UNDER § 2–106.8 OF THE 
+BUSINESS REGULATION ARTICLE. 
+ 
+  (3) THE COMMISSION SHALL PUBL ISH THE FEE SCHEDULE  SET 
+BY THE COMMISSION UNDER THIS SECTION. 
+ 
+  (4) (I) THE COMMISSION SHALL P AY ALL FEES COLLECTE D 
+UNDER THIS SUBTITLE TO THE COMPTROLLER. 
+ 
+   (II) THE COMPTROLLER SHALL DIS TRIBUTE THE FEES TO  
+THE APPRAISAL MANAGEMENT COMPANY FUND ESTABLISHED IN § 2–106.7 OF 
+THE BUSINESS REGULATION ARTICLE.  
+ 
+16–5B–05.  
+ 
+ (A) A PERSON APPLYING FOR REGISTRATION AS AN A PPRAISAL 
+MANAGEMENT COMPANY MAY NOT BE OWNED IN W HOLE OR IN PART, DIRECTLY 
+OR INDIRECTLY, BY: 
+ 
+  (1) A PERSON WHO HAS HAD  A LICENSE OR CERTIFI CATE TO ACT 
+AS AN APPRAISER REFU SED, DENIED, CANCELED, REVOKED, OR SURRENDERED 
+IN ANY STATE; OR 
+ 
+  (2) ANOTHER ENTITY THAT IS OWNED BY A PERSON WHO HAS HAD 
+A LICENSE OR CERTIFI CATE TO ACT AS AN AP PRAISER REFUSED , DENIED, 
+CANCELED, REVOKED, OR SURRENDERED IN ANY STATE.  
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 15 – 
+ (B) THE OWNER OF AN APPRAISAL MANAGEMENT COMPANY SHALL: 
+ 
+  (1) BE OF GOOD MORAL CHARACTER  CHARACTER AND 
+REPUTATION, AS DETERMINED BY THE COMMISSION; AND 
+ 
+  (2) SUBMIT TO A BACKGROU ND INVESTIGATION, AS DETERMINED 
+BY THE COMMISSION.  
+ 
+ (C) A PERSON APPLYING FOR REGISTRATION AS AN A PPRAISAL 
+MANAGEMENT COMPANY S HALL CERTIFY TO THE COMMISSION THAT IT HA S 
+REVIEWED EACH ENTITY THAT OWNS THE PERSON AND THAT NO OTHER ENTITY 
+THAT OWNS THE PERSON  IS DIRECTLY OWNED BY A PERSON TH AT HAS HAD A 
+LICENSE O R CERTIFICATE TO ACT A S AN APPRAISER REFUS ED, DENIED, 
+CANCELED, REVOKED, OR SURRENDERED IN ANY STATE. 
+ 
+16–5B–06. 
+ 
+ (A) A PERSON APPLYING FOR REGISTRATION AS AN A PPRAISAL 
+MANAGEMENT COMPANY S HALL DESIGNATE AN IN DIVIDUAL TO SERVE AS  A 
+CONTROLLING PERSON T HAT WILL BE THE MAIN CON TACT FOR ALL 
+COMMUNICATION BETWEE N THE COMMISSION AND THE AP PRAISAL 
+MANAGEMENT COMPANY. 
+ 
+ (B) THE CONTROLLING PERSO N DESIGNATED UNDER S UBSECTION (A) 
+OF THIS SECTION SHALL: 
+ 
+  (1) HAVE NEVER HAD A LIC ENSE OR CERTIFICATE TO ACT AS AN 
+APPRAISER REFUSED, DENIED, CANCELED, REVOKED, OR SURRENDERED IN ANY 
+STATE, UNLESS THE LICENSE O R CERTIFICATE WAS SU BSEQUENTLY GRANTED 
+OR REINSTATED; 
+ 
+  (2) BE OF GOOD MORAL CHARACTER  CHARACTER AND 
+REPUTATION, AS DETERMINED BY THE COMMISSION; AND 
+ 
+  (3) SUBMIT TO A BACKGROUND INVE STIGATION, AS DETERMINED 
+BY THE COMMISSION.  
+ 
+16–5B–07.  
+ 
+ AN APPRAISAL MANAGEMENT COMPANY MAY NOT: 
+ 
+  (1) KNOWINGLY EMPLOY A P ERSON IN A POSITION IN WHICH THE 
+PERSON HAS THE RESPO NSIBILITY TO ORDER A PPRAISALS OR TO REVI EW 
+COMPLETED APPRAISALS WHO HAS HAD A LICENSE OR CERTIFI CATE TO ACT AS 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 16 – 
+AN APPRAISER REFUSED, DENIED, CANCELED, REVOKED, OR SURRENDERED IN 
+ANY STATE , UNLESS THE LICENSE O R CERTIFICATE WAS SU BSEQUENTLY 
+GRANTED OR REINSTATED;  
+ 
+  (2) KNOWINGLY ENTER INTO  AN INDEPENDENT CONT RACTOR 
+ARRANGEMENT FOR REAL ESTATE APPR AISAL SERVICES WITH A PERSON WHO 
+HAS HAD A LICENSE OR  CERTIFICATE TO ACT A S AN APPRAISER REFUS ED, 
+DENIED, CANCELED, REVOKED, OR SURRENDERED IN AN Y STATE, UNLESS THE 
+LICENSE OR CERTIFICATE WAS SUBSEQUENTLY GRANTED OR REINSTATED; OR 
+ 
+  (3) KNOWINGLY ENTER INTO  A CONTRACT , AN AGREEMENT , OR 
+ANY OTHER BUSINESS R ELATIONSHIP, FOR THE PURPOSE OF O BTAINING REAL 
+ESTATE APPRAISAL SER VICES, WITH AN ENTITY THAT EMPLOYS, HAS ENTERED 
+INTO AN INDEPENDENT CONTRACT ARRANGEMENT  WITH, OR HAS ENTERED 
+INTO A CONTRACT , AN AGREEMENT, OR ANY OTHER BUSINES S RELATIONSHIP 
+WITH A PERSON WHO HA S EVER HAD A LICENSE  OR CERTIFICATE TO ACT AS AN 
+APPRAISER REFUSED, DENIED, CANCELED, REVOKED, OR SURRENDERED IN ANY 
+STATE, UNLESS THE LICENSE O R CERTIFICATE WAS SUBSEQUENTLY GRA NTED 
+OR REINSTATED.  
+ 
+16–5B–08. 
+ 
+ (A) BEFORE PLACING AN ASS IGNMENT WITH AN APPR AISER ON THE  
+APPRAISER PANEL OF A N APPRAISAL MANAGEME NT COMPANY , THE AN 
+APPRAISAL MANAGEMENT  COMPANY SHALL VERIFY REQUIRE THAT AN 
+APPRAISER CONFIRM IN  WRITING OR VIA ELECT RONIC MEANS  THAT THE AN 
+APPRAISER RECEIVING THE ASSIGNMENT IS A COMPETENT APPRAISER FOR THE 
+PERFORMANCE OF THE APPRAISAL BEING ASSIGNED.  
+ 
+ (B) AN APPRAISAL MANAGEMENT COMPANY THAT HAS COMPLIED WITH 
+SUBSECTION (A) OF THIS SECTION IN RELATION TO AN ASSIG NMENT MAY NOT 
+BE HELD LIABLE FOR A  VIOLATION OF THIS SU BTITLE IN RELATION T O THAT 
+ASSIGNMENT IF THE COMMISSION SUBSEQUENT LY DETERMINES THAT T HE 
+APPRAISER COMPLETING THE ASSIGNMENT VIOLATED THE COMPETENCY R ULE 
+OF THE UNIFORM STANDARDS OF PROFESSIONAL APPRAISAL PRACTICE.  
+ 
+ (B) (C) AN EMPLOYEE OF OR IND EPENDENT CONTRACTOR TO THE 
+APPRAISAL MANAGEMENT  COMPANY THAT PERFORM S AN APPRAISAL REVIE W 
+ON A PROPERTY LOCATED IN THE STATE SHALL BE AN APPRAISER LICENSED OR 
+CERTIFIED IN THE STATE IN WHICH  THE PROPERTY THAT IS THE  SUBJECT OF 
+THE APPRAISAL IS LOCATED STATE.  
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 17 – 
+ (C) (D) AN APPRAISAL MANAGEME NT COMPANY MAY NOT E NTER 
+INTO ANY AGREEMENTS WITH AN APPRAISER FO R THE PERFORMANCE OF  
+APPRAISALS IN CONJUN CTION WITH FEDERALLY  RELATED TRANSACTIONS  
+UNLESS IT VERIFIES THAT THE  APPRAISER IS LICENSE D OR CERTIFIED TO 
+PERFORM THE APPRAISAL UNDER THIS SUBTITLE.  
+ 
+16–5B–09.  
+ 
+ (A) A PERSON APPLYING FOR REGISTRATION AS AN A PPRAISAL 
+MANAGEMENT COMPANY S HALL CERTIFY TO THE COMMISSION ON AN ANNU AL 
+BASIS THAT IT WILL MAINTAIN A DETAILED RECORD OF:  
+ 
+  (1) EACH SERVICE REQUEST THAT IT RECEIVES; AND  
+ 
+  (2) EACH APPRAISER THAT PERFORMS THE APPRAISAL FOR THE 
+APPRAISAL MANAGEMENT COMPANY.  
+ 
+ (B) AN APPRAISAL MANAGEME NT COMPANY SHALL RET AIN THE 
+RECORDS REQUIRED UND ER SUBSECTION (A) OF THIS SECTION FOR 5 YEARS 
+AFTER AN APPRAISAL IS COMPLETED, OR 2 YEARS AFTER FINAL DISPOSITION OF 
+A JUDICIAL PRO CEEDING RELATED TO T HE ASSIGNMENT, WHICHEVER PERIOD 
+EXPIRES LATER.  
+ 
+16–5B–10.  
+ 
+ (A) AN APPRAISAL MANAGEMENT COMPANY MAY NOT: 
+ 
+  (1) KNOWINGLY FAIL TO CO MPENSATE AN APPRAISER AT A RATE  
+THAT IS REASONABLE A ND CUSTOMARY FOR APP RAISALS BEING PERFOR MED 
+WITHOUT THE SERVICES  OF AN APPRAISAL MANA GEMENT COMPANY IN TH E 
+MARKET AREA OF THE PROPERTY BEING APPRAISED;  
+ 
+  (2) KNOWINGLY INCLUDE AN Y FEES FOR PROVIDING  APPRAISAL 
+MANAGEMENT SERVICES IN THE AMOUNT THAT IT CHARGES A LENDER, CLIENT, 
+OR OTHER PERSON FOR THE COMPLETION OF AN APPRAISAL BY AN APPR AISER 
+THAT IS PART OF THE APPRAISER PANEL OF T HE APPRAISAL MANAGEM ENT 
+COMPANY; 
+ 
+  (3) KNOWINGLY FAIL TO SE PARATE AND DISCLOSE  ANY FEES 
+CHARGED TO A CLIENT BY THE APPRAISAL MAN AGEMENT COMPANY FOR THE 
+COMPLETION OF AN APPRAISAL BY AN APPRAISER FROM THE FEES CHARGED TO 
+A LENDER , CLIENT, OR ANY OTHER PERSON BY AN APPRAISAL MANA GEMENT 
+COMPANY FOR PROVIDING APPRAISAL MANAGEMENT SERVICES; OR  
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 18 – 
+  (4) (2) KNOWINGLY PROHIBIT A N APPRAISER FROM 
+RECORDING THE FEE TH AT THE APPRAISER WAS  PAID BY THE APPRAISA L 
+MANAGEMENT COMPANY F OR THE PERFORMANCE OF T HE APPRAISAL  THE 
+PROVISION OF REAL ESTATE SERVICES WITHIN THE APPRAISAL REPORT THAT IS 
+SUBMITTED BY THE APPRAISER TO THE APPRAISAL MANAGEMENT COMPANY; OR  
+ 
+  (5) KNOWINGLY FAIL TO SE PARATELY STATE THE F EES PAID TO  
+AN APPRAISER FOR APP RAISAL SERVICES AND THE FEES CHARGED BY THE 
+APPRAISAL MANAGEMENT  COMPANY FOR SERVICES  ASSOCIATED WITH THE  
+MANAGEMENT OF THE APPRAISAL PRO CESS TO A CLIENT , BORROWER, OR 
+OTHER PAYER. 
+ 
+ (B) THE COMMISSION MAY NOT BR ING DISCIPLINARY ACTION UNDER § 
+16–702.2 OF THIS TITLE OR REC OMMEND CRIMINAL SANC TIONS UNDER §  
+16–706 OF THIS TITLE BASED SOLELY ON SUBSECTION (A) OF THIS SECTION.  
+ 
+16–5B–11. 
+ 
+ (A) (1) EACH APPRAISAL MANAGE MENT COMPANY SHALL E NSURE 
+THAT APPRAISALS ARE CONDU CTED REAL ESTATE APPRAISA L SERVICES ARE 
+PROVIDED INDEPENDENTLY AND FREE FROM INAPPROPRIATE INFLUENCE AND 
+COERCION UNDER THE A PPRAISAL INDEPENDENCE STANDARDS E STABLISHED 
+UNDER SECTION 129E OF THE TRUTH IN LENDING ACT.  
+ 
+  (2) (I) AN APPRAISAL MANAGEME NT COMPANY SHALL PAY  AN 
+APPRAISER REASONABLE  AND CUSTOMARY FEES C ONSISTENT WITH THE 
+PRESUMPTIONS OF COMPLIANCE DEFINED UNDER FEDERAL LAW. 
+ 
+   (II) THE COMMISSION MAY NOT BRING DISCIP LINARY 
+ACTION UNDER § 16–702.2 OF THIS TITLE OR REC OMMEND CRIMINAL 
+SANCTIONS UNDER § 16–706 OF THIS TITLE BASED SOLELY ON SUBPARAGRAPH 
+(I) OF THIS PARAGRAPH.  
+ 
+ (B) NOTWITHSTANDING ANY O THER PROVISION OF TH IS SUBTITLE, AN 
+EMPLOYEE, A DI RECTOR, AN OFFICER , OR AN AGENT OF AN AP PRAISAL 
+MANAGEMENT COMPANY M AY NOT  AN EMPLOYEE , PARTNER, DIRECTOR, 
+OFFICER, OR AGENT OF AN APPRA ISAL MANAGEMENT COMP ANY MAY NOT 
+INFLUENCE OR ATTEMPT  TO INFLUENCE THE DEV ELOPMENT, REPORTING, 
+RESULT, OR REVIEW OF AN AP PRAISAL THROUGH COER CION, EXTORTION, 
+COLLUSION, COMPENSATION, INDUCEMENT, INTIMIDATION, BRIBERY, OR ANY 
+OTHER MEANS, INCLUDING: 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 19 – 
+  (1) COMPENSATE, COLLUDE, OR INFLUENCE , OR ATTEMPT  
+COMPENSATING, COLLUDING, OR INFLUENCING , OR ATTEMPTING  TO 
+COMPENSATE, COLLUDE, OR INFLUENCE A PERSON INVOLVED IN AN APPRAISAL 
+FOR THE PURPOSE OF C AUSING THE APPRAISED  VALUE ASSIGNED UNDER  THE 
+APPRAISAL TO THE PRO PERTY TO BE BASED ON  A FACTOR OTHER THAN THE 
+INDEPENDENT JUDGMENT OF THE APPRAISER;  
+ 
+  (2) MISCHARACTERIZE, OR SUBORN  MISCHARACTERIZING, OR 
+SUBORNING ANY MISCHARACTERIZAT ION OF , THE APPRAISED VALUE OF A 
+PROPERTY IN CONJUNCTION WITH A CONSUMER CREDIT TRANSACTION;  
+ 
+  (3) SEEK SEEKING TO INFLUENCE AN APPR AISER OR OTHERWISE 
+ENCOURAGE ENCOURAGING A TARGETED VALUE IN ORDER TO FACILITATE THE 
+MAKING OR PRICING OF A CONSUMER CREDIT TRANSACTION;  
+ 
+  (4) WITHHOLD OR THREATEN  WITHHOLDING OR THREA TENING 
+TO WITHHOLD TIMELY P AYMENT FOR AN APPRAI SAL REPORT OR FOR  
+APPRAISAL SERVICES R ENDERED THE PROVISION OF R EAL ESTATE APPRAISAL  
+SERVICES WHEN THE APPRAISAL R EPORT OR SERVICES AR E PROVIDED IN 
+ACCORDANCE WITH A CONTRACT BETWEEN THE PARTIES; 
+ 
+  (5) WITHHOLD OR THREATEN  WITHHOLDING OR THREA TENING 
+TO WITHHOLD FUTURE BUSINESS FROM AN APPRAISER;  
+ 
+  (6) DEMOTE OR TERMINATE OR THREATE N DEMOTING OR 
+TERMINATING OR THREATENING TO DEMOTE OR TERMINATE AN APPRAISER; 
+ 
+  (7) EXPRESSLY OR IMPLIED LY PROMISE PROMISING FUTURE 
+BUSINESS, PROMOTIONS, OR INCREASED COMPENSATION FOR AN APPRAISER;  
+ 
+  (8) REQUIRE REQUIRING AN APPRAISER TO INDEMNI FY AN 
+APPRAISAL MANAGEMENT  COMPANY OR HOLD AN A PPRAISAL MANAGEMENT 
+COMPANY HARMLESS FOR  ANY LIABILITY , DAMAGE, LOSSES, OR CLAIMS 
+ARISING OUT OF THE S ERVICES PROVIDED BY THE APPRAISAL MANAGE MENT 
+COMPANY, AND NOT THE SERVICES PERFORMED BY THE APPRAISER; 
+ 
+  (9) CONDITION CONDITIONING A REQUEST FOR AN APPRAISAL OR 
+THE PAYMENT OF AN APPRAISAL FEE OR SALARY OR BONUS ON: 
+ 
+   (I) AN OPINION , A CONCLUSION , OR A VALUATION TO BE  
+REACHED; OR 
+ 
+   (II) ON A PRELIMINARY ESTIMATE OR OPINION REQUES TED 
+FROM AN APPRAISER;  
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 20 – 
+ 
+  (10) REQUEST REQUESTING THAT AN APPRAISER PROVIDE: 
+ 
+   (I) AN ESTIMATED , PREDETERMINED, OR DESIRED 
+VALUATION IN AN APPRAISAL REPORT; OR  
+ 
+   (II) ESTIMATED VALUES OR COMPARABLE SALES AT ANY 
+TIME BEFORE THE APPRAISER’S COMPLETION OF AN APPRAISAL; 
+ 
+  (11) EXCEPT FOR A COPY OF THE SALES CONTRACT FOR PURCHASE 
+TRANSACTIONS, PROVIDE PROVIDING TO AN APPRAISER AN A NTICIPATED, 
+ESTIMATED, ENCOURAGED, OR DESIRED VALUE FOR A SUBJECT PROPERTY OR A 
+PROPOSED OR TARGET AMOUNT TO BE LOANED TO THE BORROWER; 
+ 
+  (12) PROVIDE PROVIDING TO AN APPRAISER , OR A PERSON 
+RELATED TO THE APPRA ISER, STOCK OR OTHER FINAN CIAL OR NONFINANCIAL 
+BENEFITS;  
+ 
+  (13) ALLOW ALLOWING THE REMOVAL OF AN AP PRAISER FROM AN 
+APPRAISER PANEL WITHOUT PRIOR WRITTEN NOTICE TO THE APPRAISER;  
+ 
+  (14) OBTAIN, USE, OR PAY  OBTAINING, USING, OR PAYING  FOR A 
+SECOND OR SUBSEQUENT  APPRAISAL, OR ORDER ORDERING AN AUTOMATED 
+VALUATION MODEL , IN CONNECTION WITH A  MORTGAGE FINANCING 
+TRANSACTION UNLESS: 
+ 
+   (I) THERE IS A REASONABL E BASIS TO BELIEVE T HAT THE 
+INITIAL APPRAISAL WA S FLAWED AND THE BAS IS IS CLEARLY AND 
+APPROPRIATELY NOTED IN THE LOAN FILE; OR  
+ 
+   (II) THE SUBSEQUENT APPRA ISAL OR AUTOMATED 
+VALUATION MODEL IS D ONE UNDER A BONA FID E PREFUNDING OR 
+POSTFUNDING APPRAISAL REVIEW OR QUALITY CONTROL PROCESS;  
+ 
+   (III) A SECOND APPRAISAL I S REQUIRED UNDER STATE OR 
+FEDERAL LAW; OR 
+ 
+   (IV) THE SECOND APPRAISAL  OR AUTOMATED VALUATI ON 
+MODEL IS ORDERED BY AN APPRAISAL MANAGEM ENT COMPANY IN RESPO NSE 
+TO A REQUEST BY A CLIENT IN ORDER TO SATISFY CLIENT VALUATION POLICIES 
+FOR THE PROPERTY BEI NG APPRAISED AND THE  SECOND APPRAISAL OR 
+AUTOMATED VALUATION MODEL IS ORDERED BY THE CLIENT PRIOR TO THE 
+COMPLETION OF THE FIRST APPRAISAL; OR  
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 21 – 
+ 
+  (15) ANY OTHER ACT THAT IMPAIRS OR ATTEMPTS IMPAIRING OR 
+ATTEMPTING TO IMPAIR AN APPRAISER’S INDEPENDENCE OR IMPARTIALITY. 
+ 
+ (C) NOTHING IN SUBSECTION  (A) OR (B) OF THIS SECTION MAY BE 
+CONSTRUED TO PROHIBI T AN APPRAISAL MANAG EMENT COMPANY FROM 
+ASKING AN APPRAISER TO: 
+ 
+  (1) CONSIDER ADDI TIONAL APPROPRIATE P ROPERTY 
+INFORMATION, INCLUDING THE CONSIDERATION OF ADDITIONAL COMPARABLE 
+PROPERTIES TO MAKE OR SUPPORT AN APPRAISAL; 
+ 
+  (2) PROVIDE FURTHER DETA IL, SUBSTANTIATION, OR 
+EXPLANATION FOR AN APPRAISER’S VALUE CONCLUSION; OR  
+ 
+  (3) CORRECT ERRORS IN AN APPRAISAL REPORT. 
+ 
+16–5B–12. 
+ 
+ AN APPRAISAL MANAGEMENT COMPANY SHALL INFORM THE COMMISSION 
+WHEN THE APPRAISAL M ANAGEMENT COMPANY HA S A REASONABLE BASIS  TO 
+BELIEVE THAT: 
+ 
+  (1) AN APPRAISER HAS: 
+ 
+  (1) (I) IS FAILING  FAILED TO COMPLY WITH THE UNIFORM 
+STANDARDS OF PROFESSIONAL APPRAISAL PRACTICE; 
+ 
+  (2) (II) IS VIOLATING VIOLATED APPLICABLE LAWS; OR  
+ 
+  (3) (III) IS ENGAGING  ENGAGED IN UNETHICAL OR 
+UNPROFESSIONAL CONDUCT; AND 
+ 
+  (2) THE APPRAISER ’S CONDUCT UNDER ITEM  (1) OF THIS 
+SECTION IS LIKELY  TO AFFECT THE VALUE ASSIGNED TO THE CONS UMER’S 
+PRINCIPAL DWELLING.  
+ 
+16–5B–13. 
+ 
+ AN APPRAISAL MANAGEME NT COMPANY COMMITS U NPROFESSIONAL 
+CONDUCT IF THE APPRAISAL MANAGEMENT COMPANY: 
+ 
+  (1) REQUIRES AN APPRAISE R TO MODIFY AN ASPEC T OF AN 
+APPRAISAL REPORT AND THE MODIFICATION R EQUESTED IS NOT RELA TED TO 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 22 – 
+SUBSTANDARD PERFORMA NCE OR NONCOMPLIANCE  WITH THE TERMS OF 
+ENGAGEMENT;  
+ 
+  (2) REQUIRES AN APPRAISE R TO PREPARE AN APPR AISAL 
+REPORT IF THE APPRAI SER HAS NOTIFIED THE APP RAISAL MANAGEMENT 
+COMPANY THAT , IN THE APPRAISER ’S OWN PROFESSIONAL J UDGMENT, THE 
+APPRAISER BELIEVES THE APPRAIS ER DOES NOT HAVE THE  NECESSARY 
+EXPERTISE FOR THE SPECIFIC GEOGRAPHIC AREA; 
+ 
+  (3) REQUIRES AN APPRAISE R TO PREPARE AN APPR AISAL 
+REPORT UNDER A TIME FRAME THAT THE APPRA ISER HAS NOTIFIED THE 
+APPRAISAL MANAGEMENT  COMPANY THAT , IN THE APPRAISER ’S OWN 
+PROFESSIONAL JUDGMENT, THE APPRAISER BELIEVES DOES NOT AF FORD THE 
+APPRAISER THE ABILIT Y TO MEET ALL THE RE LEVANT LEGAL AND 
+PROFESSIONAL OBLIGATIONS; 
+ 
+  (4) PROHIBITS OR INHIBIT S COMM UNICATION BETWEEN AN  
+APPRAISER AND A LEND ER, A REAL ESTATE LICENS EE, OR ANY OTHER PERSON 
+FROM WHOM THE APPRAI SER, IN THE APPRAISER ’S OWN PROFESSIONAL 
+JUDGMENT, BELIEVES INFORMATION WOULD BE RELEVANT; 
+ 
+  (5) REQUIRES THE APPRAISER TO DO ANYTHING TH AT DOES N OT 
+COMPLY WITH: 
+ 
+   (I) THE UNIFORM STANDARDS OF PROFESSIONAL 
+APPRAISAL PRACTICE; OR 
+ 
+   (II) ANY ASSIGNMENT CONDI TIONS AND CERTIFICAT IONS 
+REQUIRED BY THE CLIENT; OR  
+ 
+  (6) MAKES ANY PORTION OF  THE APPRAISER ’S FEE OR THE 
+APPRAISAL MANAGEMENT  COMPANY’S FEE  CONTINGENT ON A FAVO RABLE 
+OUTCOME, INCLUDING: 
+ 
+   (I) A LOAN CLOSING; OR 
+ 
+   (II) A SPECIFIC DOLLAR AM OUNT BEING ACHIEVED BY THE 
+APPRAISER IN THE APPRAISAL REPORT; OR 
+ 
+  (7) REQUESTS, FOR THE PURPOSE OF FACILITATING A MORTGAGE 
+LOAN TRANSACTION: 
+ 
+   (I) A BROKER PRICE OPINION; OR 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 23 – 
+ 
+   (II) ANY OTHER REAL PROPE RTY PRICE OR VALUE  
+ESTIMATION THAT DOES NOT QUALIFY AS AN APPRAISAL. 
+ 
+16–5B–14.  
+ 
+ (A) EXCEPT IN CASES OF BR EACH OF CONTRACT OR SUBSTANDARD 
+PERFORMANCE OF SERVI CES, AN APPRAISAL MANAGEM ENT COMPANY SHALL  
+PAY AN APPRAISER FOR  THE COMPLETION OF AN  APPRAISAL OR VALUATI ON 
+ASSIGNMENT WITHIN 60 DAYS AFTER THE APPRA ISER PROVIDES THE 
+COMPLETED APPRAISAL OR VALUATION STUDY T O THE APPRAISAL 
+MANAGEMENT COMPANY OR ITS ASSIGNEE.  
+ 
+ (B) THE COMMISSION MAY NOT BR ING DISCIPLINARY ACTION UNDER § 
+16–702.2 OF THIS TITLE OR REC OMMEND CRIMINAL SANC TIONS UNDER §  
+16–706 OF THIS TITLE BASED SOLELY ON SUBSECTION (A) OF THIS SECTION.  
+ 
+16–5B–15.  
+ 
+ (A) AN APPRAISAL MANAGEME NT COMPANY MAY NOT C HANGE A 
+COMPLETED APPRAISAL REPORT SUBMITTED BY AN APPRAISER BY: 
+ 
+  (1) PERMANENTLY REMOVING  THE APPRAISER ’S SIGNATURE OR 
+SEAL; OR 
+ 
+  (2) ADDING INFORMATION T O, OR REMOVING INFORMAT ION 
+FROM, THE APPRAISAL REPORT  WITH AN INTENT TO CH ANGE THE VALUATION 
+CONCLUSION. 
+ 
+ (B) (1) AN APPRAISAL MANAGEME NT COMPANY MAY NOT R EQUIRE 
+AN APPRAISER TO PROVIDE THE APPRAISAL MANAGEMENT COMPANY WITH THE 
+APPRAISER’S DIGITAL SIGNATURE OR SEAL. 
+ 
+  (2) SUBJECT TO THE RESTRI CTIONS IN THE UNIFORM 
+STANDARDS OF PROFESSIONAL APPRAISAL PRACTICE, AN APPRAISER MAY 
+VOLUNTARILY PROVIDE THE APPRAISER ’S DIGITAL SIGNATURE TO ANOTHER 
+PERSON. 
+ 
+16–5B–16. 
+ 
+ (A) THE COMMISSION SHALL ISSU E A UNIQUE REGISTRAT ION NUMBER 
+TO EACH APPRAISAL MA NAGEMENT COMPANY THA T IS REGISTERED IN T HIS 
+STATE. 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 24 – 
+ (B) THE COMMISSION SHALL PUBLISH ANNUALLY A LIST OF APPRAISAL 
+MANAGEMENT COMPANIES. 
+ 
+ (C) AN APPRAISAL MANAGEME NT COMPANY SHALL DIS CLOSE THE 
+COMPANY’S REGISTRATION NUMBE R ON ALL PRINT AND ELECTR ONIC 
+ADVERTISING, INCLUDING ANY ELECTRONIC ADVERTISING OR COMMUNICATION 
+VIA THE INTERNET ANY INSTRUMENT UTILI ZED BY THE APPRAISAL  
+MANAGEMENT COMPANY TO PROCURE APPRAISAL SERVICES IN THIS STATE. 
+ 
+16–5B–17. 
+ 
+ (A) EXCEPT WITHIN 30 DAYS AFTER AN APPRAI SER IS FIRST ADDED T O 
+THE APPRAISER PANEL OF AN APPRAISAL MANA GEMENT COMPANY , AN 
+APPRAISAL MANAGEMENT  COMPANY MAY NOT REMO VE AN APPRAISER FROM  
+ITS APPRAISER PANEL, OR OTHERWISE REFUSE TO ASSIGN REQUESTS FOR REAL 
+ESTATE APPRAISAL SERVICES TO AN APPRAISER, WITHOUT: 
+ 
+  (1) NOTIFYING THE APPRAI SER IN WRITING OF TH E REASONS 
+WHY THE APPRAISER IS BEING REMOVED FROM T HE APPRAISER PANEL O F THE 
+APPRAISAL MANAGEMENT COMPANY;  
+ 
+  (2) IDENTIFYING THE ILLE GAL CONDUCT , VIOLATION OF THE 
+UNIFORM STANDARDS OF PROFESSIONAL APPRAISAL PRACTICE, OR 
+VIOLATION OF STATE LICENSING STAND ARDS, OR SU BSTANDARD 
+PERFORMANCE OR VIOLA TIONS OF CONTRACTUAL  TERMS BETWEEN THE 
+APPRAISER AND THE APPRAISAL MANAGEMENT COMPANY THAT THE APPRAISAL 
+MANAGEMENT COMPANY H AS A REASONABLE BASI S TO BELIEVE THAT TH E 
+APPRAISER HAS ENGAGED IN; AND  
+ 
+  (3) PROVIDING AN OPPORTU NITY FOR THE APPRAISE R TO 
+RESPOND.  
+ 
+ (B) (1) AN APPRAISER THAT IS REMOVED FROM THE APP RAISER 
+PANEL OF AN APPRAISA L MANAGEMENT COMPANY  FOR ALLEGED ILLEGAL 
+CONDUCT, A VIOLATION OF THE UNIFORM STANDARDS OF PROFESSIONAL 
+APPRAISAL PRACTICE, OR A VIOLATION OF STATE LICENSING STANDARDS MAY 
+FILE A COMPLAINT WITH THE COMMISSION FOR A REVIEW OF THE DECISION OF 
+THE APPRAISAL MANAGEMENT COMPANY. 
+ 
+  (2) THE COMMISSION’S REVIEW UNDER PARAG RAPH (1) OF THIS 
+SUBSECTION IS LIMITED TO DETERMINING WHETHER: 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 25 – 
+   (I) THE APPRAI SAL MANAGEMENT COMPA NY HAS 
+COMPLIED WITH SUBSECTION (A) OF THIS SECTION; AND  
+ 
+   (II) THE APPRAISER HAS COMMITTED A VIOLATION OF: 
+ 
+    1. STATE LAW; OR  
+ 
+    2. THE UNIFORM STANDARDS OF PROFESSIONAL 
+APPRAISAL PRACTICE.  
+ 
+ (C) (1) IF AN APPRAISER FILES A COMPLAINT AGAINST AN APPRAISAL 
+MANAGEMENT COMPANY U NDER SUBSECTION (B) OF THIS SECTION , THE 
+COMMISSION SHALL ADJUDICATE THE COMPLAINT WITHIN 180 DAYS SCHEDULE 
+A HEARING WITHIN A R EASONABLE TIME, NOT EXCEEDING 1 YEAR, AFTER THE 
+COMPLAINT IS FILED. 
+ 
+  (2) THE TIME SPECIFIED UN DER PARAGRAPH (1) OF THIS 
+SUBSECTION MAY BE EX TENDED FOR GOOD CAUS E BY THE COMMISSION ON 
+WRITTEN NOTICE TO THE PARTIES.  
+ 
+ (D) IF AFTER OPPORTUNITY FOR HEARING AND REVI EW, THE 
+COMMISSION DETERMINES  THAT AN APPRAISAL MANAGEMENT  COMPANY 
+ACTED IMPROPERLY IN REMOVING AN APPRAISE R FROM THE APPRAISER  
+PANEL, OR THAT AN APPRAISER  DID NOT COMMIT A VIO LATION OF STATE LAW 
+OR A VIOLATION OF TH E UNIFORM STANDARDS OF PROFESSIONAL APPRAISAL 
+PRACTICE, THE COMMISSION SHALL ORDER THAT AN APPRAISER BE RESTORED 
+TO THE APPRAISER PAN EL OF THE APPRAISAL MANAGEMENT COMPANY T HAT 
+WAS THE SUBJECT OF THE COMPLAINT. 
+ 
+ (E) IF THE COMMISSION FINDS THAT  THE APPRAISAL MANAGE MENT 
+COMPANY ACTED IMPROP ERLY IN REMOVING THE  APPRAISER FROM THE 
+APPRAISER PANEL, AN APPRAISAL MANAGEMENT COMPANY MAY NOT:  
+ 
+  (1) REDUCE THE NUMBER OF  REAL ESTATE APPRAISA L 
+ASSIGNMENTS THE COMPANY GIVES TO AN APPRAISER; OR 
+ 
+  (2) PENALIZE THE APPRAISER IN ANY OTHER MANNER. 
+ 
+16–5B–18.  
+ 
+ THE COMMISSION MAY ADOPT REGULATIONS NECESSARY TO IMPLEMENT, 
+ADMINISTER, AND ENFORCE THIS SUBTITLE.  
+ 
+16–5B–19. 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 26 – 
+ 
+ SUBJECT TO THE EVALUA TION AND REESTABLISH MENT PROVISIONS OF  
+THE MARYLAND PROGRAM EVALUATION ACT, THE SUBTITLE AND ALL  
+REGULATIONS ADOPTED UNDER THIS SUBTITLE SHALL TERMINATE AND  BE OF 
+NO EFFECT AFTER JULY 1, 2022. 
+ 
+16–601. 
+ 
+ (a) Subject to the provisions of this section, the Commission shall start 
+proceedings under § 16 –701 [or], § 16 –701.1, OR § 16–701.2 of this title on a 
+complaint made to the Commission by any person. 
+ 
+ (b) (1) A complaint shall: 
+ 
+   (i) be in writing; and 
+ 
+   (ii) state specifically the facts on which the complaint is based. 
+ 
+  (2) If a complaint is made by any person other than the Commission, 
+the complaint shall be made under oath by the person who submits the complaint. 
+ 
+  (3) A complaint may be accompanied by documentary or other 
+evidence. 
+ 
+ (c) The Commission shall investigate each complaint submitted to the 
+Commission if the complaint: 
+ 
+  (1) alleges facts that establish a prima facie case that is groun ds for 
+disciplinary action under § 16–701 [or], § 16–701.1, OR § 16–701.2 of this title; and 
+ 
+  (2) meets the requirements of this section. 
+ 
+ (d) (1) On conclusion of the investigation, the Commission shall 
+determine if there is a reasonable basis to belie ve that there are grounds for 
+disciplinary action under § 16 –701 [or], § 16 –701.1, OR § 16–701.2 of this title 
+against an applicant or licensee. 
+ 
+  (2) (i) If the Commission finds a reasonable basis as provided 
+under paragraph (1) of this subsection, the C ommission shall act on the complaint as 
+provided under § 16–602 of this subtitle. 
+ 
+   (ii) If the Commission does not find a reasonable basis as 
+provided under paragraph (1) of this subsection, the Commission shall dismiss the 
+complaint. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 27 – 
+16–602. 
+ 
+ (a) Except as otherwise provided in § 10 –226 of the State Government 
+Article, before the Commission takes any final action under § 16 –701 [or], § 16–701.1, 
+OR § 16–701.2 of this title, it shall give the individual against whom the action is 
+contemplated an opportunity for a hearing before: 
+ 
+  (1) the Commission; or 
+ 
+  (2) the Hearing Board for proceedings under § 16–211 of this title. 
+ 
+ (b) The Commission shall give notice and hold the hearing in accordance 
+with Title 10, Subtitle 2 of the State Government Article. 
+ 
+ (c) The Commission may administer oaths in connection with any proceeding 
+under this section. 
+ 
+ (d) The hearing notice to be given to the individual shall be sent by certified 
+mail to the last known address of the individual at least 10 days before the hearing. 
+ 
+ (e) The individual may be represented at the hearing by counsel. 
+ 
+ (f) (1) The Commission may issue subpoenas in connection with any 
+proceeding under this section. 
+ 
+  (2) If a person fails to comply with a subpoena issued under this 
+subsection, on petition of the Commission, a circuit court may compel compliance with 
+the subpoena. 
+ 
+ (g) If, after due notice, the individual against whom the action is 
+contemplated fails or refuses to appear, nevertheless the Commission may hear and 
+determine the matter. 
+ 
+16–701.2. 
+ 
+ (A) SUBJECT TO THE HEARING PROVISIONS OF § 16–602 OF THIS TITLE, 
+THE COMMISSION MAY DENY R EGISTRATION TO ANY A PPLICANT FOR 
+REGISTRATION AS AN A PPRAISAL MANAGEMENT COMPANY, REPRIMAND ANY 
+REGISTERED APPRAISAL  MANAGEMENT COMPANY , OR SUSPEND OR REVOKE  
+THE REGISTRATION OF AN APPRAISAL MANAGEM ENT COMPANY IF THE 
+APPLICANT OR REGISTRANT: 
+ 
+  (1) FRAUDULENTLY OR DECE PTIVELY OBTAINS OR A TTEMPTS TO 
+OBTAIN REGISTRATION FOR THE APPLICANT OR REGISTRANT OR FOR ANOTHER; 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 28 – 
+  (2) FRAUDULENTLY OR DECEPTIVELY USES A REGISTRATION; 
+ 
+  (3) UNDER THE LAWS OF TH E UNITED STATES OR ANY STATE I S 
+CONVICTED OF: 
+ 
+   (I) A FELONY; OR 
+ 
+   (II) A MISDEMEANOR THAT I S DIRECTLY RELATED T O THE 
+FITNESS AND QUALIFIC ATIONS OF THE REGIST RANT TO PROVIDE APPR AISAL 
+MANAGEMENT SERVICES;  
+ 
+  (3) (4) VIOLATES OR ATTEMPTS TO VIOLATE ANY PROVISION OF 
+THIS TITLE; OR 
+ 
+  (4) (5) VIOLATES OR ATTEMPTS  TO VIOLATE ANY REGUL ATION 
+ADOPTED UNDER THIS TITLE; OR 
+ 
+  (6) VIOLATES § 14–127 OF THE REAL PROPERTY ARTICLE. 
+ 
+ (B) (1) INSTEAD OF OR IN ADDITION TO  REPRIMANDING A 
+REGISTRANT OR SUSPEN DING OR REVOKING A R EGISTRATION UNDER TH IS 
+SECTION, THE COMMISSION MAY IMPOSE  A PENALTY NOT EXCEED ING $25,000 
+FOR EACH VIOLATION. 
+ 
+  (2) TO DETERMINE THE AMOUNT OF THE PENALTY IMPOSED, THE 
+COMMISSION SHALL CONSIDER: 
+ 
+   (I) THE SERIOUSNESS OF THE VIOLATION; 
+ 
+   (II) THE HARM CAUSED BY THE VIOLATION; 
+ 
+   (III) THE GOOD FAITH OF THE REGISTRANT; AND 
+ 
+   (IV) ANY HISTORY OF PREVI OUS VIOLATIONS BY TH E 
+REGISTRANT. 
+ 
+  (3) THE COMMISSION SHALL PAY ANY PENALTY  COLLECTED 
+UNDER THIS SUBSECTION INTO THE GENERAL FUND OF THE STATE. 
+ 
+ (C) THE COMMISSION SHALL CONSIDER THE FOLLOWING FACTS IN THE 
+GRANTING, DENIAL, RENEWAL, SUSPENSION, OR REVOCATION OF A 
+REGISTRATION OR THE REPRIMAND OF A REGISTRANT WHEN AN APPLICANT OR 
+REGISTRANT IS CONVIC TED OF A FELONY OR A  MISDEMEANOR DESCRIBED IN 
+SUBSECTION (A)(3) OF THIS SECTION: 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 29 – 
+ 
+  (1) THE NATURE OF THE CRIME; 
+ 
+  (2) THE RELATIONSHIP OF THE CRIME TO THE ACT IVITIES 
+AUTHORIZED BY THE REGISTRATION; 
+ 
+  (3) WITH RESPECT TO A FE LONY, THE RELEVANCE OF THE  
+CONVICTION TO THE FI TNESS AND QUALIFICAT ION OF THE APPLICANT  OR 
+REGISTRANT TO PROVIDE APPRAISAL MANAGEMENT SERVICES; 
+ 
+  (4) THE LENGTH OF TIME SINCE THE CONVICTION; AND 
+ 
+  (5) THE BEHAVIOR AND ACT IVITIES OF THE APPLI CANT OR 
+REGISTRANT BEFORE AND AFTER THE CONVICTION.  
+ 
+Article – Business Regulation 
+ 
+2–106.7. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE 
+MEANINGS INDICATED. 
+ 
+  (2) “COMMISSION” MEANS THE STATE COMMISSION OF REAL 
+ESTATE APPRAISERS AND HOME INSPECTORS. 
+ 
+  (3) “FUND” MEANS THE APPRAISAL MANAGEMENT COMPANY 
+STATE COMMISSION OF REAL ESTATE APPRAISERS AND HOME INSPECTORS 
+FUND. 
+ 
+ (B) (1) THERE IS AN APPRAISAL MANAGEMENT COMPANY A STATE 
+COMMISSION OF REAL ESTATE APPRAISERS AND HOME INSPECTORS FUND IN 
+THE DEPARTMENT. 
+ 
+  (2) THE FUND IS A SPECIAL , NONLAPSING FUND THAT  IS NOT 
+SUBJECT TO § 7–302 OF THE STATE FINANCE AND PROCUREMENT ARTICLE.  
+ 
+ (C) THE FUND CONSISTS OF FEES  COLLECTED BY THE COMMISSION 
+AND DISTRIBUTED TO T HE FUND UNDER § 16–5B–04 TITLE 16 OF THE 
+BUSINESS OCCUPATIONS AND PROFESSIONS ARTICLE.  
+ 
+ (D) THE FUND SHALL BE USED TO  COVER THE COMMISSION’S ACTUAL 
+DOCUMENTED DIRECT AN D INDIRECT COSTS OF REGISTERING AND  
+REGULATING APPRAISAL  MANAGEMENT COMPANIES  UNDER TITLE 16, 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 30 – 
+SUBTITLE 5B OF THE BUSINESS OCCUPATIONS AND PROFESSIONS ARTICLE 
+FULFILLING THE STATUTORY AND REGULATORY DUTIES OF THE COMMISSION. 
+ 
+ (E) THE SECRETARY OR A DESIGN EE OF THE SECRETARY SHALL 
+ADMINISTER THE FUND.  
+ 
+ (F) THE LEGISLATIVE AUDITOR SHALL AUDIT T HE ACCOUNTS AND 
+TRANSACTIONS OF THE FUND AS PROVIDED IN § 2–1220 OF THE STATE 
+GOVERNMENT ARTICLE. 
+ 
+ (G) AT THE END OF EACH FI SCAL YEAR , ANY UNSPENT  AND 
+UNENCUMBERED PORTION OF THE FUND IN EXCESS OF $100,000 SHALL 
+REVERT TO THE GENERAL FUND OF THE STATE. 
+ 
+ (H) ANY INVESTMENT EARNINGS OF THE FUND SHALL BE CREDITED TO 
+THE GENERAL FUND.  
+ 
+2–106.8. 
+ 
+ (A) IN THIS SECTION , “COMMISSION” MEANS THE STATE COMMISSION 
+OF REAL ESTATE APPRAISERS AND HOME INSPECTORS. 
+ 
+ (B) IN CONSULTATION WITH THE COMMISSION, THE SECRETARY SHALL 
+CALCULATE ANNUALLY T HE DIRECT AND  INDIRECT COSTS ATTRI BUTABLE TO  
+ADMINISTERING TITLE 16, SUBTITLE 5B OF THE BUSINESS OCCUPATIONS AND 
+PROFESSIONS ARTICLE THE COMMISSION. 
+ 
+ (C) THE BEGINNING ON JULY 1, 2011, THE COMMISSION SHALL 
+ESTABLISH FEES BASED ON THE CALCULATIONS PROVIDED BY THE SECRETARY 
+UNDER THIS SECTION. 
+ 
+ (D) EACH FEE ESTABLISHED BY THE COMMISSION MAY NOT BE  
+INCREASED ANNUALLY B Y MORE THAN 12.5% OF THE EXISTING AND 
+CORRESPONDING FEE OF THE COMMISSION. 
+ 
+ (E) THE FEES ESTABLISHED FOR EACH PROFESSION REGULATED UNDER 
+TITLE 16 OF THE BUSINESS OCCUPATIONS AND PROFESSIONS ARTICLE SHALL 
+BE SET SO AS TO PROD UCE FUNDS TO APPROXIMATE THE COST OF REG ULATING 
+EACH PROFESSION.  
+ 
+Article – State Government 
+ 
+8–403. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 31 – 
+ (b) Except as otherwise provided in subsection (a) of this section, on or before 
+the evaluation date for the following governmental activities or units, an evaluation 
+shall be made of the following governmental activities or units and the statutes and 
+regulations that relate to the governmental activities or units: 
+ 
+  (1) Acupuncture Board, State (§ 1A –201 of the Health Occupations 
+Article: July 1, 2014); 
+ 
+  (2) Amusement Ride Safety, State Advisory Board (§ 3 –303 of the 
+Business Regulation Article: July 1, 2013); 
+ 
+  (3) Apprenticeship and Training Council (§ 11 –403 of the Labor and 
+Employment Article: July 1, 2013); 
+ 
+  (4) Architects, State Board of (§ 3 –201 of the Business Occupations 
+and Professions Article: July 1, 2012); 
+ 
+  (5) Athletic Commission, State (§ 4 –201 of the Business Regulation 
+Article: July 1, 2020); 
+ 
+  (6) Athletic Training Advisory Committee (§ 14 –5D–04 of the Health 
+Occupations Article: July 1, 2012); 
+ 
+  (7) Audiologists, Hearing Aid Dispensers, and Speech –Language 
+Pathologists, State Board of Examiners for (§ 2–201 of the Health Occupations Article: 
+July 1, 2015); 
+ 
+  (8) Banking Board (§ 2 –201 of the Financial Institutions Article: July 
+1, 2011); 
+ 
+  (9) Barbers, State Board of (§ 4 –201 of the Business Occupations and 
+Professions Article: July 1, 2020); 
+ 
+  (10) Boiler Rules, Board of (§ 12 –904 of the Public Safety Article: July 
+1, 2013); 
+ 
+  (11) Cemetery Oversight, Office of (§ 5 –201 of the Business Regulation 
+Article: July 1, 2012); 
+ 
+  (12) Chiropractic and Massage Therapy Examiners, State Board of (§ 
+3–201 of the Health Occupations Article: July 1, 2021); 
+ 
+  (13) Collection Agency Licensing Board, State (§ 7 –201 of the Business 
+Regulation Article: July 1, 2011); 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 32 – 
+  (14) Cosmetologists, State Board of (§ 5 –201 of the Business 
+Occupations and Professions Article: July 1, 2020); 
+ 
+  (15) Counselors and Therapists, State Board of Professional (§ 17 –201 
+of the Health Occupations Article: July 1, 2018); 
+ 
+  (16) Dental Examiners, State Board of (§ 4 –201 of the Health 
+Occupations Article: July 1, 2020); 
+ 
+  (17) Dietetic Practice, State Board of (§ 5 –201 of th e Health 
+Occupations Article: July 1, 2014); 
+ 
+  (18) Electricians, State Board of Master (§ 6 –201 of the Business 
+Occupations and Professions Article: July 1, 2012); 
+ 
+  (19) Electrology Practice Committee (§ 8 –6B–05 of the Health 
+Occupations Article: July 1, 2012); 
+ 
+  (20) Elevator Safety Review Board (§§ 12 –819 through 12 –841 of the 
+Public Safety Article: July 1, 2013); 
+ 
+  (21) Engineers, State Board for Professional (§ 14 –201 of the Business 
+Occupations and Professions Article: July 1, 2012); 
+ 
+  (22) Engineers, State Board of Stationary (§ 6.5 –201 of the Business 
+Occupations and Professions Article: July 1, 2013); 
+ 
+  (23) Environmental Sanitarians, State Board of (§ 11 –201 of the 
+Environment Article: July 1, 2012); 
+ 
+  (24) Financial Regulation, Office of the Commissioner of (§ 2–101 of the 
+Financial Institutions Article: July 1, 2011); 
+ 
+  (25) Foresters, State Board of (§ 7–201 of the Business Occupations and 
+Professions Article: July 1, 2014); 
+ 
+  (26) Health Care Commission, Maryland (§ 19 –103 of the Heal th – 
+General Article: July 1, 2017); 
+ 
+  (27) Health Services Cost Review Commission, State (§ 19 –202 of the 
+Health – General Article: July 1, 2017); 
+ 
+  (28) Heating, Ventilation, Air –Conditioning, and Refrigeration 
+Contractors, State Board of (§ 9A –201 of the Business Regulation Article: July 1, 
+2012); 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 33 – 
+  (29) Home Improvement Commission, Maryland (§ 8 –201 of the 
+Business Regulation Article: July 1, 2011); 
+ 
+  (30) Horse Industry Board, Maryland (§ 2 –701 of the Agriculture 
+Article: July 1, 2015); 
+ 
+  (31) Individual Tax Preparers, State Board of (§ 21 –201 of the Business 
+Occupations and Professions Article: July 1, 2015); 
+ 
+  (32) Insurance Administration (§§ 2 –101 and 2 –103 of the Insurance 
+Article: July 1, 2012); 
+ 
+  (33) Interior Designers, State Board of Cer tified (§ 8 –201 of the 
+Business Occupations and Professions Article: July 1, 2013); 
+ 
+  (34) Labor and Industry, Division of (Title 2 of the Labor and 
+Employment Article: July 1, 2013); 
+ 
+  (35) Land Surveyors, State Board for Professional (§ 15 –201 of the 
+Business Occupations and Professions Article: July 1, 2023); 
+ 
+  (36) Landscape Architects, State Board of Examiners of (§ 9 –201 of the 
+Business Occupations and Professions Article: July 1, 2023); 
+ 
+  (37) Law Examiners, State Board of (§ 10 –201 of the Busine ss 
+Occupations and Professions Article: July 1, 2019); 
+ 
+  (38) Maryland–Bred Race Fund Advisory Committee (§ 11 –531 of the 
+Business Regulation Article: July 1, 2013); 
+ 
+  (39) mold remediation services, licensing and regulation of (§ 8 –701 of 
+the Business Regulation Article: July 1, 2015); 
+ 
+  (40) Morticians and Funeral Directors, State Board of (§ 7 –201 of the 
+Health Occupations Article: July 1, 2017); 
+ 
+  (41) Nursing, State Board of (§ 8–201 of the Health Occupations Article: 
+July 1, 2012); 
+ 
+  (42) Nursing Home Administrators, State Board of Examiners of (§  
+9–201 of the Health Occupations Article: July 1, 2012); 
+ 
+  (43) Occupational Safety and Health Advisory Board (§ 5 –302 of the 
+Labor and Employment Article: July 1, 2013); 
+ 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 34 – 
+  (44) Occupational The rapy Practice, State Board of (§ 10 –201 of the 
+Health Occupations Article: July 1, 2014); 
+ 
+  (45) Optometry, State Board of Examiners in (§ 11 –201 of the Health 
+Occupations Article: July 1, 2022); 
+ 
+  (46) Pharmacy, State Board of (§ 12 –201 of the Health Oc cupations 
+Article: July 1, 2012); 
+ 
+  (47) Physical Therapy Examiners, State Board of (§ 13 –201 of the 
+Health Occupations Article: July 1, 2021); 
+ 
+  (48) Physician Assistant Advisory Committee (§ 15 –201 of the Health 
+Occupations Article: July 1, 2012); 
+ 
+  (49) Physicians, State Board of (§ 14 –201 of the Health Occupations 
+Article: July 1, 2012); 
+ 
+  (50) Pilots, State Board of (§ 11 –201 of the Business Occupations and 
+Professions Article: July 1, 2021); 
+ 
+  (51) Plumbing, State Board of (§ 12 –201 of the Busine ss Occupations 
+and Professions Article: July 1, 2022); 
+ 
+  (52) Podiatric Medical Examiners, State Board of (§ 16 –201 of the 
+Health Occupations Article: July 1, 2011); 
+ 
+  (53) Polysomnography Professional Standards Committee (§ 14 –5C–05 
+of the Health Occupations Article: July 1, 2012); 
+ 
+  (54) Prevailing Wage Rates, Advisory Council on (§ 17 –203 of the State 
+Finance and Procurement Article: July 1, 2013); 
+ 
+  (55) Psychologists, State Board of Examiners of (§ 18 –201 of the Health 
+Occupations Article: July 1, 2012); 
+ 
+  (56) Public Accountancy, State Board of (§ 2 –201 of the Business 
+Occupations and Professions Article: July 1, 2014); 
+ 
+  (57) Racing Commission, State (§ 11 –201 of the Business Regulation 
+Article: July 1, 2013); 
+ 
+  (58) Radiation Oncology/Therapy Technologists, Medical Radiation 
+Technologists, and Nuclear Medicine Technologists Advisory Committee (§ 14 –5B–05 
+of the Health Occupations Article: July 1, 2012); 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 269 
+ 
+– 35 – 
+  (59) REAL ESTATE APPRAISA L MANAGEMENT COMPANI ES, 
+REGISTRATION AND REG ULATION OF (§ 16–5B–103 OF THE BUSINESS 
+OCCUPATIONS AND PROFESSIONS ARTICLE: JULY 1, 2021); 
+ 
+  [(59)] (60) Real Estate Appraisers and Home Inspectors, State 
+Commission of (§ 16 –201 of the Business Occupations and Professions Article: July 1, 
+2012); 
+ 
+  [(60)] (61) Real Estate Commission, State (§ 17 –201 of the Business 
+Occupations and Professions Article: July 1, 2011); 
+ 
+  [(61)] (62) Residential Child Care Program Professionals, State Board 
+for Certification of (§ 20–202 of the Health Occupations Article: July 1, 2013); 
+ 
+  [(62)] (63) Respiratory Care Professional Standards Committee, State 
+(§ 14–5A–05 of the Health Occupations Article: July 1, 2012); 
+ 
+  [(63)] (64) security systems technicians, licensing and regulation of (§ 
+18–201 of the Business Occupations and Professions Article: July 1, 2015); 
+ 
+  [(64)] (65) Social Work Examiners, State Board of (§ 19 –201 of the 
+Health Occupations Article: July 1, 2013); 
+ 
+  [(65)] (66) Standardbred Race Fund Advisory Committee, Maryland (§ 
+11–625 of the Business Regulation Article: July 1, 2013); 
+ 
+  [(66)] (67) Veterinary Medical Examiners, State Board of (§ 2 –302 of 
+the Agriculture Article: July 1, 2020); 
+ 
+  [(67)] (68) Waterworks and Waste Systems Operators, State Board of 
+(§ 12–201 of the Environment Article: July 1, 2020); and 
+ 
+  [(68)] (69) Well Drillers, State Board of (§ 13 –201 of the Environment 
+Article: July 1, 2020). 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the fees set forth in Title 
+16, Subtitles 3, 3A, 5, and 5A of the Business Occupations and Professions Article in 
+effect on June 30, 2011, shall remain in full force and effect until the fees authorized to 
+be set by the State Commission of Real Estate Appraisers and Home Inspectors under 
+this Act are adopted and become effective. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That, beginning July 1, 2011, 
+the fees established for each profession regulated under Title 16 of the Business 
+Occupations and Professions Article shall approximate the cost of regulating each 
+profession. 
+
+Ch. 269 2011 LAWS OF MARYLAND  
+ 
+– 36 – 
+ 
+ SECTION 4. 3. AND BE IT FURTHER ENACTED, That  this Act shall take 
+effect July 1, 2011.  
+ 
+Approved by the Governor, May 10, 2011.
