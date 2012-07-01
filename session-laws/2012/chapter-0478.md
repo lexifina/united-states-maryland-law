@@ -1,0 +1,326 @@
+# Chapter 478 (2012) — Income Tax Credit – Security Clearance Expenses Clearances – Employer Costs
+
+MARTIN O'MALLEY, Governor Ch. 478 
+ 
+– 1 – 
+Chapter 478 
+(Senate Bill 296) 
+ 
+AN ACT concerning 
+ 
+Income Tax Credit – Security Clearance Expenses Clearances – Employer 
+Costs 
+ 
+FOR the purpose of allowing an individual or a corporation to claim a credit against 
+the State income tax for certain costs incurred to obtain federal security 
+clearances and to construct or renovate certain sensitive compartmented 
+information facilities ; requiring the Department of Business and Economic 
+Development to provide an application process for the credit at least a certain 
+number of times each fiscal year; providing for the total amount of credit 
+certificates that may be issued during a certain ap plication period; providing for 
+the distribution of credit certificates  providing for applications to the 
+Department of Business and Economic Development for approval of the credit 
+and certification by the Department to taxpayers of approved credit amounts ; 
+limiting the total amount of credits that the Department may approve for any 
+calendar year to a certain amount; requiring the Department to approve a 
+prorated credit for each applicant if the total amount applied for exceeds the 
+maximum that may be appro ved; requiring certain individuals or certain 
+corporations to file amended tax returns in a certain manner to claim a certain 
+tax credit; providing for the carryforward of the credit; providing that the total 
+amount of credits that may be claimed may not e xceed the amount of 
+certificates issued to the individual or corporation; requiring the Department to 
+notify the Comptroller of the maximum amount of each credit certificate; 
+requiring the Comptroller to transfer the amount stated in the credit certificate  
+from a certain Reserve Fund to the General Fund; establishing the Security 
+Clearance Income Tax Credit Reserve Fund as a special, nonlapsing fund; 
+requiring the Secretary of Business and Economic Development to administer 
+the Fund; requiring the State Tre asurer to hold the Fund and the Comptroller 
+to account for the Fund; specifying the contents of the Fund; specifying the 
+purpose for which the Fund may be used; providing for the investment of money 
+in and expenditures from the Fund; requiring the Governor  to make certain 
+appropriations in certain fiscal years; requiring the Department, in consultation 
+with the Comptroller, to adopt certain regulations; requiring the Department to 
+report to the Governor and the General Assembly on or before a certain date 
+each year; defining certain terms; providing for the application of this Act; and 
+generally relating to a credit against the State income tax for certain costs 
+incurred to obtain related to federal security clearances. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Tax – General 
+
+Ch. 478 2012 LAWS OF MARYLAND  
+ 
+– 2 – 
+Section 10–204(a) and 10–305(a) 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume and 2011 Supplement) 
+ 
+BY adding to 
+ Article – Tax – General 
+Section 10–204(j) and 10–731 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume and 2011 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Tax – General 
+Section 10–305(d) 
+ Annotated Code of Maryland 
+ (2010 Replacement Volume and 2011 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Tax – General 
+ 
+10–204. 
+ 
+ (a) To the extent excluded from federal adjusted gross income, the amounts 
+under this section are added to the federal adjusted gross income of a resident to 
+determine Maryland adjusted gross income. 
+ 
+ (J) THE ADDITION UNDER SUBSECTION (A) OF THIS SECTION INCLUDES 
+ANY AMOUNT DEDUCTED FOR THE COSTS INCURRED T O OBTAIN A FEDERAL  
+SECURITY CLEARANCE COSTS, AS DEFINED UNDER § 10–731 OF THIS TITLE, FOR 
+SECURITY CLEARANCE A DMINISTRATIVE EXPENSE S AND CONSTRUCTION A ND 
+EQUIPMENT COSTS INCU RRED TO CONSTRUCT OR  RENOVATE A SENSITIVE  
+COMPARTMENTED INFORMATION FACILITY IF THE AN AMOUNT IS INCLUDED I N 
+THE APPLICATION FOR A CREDIT CERTIFICATE UNDER § 10–731 OF THIS TITLE. 
+ 
+10–305. 
+ 
+ (a) To the extent excluded from federal taxable income, the amounts under 
+this section are added to the federal taxable income of a corporation to determine 
+Maryland modified income. 
+ 
+ (d) The addition under subsection (a) of this section includes the additions 
+required for an individual under: 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 478 
+ 
+– 3 – 
+  (1) § 10–204(b) of this title (Dividends and interest from another state 
+or local obligation); 
+ 
+  (2) § 10–204(c)(2) of this title (Federal tax–exempt income); 
+ 
+  (3) § 10–204(e) of this title (Oil percentage depletion allowance); [and] 
+ 
+  (4) § 10 –204(i) of this title (Deduction for qualified production 
+activities income); AND 
+ 
+  (5) § 10–204(J) OF THIS TITLE (DEDUCTION FOR COSTS  
+INCURRED TO OBTAIN A  FEDERAL SECURITY CLE ARANCE FOR SECURITY 
+CLEARANCE ADMINISTRATIVE EXPENSES AND CONSTRUCTION AND EQUIPMENT 
+COSTS INCURRED TO CONSTRUCT OR RENOVATE A SENSITIVE COMPARTMENTED 
+INFORMATION FACILITY). 
+ 
+10–731. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE 
+MEANINGS INDICATED. 
+ 
+  (2) “COSTS” MEANS THE COS TS TO AN INDIVIDUAL OR 
+CORPORATION FOR: 
+ 
+   (I) SECURITY CLEARANCE A DMINISTRATIVE EXPENS ES 
+INCURRED WITH REGARD TO AN EMPLOYEE IN THE STATE INCLUDING, BUT NOT 
+LIMITED TO: 
+ 
+    1. PROCESSING APPLICATI ON REQUESTS FOR 
+CLEARANCES FOR EMPLOYEES IN THE STATE; 
+ 
+    2. MAINTAINING, UPGRADING, OR INSTALLING 
+COMPUTER SYSTEMS IN THE STATE REQUIRED TO OBT AIN FEDERAL SECURITY  
+CLEARANCES; AND 
+ 
+    3. TRAINING EMPLOYEES I N THE STATE TO 
+ADMINISTER THE APPLICATION PROCESS; AND 
+ 
+   (II) CONSTRUCTION AND EQU IPMENT COSTS INCURRED TO 
+CONSTRUCT OR RENOVAT E A SENSITIVE COMPAR TMENTED INFORMATION 
+FACILITY (“SCIF”) LOCATED IN THE STATE AS REQUIRED BY THE FEDERAL 
+GOVERNMENT.  
+ 
+
+Ch. 478 2012 LAWS OF MARYLAND  
+ 
+– 4 – 
+  (2) (3) “DEPARTMENT” MEANS THE DEPARTMENT OF 
+BUSINESS AND ECONOMIC DEVELOPMENT. 
+ 
+  (3) “RESERVE FUND” MEANS THE SECURITY CLEARANCE 
+INCOME TAX CREDIT RESERVE FUND ESTABLISHED UNDER SUBSECTION (E) OF 
+THIS SECTION. 
+ 
+  (4) “SECRETARY” MEANS THE SECRETARY OF BUSINESS AND 
+ECONOMIC DEVELOPMENT. 
+ 
+ (B) (1) THREE TIMES EACH FISC AL YEAR THE DEPARTMENT SHALL 
+ALLOW AN INDIVIDUAL OR CORPORATION TO APPLY FOR CREDIT CERTIFICATES 
+FOR THE COSTS INCURRED TO OBTAIN FEDERAL SECURITY CLEARANCES. 
+ 
+  (2) (I) EXCEPT AS PROVIDED IN  SUBPARAGRAPH (II) OF THIS 
+PARAGRAPH, DURING EACH APPLICAT ION PERIOD , THE TOTAL AMOUNT OF  
+CREDIT CERTIF ICATES THE DEPARTMENT MAY ISSUE MAY NOT EXCEED  
+ONE–THIRD OF THE AMOUNT APPROPRIATED IN THE STATE BUDGET TO THE  
+RESERVE FUND. 
+ 
+   (II) IF THE AGGREGATE CRED IT AMOUNTS UNDER THE  
+CREDIT CERTIFICATES ISSUED DURING THE AP PLICATION PERIOD TOT AL LESS 
+THAN THE TO TAL AMOUNT THE DEPARTMENT MAY ISSUE UNDER 
+SUBPARAGRAPH (I) OF THIS PARAGRAPH, ANY EXCESS AMOUNT SH ALL REMAIN 
+IN THE RESERVE FUND AND MAY BE ISSUE D UNDER CREDIT CERTI FICATES 
+DURING THE NEXT APPLICATION PERIOD. 
+ 
+  (3) IF THE TOTAL AMOUNT O F CREDITS SOUGHT DU RING THE  
+APPLICATION PERIOD E XCEED THE AMOUNT AUT HORIZED TO BE ISSUED , THE 
+DEPARTMENT SHALL APPROVE CREDIT CERTIFICATES IN AMOUNTS THAT ARE  
+ 
+ (B) SUBJECT TO THE LIMITA TIONS OF THIS SECTIO N, FOR A TAXABLE 
+YEAR BEGINNING AFTER  DECEMBER 31, 2012, BUT BEFORE JANUARY 1, 2019 
+2017, AN INDIVIDUAL OR A C ORPORATION MAY CLAIM  CREDITS AGAINST THE 
+STATE INCOME TAX FOR: 
+ 
+  (1) SECURITY CLEARANCE A DMINISTRATIVE E XPENSES, NOT TO 
+EXCEED $100,000; AND 
+ 
+  (2) (I) SUBJECT TO SUBPARAGRAPH (II) OF THIS PARAGRAPH, 
+CONSTRUCTION AND EQU IPMENT COSTS INCURRE D TO CONSTRUCT OR 
+RENOVATE A SINGLE SCIF IN AN AMOUNT EQUAL T O THE LESSER OF 50% OF 
+THE COSTS OR $100,000. 
+
+ MARTIN O'MALLEY, Governor Ch. 478 
+ 
+– 5 – 
+ 
+   (II) THE TOTAL AMOUNT OF CONS TRUCTION AND 
+EQUIPMENT COSTS INCURRED TO CONSTRUCT OR  RENOVATE MULTIPLE SCIFS 
+FOR WHICH AN INDIVID UAL OR A CORPORATION  IS ELIGIBLE TO CLAIM  AS A 
+CREDIT AGAINST THE STATE INCOME TAX IS $250,000. 
+ 
+ (C) (1) BY SEPTEMBER 15 OF THE CALENDAR YEAR FOLLOWING THE 
+END OF THE TAXABLE Y EAR IN WHICH THE COS TS WERE INCURRED , AN 
+INDIVIDUAL OR A CORP ORATION SHALL SUBMIT  AN APPLICATION TO TH E 
+DEPARTMENT FOR THE CR EDITS ALLOWED UNDER SUBSECTION (B)(1) AND (2) 
+OF THIS SECTION. 
+ 
+  (2) (I) THE TOTAL AMOUNT O F CREDITS APPROVED B Y THE 
+DEPARTMENT UNDER SUBS ECTION (B) OF THIS SECTION MAY NOT EXCEED 
+$2,000,000 FOR ANY CALENDAR YEAR. 
+ 
+   (II) IF THE TOTAL AMOUNT O F CREDITS APPLIED FO R BY 
+ALL INDIVIDUALS AND CORPORATIONS UNDER S UBSECTION (B) OF THIS 
+SECTION EXCEEDS THE MAXIMUM SPECIFIED UN DER SUBPARAGRAPH (I) OF 
+THIS PARAGRAPH , THE DEPARTMENT SHALL APPR OVE A CREDIT UNDER 
+SUBSECTION (B) OF THIS SECTION FOR EACH APPLICANT IN AN AMOUNT E QUAL 
+TO THE PRODUCT OF MU LTIPLYING THE CREDIT  APPLIED FOR BY THE 
+APPLICANT TIMES A FRACTION: 
+ 
+    1. THE NUMERATOR OF WHI CH IS THE MAXIMUM 
+SPECIFIED UNDER SUBPARAGRAPH (I) OF THIS PARAGRAPH; AND 
+ 
+    2. THE DENOMINAT OR OF WHICH IS THE T OTAL OF 
+ALL CREDITS APPLIED FOR BY ALL APPLICANT S UNDER SUBSECTION (B) OF 
+THIS SECTION IN THE CALENDAR YEAR. 
+ 
+  (3) BY DECEMBER 15 OF THE CALENDAR YEAR  FOLLOWING THE 
+END OF THE TAXABLE Y EAR IN WHICH THE COS TS WERE INCURRED , THE 
+DEPARTMENT SHALL CERTIFY TO THE INDIVIDUAL OR CO RPORATION THE 
+AMOUNT OF TAX CREDIT S APPROVED BY THE DEPARTMENT FOR THE 
+INDIVIDUAL OR CORPORATION UNDER THIS SECTION. 
+ 
+  (4) TO CLAIM THE APPROVED  CREDITS ALLOWED UNDE R THIS 
+SECTION, AN INDIVIDUAL OR A CORPORATION SHALL: 
+ 
+   (I) FILE AN AMENDED INCO ME TAX RETURN FOR TH E 
+TAXABLE YEAR IN WHICH THE COSTS WERE INCURRED; AND 
+ 
+
+Ch. 478 2012 LAWS OF MARYLAND  
+ 
+– 6 – 
+   (II) ATTACH A COPY OF THE  DEPARTMENT’S 
+CERTIFICATION OF THE APPROVED CREDIT AMOUNT TO THE AMENDED IN COME 
+TAX RETURN . IN PROPORTION TO THE  VALUE OF THE CREDIT CERTIFICA TES 
+APPLIED FOR DURING THE APPLICATION PERIOD. 
+ 
+ (C) (D) (1) SUBJECT TO THE LIMITA TIONS OF THIS SECTIO N, AN 
+INDIVIDUAL OR CORPOR ATION MAY CLAIM A CR EDIT AGAINST THE STATE 
+INCOME TAX IN THE AM OUNT STATED IN THE C REDIT CERTIFICATE APPROVED 
+BY THE SECRETARY FOR COSTS AS PROVIDED UNDER THIS SECTION. 
+ 
+  (2) IF THE CREDIT ALLOWED  FOR ANY TAXABLE YEAR  UNDER 
+THIS SECTION EXCEEDS  THE TOTAL TAX OTHERW ISE DUE, AN INDIVIDUAL OR 
+CORPORATION MAY APPL Y THE EXCESS AS A CR EDIT AGAINST THE STATE 
+INCOME TAX FOR SUCCEED ING TAXABLE YEARS UN TIL THE FULL AMOUNT OF 
+THE EXCESS IS USED. 
+ 
+ (D) (1) THE TOTAL AMOUNT OF C REDITS AN INDIVIDUAL  OR 
+CORPORATION MAY CLAI M MAY NOT EXCEED THE  AMOUNT OF THE CREDIT  
+CERTIFICATES ISSUED TO THE INDIVIDUAL OR CORPORATION. 
+ 
+  (2) (I) WITHIN 15 DAYS AFTER THE END O F EACH  
+APPLICATION PERIOD, THE DEPARTMENT SHALL NOTI FY THE COMPTROLLER 
+OF THE MAXIMUM AMOUN T STATED IN EACH CRE DIT CERTIFICATE ISSU ED 
+DURING THE APPLICATION PERIOD. 
+ 
+   (II) THE COMPTROLLER SHALL TRA NSFER AN AMOUNT  
+EQUAL TO THE CREDIT AMOUNT STATED IN THE  CREDIT CERTIFICATE F ROM 
+THE RESERVE FUND TO THE GENERAL FUND. 
+ 
+ (E) (1) THERE IS A SECURITY CLEARANCE INCOME TAX CREDIT 
+RESERVE FUND. 
+ 
+  (2) THE PURPOSE OF THE RESERVE FUND IS TO PROVIDE A  
+BUDGETARY LIMIT ON T HE AMO UNT OF TAX CREDITS T HE DEPARTMENT MAY 
+ISSUE EACH FISCAL YEAR. 
+ 
+  (3) THE SECRETARY SHALL ADMINISTER THE RESERVE FUND. 
+ 
+  (4) (I) THE RESERVE FUND IS A SPECIAL , NONLAPSING FUND 
+THAT IS NOT SUBJECT TO § 7–302 OF THE STATE FINANCE AND PROCUREMENT 
+ARTICLE. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 478 
+ 
+– 7 – 
+   (II) THE STATE TREASURER SHALL HOLD THE RESERVE 
+FUND SEPARATELY , AND THE COMPTROLLER SHALL ACC OUNT FOR THE  
+RESERVE FUND. 
+ 
+  (5) (I) THE RESERVE FUND CONSISTS OF MONE Y 
+APPROPRIATED IN THE STATE BUDGET TO THE RESERVE FUND. 
+ 
+   (II) FOR EACH OF FISCAL YE AR 2014 AND FISCAL YEAR  
+2015, THE GOVERNOR SHALL APPROP RIATE AT LEAST $6,000,000 TO THE  
+RESERVE FUND. 
+ 
+  (6) THE RESERVE FUND MAY BE USED ONLY  TO REIMBURSE THE 
+GENERAL FUND FOR THE AMOUNT O F CREDIT CERTIFICATE S ISSUED UNDER  
+THIS SECTION. 
+ 
+  (7) (I) THE STATE TREASURER SHALL INVES T THE MONEY OF  
+THE RESERVE FUND IN THE SAME MANN ER AS OTHER STATE MONEY MAY BE  
+INVESTED. 
+ 
+   (II) ANY INVESTMENT EARNIN GS OF THE RESERVE FUND 
+SHALL BE CREDITED TO THE GENERAL FUND OF THE STATE. 
+ 
+ (F) (E) THE DEPARTMENT, IN CONSULTATION WITH  THE 
+COMPTROLLER, SHALL ADOPT REGULATI ONS TO CARRY OUT THE  PROVISIONS 
+OF THIS SECTION AND TO SPECIFY THE C OSTS ELIGIBLE FOR TH E INCOME TAX 
+CREDIT. 
+ 
+ (G) (F) ON OR BEFORE DECEMBER 31 OF EACH YEAR , THE 
+DEPARTMENT SHALL REPORT TO THE GOVERNOR AND, IN ACCORDANCE WITH § 
+2–1246 OF THE STATE GOVERNMENT ARTICLE, THE GENERAL ASSEMBLY ON 
+THE NUMBER OF CREDIT CERTIFICATES ISSUED CREDITS CERTIFIED  IN THE 
+PREVIOUS FISCAL CALENDAR YEAR. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this  Act shall take effect 
+July 1, 2012, and shall be applicable to all taxable years beginning after December 31, 
+2011.  
+ 
+Approved by the Governor, May 22, 2012.
