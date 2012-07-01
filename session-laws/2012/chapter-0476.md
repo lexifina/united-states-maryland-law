@@ -1,0 +1,304 @@
+# Chapter 476 (2012) — Education – Core Content Areas – Accountability Program
+
+MARTIN O'MALLEY, Governor Ch. 476 
+ 
+– 1 – 
+Chapter 476 
+(Senate Bill 293) 
+ 
+AN ACT concerning 
+ 
+Education – Core Content Areas – Accountability Program  
+ 
+FOR the purpose of requiring the State Board of Education and the State 
+Superintendent of Schools to assist each county board of education to establish 
+certain goals and objectives that conform with certain objectives for subject 
+areas that include science  and social studies; requiring each public school to 
+survey current student achievement in science and social studies; requiring the 
+State Board and the State Superintendent to design and  implement certain 
+assessment programs in certain subjects and requiring the social studies  
+assessment program programs to provide certain information and feedback ; 
+requiring certain grade band assessments and end –of–course assessments to be 
+established, i mplemented, implemented and administered annually at certain 
+levels by a certain school year; requiring the State Department of Education to 
+conduct a certain statewide survey of public schools and public school teachers; 
+requiring the Department to compil e and publish the survey results on the 
+Department’s Web site;  requiring county boards of education to include certain 
+information in the boards’ comprehensive master plans and updates to the 
+plans; requiring the State Board to develop and implement certai n  
+State–specific assessments by a certain school year if certain determinations are 
+made regarding certain middle school and high school level assessments; 
+requiring the Governor to include a certain appropriation in the fiscal year 2014 
+State budget bill  if a certain amount of funding to administer a certain 
+Maryland high school assessment is not provided in the fiscal year 2013 State 
+budget bill; prohibiting implementation of certain provisions of this Act under 
+certain circumstances; defining a certain term; and generally relating to an 
+education accountability program for certain core content areas. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Education 
+Section 5–401(a) and (b)(1) 
+ Annotated Code of Maryland 
+ (2008 Replacement Volume and 2011 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Education 
+Section 5–401(c) and 7–203 
+ Annotated Code of Maryland 
+ (2008 Replacement Volume and 2011 Supplement) 
+ 
+
+Ch. 476 2012 LAWS OF MARYLAND  
+ 
+– 2 – 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+5–401. 
+ 
+ (a) (1) In this section the following words have the meanings indicated. 
+ 
+  (2) “Local performance standards” means standards for student and 
+school performance developed by a county board. 
+ 
+  (3) “Plan” means a comprehensive master plan. 
+ 
+  (4) “State performance standards” means standards for student and 
+school performance approved by the State Board. 
+ 
+  (5) “Update” means an annual update to a county board’s 
+comprehensive master plan. 
+ 
+ (b) (1) Each county board shall develop and implement a comprehensive 
+master plan that describes the goals, objectives, and strategies that will be used to 
+improve student achievement and meet State performance standards and local 
+performance standards in each segment of the student population. 
+ 
+ (c) The plan or update shall include: 
+ 
+  (1) Goals and objectives as required under subsections (d) through (f) 
+of this section that are aligned with State performance standards and local 
+performance standards; 
+ 
+  (2) Implementation strategies for meeting goals and objectives; 
+ 
+  (3) Methods for measuring progress toward meeting goals and 
+objectives; 
+ 
+  (4) Time lines for implementation of the strategies for meeting goals 
+and objectives; 
+ 
+  (5) Time lines for meeting goals and objectives; 
+ 
+  (6) A description of the alignment of the county board’s budget with 
+goals, objectives, and strategies for improving student achievement; 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 476 
+ 
+– 3 – 
+  (7) The impact of the proposed goals, objectives, and implementation 
+strategies on public school facilities and capital improvements that may be needed to 
+implement the plan or update; [and] 
+ 
+  (8) A DESCRIPTION OF HOW T HE COUNTY BOARD PLAN S TO 
+ENSURE AND MEASURE T HE ACADEMIC PROFICIE NCY OF STUDENTS IN T HE 
+CORE ACADEMIC SUBJEC TS LISTED IN § 7–203 OF THIS ARTICLE AT V ARIOUS 
+POINTS DURING THE EL EMENTARY AND SECONDA RY EDUCATION OF THE 
+STUDENTS; AND  
+ 
+  [(8)] (9) Any other information required by the State 
+Superintendent. 
+ 
+7–203. 
+ 
+ (a) The State Board, the State Superintendent, each county board, and each 
+public school shall implement a program of education accountability for the operation 
+and management of the public schools. 
+ 
+ (b) (1) IN THIS SUBSECTION , “GRADE BAND ASSESSMEN T” MEANS 
+ONE ASSESSMENT OF A MIDDLE SCHOOL STUDEN T’S KNOWL EDGE IN A CORE 
+ACADEMIC SUBJECT AREA DURING GRADES 6 THROUGH 8. 
+ 
+  (2) The education accountability program shall include the following: 
+ 
+  (1) (I) The State Board and the State Superintendent shall assist 
+each county board to establish educational goals and objectives that conform with 
+statewide educational objectives for subject areas including reading, writing, [and] 
+mathematics, SCIENCE, AND SOCIAL STUDIES; 
+ 
+  (2) (II) With the assistance of its county board, each public school 
+shall survey current student achievement in reading, language, mathematics, 
+SCIENCE, SOCIAL STUDIES, and other areas to assess its needs; 
+ 
+  (3) (III) (I) 1. THE STATE BOARD AND THE STATE 
+SUPERINTENDENT SHALL DESIGN AND IMPLEMENT ASSESSMENT PROGRAMS IN 
+READING, LANGUAGE, MATHEMATICS, SCIENCE, AND SOCIAL STUDIES THAT 
+INCLUDE WRITTEN RESPONSES; 
+ 
+   (II) 2. THE SOCIAL STUDIES  ASSESSMENT PROGRAM 
+REQUIRED IN THIS SUBSECTION SHALL:  
+ 
+    1. A. PROVIDE INFORMATION N EEDED TO IMPROVE 
+PUBLIC SCHOOLS BY EN HANCING THE LEARNING  GAINS OF STUDENTS AN D 
+
+Ch. 476 2012 LAWS OF MARYLAND  
+ 
+– 4 – 
+ACADEMIC MASTERY OF THE SKILLS AND KNOWL EDGE SET FORTH IN TH E 
+STATE’S ADOPTED SOCIAL STU DIES CURRICULA AS DELINEATED  OR COMMON 
+CORE CURRICULA; AND  
+ 
+    2. B. INFORM THE PUBLIC ANN UALLY OF THE 
+EDUCATIONAL PROGRESS  MADE IN SOCIAL STUDIES  AT THE SCHOOL , LOCAL 
+SCHOOL SYSTEM, AND STATE LEVELS; AND  
+ 
+    C. PROVIDE TIMELY FEEDBA CK TO SCHOOLS AND 
+TEACHERS FOR THE PUR POSES OF ADAPTING TH E INSTRUCTIONAL PROG RAM 
+AND MAKING PLACEMENT DECISIONS FOR STUDENTS; AND  
+ 
+   (II) 3. BEGINNING IN THE 2014–2015 SCHOOL YEAR , 
+THE FOLLOWING ASSESS MENTS SHALL BE ESTABLISHED, IMPLEMENTED, 
+IMPLEMENTED AND ADMINISTERED ANNUALLY:  
+ 
+    1. AT THE ELEMENTARY AND  MIDDLE SCHOOL  
+LEVELS, A STATEWIDE, COMPREHENSIVE, GRADE BAND ASSESSMENT PROGRAM 
+THAT MEASURES THE LE ARNING GAINS OF EACH  PUBLIC SCHOOL STUDEN T 
+TOWARDS ACHIEVING MASTERY OF THE STANDARDS SET FORTH IN THE STATE’S 
+ADOPTED SOCIAL STUDIES CURRICULA; AND  
+ 
+    A. AT THE MIDDLE SCHOOL LEVEL, A STATEWIDE , 
+COMPREHENSIVE, GRADE BAND ASSESSMEN T PROGRAM THAT MEASU RES THE 
+LEARNING GAINS OF EA CH PUBLIC SCHOOL STU DENT TOWARDS ACHIEVI NG 
+MASTERY OF THE STAND ARDS SET FORTH IN TH E COMMON CORE CURRICUL A 
+OR THE STATE’S ADOPTED CURRICULA FOR THE CORE CONTENT  AREAS OF 
+READING, LANGUAGE, MATHEMATICS, SCIENCE, AND SOCIAL STUDIES; AND  
+ 
+    2. B. AT THE HIGH SCHOOL LE VEL, A STATEWIDE , 
+STANDARDIZED, END–OF–COURSE ASSESSMENT TH AT IS ALIGNED WITH AND 
+THAT MEASURES EACH PUBLIC SCHOOL STUDENT’S SKILLS AND KNOWLEDGE OF 
+THE STATE’S ADOPTED GOVERNMENT CURRICULA CURRICULA FOR THE CO RE 
+CONTENT AREAS OF REA DING, LANGUAGE, MATHEMATICS, SCIENCE, AND 
+SOCIAL STUDIES;  
+ 
+  [(3)] (4) (IV) Each public school shall establish as the basis for its 
+assessment of its needs, project goals and objectives that are in keeping with the goals 
+and objectives established by its county board and the State Board; 
+ 
+  [(4)] (5) (V) With the assistance of its county board, the State 
+Board, and the State Superintendent, each public school shall develop programs to 
+meet its needs on the basis of the priorities it sets; 
+
+ MARTIN O'MALLEY, Governor Ch. 476 
+ 
+– 5 – 
+ 
+  [(5)] (6) (VI) Evaluation programs shall be developed at the same 
+time to determine if the goals and objectives are being met; and 
+ 
+  [(6)] (7) (VII) A reevaluation of programs, goals, and objectives shall 
+be undertaken regularly. 
+ 
+  (3) (I) AFTER THE 2014–2015 SCHOOL YEAR , THE STATE 
+BOARD SHALL DETERMINE  WHETHER THE ASSESSME NTS AT THE MIDDLE 
+SCHOOL AND HIGH SCHOOL LEVELS REQUIRED UNDER PARAGRAPH (2)(III)3 OF 
+THIS SUBSECTION ADEQ UATELY MEASURE THE S KILLS AND KNOWLEDGE SET 
+FORTH IN THE STATE’S ADOPTED CURRICULA FOR THE CORE CONTENT  AREAS 
+OF READING, LANGUAGE, MATHEMATICS, SCIENCE, AND SOCIAL STUDIES. 
+ 
+   (II) IF THE STATE BOARD MAKES A DETERMINATION UNDER 
+SUBPARAGRAPH (I) OF THIS PARAGRAPH TH AT AN ASSESSMENT DOE S NOT 
+ADEQUATELY MEASURE T HE SKILLS AND KNOWLE DGE SET FORTH IN THE  
+STATE’S ADOPTED CURRICULA FOR A CORE CONTENT A REA, THE DEPARTMENT 
+SHALL DEVELOP A STATE–SPECIFIC ASSESSMENT IN THAT CORE CONTENT AREA 
+TO BE IMPLEMENTED IN THE 2016–2017 SCHOOL YEAR.  
+ 
+ (c) National standardized testing may not be the only measure for 
+evaluating educational accountability. 
+ 
+ (d) The Department shall assist each county b oard to establish an education 
+accountability program by providing: 
+ 
+  (1) Guidelines for development and implementation of the program by 
+the county boards; and 
+ 
+  (2) Assistance and coordination where it is needed and requested by 
+the county boards. 
+ 
+ (E) (1) THE DEPARTMENT SHALL SURV EY A STATEWIDE , 
+REPRESENTATIVE SAMPLE OF PUBLIC SCHOOLS AND PUBLIC SCHOOL TEACHERS 
+ANNUALLY TO MEASURE:  
+ 
+   (I) THE AMOUNT OF INSTRUC TIONAL TIME SPENT ON  
+SOCIAL STUDIES AND SCIENCE INSTRUCTION IN ELEMENTARY SCHOOLS;  
+ 
+   (II) THE AVAILABILITY AND USE OF APPROPRIATE 
+INSTRUCTIONAL RESOURCES AND TEACHING TEC HNOLOGY IN SOCIAL ST UDIES 
+AND SCIENCE CLASSROOMS;  
+ 
+
+Ch. 476 2012 LAWS OF MARYLAND  
+ 
+– 6 – 
+   (III) THE AVAILABILITY AND USE OF APPROPRIATE 
+PROFESSIONAL DEVELOPMENT FOR SOCIAL STUD IES AND SCIENCE TEAC HERS; 
+AND  
+ 
+   (IV) THE NUMBER OF SECONDA RY SCHOOL SOCIAL STU DIES 
+AND SCIENCE CLASSES THAT ARE TAUGHT BY TEACHERS WHO ARE:  
+ 
+    1. CERTIFIED IN THE SUBJECT BEING TAUGHT; AND 
+ 
+    2. NOT CERTIFIED IN THE SUBJECT BEING TAUGHT.  
+ 
+  (2) THE DEPARTMENT SHALL: 
+ 
+   (I) COMPILE THE RESULTS O F THE SURVEY CONDUCT ED 
+UNDER PARAGRAPH (1) OF THIS SUBSECTION; AND  
+ 
+   (II) PUBLISH THE RESULTS O N THE DEPARTMENT’S WEB 
+SITE.  
+ 
+ (e) (F)  The State Superintendent shall send the Governor and, subject to §  
+2–1246 of the State Governme nt Article, the General Assembly a report each January 
+that includes: 
+ 
+  (1) Documentation of the progress of the Department, the county 
+boards, and each public school in this State towards their respective goals and 
+objectives; and 
+ 
+  (2) Recommendations for legislation that the State Board and the 
+State Superintendent consider necessary to improve the quality of education in this 
+State. 
+ 
+ (f) (G)  On the recommendation of the State Superintendent, the State 
+Board shall include in its annual budget request  the funds it considers necessary to 
+carry out the provisions of this section. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That if funding is not provided 
+in the fiscal year 2013 State budget bill (Chapter 148 (S.B. 150) of the Acts of the 
+General Assembly of 2012) in an amount sufficient to administer the Maryland high 
+school assessment for government to meet the requirements of this Act, the Governor 
+shall include an appropriation in the fiscal year 2014 State budget bill in an amount 
+sufficient to administer the Maryland high school assessment for government to meet 
+the requirements of this Act. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That notwithstanding §  
+7–203(b) of the Education Article, as enacted by Section 1 of this Act, if the State 
+
+ MARTIN O'MALLEY, Governor Ch. 476 
+ 
+– 7 – 
+Board of Educatio n has not adopted an assessment to measure the common core 
+curricula before July 30, 2014, then the requirements of § 7 –203(b)(2)(iii)3A and (3)(i) 
+for middle school assessments, as enacted by Section 1 of this Act , may not be 
+implemented until the first day of school in the school year that follows the adoption of 
+an assessment to measure the common core curricula by the State Board.  
+ 
+ SECTION 2. 4. AND BE IT FURTHER ENACTED, That this Act shall take 
+effect July 1, 2012.  
+ 
+ 
+Approved by the Governor, May 22, 2012.
