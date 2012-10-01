@@ -1,0 +1,238 @@
+# Chapter 225 (2012) — Health Occupations – Public Disclosure of Professional Credentials and Reports on Advertising Regulations and Policies
+
+MARTIN O'MALLEY, Governor Ch. 225 
+ 
+– 1 – 
+Chapter 225 
+(House Bill 957) 
+ 
+AN ACT concerning 
+ 
+Health Occupations – Public Disclosure of Professional Credentials and 
+Reports on Advertising Regulations and Policies 
+ 
+FOR the purpose of requiring certain advertisements for health care services to 
+identify and fully spell out the license or certification of certain health care 
+practitioners; prohibiting a certain advertisement from being misleading; 
+specifying what const itutes a misleading advertisement under this Act; 
+requiring certain health care practitioners to disclose the practitioner’s 
+licensure or certification by wearing a certain identification tag; providing for 
+the application of a certain provision of this Ac t; providing that health care 
+practitioners that fail to comply with certain provisions of this Act are subject to 
+certain disciplinary actions; authorizing the appropriate regulatory board to 
+investigate an alleged violation of certain provisions of this Act; requiring 
+certain regulatory boards to adopt certain regulations;  prohibiting a physician 
+from making certain representations to the public under certain circumstances; 
+authorizing the Board to approve a certain certifying board if the certifying 
+board requires certain physicians to meet certain qualifications;  altering the 
+authority of a physician to advertise; defining certain terms;  requiring certain 
+health occupation boards to submit certain information related to advertising by 
+health care practit ioners to certain committees of the General Assembly on or 
+before a certain date;  and generally relating to the public disclosure of 
+professional credentials by health care practitioners. 
+ 
+BY adding to 
+ Article – Health Occupations 
+Section 1 –701 through 1–705 to be under the new subtitle “Subtitle 7. Public  
+Disclosure of Professional Credentials” 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2011 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Health Occupations 
+Section 14–503 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2011 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+
+Ch. 225 2012 LAWS OF MARYLAND  
+ 
+– 2 – 
+Article – Health Occupations 
+ 
+SUBTITLE 7. PUBLIC DISCLOSURE OF PROFESSIONAL CREDENTIALS. 
+ 
+1–701. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS  
+INDICATED. 
+ 
+ (B) “ADVERTISEMENT” MEANS ANY PRINTED , ELECTRONIC, OR ORAL  
+COMMUNICATION OR STA TEMENT THAT INCLUDES  THE NAME OF A HEALTH  
+CARE PRACTITIONER IN RELATION TO: 
+ 
+  (1) THE HEALTH CARE PRACT ITIONER’S PRACTICE OR  
+PROFESSION; OR 
+ 
+  (2) THE HEALTH CARE FACIL ITY AT WHICH THE HEA LTH CARE  
+PRACTITIONER IS EMPLOYED, VOLUNTEERS, OR OTHERWISE PROVIDES HEALTH 
+CARE SERVICES. 
+ 
+ (C) “HEALTH CARE ENTITY ” MEANS A BUSINESS ENTITY THAT  
+PROVIDES HEALTH CARE SERVICES FOR THE: 
+ 
+  (1) TESTING, DIAGNOSIS, OR TREATMENT OF HUMAN DISEASE OR 
+DYSFUNCTION; OR 
+ 
+  (2) DISPENSING OF DRUGS , MEDICAL DEVICES , MEDICAL 
+APPLIANCES, OR MEDICAL GOODS FOR THE TREATMENT OF HUMAN DISEASE OR 
+DYSFUNCTION. 
+ 
+ (E) “HEALTH CARE PRACTITIO NER” MEANS A PERSON WHO I S 
+LICENSED, CERTIFIED, OR OTHERWISE AUTHORI ZED UNDER THIS ARTIC LE TO 
+PROVIDE HEALTH CARE SERVICES IN THE ORDI NARY COURSE OF BUSIN ESS, 
+PRACTICE, OR THE PROFESSION. 
+ 
+ (F) “HEALTH CARE SERVICE ” MEANS MEDICAL PROCED URES, TESTS, 
+AND SERVICES PROVIDE D TO A PATIENT BY OR  THROUGH A HEALTH CAR E 
+ENTITY. 
+ 
+1–702. 
+ 
+ (A) AN ADVERTISEMENT FOR HEALTH CARE SERVICES  THAT NAMES A  
+HEALTH CARE PRACTITIONER: 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 225 
+ 
+– 3 – 
+  (1) SHALL IDENTIFY AND FU LLY SPELL OUT THE LI CENSE OR  
+CERTIFICATION HELD BY THE HEALTH CARE PRACTITIONER; AND 
+ 
+  (2) MAY NOT BE MISLEADING. 
+ 
+ (B) AN ADVERTISEMENT IS M ISLEADING FOR THE PU RPOSES OF  
+SUBSECTION (A) OF THIS SECTION IF T HE HEALTH CARE PRACT ITIONER 
+KNOWINGLY AND WILLFU LLY INCLUDES IN THE ADVERTISEMENT A  
+COMMUNICATION OR REPRESENTATION THAT: 
+ 
+  (1) MISSTATES OR FALSELY DESCRIBES THE HEALTH  CARE 
+PRACTITIONER’S PROFESSION , SKILLS, TRAINING, EXPERTISE, EDUCATION, 
+LICENSURE, OR CERTIFICATION; OR 
+ 
+  (2) HOLDS THE HEALTH CARE  PRACTITIONER OUT AS HAVING 
+SKILLS, TRAINING, EXPERTISE, EDUCATION, LICENSURE, OR CERTIFICATION  
+THAT THE HEALTH CARE PRACTITIONER DOES NOT HAVE. 
+ 
+1–703. 
+ 
+ (A) THIS SECTION DOES NOT APPLY TO A HEALTH CA RE PRACTITIONER 
+WHO WORKS IN A NONPA TIENT CARE SETTING O R WHO DOES NOT DIREC TLY 
+INTERACT WITH PATIENTS. 
+ 
+ (B) A HEALTH CARE PRACTITI ONER WHO PROVIDES HE ALTH CARE  
+SERVICES SHALL DISCLOSE THE HEALTH CARE PRACTITIONER’S LICENSURE OR 
+CERTIFICATION BY WEA RING AN IDENTIFICATI ON TAG DURING A PATI ENT 
+ENCOUNTER. 
+ 
+ (C) THE IDENTIFICATION TA G RE QUIRED TO BE WORN UN DER 
+SUBSECTION (B) OF THIS SECTION SHAL L INCLUDE, IN A FONT SIZE THAT CAN 
+BE EASILY READ BY A PATIENT, THE FOLLOWING: 
+ 
+  (1) THE FIRST AND LAST NA ME OF THE HEALTH CAR E 
+PRACTITIONER; AND 
+ 
+  (2) THE FULL SPELLING OF  THE TYPE OF LICENSE OR 
+CERTIFICATION HELD BY THE HEALTH CARE PRACTITIONER. 
+ 
+1–704. 
+ 
+ EACH REGULATORY BOARD  UNDER THIS ARTICLE S HALL ADOPT  
+REGULATIONS TO IMPLEMENT THIS SUBTITLE. 
+ 
+
+Ch. 225 2012 LAWS OF MARYLAND  
+ 
+– 4 – 
+1–705. 
+ 
+ (A) A HEALTH CARE PRACTITI ONER WHO FAILS TO CO MPLY WITH THE  
+PROVISIONS OF THIS SUBTITLE SHALL BE SUBJECT TO DISCIPLINARY ACTION BY 
+THE APPROPRIATE REGULATORY BOARD. 
+ 
+ (B) THE APPROPRIATE REGUL ATORY BOARD MAY INVE STIGATE AN  
+ALLEGED VIOLATION OF  THIS SUBTITLE IN ACC ORDANCE WITH THE  
+INVESTIGATIVE AUTHORITY GRANTED UNDER THIS ARTICLE. 
+ 
+14–503. 
+ 
+ (A) A PHYSICIAN MAY NOT RE PRESENT TO THE PUBLI C, THROUGH AN 
+ADVERTISEMENT, THAT THE PHYSICIAN IS CERTIFIED BY A PUB LIC OR PRIVATE 
+BOARD, INCLUDING A MULTIDISCIPLINARY BOARD, OR THAT THE PHYSICIA N IS 
+BOARD CERTIFIED UNLESS: 
+ 
+  (1) THE ADVERTISEMENT INCLUDES PHYSICIAN DISCLOSES THE 
+FULL NAME OF THE BOARD FROM WHICH THE PHYSICIAN IS CERTIFIED AND THE 
+NAME OF THE SPECIALT Y OR SUBSPECIALTY IN  WHICH THE PHYSICIAN IS 
+CERTIFIED; AND 
+ 
+  (2) THE CERTIFYING BOARD MEETS ONE OF THE FOL LOWING 
+REQUIREMENTS: 
+ 
+   (I) THE CERTIFYING BOARD IS: 
+ 
+    1. A MEMBER OF THE AMERICAN BOARD OF 
+MEDICAL SPECIALTIES; OR 
+ 
+    2. AN AMERICAN OSTEOPATHIC ASSOCIATION 
+CERTIFYING BOARD; 
+ 
+   (II) THE CERTIFYING BOARD HAS BEEN APPROVED BY  THE 
+BOARD; OR 
+ 
+   (III) THE CERTIFYING BOARD REQUIRES THAT, IN ORDER TO 
+BE CERTIFIED, THE PHYSICIAN, IN ORDER TO BE CERTIFIED, COMPLETE: 
+ 
+    1. COMPLETE A POSTGRADUATE TRAIN ING 
+PROGRAM THAT: 
+ 
+    1. A. PROVIDES COMPLETE TRA INING IN THE 
+SPECIALTY OR SUBSPECIALTY; AND 
+
+ MARTIN O'MALLEY, Governor Ch. 225 
+ 
+– 5 – 
+ 
+    2. B. IS ACCREDITED BY THE ACCREDITATION 
+COUNCIL FOR GRADUATE MEDICAL EDUCATION OR THE AMERICAN 
+OSTEOPATHIC ASSOCIATION; AND 
+ 
+    2. BE CERTIFIED BY THE M EMBER BOARD OF THE 
+AMERICAN BOARD OF MEDICAL SPECIALTIES OR THE AMERICAN 
+OSTEOPATHIC ASSOCIATION IN THE TRAINING FIELD. 
+ 
+ (B) THE BOARD MAY APPROVE A C ERTIFYING BOARD UNDE R 
+SUBSECTION (A)(2)(II) OF THIS SECTION ONLY  IF THE CERTIFYING BO ARD 
+REQUIRES THAT, IN ORDER TO BE CERTIFIED, THE PHYSICIAN: 
+ 
+  (1) COMPLETE A POSTGRADUATE TRAINING PROGRAM THAT: 
+ 
+   (I) PROVIDES COMPLETE TRA INING IN THE SPECIALTY OR 
+SUBSPECIALTY BEING CERTIFIED; AND 
+ 
+   (II) IS ACCREDITED BY THE ACCREDITATION COUNCIL FOR 
+GRADUATE MEDICAL EDUCATION OR THE AMERICAN OSTEOPATHIC 
+ASSOCIATION; AND 
+ 
+  (2) BE CERTIFIED BY THE AMERICAN BOARD OF MEDICAL 
+SPECIALTIES OR AMERICAN OSTEOPATHIC ASSOCIATION IN THE SA ME 
+TRAINING FIELD. 
+ 
+ (B) (C) A physician may advertise only as permitted by the rules and 
+regulations of the Board AND IN ACCORDANCE WITH SUBJECT TO SUBSECTION (A) 
+OF THIS SECTION. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That, on or before December 
+31, 2012, each health occupation board established under the Health Occupations 
+Article shall submit any existing regulations or policies governing advertising by the 
+health care practitioners regulated by the board to the Senate Education, Health, and 
+Environmental Affairs Committee and the House Health and Government Operations 
+Committee.  
+ 
+ SECTION 2. 3. AND BE IT FURTHER ENACTED, That this Act shall take 
+effect October 1, 2012. 
+ 
+Approved by the Governor, May 2, 2012.
