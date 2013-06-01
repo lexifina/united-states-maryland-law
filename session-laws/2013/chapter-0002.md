@@ -1,0 +1,416 @@
+# Legislation - HB0227
+
+MARTIN O'MALLEY, Governor Ch. 2 
+ 
+– 1 – 
+Chapter 2 
+(House Bill 227) 
+ 
+AN ACT concerning 
+ 
+Maryland Employment Advancement Right Now (EARN) Program 
+ 
+FOR the purpose of establishing the Maryland Employment Advancement Right Now 
+(EARN) Program (Maryland EARN Program) in the Department of Labor, 
+Licensing, and Regulation (Department); requiring the Department, in 
+consultation with the Department of Busine ss and Economic Development and 
+the Governor’s Workforce Investment Board, to establish and administer the 
+Program to provide certain grants on a competitive basis for certain purposes; 
+requiring applications for certain grants under the Program to include  certain 
+information; authorizing certain grants to be awarded in a certain manner; 
+requiring the grant process to give priority to certain strategic industry 
+partnerships; authorizing the Department to adopt certain regulations; 
+requiring the Department t o monitor certain grants; authorizing the 
+Department to impose certain requirements on certain recipients of certain 
+grants and to revoke certain grants under certain circumstances; providing that 
+certain intellectual property developed as a result of grants awarded under the 
+Program remain in the public domain under certain circumstances;  requiring 
+the Department, in consultation with the Department of Budget and 
+Management to develop and implement a certain State employment 
+advancement strategy; requi ring the Department, in consultation with the 
+Department of Business and Economic Development and the Department of 
+Information Technology to develop a certain Web site; providing for the funding 
+of the Program; requiring the Department to submit a certain  annual report; 
+requiring the Department to convene a certain working group; requiring the 
+Department to provide certain individuals with certain information; defining 
+certain terms; and generally relating to the establishment of the Maryland 
+Employment Advancement Right Now (EARN) Program. 
+ 
+BY adding to 
+ Article – Labor and Employment 
+Section 11 –701 through 11 –710 to be under the new subtitle “Subtitle 7. 
+Maryland Employment Advancement Right Now Program” 
+ Annotated Code of Maryland 
+ (2008 Replacement Volume and 2012 Supplement) 
+ 
+Preamble 
+ 
+
+Ch. 2 2013 LAWS OF MARYLAND  
+ 
+– 2 – 
+ WHEREAS, Even in the most difficult economic times, Maryland has continued 
+to make significant investments in both the State’s K –12 and higher education 
+systems resulting in one of the most highly educated workforces in the country; and 
+ 
+ WHEREAS, Despite these advances, many working families continue to face 
+significant challenges in obtaining skills and credentials necessary to secure stable 
+employment and to access opportunities for advancement in employment; and 
+ 
+ WHEREAS, Maryland’s employers and economic growth industries continue to 
+lack skilled workers which inhibits the economic growth of the State; and 
+ 
+ WHEREAS, Maryland’s workforce development system has many excellent and 
+highly ranked components that are o ften fragmented in a manner that inhibits the 
+potential for significant economic progress in the State; and 
+ 
+ WHEREAS, Creating a coordinated system to advance the skills of the State’s 
+workforce through a collaboration of industry, State and local governm ents, and 
+nonprofits will grow Maryland’s economy; and 
+ 
+ WHEREAS, Providing access to career ladders for employment advancement 
+and reducing barriers to employment can result in long –term improvements in the 
+economic well –being of working families and will  assist in sustaining and growing 
+Maryland’s middle class; and 
+ 
+ WHEREAS, Maryland’s ability to be competitive in the world economy will only 
+truly improve through working collaborations of public, private, and nonprofit 
+partners that make up the State’s workforce development system; and 
+ 
+ WHEREAS, Providing skills training for the rapid employment advancement of 
+individuals while meeting the workforce needs of employers will promote both the 
+prosperity of working families and economic development in the State; now, therefore, 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Labor and Employment  
+ 
+SUBTITLE 7. MARYLAND EMPLOYMENT ADVANCEMENT RIGHT NOW 
+PROGRAM. 
+ 
+11–701. 
+ 
+ (A) IN THIS SUBTITLE  THE FOLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+ (B) “CREDENTIAL” MEANS A RECOGNIZED: 
+
+ MARTIN O'MALLEY, Governor Ch. 2 
+ 
+– 3 – 
+ 
+  (1) EDUCATIONAL DIPLOMA; 
+ 
+  (2) CERTIFICATE OR DEGREE; 
+ 
+  (3) OCCUPATIONAL LICENSE; 
+ 
+  (4) APPRENTICESHIP CERTIFICATE; 
+ 
+  (5) INDUSTRY RECOGNIZED CERTIFICATION; OR 
+ 
+  (6) AWARD FOR SKILLS ATT AINMENT AND COMPLETI ON, ISSUED 
+BY AN APPROVED TRAIN ING PROVIDER IN THE STATE OR THIRD –PARTY 
+CREDENTIAL PROVIDER. 
+ 
+ (C) “HIGH–DEMAND OCCUPATION” MEANS AN OCCUPATION THAT: 
+ 
+  (1) HAS A SIGNIFICANT PRESENCE WITHIN TARGET INDUSTRIES; 
+ 
+  (2) IS IN DEMAND BY EMPLOYERS; AND  
+ 
+  (3) PAYS OR LEADS TO PAYMENT OF A FAMILY SUSTAINING WAGE. 
+ 
+ (D) “IDENTIFIABLE SKILL ” MEANS THE ATTAINMENT  OF PROFICIENCY 
+IN A SPECIFIC WORK –RELATED SKILL THAT IS LIKELY TO LEAD TO FUTURE JOB 
+ADVANCEMENT AND IMPROVEMENT IN AN INDIVIDUAL’S EARNING POTENTIAL. 
+ 
+ (E) (1) “JOB READINESS TRAININ G” MEANS TRAINING FOR T HE 
+PURPOSE OF ASSISTING  AND SUPPORTING JOBSE EKERS IN OVERCOMING 
+INDIVIDUAL BARRIERS TO EMPLOYMENT AND DE VELOPING THE SKILLS 
+NECESSARY TO MAINTAIN EMPLOYMENT AND TO QUALIFY FOR SKILLS TRAINING 
+OPPORTUNITIES. 
+ 
+  (2) “JOB READINESS TRAINING” INCLUDES: 
+ 
+   (I) OCCUPATIONAL SKILLS DEVELOPMENT; 
+ 
+   (II) GED PREPARATION; 
+ 
+   (III) LITERACY ADVANCEMENT; 
+ 
+   (IV) FINANCIAL STABILITY SERVICES, INCLUDING 
+FINANCIAL COACHING; 
+ 
+
+Ch. 2 2013 LAWS OF MARYLAND  
+ 
+– 4 – 
+   (V) CREDIT COUNSELING;  
+ 
+   (VI) TRANSPORTATION; AND  
+ 
+   (VII) CHILD CARE. 
+ 
+ (F) “LOCAL BOARD” MEANS A LOCAL WORKFORCE INVESTMENT BOARD 
+ESTABLISHED TO ADMIN ISTER SERVICES IN A WORKFORCE INVESTMENT AREA 
+ESTABLISHED UNDER SUBTITLE 5 OF THIS TITLE. 
+ 
+ (G) “MARYLAND EARN PROGRAM” MEANS THE MARYLAND 
+EMPLOYMENT ADVANCEMENT RIGHT NOW PROGRAM CREATED UNDER  THIS 
+SUBTITLE. 
+ 
+ (H) “STRATEGIC INDUSTRY PA RTNERSHIP” MEANS A COLLABORATIO N 
+THAT BRINGS TOGETHER A REGIONAL GROUP THAT MAY INCLUDE EMPLOY ERS, 
+NONPROFITS, INSTITUTIONS OF HIGH ER EDUCATION , COMMUNITY COLLEGES, 
+LOCAL BOARDS, LOCAL GOVERNMENTS, OR OTHER RELEVANT PARTNERS TO: 
+ 
+  (1) IDENTIFY COMMON WORK FORCE NEEDS FOR HIGH –DEMAND 
+OCCUPATIONS WITHIN A TARGET INDUSTRY; AND 
+ 
+  (2) DEVELOP AND IMPLEMEN T INDUS TRY STRATEGIES TO ME ET 
+THE COMMON WORKFORCE  NEEDS AND SHORTAGES BASED ON REGIONAL 
+NEEDS. 
+ 
+ (I) “TARGET INDUSTRY ” MEANS A GROUP OF EMP LOYERS CLOSELY 
+LINKED BY A COMMON P RODUCT OR SERVICE , WORKFORCE SKILLS , SIMILAR 
+TECHNOLOGIES, SUPPLY CHAINS, OR OTHER ECONOMIC TIES. 
+ 
+11–702. 
+ 
+ (A) THERE IS A MARYLAND EMPLOYMENT ADVANCEMENT RIGHT NOW 
+(EARN) PROGRAM IN THE DEPARTMENT.  
+ 
+ (B) THE PURPOSE OF THE MARYLAND EARN PROGRAM IS TO CREATE 
+INDUSTRY–LED PARTNERSHIPS TO ADVANCE THE SKILLS O F THE STATE’S 
+WORKFORCE, GROW THE STATE’S ECONOMY , AND INCREASE SUSTAIN ABLE 
+EMPLOYMENT FOR WORKING FAMILIES. 
+ 
+ (C) THE DEPARTMENT, IN CONSULTATION WITH  THE DEPARTMENT OF 
+BUSINESS AND ECONOMIC DEVELOPMENT AND THE GOVERNOR’S WORKFORCE 
+
+ MARTIN O'MALLEY, Governor Ch. 2 
+ 
+– 5 – 
+INVESTMENT BOARD, SHALL ESTABLISH AND ADMINISTER THE MARYLAND 
+EARN PROGRAM TO PROVIDE GRANTS ON A COMPETITIVE BASIS FOR: 
+ 
+  (1) AN APPROVED STRATEGI C INDUSTRY PARTNERSH IP FOR 
+DEVELOPMENT OF A PLAN CONSISTENT WITH THE PURPOSE OF THE MARYLAND 
+EARN PROGRAM; 
+ 
+  (2) WORKFORCE TRAINING P ROGRAMS AND OTHER QU ALIFIED 
+PROGRAMS THAT PROVIDE I NDUSTRY VALUED SKILL S TRAINING TO 
+INDIVIDUALS THAT RES ULT IN A CREDENTIAL OR IDENTIFIABLE SKIL L 
+CONSISTENT WITH AN A PPROVED STRATEGIC IN DUSTRY PARTNERSHIP P LAN; 
+AND 
+ 
+  (3) JOB READINESS TRAINI NG AND SKILLS TRAINI NG THAT 
+RESULTS IN A CREDENTIAL OR AN IDENTIFIABLE SKILL. 
+ 
+11–703. 
+ 
+ (A) AN APPLICATION FOR A STRATEGIC INDUSTRY P ARTNERSHIP 
+GRANT UNDER § 11–702(C) OF THIS SUBTITLE SHALL: 
+ 
+  (1) INCLUDE: 
+ 
+   (I) EVIDENCE OF SHORTAGE S IN SKILLED EMPLOYM ENT 
+WITHIN THE TARGET INDUSTRY OVER A SUSTAINED PERIOD OF TIME;  
+ 
+   (II) A DESCRIPTION OF SPE CIFIC HIGH –DEMAND 
+OCCUPATIONS OR SETS OF OCCUPATIONS WITHIN THE TARGET INDUSTRY; AND 
+ 
+   (III) THE SPECIFICS OF TRA INING PROGRAMS THAT WOULD 
+RESULT IN INDIVIDUALS OBTAINING CREDENTIALS OR IDENTIFIABLE SKILLS TO 
+FACILITATE THEIR EMP LOYMENT OR ADVANCEME NT IN THE TARGETED 
+INDUSTRY; AND 
+ 
+  (2) IDENTIFY MEMBERS PAR TICIPATING IN THE ST RATEGIC 
+INDUSTRY PARTNERSHIP  AND INCLUDE IDENTIFI CATION OF THE TARGET  
+INDUSTRY AND THE PARTICIPATING LOCAL BOARD. 
+ 
+ (B) GRANTS MAY BE AWARDED FOR S KILLS TRAINING CONSI STENT 
+WITH AN APPROVED STR ATEGIC INDUSTRY PART NERSHIP PLAN DEVELOP ED 
+UNDER § 11–702(C) OF THIS SUBTITLE TO: 
+ 
+  (1) INDUSTRIES WITH IDEN TIFIED POSITIONS AND  A 
+DEMONSTRATED NEED FO R INCUMBENT WORKER T RAINING THAT CAN B E 
+
+Ch. 2 2013 LAWS OF MARYLAND  
+ 
+– 6 – 
+ACCESSED BY EMPLOYEE S AT THEIR PLACE OF EMPLOYMENT OR OTHER 
+LOCATION; 
+ 
+  (2) INDUSTRIES WITH AN I DENTIFIED WORKFORCE SHORTAGE 
+THAT WILL BE SEEKING  TO HIRE INDIVIDUALS TO TRAIN TO MEET A S PECIFIC 
+SKILL NEED;  
+ 
+  (3) A MEMBER OF A STRATE GIC INDUSTRY PARTNE RSHIP THAT 
+CAN PROVIDE JOB READINESS TRAINING TO QUALIFIED INDIVIDUALS DIRECTLY 
+OR THROUGH ACCOUNTS HELD AT LOCAL BOARDS  ON BEHALF OF THE 
+INDIVIDUAL; AND 
+ 
+  (4) EDUCATIONAL PROVIDER S THAT OFFER TRAININ G 
+CONSISTENT WITH THE GOALS OF THE PLAN. 
+ 
+ (C) THE COMP ETITIVE GRANT PROCES S SHALL GIVE PRIORIT Y TO 
+STRATEGIC INDUSTRY PARTNERSHIPS THAT MAXIMIZE THE POTENTIAL OF THE 
+COLLABORATION THROUGH DIRECT FINANCIAL OR IN–KIND CONTRIBUTIONS BY 
+MEMBERS OF THE TARGET INDUSTRY. 
+ 
+11–704. 
+ 
+ THE DEPARTMENT MAY ADOPT REGULATIONS TO CARRY OUT THE 
+PROVISIONS OF THIS SUBTITLE. 
+ 
+11–705. 
+ 
+ (A) THE DEPARTMENT SHALL MONITOR ALL GRANTS PROVIDED UNDER 
+THE MARYLAND EARN PROGRAM. 
+ 
+ (B) THE DEPARTMENT MAY REQUIR E THAT ALL RECIPIENT S OF 
+STRATEGIC INDUSTRY PARTNERSHIP GRANTS: 
+ 
+  (1) DEMONSTRATE AN ABILITY TO COLLABORATE SUCCESSFULLY; 
+AND  
+ 
+  (2) INCLUDE ADDITIONAL PROVISIONS IN A GRANT  PROPOSAL TO 
+ENSURE ACCOUNTABILITY. 
+ 
+ (C) THE DEPARTMENT MAY REVOKE  GRANT FUNDING FROM A  
+STRATEGIC INDUSTRY P ARTNERSHIP, WORKFORCE TRAINING P ROGRAM, OR 
+PARTNERSHIP MEMBER I F GOALS CONSISTENT W ITH A GRANT AGREEMEN T 
+APPROVED BY THE DEPARTMENT ARE NOT MET. 
+
+ MARTIN O'MALLEY, Governor Ch. 2 
+ 
+– 7 – 
+ 
+ (D) TO THE EXTENT PRACTIC ABLE AND CONSISTENT WITH RELEVANT 
+JUDICIAL OPINIONS AN D STATUTORY LAW , ANY INTELLECTUAL PRO PERTY 
+DEVELOPED AS A RESULT OF A GRANT AWARDED UNDER THE MARYLAND EARN 
+PROGRAM SHALL REMAIN IN THE PUBLIC DOMAIN.  
+ 
+11–706. 
+ 
+ (A) THE DEPARTMENT, IN CONSULTATION WITH  THE DEPARTMENT OF 
+BUDGET AND MANAGEMENT, SHALL DEVELOP AND IM PLEMENT A STATE 
+EMPLOYMENT ADVANCEMENT STRATEGY. 
+ 
+ (B) THE STATE EMPLOYMENT ADVANCEME NT STRATEGY SHALL 
+IDENTIFY: 
+ 
+  (1) POSITIONS IN STATE GOVERNMENT IN N EED OF SKILLED 
+EMPLOYEES; AND 
+ 
+  (2) MECHANISMS TO PROVID E INCUMBENT STATE EMPLOYEES 
+WITH ACCESS TO SKILLS TRAINING PROGRAMS THAT RESULT IN:  
+ 
+   (I) EMPLOYMENT ADVAN CEMENT RESULTING IN TITLE 
+PROMOTION OR WAGE PROMOTION; OR 
+ 
+   (II) THE POTENTIAL FOR FU TURE EMPLOYMENT 
+ADVANCEMENT AS THE RESULT OF OBTAINING A CREDENTIAL OR IDENTIFIABLE 
+SKILL. 
+ 
+11–707. 
+ 
+ THE DEPARTMENT, IN CONSULTATION WITH  THE DEPARTMENT OF 
+BUSINESS AND ECONOMIC DEVELOPMENT AND THE DEPARTMENT OF 
+INFORMATION TECHNOLOGY, SHALL DEVELOP A UNIF ORM AND EASILY 
+ACCESSIBLE STATEWIDE  “TRAIN MARYLAND” WEB SITE PROMOTING 
+AVAILABLE TRAINING PROGRAMS IN THE STATE, INCLUDING THOSE AVAILABLE 
+UNDER THE MARYLAND EARN PROGRAM. 
+ 
+11–708. 
+ 
+ FOR FISCAL YEAR 2014 AND EACH FISCAL YEAR  THEREAFTER, THE 
+MARYLAND EARN PROGRAM SHALL BE FUND ED AS PROVIDED FOR I N THE 
+STATE BUDGET. 
+ 
+11–709. 
+
+Ch. 2 2013 LAWS OF MARYLAND  
+ 
+– 8 – 
+ 
+ (A) ON OR BEFORE DECEMBER 31 OF EACH YEAR , THE DEPARTMENT 
+SHALL REPORT TO THE GOVERNOR AND, IN ACCORDANCE WITH § 2–1246 OF 
+THE STATE GOVERNMENT ARTICLE, TO THE SENATE FINANCE COMMITTEE 
+AND THE HOUSE ECONOMIC MATTERS COMMITTEE ON THE MARYLAND EARN 
+PROGRAM. 
+ 
+ (B) THE REPORT REQUIRED U NDER SUBSECTION (A) OF THIS SECTION 
+SHALL INCLUDE: 
+ 
+  (1) AN IDENTIFICATION OF  TRAINING NEEDS STATE WIDE, 
+INCLUDING INDUSTRIES IN URGENT NEED OF QUALIFIED WORKERS; 
+ 
+  (2) INFORMATION ON MEASU RES BEING USED TO TR ACK THE 
+SUCCESS AND ACCOUNTA BILITY OF THE MARYLAND EARN PROGRAM, 
+INCLUDING USE OF THE  STATESTAT ACCOUNTABILITY P ROCESS UNDER  §  
+3–1003(B) OF THE STATE FINANCE AND PROCUREMENT ARTICLE; 
+ 
+  (2) (3) (I) A DESCRIPTION OF EAC H STRATEGIC INDUSTRY  
+PARTNERSHIP RECEIVIN G GRANT FUNDING AND THE STATUS OF THE 
+PARTNERSHIP; AND 
+ 
+   (II) THE JURISDICTION OF THE STATE IN WHICH EACH 
+STRATEGIC INDUSTRY PARTNERSHIP IS LOCATED;  
+ 
+  (3) (4) THE NUMBER OF INDIVIDUALS: 
+ 
+   (I) PARTICIPATING BY SEX , RACE, NATIONAL ORIGIN , 
+INCOME, COUNTY OF RESIDENCE , AND EDUCATIONAL ATTAINMENT, 
+PARTICIPATING IN EACH COMPONENT OF  THE MARYLAND EARN PROGRAM; 
+AND 
+ 
+   (II) PARTICIPATING IN THE  MARYLAND EARN PROGRAM 
+WHO, AS A RESULT OF THE PROGRAM, HAVE OBTAINED: 
+ 
+    1. A CREDENTIAL OR AN IDENTIFIABLE SKILL; 
+ 
+    2. A NEW EMPLOYMENT POSITION; 
+ 
+    3. A TITLE PROMOTION; OR  
+ 
+    4. A WAGE PROMOTION PROMOTION; AND 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 2 
+ 
+– 9 – 
+  (5) AN ASSESSMENT OF WHE THER AND TO WHAT EXT ENT THE 
+APPROVED STRATEGIC I NDUSTRY PARTNERSHIPS  UTILIZED EXISTING DA TA 
+CONCERNING: 
+ 
+   (I) TRAINING NEEDS IN TH E STATE IDENTIFIED IN 
+PREVIOUS STUDIES; AND 
+ 
+   (II) APPLICABLE SKILLS NE EDS IDENTIFIED IN EX ISTING 
+WORKFORCE STUDIES, PLANS, OR RESEARCH.  
+ 
+11–710. 
+ 
+ THIS SUBTITLE MAY BE CITED AS THE “MARYLAND EARN PROGRAM”. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the Depar tment of 
+Labor, Licensing, and Regulation shall convene a working group of stakeholders 
+including interested employers, nonprofits, workforce training entities, higher 
+education institutions, community colleges, and local workforce investment boards to 
+advise on the initial development and implementation of the Maryland EARN 
+Program established under this Act. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That the Department of 
+Labor, Licensing, and Regulation shall provide to individuals receiving or applying fo r 
+unemployment benefits information on the Maryland EARN Program, including 
+information on how to obtain job readiness and skills training in the State. 
+ 
+ SECTION 4. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+June 1, 2013. 
+ 
+ 
+Approved by the Governor, April 9, 2013.
