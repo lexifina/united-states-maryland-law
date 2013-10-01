@@ -1,0 +1,164 @@
+# Legislation - HB0364
+
+MARTIN O'MALLEY, Governor Ch. 107 
+ 
+– 1 – 
+Chapter 107 
+(House Bill 364) 
+ 
+AN ACT concerning 
+ 
+Swimming Pools – Automated External Defibrillator Programs 
+(Connor’s Law) 
+ 
+FOR the purpose of requiring each county or municipality that owns or operates a 
+swimming pool to develop and implement a certain automated external 
+defibrillator program that meets certain requirements for certain swimming 
+pools owned or operated by the c ounty or municipality; requiring the owners 
+and operators of certain swimming pools to develop and implement a certain 
+automated external defibrillator program that meets certain requirements;  
+requiring the Department of Health and Mental Hygiene and the M aryland 
+Institute for Emergency Medical Services Systems jointly to adopt certain 
+regulations; defining a term; and generally relating to requiring certain 
+automated external defibrillator programs for certain swimming pools. 
+ 
+BY adding to 
+ Article 24 – Political Subdivisions – Miscellaneous Provisions 
+Section 22 –101 to be under the new title “Title 22. Automated External  
+Defibrillator Programs” 
+ Annotated Code of Maryland 
+ (2011 Replacement Volume and 2012 Supplement) 
+ 
+BY adding to 
+ Article – Health – General  
+Section 13–2401 to be under the new subtitle “Subtitle 24. Automated External  
+Defibrillator Programs”  
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2012 Supplement) 
+ 
+ Article – Local Government 
+Section 1–1309 
+ Annotated Code of Maryland 
+(As enacted by Chapter 119 (H.B. 472) of the Acts of the General Assembly of 
+2013)  
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article 24 – Political Subdivisions – Miscellaneous Provisions 
+ 
+
+Ch. 107 2013 LAWS OF MARYLAND  
+ 
+– 2 – 
+TITLE 22. AUTOMATED EXTERNAL DEFIBRILLATOR PROGRAMS. 
+ 
+22–101. 
+ 
+Article – Local Government 
+ 
+1–1309.  
+ 
+ (A) IN THIS SECTION , “SWIMMING POOL ” MEANS A POOL THAT IS  
+OWNED AND OPERATED B Y THE GOVERNING BODY  OF A COUNTY OR 
+MUNICIPALITY. 
+ 
+ (B) (1) EACH COUNTY OR MUNICIPALITY THAT OWNS OR OPERATES A 
+SWIMMING POOL SHALL DEVELOP AND IMPLEMENT AN AUTOMATED EXTER NAL 
+DEFIBRILLATOR PROGRAM THAT MEETS THE REQ UIREMENTS OF § 13–517 OF 
+THE EDUCATION ARTICLE FOR EACH SWIMMING POOL OWNED OR OPERATED BY 
+THE COUNTY OR MUNICIPALITY. 
+ 
+  (2) THE PROGRAM REQUIRED UNDER PARAGRAPH (1) OF THIS 
+SUBSECTION SHALL INCLUDE PROVISIONS THAT: 
+ 
+   (I) ENSURE AN AUTOMATED E XTERNAL DEFIBRILLATOR IS 
+PROVIDED ON–SITE; AND 
+ 
+   (II) AN INDIVIDUAL TRAINED  IN THE OPERATION AND  USE 
+OF AN AUTOMATED EXTERNAL DEFIBRILLATOR IS PRESENT AT EACH SWIMMING 
+POOL.  
+ 
+ (C) THE DEPARTMENT OF HEALTH AND MENTAL HYGIENE AND THE 
+MARYLAND INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS 
+JOINTLY SHALL ADOPT REGULATIONS THAT: 
+ 
+  (1) ESTABLISH GUIDELI NES FOR PERIODIC INS PECTIONS AND 
+ANNUAL MAINTENANCE OF THE AUTOMATED EXTERNAL DEFIBRILLATORS; AND 
+ 
+  (2) ASSIST EACH COUNTY OR  MUNICIPALITY IN CARR YING OUT 
+THE PROVISIONS OF THIS SECTION. 
+ 
+Article – Health – General 
+ 
+SUBTITLE 24. AUTOMATED EXTERNAL DEFIBRILLATOR PROGRAMS. 
+ 
+13–2401. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 107 
+ 
+– 3 – 
+ (A) (1) IN THIS SECTION, “SWIMMING POOL” MEANS A POOL THAT: 
+ 
+   (I) IS OPEN FOR GENERAL ADMISSION TO THE PUBLIC;  
+ 
+   (II) IS PROVIDED AS THE OW NER’S PRIMARY BUSINESS O R 
+THE FACILITY ’S PRIMARY PURPOSE , INCLUDING A SWIM CLU B OR SIMILAR 
+FACILITY; 
+ 
+   (III) IS PROVIDED BY OR USED BY: 
+ 
+    1. A YOUTH CAMP; 
+ 
+    2. A COLLEGE, UNIVERSITY, OR SCHOOL; 
+ 
+    3. A COUNTRY CLUB; OR 
+ 
+    4. A WATER PARK , AN AMUSEMENT PARK , OR A  
+WATER RECREATIONAL ATTRACTION; OR 
+ 
+   (IV) IS USED FOR SWIMMING LESSONS, WATER SAFETY  
+INSTRUCTION, OR SWIMMING COMPETITIONS. 
+ 
+  (2) IN THIS SECTION, “SWIMMING POOL” DOES NOT MEAN A POOL 
+THAT IS LOCATED: 
+ 
+   (I) AT A FACILITY INTENDED FOR THE USE OF INDIVIDUALS 
+STAYING AT THE FACILITY, INCLUDING A HOTEL OR MOTEL POOL; OR 
+ 
+   (II) ON RESIDENTIAL PROPERTY. 
+ 
+ (B) (1) THE OWNERS AND OPERAT ORS OF EACH SWIMMING  POOL 
+SHALL DEVELOP AND IM PLEMENT AN AUTOMATED  EXTERNAL DEFIBRILLATOR 
+PROGRAM THAT MEETS T HE REQUIREMENTS OF § 13–517 OF THE EDUCATION 
+ARTICLE. 
+ 
+  (2) THE PROGRAM REQUIRED UNDER PARAG RAPH (1) OF THIS  
+SUBSECTION SHALL INCLUDE PROVISIONS THAT ENSURE: 
+ 
+   (I) AN AUTOMATED EXTERNAL  DEFIBRILLATOR IS  
+PROVIDED ON–SITE; AND 
+ 
+   (II) AN INDIVIDUAL TRAINED  IN THE OPERATION AND  USE 
+OF AN AUTOMATED EXTERNAL DEFIBRILLATOR IS PRESENT AT EACH SWIMMING 
+POOL. 
+
+Ch. 107 2013 LAWS OF MARYLAND  
+ 
+– 4 – 
+ 
+ (C) THE DEPARTMENT OF HEALTH AND MENTAL HYGIENE AND THE  
+MARYLAND INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS 
+JOINTLY SHALL ADOPT REGULATIONS THAT: 
+ 
+  (1) ESTABLISH GUIDELINES FOR PERIODIC INSPECT IONS AND  
+ANNUAL MAINTENANCE OF THE AUTOMATED EXTERNAL DEFIBRILLATORS; AND 
+ 
+  (2) ASSIST THE OWNERS AND  OPERATORS OF EACH SW IMMING 
+POOL IN CARRYING OUT THE PROVISIONS OF THIS SECTION. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2013.  
+ 
+Approved by the Governor, April 9, 2013.
