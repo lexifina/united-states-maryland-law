@@ -1,0 +1,653 @@
+# Legislation - SB0889
+
+MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 1 – 
+Chapter 570 
+(Senate Bill 889) 
+ 
+AN ACT concerning 
+ 
+Northeastern Maryland Additive Manufacturing Innovation Authority 
+ 
+FOR the purpose of establishing the Northeastern Maryland Additive Manufacturing 
+Innovation Authority; providing for the purposes of the Authority; establishing 
+an Executive Board for the Authority; providing for the composition, chair, and 
+meetings of the Board; requiring that, to the extent practicable, the members of 
+the Board reasonably reflect the geographic, racial, ethnic, cultural, and gender 
+diversity of the State; prohibiting a member of the Board from receiving certain 
+compensation, but authorizing the reimbursement of certain expenses; 
+authorizing the Board to establish certain committees; requiring the Board to 
+appoint an Executive Director with certain duties; requiring the Department of 
+Business and Economic Development, the Cecil County Office of Economic 
+Development, and the Harford County Office of Economic Development jointly 
+to provide staff, office space, and operational support for the Authority; 
+authorizing the Authority to select and retain certain legal counsel, additional 
+staff, and professional consultants; authorizing the Authority to exercise certain 
+powers; requiring the Authority to undertake certain activities to further the 
+purposes of this Act ; establishing the applicability of certain other provisions of 
+law to the Authority and its officers and employees and to the Board; 
+authorizing the State and Cecil and Harford counties jointly to finance the 
+Authority and its activities; requiring the Au thority to submit certain work 
+programs and budget information to the Department on or before a certain date 
+each year; requiring the Department to review and forward a certain 
+submission and recommendation to the Department of Budget and 
+Management; requiring authorizing the Governor, beginning with a certain 
+fiscal year, to include in the State budget for each fiscal year, an appropriation 
+of a certain amount to partially support the Authority; requiring  Authority, 
+contingent on the commitment of Cecil and Harford counties to contribute funds 
+to the Authority;  specifying a certain legislative intent;  authorizing the 
+governing bodies of Cecil and Harford counties each year to appropriate funds to 
+the Authority for a certain purpose; authorizing the Authorit y to accept 
+additional money from certain sources; requiring the Authority to cooperate 
+with certain governmental units; establishing the Northeastern Maryland 
+Additive Manufacturing Innovation Authority Fund as a special, nonlapsing 
+fund; specifying the p urpose of the Fund; requiring the Authority to administer 
+the Fund; requiring the State Treasurer to hold the Fund separately and to 
+make certain investments; requiring certain earnings to accrue to the Fund; 
+requiring the Comptroller to account for the Fund; specifying the contents of the 
+Fund; specifying the purposes for which the Fund may be used; requiring 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 2 – 
+certain money not awarded to remain in the Fund; exempting the Fund from a 
+certain provision of law requiring interest on State money in special fund s to 
+accrue to the General Fund of the State; defining certain terms; and generally 
+relating to the Northeastern Maryland Additive Manufacturing Innovation 
+Authority. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Economic Development 
+Section 9–101(a) and (c) 
+ Annotated Code of Maryland 
+ (2008 Volume and 2013 Supplement) 
+ 
+BY adding to 
+ Article – Economic Development 
+Section 13 –1201 through 13 –1212 to be under the new subtitle “Subtitle 12. 
+Northeastern Maryland Additive Manufacturing Innovation Authority” 
+ Annotated Code of Maryland 
+ (2008 Volume and 2013 Supplement) 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – State Finance and Procurement 
+Section 6–226(a)(2)(i) 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2013 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Finance and Procurement 
+Section 6–226(a)(2)(ii)76. and 77. 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2013 Supplement) 
+ 
+BY adding to 
+ Article – State Finance and Procurement 
+Section 6–226(a)(2)(ii)78. 
+ Annotated Code of Maryland 
+ (2009 Replacement Volume and 2013 Supplement) 
+ 
+Preamble 
+ 
+ WHEREAS, In March 2012, President Obama announced plans to create the 
+National Network for Manufacturing Innovation to revitalize the manufacturing base 
+in the United States by establishing up to 15 centers for manufacturing innovation 
+throughout the country; and 
+ 
+ WHEREAS, In March 2013, the pilot project, the National Additive 
+Manufacturing Innovation Institute, awarded funding totaling $4,500,000 for seven 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 3 – 
+applied research and development partnership projects and, in January 2014, awarded 
+another $9,000,000 toward 15 projects that will provide $10,300,000 in matching cost 
+share; and 
+ 
+ WHEREAS, Legislation has been introd uced in the United States Senate and 
+House of Representatives to establish the Network for Manufacturing Innovation 
+Program, with an appropriation of $600,000,000, for up to 45 centers that are 
+envisioned as regional consortia of businesses, educational in stitutions, and 
+government agencies that will share existing resources and work together to pilot new 
+products and manufacturing processes, attract jobs, and encourage investment and 
+production in the United States; and 
+ 
+ WHEREAS, Manufacturing plays a vit al role in the economy and has a strong 
+multiplier effect, with each manufacturing job estimated to create nearly three 
+additional jobs in other sectors; and 
+ 
+ WHEREAS, Additive manufacturing processes, including 3D printing, are 
+already used in a variety of industries and have the potential for use in unlimited 
+additional areas, including defense contracting, biomedical research and patient care, 
+apparel design, and pharmaceutical production; and 
+ 
+ WHEREAS, The northeastern region of Maryland has significa nt additive 
+manufacturing technical expertise and infrastructure, including an additive 
+manufacturing facility at Aberdeen Proving Ground, known as the Rapid Technologies 
+and Inspection Branch, which has been used to design, build, test, and advance new 
+technologies quickly, as well as for training students in science, technology, 
+engineering, and mathematics (STEM) fields; and 
+ 
+ WHEREAS, The northeastern region of the State has leading educational 
+institutions at all levels, including Towson University, Ha rford Community College, 
+Cecil College, and the Cecil County and Harford County public school systems; and 
+ 
+ WHEREAS, There is a need to improve the accessibility of and connections 
+between the existing infrastructure, expertise, and educational resources in the region 
+for entrepreneurs, innovators, and small businesses in the developing and growing 
+area of additive manufacturing; now, therefore, 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF 
+MARYLAND, That the Laws of Maryland read as follows: 
+ 
+Article – Economic Development 
+ 
+9–101. 
+ 
+ (a) In this division the following words have the meanings indicated. 
+ 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 4 – 
+ (c) “Department” means the Department of Business and Economic 
+Development. 
+ 
+SUBTITLE 12. NORTHEASTERN MARYLAND ADDITIVE MANUFACTURING 
+INNOVATION AUTHORITY. 
+ 
+13–1201. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “ADDITIVE MANUFACTURIN G” MEANS A PROCESS OF J OINING 
+MATERIALS TO MAKE OB JECTS FROM THREE –DIMENSIONAL MODEL DA TA, 
+USUALLY LAYER UPON L AYER, AS OPPOSED TO SUBT RACTIVE MANUFACTURING 
+METHODOLOGIES. 
+ 
+ (C) “AUTHORITY” MEANS THE NORTHEASTERN MARYLAND ADDITIVE 
+MANUFACTURING INNOVATION AUTHORITY. 
+ 
+ (D) “BOARD” MEANS THE EXECUTIVE BOARD OF THE AUTHORITY.  
+ 
+ (E) “EXECUTIVE DIRECTOR” MEANS THE EXECUTIVE DIRECTOR OF 
+THE AUTHORITY. 
+ 
+ (F) “FUND” MEANS THE NORTHEASTERN MARYLAND ADDITIVE 
+MANUFACTURING INNOVATION AUTHORITY FUND. 
+ 
+ (G) “REGION” MEANS CECIL AND HARFORD COUNTIES. 
+ 
+13–1202. 
+ 
+ (A) THERE IS A NORTHEASTERN MARYLAND ADDITIVE 
+MANUFACTURING INNOVATION AUTHORITY. 
+ 
+ (B) (1) THE AUTHORITY IS A TAX –EXEMPT BODY POLITIC AND 
+CORPORATE. 
+ 
+  (2) THE AUTHORITY IS AN INDEP ENDENT UNIT THAT THE  
+GOVERNOR MAY NOT PLAC E IN A PRINCIPAL DEP ARTMENT OF STATE 
+GOVERNMENT. 
+ 
+ (C) THE PURPOSES OF THE AUTHORITY ARE TO: 
+ 
+  (1) FOSTER THE ECONOMIC DEVELOPMENT OF THE REGION BY: 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 5 – 
+ 
+   (I) PROMOTING COLLABORAT ION AMONG GOVERNMENT , 
+BUSINESSES, EDUCATIONAL INSTITUT IONS, AND ENTREPRENEURS AN D 
+INNOVATORS; AND 
+ 
+   (II) LEVERAGING THE ESTAB LISHED ADDITIVE 
+MANUFACTURING INVESTMENTS IN THE REGION, INCLUDING THE FACILITIES AT 
+ABERDEEN PROVING GROUND; AND 
+ 
+  (2) POSITION THE STATE AS A LEADER IN ADDITIVE 
+MANUFACTURING. 
+ 
+13–1203. 
+ 
+ (A) AN EXECUTIVE BOARD SHALL MANAGE TH E AUTHORITY AND 
+EXERCISE ITS CORPORATE POWERS. 
+ 
+ (B) (1) THE BOARD CONSISTS OF THE  MEMBERS DESCRIBED IN THIS 
+SUBSECTION. 
+ 
+  (2) THE VOTING MEMBERS OF THE BOARD ARE: 
+ 
+   (I) THE SECRETARY OF BUSINESS AND ECONOMIC 
+DEVELOPMENT, OR THE SECRETARY’S DESIGNEE; 
+ 
+   (II) THE PRESIDENT OF HARFORD COMMUNITY COLLEGE, 
+OR THE PRESIDENT’S DESIGNEE; 
+ 
+   (III) THE PRESIDENT OF CECIL COLLEGE, OR THE 
+PRESIDENT’S DESIGNEE; 
+ 
+   (IV) THE PRESIDENT OF TOWSON UNIVERSITY, OR THE 
+PRESIDENT’S DESIGNEE; 
+ 
+   (V) ONE REPRESENTATIVE O F THE GOVERNOR’S 
+WORKFORCE INVESTMENT BOARD, APPOINTED BY THE EXECUTIVE DIRECTOR 
+OF THE BOARD; 
+ 
+   (VI) THE COMMANDING GENERAL OF ABERDEEN PROVING 
+GROUND, OR THE COMMANDING GENERAL’S DESIGNEE; 
+ 
+   (VII) THE DIRECTOR OF THE REGIONAL MANUFACTURING 
+INSTITUTE, OR THE DIRECTOR’S DESIGNEE; 
+ 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 6 – 
+   (VIII) THE SUPERINTENDENT OF THE  HARFORD COUNTY 
+PUBLIC SCHOOLS, OR THE SUPERINTENDENT’S DESIGNEE; 
+ 
+   (IX) THE SUPERINTENDENT OF THE CECIL COUNTY PUBLIC 
+SCHOOLS, OR THE SUPERINTENDENT’S DESIGNEE; 
+ 
+   (X) ONE REPRESENTATIVE O F THE HARFORD COUNTY 
+OFFICE OF ECONOMIC DEVELOPMENT, APPOINTED BY THE DIRECTOR OF THE  
+OFFICE; 
+ 
+   (XI) ONE REPRESENTATIVE O F THE CECIL COUNTY OFFICE 
+OF ECONOMIC DEVELOPMENT, APPOINTED BY THE DIRECTOR OF THE OFFICE; 
+ 
+   (X) THE COUNTY EXECUTIVE OF CECIL COUNTY, OR THE 
+COUNTY EXECUTIVE’S DESIGNEE; 
+ 
+   (XI) THE COUNTY EXECUTIVE OF HARFORD COUNTY, OR 
+THE COUNTY EXECUTIVE’S DESIGNEE;  
+ 
+   (XII) ONE REPRESENTATIVE O F THE SUSQUEHANNA 
+WORKFORCE NETWORK, APPOINTED BY THE EXECUTIVE DIRECTOR OF THE 
+NETWORK; 
+ 
+   (XIII) ONE REPRESENTATIVE O F THE ARMY ALLIANCE, 
+APPOINTED BY THE EXECUTIVE DIRECTOR OF THE ALLIANCE; AND 
+ 
+   (XIV) ONE REPRESENTATIVE O F THE NORTHEASTERN 
+MARYLAND TECHNOLOGY COUNCIL, APPOINTED BY THE EXECUTIVE 
+DIRECTOR OF THE COUNCIL; 
+ 
+   (XV) THE DIRECTOR OF THE CECIL COUNTY PUBLIC 
+LIBRARY, OR THE DIRECTOR’S DESIGNEE; 
+ 
+   (XVI) THE DIRECTOR OF THE HARFORD COUNTY PUBLIC 
+LIBRARY, OR THE DIRECTOR’S DESIGNEE; 
+ 
+   (XVII) ONE REPRESENTATIVE O F 3D MARYLAND, APPOINTED 
+BY THE DIRECTOR OF 3D MARYLAND; 
+ 
+   (XVIII) ONE REPRESENTATIVE O F THE MARYLAND 
+ADVISORY COMMISSION ON MANUFACTURING COMPETITIVENESS, APPOINTED 
+BY THE CHAIR OF THE COMMISSION; AND 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 7 – 
+   (XIX) SIX REPRESENTATIVES OF INDUSTRY WHO REFL ECT 
+THE INFLUENTIAL AND EMERGING INDUSTRIES USING ADDITIVE 
+MANUFACTURING AS DET ERMINED BY THE DEPARTMENT, APPOINTED BY THE 
+SECRETARY OF BUSINESS AND ECONOMIC DEVELOPMENT. 
+ 
+  (3) IN ADDITION TO THE VO TING MEMBERS , THE EXECUTIVE 
+DIRECTOR OF THE AUTHORITY SHALL SERVE  AS AN EX OFFICIO NON VOTING 
+MEMBER OF THE BOARD. 
+ 
+  (4) TO THE EXTENT PRACTICABLE, THE MEMBERS OF THE BOARD 
+SHALL REASONABLY REF LECT THE GEOGRAPHIC , RACIAL, ETHNIC, CULTURAL, 
+AND GENDER DIVERSITY OF THE STATE.  
+ 
+ (C) (1) THE TERM OF AN APPOINTED MEMBER IS 4 YEARS. 
+ 
+  (2) AT THE END OF A TERM , AN APPOINTED MEMBER CONTINUES 
+TO SERVE UNTIL A SUCCESSOR IS APPOINTED AND QUALIFIES. 
+ 
+  (3) A MEMBER APPOINTED TO FILL A VACANCY IN AN UNEXPIRED 
+TERM SERVES ONLY FOR  THE REMAINDER OF THE  TERM AND UNTIL A 
+SUCCESSOR IS APPOINTED AND QUALIFIES. 
+ 
+ (D) THE BOARD SHALL ELECT A CHAIR FROM AMONG ITS MEMBERS. 
+ 
+ (E) A MEMBER OF THE BOARD: 
+ 
+  (1) MAY NOT RECEIVE COMP ENSATION AS A MEMBER  OF THE 
+BOARD; BUT 
+ 
+  (2) IS ENTITLED TO REIMBURSEMENT FOR EXPENSES UNDER THE 
+STANDARD STATE TRAVEL REGULATIONS, AS PROVIDED IN THE STATE 
+BUDGET. 
+ 
+ (F) (1) BEGINNING ON OR BEFOR E AUGUST 1, 2014, AND 
+CONTINUING UNTIL JULY 1, 2015, THE BOARD SHALL HOLD AT L EAST ONE 
+REGULAR MEETING EACH MONTH. 
+ 
+  (2) AFTER JULY 1, 2015, THE BOARD SHALL HOLD MEET INGS 
+QUARTERLY OR MORE OF TEN IF NECESSARY TO IMPLEMENT THE PURPOSES OF 
+THIS SUBTITLE. 
+ 
+ (G) (1) THE BOARD MAY ESTABLISH C OMMITTEES TO CONDUCT  ITS 
+WORK. 
+ 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 8 – 
+  (2) THE MEMBERSHIP OF A COMM ITTEE MAY INCLUDE 
+INDIVIDUALS WHO ARE NOT MEMBERS OF THE BOARD, INCLUDING 
+REPRESENTATIVES OF D ESIGN, MANUFACTURING, AND OTHER RELATED 
+BUSINESSES. 
+ 
+13–1204. 
+ 
+ (A) (1) THE BOARD SHALL APPOINT AN EXECUTIVE DIRECTOR. 
+ 
+  (2) THE EXECUTIVE DIRECTOR SERVES AT THE  PLEASURE OF 
+THE BOARD. 
+ 
+  (3) THE BOARD SHALL DETERMINE  THE SALARY OF THE 
+EXECUTIVE DIRECTOR. 
+ 
+ (B) (1) THE EXECUTIVE DIRECTOR IS THE CHIEF  ADMINISTRATIVE 
+OFFICER OF THE AUTHORITY. 
+ 
+  (2) THE EXECUTIVE DIRECTOR SHALL MANAGE  THE 
+ADMINISTRATIVE AFFAIRS AND TECHNICAL ACTIVITIES OF THE AUTHORITY IN 
+ACCORDANCE WITH THE POLICIES AND PROCEDU RES THAT THE BOARD 
+ESTABLISHES. 
+ 
+13–1205. 
+ 
+ (A) THE DEPARTMENT, THE CECIL COUNTY OFFICE OF ECONOMIC 
+DEVELOPMENT, AND THE HARFORD COUNTY OFFICE OF ECONOMIC 
+DEVELOPMENT JOINTLY S HALL PROVIDE STAFF , OFFICE SPACE , AND 
+OPERATIONAL SUPPORT FOR THE AUTHORITY. 
+ 
+ (B) THE AUTHORITY MAY: 
+ 
+  (1) (I) SELECT AND RETAIN ITS OWN LEGAL COUNSEL; OR 
+ 
+   (II) USE THE ATTORNEY GENERAL AS ITS LEGAL COUNSEL; 
+ 
+  (2) EMPLOY, AS REGULAR EMPLOYEES OR  AS INDEPENDENT 
+CONTRACTORS, ADDITIONAL STAFF THA T THE AUTHORITY CONSIDERS 
+NECESSARY; AND 
+ 
+  (3) RETAIN ANY PROFESSIO NAL CONSULTANTS THAT  THE 
+AUTHORITY CONSIDERS NECESSARY. 
+ 
+13–1206. 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 9 – 
+ 
+ THE AUTHORITY MAY: 
+ 
+  (1) ADOPT A SEAL; 
+ 
+  (2) SUE OR BE SUED; 
+ 
+  (3) ADOPT BYLAWS AND RUL ES FOR THE CONDUCT O F ITS 
+BUSINESS; 
+ 
+  (4) ENTER INTO CONTRACTS AND OTHER LEGAL INSTRUMENTS; 
+ 
+  (5) ACCEPT GRANTS, CONTRIBUTIONS, OR OTHER ASSISTANCE OF 
+ANY KIND FROM THE FE DERAL GOVERNMENT , THE STATE, A LOCAL 
+GOVERNMENT, A COLLEGE OR UNIVERS ITY, OR OTHER PUBLIC OR P RIVATE 
+SOURCE; 
+ 
+  (6) INCLUDE IN ANY CONTR ACT FOR FINANCIAL AS SISTANCE 
+WITH THE FEDERAL GOV ERNMENT ANY REASONAB LE AND APPROPRIATE 
+CONDITION IMPOSED UN DER FEDERAL LAW THAT  IS NOT INCONSISTENT WITH 
+THE PURPOSES OF THIS SUBTITLE; 
+ 
+  (7) MAKE GRANTS FROM THE  FUND TO FURTHER THE P URPOSES 
+OF THIS SUBTITLE; 
+ 
+  (8) CREATE, OWN, CONTROL, OR BE A MEMBER OF A 
+CORPORATION, LIMITED LIABILITY CO MPANY, PARTNERSHIP, OR ANY OTHER 
+ENTITY; AND 
+ 
+  (9) DO ALL THINGS NECESS ARY OR  CONVENIENT TO CARRY OUT 
+THE PURPOSES OF THIS SUBTITLE. 
+ 
+13–1207. 
+ 
+ TO FURTHER THE PURPOSES OF THIS SUBTITLE, THE AUTHORITY SHALL: 
+ 
+  (1) FOSTER COLLABORATIVE  EFFORTS, INCLUDING  
+PUBLIC–PRIVATE PARTNERSHIPS  AND MEMORANDA OF UND ERSTANDING, 
+AMONG GOVERNMENT AGENCIES, MILITARY INSTALLATIO NS, EDUCATIONAL 
+INSTITUTIONS, BUSINESSES, NONPROFIT ORGANIZATI ONS, INDIVIDUALS, AND 
+OTHER ENTITIES IN THE REGION TO: 
+ 
+   (I) SHARE RESOURCES , INCLUDING EXISTING 
+MANUFACTURING INFRASTRUCTURE; 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 10 – 
+ 
+   (II) COOPERATE IN THE DEVELOPMENT OF NEW P RODUCTS 
+AND PROCESSES; AND 
+ 
+   (III) BRIDGE GAPS BETWEEN RESEARCH, PRODUCT 
+DEVELOPMENT, AND THE COMMERCIAL A PPLICATION OF NEW TE CHNOLOGIES 
+AND MANUFACTURING PROCESSES; 
+ 
+  (2) FACILITATE THE INVOL VEMENT OF HARFORD COMMUNITY 
+COLLEGE, CECIL COLLEGE, TOWSON UNIVERSITY, AND OTHER SEGMENTS O F 
+THE HIGHER EDUCATION  COMMUNITY IN DEVELOP ING AND SUSTAINING A  
+SKILLED ADDITIVE MAN UFACTURING WORKFORCE  THROUGH DEGREE , 
+CERTIFICATION, SPECIALIZED TRAINING , AND CONTINUING EDUCA TION 
+PROGRAMS; 
+ 
+  (3) ASSIST THE CECIL COUNTY AND HARFORD COUNTY PUBLIC 
+SCHOOL SYSTEMS IN PR EPARING STUDENTS FOR  EMPLOYMENT IN THE 
+ADDITIVE MANUFACTURING WORKFORCE; 
+ 
+  (4) SUPPORT MANUFACTURIN G BUSINESSES IN RETA INING AND 
+EXPANDING PRODUCTION AND JOBS; 
+ 
+  (5) OBTAIN, COORDINATE, AND DISSEMINATE MARKETIN G 
+RESOURCES TO PROMOTE  AND ENHANCE ADDITIVE  MANUFACTURING 
+OPPORTUNITIES AND INVESTMENT IN THE REGION; 
+ 
+  (6) SUPPORT PRIORITY ACCESS TO WORKFORCE TRAINING FUNDS 
+AND ENTERPRISE INVES TMENT TAX CREDITS FO R ENTITIES THAT ARE 
+INVESTING RESOURCES AND CREATING JOBS IN THE REGION; 
+ 
+  (7) PURSUE FEDERAL , STATE, LOCAL, AND OTHER PUBLIC AND  
+PRIVATE FUNDING AND COLLABORATION INITIATIVES; AND 
+ 
+  (8) PERFORM ANY OTHER FU NCTION CONSISTENT WI TH THE 
+PURPOSES OF THIS SUBTITLE. 
+ 
+13–1208. 
+ 
+ (A) (1) EXCEPT AS PROVIDED IN PARAG RAPH (2) OF THIS 
+SUBSECTION, THE AUTHORITY IS EXEMPT F ROM TITLE 10 AND DIVISION II OF 
+THE STATE FINANCE AND PROCUREMENT ARTICLE. 
+ 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 11 – 
+  (2) THE AUTHORITY, ITS BOARD, AND ITS EMPLOYEES AR E 
+SUBJECT TO TITLE 12, SUBTITLE 4 AND TITLE 14, SUBTITLE 3 OF THE STATE 
+FINANCE AND PROCUREMENT ARTICLE. 
+ 
+ (B) THE OFFICERS AND EMPL OYEES OF THE AUTHORITY ARE NOT 
+SUBJECT TO THE PROVI SIONS OF DIVISION I OF THE STATE PERSONNEL AND 
+PENSIONS ARTICLE THAT GOVERN T HE STATE PERSONNEL MANAGEMENT 
+SYSTEM. 
+ 
+ (C) THE AUTHORITY IS SUBJECT TO THE PUBLIC INFORMATION ACT. 
+ 
+ (D) THE BOARD AND THE OFFICER S AND EMPLOYEES OF T HE 
+AUTHORITY ARE SUBJECT TO THE PUBLIC ETHICS LAW. 
+ 
+13–1209. 
+ 
+ (A) THE STATE AND CECIL AND HARFORD COUNTIES JOIN TLY MAY 
+FINANCE THE AUTHORITY AND ITS ACTIVITIES. 
+ 
+ (B) (1) THE STATE MAY PROVIDE FIN ANCIAL SUPPORT TO TH E 
+AUTHORITY TO ASSIST IN CARRYING OUT THE ACTIVITIES OF THE AUTHORITY. 
+ 
+  (2) (I) ON OR BEFORE AUGUST 1 OF EACH YEAR , THE 
+AUTHORITY SHALL SUBMI T ITS PROPOSED WORK PROGRAMS AND OPERATI NG 
+BUDGET FOR THE FOLLOWING FISCAL YEAR TO THE DEPARTMENT. 
+ 
+   (II) THE SUBMISSION SHALL INCLUDE SUPPORTING 
+SCHEDULES TO SHOW HO W THE BUDGET IS FINA NCED AND TO PROVIDE FOR 
+REVIEW AND RECOMMENDATIONS. 
+ 
+   (III) AFTER REVIEW , THE DEPARTMENT SHALL FORW ARD 
+THE SUBMISSIO N AND ANY RECOMMENDA TIONS TO THE DEPARTMENT OF 
+BUDGET AND MANAGEMENT FOR CONSIDERATION. 
+ 
+  (3) (I) FOR SUBJECT TO  IN ACCORDANCE WITH  
+SUBPARAGRAPH (II) OF THIS PARAGRAPH , FOR FISCAL YEAR 2016 AND EACH 
+FISCAL YEAR THEREAFT ER, THE GOVERNOR SHALL MAY INCLUDE IN THE 
+STATE BUDGET AN APPRO PRIATION OF AT LEAST $150,000 TO PARTIALLY 
+SUPPORT THE AUTHORITY. 
+ 
+   (II) 1. THE STATE ALLOCATION ANY APPROPRIATION IN 
+A FISCAL YEAR  UNDER SUBPARAGRAPH (I) OF THIS PARAGRAPH IS SHALL BE  
+CONTINGENT ON THE CO MMITMENT OF CECIL AND HARFORD COUNTIES TO 
+CONTRIBUTE FUNDS TO THE AUTHORITY DURING THE SAME FISCAL YEAR. 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 12 – 
+ 
+    2. IN DETERMINING THE AM OUNT OF AN 
+APPROPRIATION IN A F ISCAL YEAR , IT IS THE INTENT OF THE GENERAL 
+ASSEMBLY THAT THE APP ROPRIATION AND SHALL EQUAL AT LEAST  TWO TIMES 
+THE TOTAL AMOUNT  COMMITTED TO BE  CONTRIBUTED BY THE CECIL AND 
+HARFORD COUNTIES IN THE SAME FISCAL YEAR.  
+ 
+ (C) (1) THE GOVERNING BODIES OF CECIL AND HARFORD COUNTIES 
+EACH YEAR SHALL MAY APPROPRIATE FUNDS TO THE AUTHORITY TO PROMOTE 
+THE PURPOSES OF THE AUTHORITY. 
+ 
+  (2) AN APPROPRIATION UNDE R PARAGRAPH (1) OF THIS 
+SUBSECTION MAY BE A DESIGNATED PORTION OF THE BUDGET OF THE COUNTY 
+OFFICE OF ECONOMIC DEVELOPMENT. 
+ 
+ (D) THE AUTHORITY MAY ACCEPT ADDITIONAL MONEY FRO M ANY 
+OTHER PUBLIC OR PRIVATE SOURCE. 
+ 
+13–1210. 
+ 
+ THE AUTHORITY SHALL COOPERATE WITH STATE AND LOCAL UNITS THAT 
+HAVE RELEVANT STATUTORY FUNCTIONS AND DUTIES. 
+ 
+13–1211. 
+ 
+ (A) THERE IS A NORTHEASTERN MARYLAND ADDITIVE 
+MANUFACTURING INNOVATION AUTHORITY FUND. 
+ 
+ (B) THE PURPOSE OF THE FUND IS TO IMPLEMENT THIS SUBTITLE. 
+ 
+ (C) THE AUTHORITY SHALL ADMINISTER THE FUND. 
+ 
+ (D) (1) THE FUND IS A SPECIAL , NONLAPSING FUND THAT  IS NOT 
+SUBJECT TO § 7–302 OF THE STATE FINANCE AND PROCUREMENT ARTICLE. 
+ 
+  (2) THE STATE TREASURER SHALL HOLD THE FUND 
+SEPARATELY, AND THE COMPTROLLER SHALL ACCOUNT FOR THE FUND. 
+ 
+ (E) THE FUND CONSISTS OF: 
+ 
+  (1) MONEY APPROPRIATED IN THE STATE BUDGET TO THE FUND; 
+ 
+  (2) MONEY APPROPRIATED B Y CECIL AND HARFORD COUNTIES 
+TO THE AUTHORITY; 
+
+ MARTIN O'MALLEY, Governor Ch. 570 
+ 
+– 13 – 
+ 
+  (3) MONEY MADE AVAILABLE TO THE FUND THROUGH FEDERAL 
+PROGRAMS; 
+ 
+  (4) INTEREST AND INVESTMENT EARNINGS OF THE FUND; AND 
+ 
+  (5) ANY OTHER MONEY FROM ANY OTHER SOURCE ACCEPTED FOR 
+THE BENEFIT OF THE FUND. 
+ 
+ (F) THE FUND MAY BE USED ONLY TO: 
+ 
+  (1) PROVIDE GRANTS FOR PROJECTS THAT FURTHE R THE 
+PURPOSES OF THIS SUBTITLE; AND 
+ 
+  (2) PAY THE ADMINISTRATI VE AND OPERATIONAL E XPENSES OF 
+THE AUTHORITY. 
+ 
+ (G) (1) THE STATE TREASURER SHALL INVES T THE MONEY OF THE 
+FUND IN THE SAME MANNER AS OTHER STATE MONEY MAY BE INVESTED. 
+ 
+  (2) ANY INVESTMENT EARNIN GS OF THE FUND SHALL BE PAID 
+INTO THE FUND. 
+ 
+ (H) MONEY PROVIDED TO THE  FUND THAT IS NOT AWAR DED BY THE 
+END OF THE FISCAL YEAR SHALL REMAIN IN THE FUND. 
+ 
+13–1212. 
+ 
+ THE AUTHORITY SHALL SUBMI T TO THE GOVERNOR AND , IN 
+ACCORDANCE WITH § 2–1246 OF THE STATE GOVERNMENT ARTICLE, THE 
+GENERAL ASSEMBLY: 
+ 
+  (1) ON OR BEFORE DECEMBER 1, 2014, AN UPDATE ON THE 
+ACTIVITIES OF THE AUTHORITY IN IMPLEMEN TING THE PROVISIONS OF THIS 
+SUBTITLE; AND 
+ 
+  (2) ON OR BEFORE DECEMBER 1, 2015, AND EACH YEAR 
+THEREAFTER, A COMPLETE OPERATING AND FINANCIAL STATEMENT COVERING 
+THE AUTHORITY’S OPERATIONS AND A S UMMARY OF THE AUTHORITY’S 
+ACTIVITIES DURING THE PRECEDING FISCAL YEAR. 
+ 
+Article – State Finance and Procurement 
+ 
+6–226. 
+
+Ch. 570 2014 LAWS OF MARYLAND  
+ 
+– 14 – 
+ 
+ (a) (2) (i) Notwithstanding any other provision of law, and unless 
+inconsistent with a federal law, grant agreement, or other federal requirement or with 
+the terms of a gift or settlement agreement, net interest on all State money allocated 
+by the State Treasurer under this section to special funds or accounts, and otherwise 
+entitled to receive interest earnings, as accounted for by the Comptroller, shall accrue 
+to the General Fund of the State. 
+ 
+   (ii) The provisions of subparagraph (i) of this paragraph do not 
+apply to the following funds: 
+ 
+    76. the Baltimore City Public School Construction 
+Financing Fund; [and] 
+ 
+    77. the Spay/Neuter Fund; AND 
+ 
+    78. THE NORTHEASTERN MARYLAND ADDITIVE 
+MANUFACTURING INNOVATION AUTHORITY FUND. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+June 1, 2014.  
+ 
+Approved by the Governor, May 15, 2014.
