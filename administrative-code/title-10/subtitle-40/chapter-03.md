@@ -1,0 +1,121 @@
+# COMAR 10.40.03 - Chapter 03 Collection of Fees
+
+Code of Maryland Regulations
+
+## Chapter 03 Collection of Fees
+
+### Administrative History
+
+Effective date: February 4, 1976 (3:3 Md. R. 150)
+
+Regulation .02 amended effective February 20, 1989 (16:3 Md. R. 344); February 3, 1992 (19:2 Md. R. 154)
+
+Regulation .02 amended as an emergency provision effective August 18, 1992 (19:18 Md. R. 1653) (Emergency provisions are temporary and not printed in COMAR)
+
+Regulation .02 amended effective February 19, 1993 (20:3 Md. R. 259)
+
+Regulation .02A amended as an emergency provision effective June 15, 1988 (15:14 Md. R. 1653); emergency status expired December 12, 1988
+
+Regulation .02D amended effective September 5, 1980 (7:18 Md. R. 1740)
+
+Regulation .02E —G adopted effective August 4, 1976 (3:16 Md. R. 852)
+
+Regulation .02H adopted effective September 5, 1980 (7:18 Md. R. 1740)
+
+Regulation .02I, J adopted effective February 3, 1992 (19:2 Md. R. 154)
+
+Regulation .03 amended effective March 5, 1990 (17:4 Md. R. 496)
+
+——————
+
+Regulation .02 amended effective April 14, 2003 (30:7 Md. R. 488); December 22, 2003 (30:25 Md. R. 1848); December 29, 2008 (35:26 Md. R. 2250)
+
+Regulation .02A amended effective March 22, 2010 (37:6 Md. R. 478)
+
+Regulation .02C amended effective February 5, 2001 (28:2 Md. R. 100)
+
+Regulation .02D amended effective July 20, 2015 (42:14 Md. R. 880)
+
+Regulation .02E adopted effective October 1, 2012 (39:19 Md. R. 1237)
+
+### Authority
+
+Health Occupations Article, §§ 12-102 .2 and 16-206, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Scope.
+
+These regulations govern all persons licensed as podiatrists in the State.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Fees.
+
+The following fees are established by the Board:
+
+A. License fees:
+
+(1) Application fee . . . $50;
+
+(1-1) Eligibility verification for PM Lexis examination . . . $50;
+
+(1-2) Original license fee:
+
+(a) January issue . . . $1,050;
+
+(b) July issue . . . $850;
+
+(2) Limited license fee . . . $100;
+
+(3) Inactive license fee (initial application) . . . $150;
+
+B. License renewal fees:
+
+(1) Biennial license renewal fee (payable in $525 annual payments) . . . $1,050;
+
+(2) Inactive license renewal fee (payable annually) . . . $50;
+
+(3) Late renewal fee . . . $250;
+
+C. Reinstatement fees:
+
+(1) Reinstatement of inactive license processing fee . . . $300;
+
+(2) Reinstatement of expired license processing fee . . . $500;
+
+(3) Reinstatement of inactive or expired license fees:
+
+(a) January issue . . . $1,050;
+
+(b) July issue . . . $850;
+
+D. Other fees:
+
+(1) Certification of license fee . . . $30;
+
+(2) Duplicate license fee . . . $50;
+
+(3) Registration of professional corporation fee . . . $100;
+
+(4) Dispensing prescription drug permit fee (payable every 5 years) . . . $1,050 ($50 Board processing fee + $1,000 mandated Division of Drug Control inspection fee for permit to dispense prescription drugs);
+
+(5) Penalty for failure to maintain correct address with the Board . . . $300;
+
+(6) Roster of licensees fee . . . $500;
+
+(7) Request for copy of public orders . . . $50;
+
+E. If an individual pays the original license fee under §A(1-2) of this regulation in a year of renewal, the Board shall charge one installment of the license renewal fee under §B(1) of this regulation .
+
+---
+
+Code of Maryland Regulations
+
+## .03 Change of Fees.
+
+Fees are subject to change by action of the Board of Podiatric Medical Examiners. All licensees and applicants will be notified of the change.
