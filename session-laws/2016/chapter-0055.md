@@ -1,0 +1,69 @@
+# Legislation - HB0124
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 55 
+ 
+– 1 – 
+Chapter 55 
+(House Bill 124) 
+ 
+AN ACT concerning 
+ 
+Health Insurance – Large Employers – Disclosure of Aggregate Incurred Claims 
+ 
+FOR the purpose of requiring a health insurance carrier to disclose certain aggregate 
+incurred claims to a large employer under certain circumstances; requiring the 
+disclosure to be made at a certain times time and in a certain format; defining certain 
+terms; and generally relating to disclosure of aggregate incurred claims to a large 
+employer by a carrier. 
+ 
+BY adding to 
+ Article – Insurance 
+ Section 15–1411 
+ Annotated Code of Maryland 
+ (2011 Replacement Volume and 2015 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Insurance 
+ 
+15–1411. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “AGGREGATE INCURRED CL AIMS” MEANS THE TOTAL CLAI MS 
+INCURRED IN THE EXPERIEN CE PERIOD THAT THE C ARRIER USES TO EXPER IENCE 
+RATE A LARGE EMPLOYER’S HEALTH BENEFIT PLAN. 
+ 
+  (3) “EXPERIENCE RATING” MEANS THAT A CARRIER  DEVELOPS THE 
+PREMIUM RATES FOR AN EMPLOYER’S HEALTH BENEFIT PLAN BASED IN WHOLE OR 
+IN PART ON THE  CLAIMS EXPERIENCE OF  THE GROUP THAT CONSI STS OF THE 
+EMPLOYER’S EMPLOYEES OR EMPLOYEES’ DEPENDENTS. 
+ 
+  (4) “LARGE EMPLOYER” MEANS AN EMPLOYER THAT IS NOT A SMALL 
+EMPLOYER AS DEFINED IN § 31–101 OF THIS ARTICLE. 
+ 
+ (B) IF A CARRIER IS EXPER IENCE RATING A LAR GE EMPLOYER’S HEALTH 
+BENEFIT PLAN, THE CARRIER SHALL DISCLOSE THE AGGREGATE INCURRED CLAIMS 
+OF THE GROUP TO THE LARGE EMPLOYER: 
+
+Ch. 55 2016 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+  (1) AT THE TIME NEW PREMIUM RATES ARE PROVIDED TO THE LARGE 
+EMPLOYER; AND 
+ 
+  (2) WITHIN 30 DAYS AFTER RECEIPT OF A REQUEST FROM THE LARGE 
+EMPLOYER. 
+ 
+ (C) THE AGGREGATE INCURRE D CLAIMS REQUIRED TO  BE DISCLOSED 
+UNDER SUBSECTION (B) OF THIS SECTION SHALL BE PROVIDED IN A F ORMAT THAT 
+COMPLIES WITH THE PR IVACY REQUIREMENTS O F THE FEDERAL HEALTH 
+INSURANCE PORTABILITY AND ACCESSIBILITY ACT. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect June 
+1, 2016.  
+ 
+Approved by the Governor, April 12, 2016.
