@@ -1,0 +1,82 @@
+# Legislation - HB0713
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 214 
+ 
+– 1 – 
+Chapter 214 
+(House Bill 713) 
+ 
+AN ACT concerning 
+ 
+State Department of Education – Community–Partnered School Behavioral 
+Health Services Programs – Reporting System and Report 
+(School Behavioral Health Accountability Act) 
+ 
+FOR the purpose of requiring the State Department of Education, in consultation with the 
+Department of Health and Mental Hygiene, county boards of education, and certain 
+other stakeholders, to develop and implement  a certain reporting system to 
+determine the effectiveness of community –partnered school behavioral health 
+services programs; requiring a certain reporting system to use certain measures 
+designed for a certain purpose; requiring the Department to submit ce rtain reports 
+to the Governor and the General Assembly on or before certain dates; defining 
+certain terms; and generally relating to community –partnered school behavioral 
+health services programs. 
+ 
+BY adding to 
+ Article – Education 
+Section 7–438 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2015 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+7–438. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “BEHAVIORAL HEALTH SER VICES” MEANS PREVENTION , 
+INTERVENTION, AND TREATMENT SERVIC ES FOR THE SOCIAL –EMOTIONAL, 
+PSYCHOLOGICAL, BEHAVIORAL, AND PHYSICAL HEALTH OF STUDENTS, INCLUDING 
+MENTAL HEALTH AND SUBSTANCE ABUSE DISORDERS. 
+ 
+  (3) (I) “COMMUNITY–PARTNERED SCHOOL BEH AVIORAL HEALTH 
+SERVICES PROGRAM ” MEANS A PROGRAM THAT  PROVIDES BEHAVIORAL HEALTH 
+SERVICES TO STUDENTS  BY COMMUNITY BEHAVIO RAL HEALTH PROVIDERS  IN 
+PARTNERSHIP WITH PUB LIC SCHOOLS AND FAMI LIES THAT AUGMENT TH E 
+BEHAVIORAL HEALTH SERVICES AND SUPPORTS PROVIDED BY PUBLIC SCHOOLS.  
+
+Ch. 214 2016 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+   (II) “COMMUNITY–PARTNERED SCHOOL BEH AVIORAL HEALTH 
+SERVICES PROGRAM” DOES NOT INCLUDE SCHOOL–BASED HEALTH CENTERS.  
+ 
+ (B) (1) THE DEPARTMENT, IN CONSULTATION WITH  THE DEPARTMENT 
+OF HEALTH AND MENTAL HYGIENE, COUNTY BOARDS, AND OTHER INTERESTED  
+STAKEHOLDERS, AS DETERMINED BY THE  DEPARTMENT, SHALL DEVELOP AND 
+IMPLEMENT A STANDARD IZED REPORTING SYSTE M TO DETERMINE THE 
+EFFECTIVENESS OF COM MUNITY–PARTNERED SCHOOL BEH AVIORAL HEALTH 
+SERVICES PROGRAMS. 
+ 
+  (2) THE STANDARDIZED REPO RTING SYSTEM DEVELOP ED UNDER 
+PARAGRAPH (1) OF THIS SUBSECTION SHALL USE MEASURES THAT COLLECT DATA 
+ON THE OUTCOMES OF S TUDENTS WHO RECEIVE BEHAVIORAL HEALTH SE RVICES 
+FROM COMMUNITY –PARTNERED SCHOOL BEH AVIORAL HEALTH SERVICES 
+PROGRAMS, INCLUDING A STUDENT ’S ACADEMIC , BEHAVIORAL, SOCIAL, AND 
+EMOTIONAL FUNCTIONING AND PROGRESS. 
+ 
+ (C) ON OR BEFORE DECEMBER 1, 2017, AND EVERY 2 YEARS THEREAFTER, 
+THE DEPARTMENT SHALL SUBM IT A REPORT TO THE GOVERNOR AND , IN 
+ACCORDANCE WITH § 2–1246 OF THE STATE GOVERNMENT ARTICLE, THE GENERAL 
+ASSEMBLY THAT PROVIDE S AN ANALYSIS OF THE  EFFECTIVENESS OF  
+COMMUNITY–PARTNERED SCHOOL BEHAVIORAL HEALTH SERVICES PROGRAMS.  
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2016.  
+ 
+Approved by the Governor, April 26, 2016.
