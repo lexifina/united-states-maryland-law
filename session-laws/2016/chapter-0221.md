@@ -1,0 +1,84 @@
+# Legislation - SB0571
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 221 
+ 
+– 1 – 
+Chapter 221 
+(Senate Bill 571) 
+ 
+AN ACT concerning 
+ 
+Maryland Trust Act – Nonjudicial Settlement Agreements 
+ 
+FOR the purpose of authorizing, on or after a certain date, certain interested persons to 
+enter into a certain nonjudicial settlement agreement with respect to a matter 
+involving a trust; providing that the nonjudicial settlement agreement is valid only 
+to a certain extent; authorizing an interested person to request a cou rt to make 
+certain determinations with respect to the agreement; defining a certain term; and 
+generally relating to the Maryland Trust Act and certain nonjudicial settlement 
+agreements. 
+ 
+BY adding to 
+ Article – Estates and Trusts 
+Section 14.5–111 
+ Annotated Code of Maryland 
+ (2011 Replacement Volume and 2015 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Estates and Trusts 
+ 
+14.5–111. 
+ 
+ (A) IN THIS SECTION , “INTERESTED PERSON” MEANS A PERSON WHOSE  
+CONSENT WOULD BE REQ UIRED IN ORDER TO AC HIEVE A BINDING SETT LEMENT 
+WERE THE SETTLEMENT TO BE APPROVED BY THE COURT. 
+ 
+ (B) EXCEPT AS OTHERWISE P ROVIDED IN SUBSECTIO N (C) OF THIS 
+SECTION, ON OR AFTER OCTOBER 1, 2016, INTERESTED PERSONS MAY ENTER INTO 
+A BINDING NONJUDICIA L SETTLEMENT AGREEME NT WITH RESPECT TO A  MATTER 
+INVOLVING A TRUST. 
+ 
+ (C) A NONJUDICIAL SETTLEME NT AGREEMENT IS VALI D ONLY TO THE 
+EXTENT THE SETTLEMENT DOES NOT VIOLATE A MATERIAL PURPOSE OF THE TRUST 
+AND INCLUDES TERMS AND CONDITIONS THAT COULD BE PROPERLY APPROVED BY 
+THE COURT UNDER THIS TITLE OR OTHER APPLICABLE LAW. 
+ 
+ (D) MATTERS THAT MAY BE R ESOLVED BY A NONJUDI CIAL SETTLEMENT 
+AGREEMENT INCLUDE: 
+
+Ch. 221 2016 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+  (1) THE INTERPRETATION OR CONSTRUCTION OF THE TERMS OF THE 
+TRUST; 
+ 
+  (2) THE APPROVAL OF A REPORT OR ACCOUNTING OF A TRUSTEE; 
+ 
+  (3) DIRECTION TO A TRUSTE E TO REFRAIN FROM PE RFORMING A 
+PARTICULAR ACT OR TH E GRANT TO A TRUSTEE  OF A NECESSARY OR DE SIRABLE 
+POWER; 
+ 
+  (4) THE RESIGNATION OR AP POINTMENT OF A TRUST EE AND THE  
+DETERMINATION OF THE COMPENSATION OF A TRUSTEE; 
+ 
+  (5) TRANSFER OF THE PRINC IPAL PLACE OF ADMINI STRATION OF A 
+TRUST; AND 
+ 
+  (6) LIABILITY OF A TRUSTE E FOR AN ACTION RELA TING TO THE 
+TRUST. 
+ 
+ (E) AN INTERESTED PERSON MAY REQUEST THE COURT TO:  
+ 
+  (1) DETERMINE WHETHER THE REPR ESENTATION AS PROVID ED IN 
+SUBTITLE 3 OF THIS TITLE WAS ADEQUATE; AND  
+ 
+  (2) DETERMINE WHETHER THE  AGREEMENT CONTAINS T ERMS AND 
+CONDITIONS THE COURT COULD HAVE PROPERLY APPROVED. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act sha ll take effect 
+October 1, 2016. 
+ 
+Approved by the Governor, April 26, 2016.
