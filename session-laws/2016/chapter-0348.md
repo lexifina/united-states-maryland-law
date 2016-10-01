@@ -1,0 +1,613 @@
+# Legislation - SB0097
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 1 – 
+Chapter 348 
+(Senate Bill 97) 
+ 
+AN ACT concerning 
+ 
+Public Health – Opioid–Associated Disease Prevention and Outreach Programs 
+ 
+FOR the purpose of repealing the Prince George’s County AIDS Prevention Sterile Needle 
+and Syringe Exchange Program; authorizing the establishment of  
+Opioid–Associated Disease Prevention and Outreach Programs by certain entities; 
+authorizing a county to c ooperate with another county to establish a Program; 
+requiring a local health department or a certain community –based organization to 
+apply to the Department of Health and Mental Hygiene and a local health officer for 
+authorization to operate a Program; au thorizing a local health department or a 
+certain community –based organization to apply at any time for authorization to 
+operate a Program; requiring the Department and a local health officer to jointly 
+issue a certain determination; requiring the Department and a local health officer to 
+approve or deny an application for authorization to operate a Program within a 
+certain time period and to provide a certain explanation; authorizing a local health 
+department or a certain community–based organization to appeal a certain decision 
+to the Deputy Secretary for Public Health Services; requiring the Deputy Secretary 
+to grant or deny a certain appeal within a certain time period and to provide a 
+written explanation of a certain decision;  requiring a Program to provi de for the 
+exchange by participants of used hypodermic needles and syringes; requiring a 
+Program to operate in accordance with procedures approved by certain local health 
+officers and the Department of Health and Mental Hygiene, on the recommendation 
+of a certain committee; requiring a Program to be designed and maintained to 
+provide security of exchange Program locations and equipment, in accordance with 
+certain regulations; requiring a Program to be operated to allow participants to 
+exchange used  obtain and retain  hypodermic needles at any exchange Program 
+location; requiring a Program to include appropriate levels of staff expertise and 
+training; requiring a Program to provide for the dissemination of other preventive 
+means of curtailing the spread of ce rtain diseases; requiring a Program to provide 
+linkage to drug counseling and treatment  certain additional  services; requiring a 
+Program to educate individuals who inject drugs  participants on the dangers of 
+contracting certain diseases through needle –sharing practices and unsafe sexual 
+behaviors; requiring a Program to provide overdose prevention education and access 
+to naloxone or a certain referral;  requiring a Program to establish procedures for 
+identifying Program participants that are consistent with certain confidentiality 
+provisions; requiring a Program to develop a plan for data collection and Program 
+evaluation in accordance with certain regulations; authorizing a Program to provide 
+certain additional services;  requiring a Program to develop certai n operating 
+procedures, a certain outreach plan, and a certain protocol with the advice technical 
+assistance of a certain committee; requiring a Program, on the recommendation by 
+after receiving technical assistance from  a certain committee, to submit cert ain 
+operating procedures, a certain outreach plan, and a certain protocol to certain local 
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 2 – 
+health officers and the Department of Health and Mental Hygiene  for approval or 
+disapproval; establishing a certain committee; requiring a certain committee to 
+provide certain advice technical assistance  and recommendations; requiring the 
+Department of Health and Mental Hygiene to adopt certain regulations and ensure 
+the provision of certain technical assistance; requiring that a Program participant 
+be issued a certain identification card; requiring a Program to collect and report, at 
+certain intervals, certain data to the Department; providing that certain information 
+about a Program participant is confidential; providing that a Program staff member,  
+Program voluntee r, or Program participant may not be found guilty of violating 
+certain laws  arrested, charged, or prosecuted for certain violations  under certain 
+circumstances; providing for the application of this Act;  defining certain terms; and 
+generally relating to Opioid–Associated Disease Prevention and Outreach Programs. 
+ 
+BY repealing 
+ Article – Health – General 
+ Section 24–901 through 24–909 and the subtitle “Subtitle 9. Prince George’s County
+  AIDS Prevention Sterile Needle and Syringe Exchange Program” 
+ Annotated Code of Maryland 
+ (2015 Replacement Volume) 
+ 
+BY adding to 
+ Article – Health – General 
+Section 24 –901 through 24–908 24–909 to be under the new subtitle “Subtitle 9.  
+Opioid–Associated Disease Prevention and Outreach Programs” 
+ Annotated Code of Maryland 
+ (2015 Replacement Volume) 
+ 
+Preamble 
+ 
+ WHEREAS, Infectious diseases, such as HIV, hepatitis B, and hepatitis C and viral 
+hepatitis, persist in Maryland, with injection drug use as a frequent cause of transmission, 
+and there is a need to control the spread of these diseases; and 
+ 
+ WHEREAS, Syringe exchange services programs provide access to individuals who 
+inject drugs and engage these individuals in sexually transmitted infection screening, 
+testing, and treatment; hepatitis C screening, testing, a nd treatment; and HIV screening, 
+testing, and long–term care or pre–exposure prophylaxis; and  
+ 
+ WHEREAS, Syringe exchange services programs provide comprehensive services for 
+individuals at risk of HIV, hepatitis C viral hepatitis, injection–related wounds, and drug 
+overdose, ultimately decreasing the risk of each negative outcome for the individual; and  
+ 
+ WHEREAS, Syringe exchange services programs have contributed to decreases in 
+the incidence of HIV and hepatitis C viral hepatitis in areas in which the programs operate, 
+including in Baltimore City; and  
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 3 – 
+ WHEREAS, Syringe exchange services programs enhance the collection of data and 
+information on substance–related disorder trends and patterns; and 
+ 
+ WHEREAS, Overdose deaths in Maryland have increased dramatically, specifically 
+from opioid use leading to heroin use, and syringe exchange services programs provide an 
+opportunity to provide overdose prevention education and distribute naloxone directly to 
+individuals at risk of overdose; and  
+ 
+ WHEREAS, Syr inge exchange services programs provide an opportunity to link 
+individuals who inject drugs to substance –related disorder treatment and other health 
+services; and 
+ 
+ WHEREAS, Syringe exchange services programs assist individuals who inject drugs 
+by preventing injection –related wounds and decreasing emergency room visits and 
+associated costs; and  
+ 
+ WHEREAS, Syringe exchange services programs have been shown to decrease the 
+presence of syringes and needles in public places; and  
+ 
+ WHEREAS, Syringe exchange services programs provide for proper disposal of 
+contaminated syringes, reducing the number of improperly, casually disposed of syringes 
+that become litter; and 
+ 
+ WHEREAS, Syringe exchange services programs have been shown to decrease crime 
+rates in areas in which the programs operate, and their operation is supported by law 
+enforcement; and 
+ 
+ WHEREAS, Syringe exchange services programs have a public health impact that is 
+cost effective; now, therefore, 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That Section(s) 24–901 through 24–909 and the subtitle “Subtitle 9. Prince George’s County 
+AIDS Prevention Sterile Needle and Syringe Exchange Program” of Article – Health – 
+General of the Annotated Code of Maryland be repealed. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the Laws of Maryland read 
+as follows: 
+ 
+Article – Health – General 
+ 
+SUBTITLE 9. OPIOID–ASSOCIATED DISEASE PREVENTION AND OUTREACH 
+PROGRAMS. 
+ 
+24–901. 
+ 
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 4 – 
+ (A) IN THIS SUBTITL E THE FOLLOWING WORD S HAVE THE MEANINGS 
+INDICATED. 
+ 
+ (B) “COMMUNITY–BASED ORGANIZATION” “COMMUNITY–BASED 
+ORGANIZATION” MEANS AN A PUBLIC OR PRIVATE  ORGANIZATION THAT IS 
+REPRESENTATIVE OF A COMMUNITY OR SIGNIFICANT SEGMENTS OF A C OMMUNITY 
+AND PROVIDES EDUCATI ONAL, HEALTH, OR SOCIAL SERVICES T O INDIVIDUALS IN 
+THE COMMUNITY.  
+ 
+ (C) “COUNTY” DOES NOT INCLUDE BALTIMORE CITY. 
+ 
+ (D) (C) “DRUG” HAS THE MEANING STATED IN § 8–101 OF THIS ARTICLE.  
+ 
+ (E) “HEPATITIS C VIRUS” HAS THE MEANING STATED IN A CASE DEFINITION 
+ADOPTED BY THE FEDERAL CENTERS FOR DISEASE CONTROL AND PREVENTION. 
+ 
+ (F) (D) “HIV” MEANS THE HUMAN IMMU NODEFICIENCY VIRUS T HAT 
+CAUSES ACQUIRED IMMUNE DEFICIENCY SYNDROME (AIDS). 
+ 
+ (G) “LOCAL HEALTH OFFICER” DOES NOT INCLUDE THE  BALTIMORE CITY 
+COMMISSIONER OF HEALTH. 
+ 
+ (H) (E) “PARTICIPANT” MEANS AN INDIVIDUAL WHO HAS REGISTERED 
+WITH A PROGRAM. 
+ 
+ (I) (F)  “PROGRAM” MEANS AN OPIOID–ASSOCIATED DISEASE 
+PREVENTION AND OUTREACH PROGRAM. 
+ 
+ (J) (G) “RESIDUE” MEANS THE DRIED REMAINS OF A CONTROL LED 
+DANGEROUS SUBSTANCE ATTACHED TO OR CONTA INED WITHIN A HYPODE RMIC 
+NEEDLE OR SYRINGE. 
+ 
+ (K) (H) “SUBSTANCE–RELATED DISORDER” HAS THE MEANING STATED IN 
+§ 7.5–101 OF THIS ARTICLE. 
+ 
+ (I) “VIRAL HEPATITIS” MEANS INFLAMMATION O F THE LIVER CAUSED B Y 
+THE HEPATITIS A, B, C, D, AND E VIRUSES.  
+ 
+24–902.  
+ 
+ (A) (1) A PROGRAM MAY BE ESTABL ISHED BY A LOCAL HEA LTH 
+DEPARTMENT OR A COMM UNITY–BASED ORGANIZATION, SUBJECT TO THE 
+PROVISIONS OF THIS SUBTITLE. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 5 – 
+  (2) (I) A COUNTY MAY COOPERATE  WITH ANOTHER COUNTY TO 
+ESTABLISH A PROGRAM. 
+ 
+   (II) A COMMUNITY–BASED ORGANIZATION M AY ESTABLISH A  
+MULTICOUNTY PROGRAM. 
+ 
+  (3) THIS SUBTITLE DOES NO T APPLY TO THE AIDS PREVENTION 
+STERILE NEEDLE AND SYRINGE EXCHANGE PILOT PROGRAM ESTABLISHED UNDER 
+SUBTITLE 8 OF THIS TITLE.  
+ 
+ (B) (1) (I) A LOCAL HEALTH DEPARTM ENT OR COMMUNITY –BASED 
+ORGANIZATION SHALL APPLY TO THE DEPARTMENT AND A LOCAL HEALTH OFFICER 
+FOR AUTHORIZATION TO OPERATE A PROGRAM. 
+ 
+   (II) A LOCAL HEALTH DEPARTM ENT OR COMMUNITY –BASED 
+ORGANIZATION MAY APP LY AT ANY TIME FOR A UTHORIZATION TO OPER ATE A 
+PROGRAM UNDER SUBPARAGRAPH (I) OF THIS PARAGRAPH. 
+ 
+  (2) THE DEPARTMENT AND A LOCAL HEALTH OFFIC ER JOINTLY 
+SHALL ISSUE AN AUTHO RIZATION DETERMINATI ON BASED ON THE ABIL ITY OF A 
+PROGRAM TO MEET THE REQUIREMENTS OF THIS SUBTITLE. 
+ 
+  (3) THE DEPARTMENT AND A LOCAL HEALTH OFFICER SHALL: 
+ 
+   (I) APPROVE OR DENY AN AP PLICATION FOR AUTHORIZATION 
+TO OPERATE A PROGRAM WITHIN 60 DAYS AFTER RECEIVING  A COMPLETE 
+APPLICATION; AND 
+ 
+   (II) PROVIDE TO THE APPLICANT A WRITTEN EXPLANATION OF 
+THE DECISION OF THE DEPARTMENT AND LOCAL HEALTH OFFICER. 
+ 
+  (4) (I) A LOCAL HEALTH DEPARTM ENT OR COMMUNITY –BASED 
+ORGANIZATION MAY APP EAL AN ADVERSE DECIS ION BY THE DEPARTMENT AND A 
+LOCAL HEALTH OFFICER  TO THE DEPUTY SECRETARY FOR PUBLIC HEALTH 
+SERVICES. 
+ 
+   (II) THE DEPUTY SECRETARY SHALL: 
+ 
+    1. GRANT OR DENY AN APPE AL WITHIN 60 DAYS AFTER 
+RECEIVING AN APPEAL; AND 
+ 
+    2. PROVIDE A WRITTEN EXP LANATION OF THE DEPUTY 
+SECRETARY’S DECISION TO THE LO CAL HEALTH DEPARTMEN T OR  
+COMMMUNITY–BASED ORGANIZATION.  
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 6 – 
+ 
+ (B) (C) IF ESTABLISHED UNDER SUBSECTION (A) OF THIS SECTION , A 
+PROGRAM SHALL: 
+ 
+  (1) PROVIDE FOR SUBSTANCE  USE OUTREACH, EDUCATION, AND 
+LINKAGE TO TREATMENT SERVICES, INCLUDING THE EXCHANGE BY PARTICIPANTS 
+OF USED HYPODERMIC N EEDLES AND SYRINGES FOR STERILE  SERVICES TO 
+PARTICIPANTS, INCLUDING DISTRIBUTI ON AND COLLECTION OF  HYPODERMIC 
+NEEDLES AND SYRINGES; AND 
+ 
+  (2) OPERATE IN ACCORDANCE WITH:  
+ 
+   (I) THE ADVICE TECHNICAL ASSISTANCE  OF THE STANDING 
+ADVISORY COMMITTEE; AND 
+ 
+   (II) THE PROCEDURES, PLANS, AND PROTOCOLS APPROVED BY: 
+ 
+    1. THE LOCAL HEALTH OFFI CER FOR EACH COUNTY IN 
+WHICH A PROGRAM IS ESTABLISHED; AND 
+ 
+    2. THE DEPARTMENT.  
+ 
+24–903. 
+ 
+ (A) A PROGRAM SHALL: 
+ 
+  (1) BE DESIGNED AND MAINT AINED TO PROVIDE SEC URITY OF 
+EXCHANGE PROGRAM LOCATIONS AND EQUIPM ENT, IN ACCORDANCE WITH 
+REGULATIONS ADOPTED BY THE DEPARTMENT; 
+ 
+  (2) BE OPERATED TO ALLOW PARTICIPANTS TO EXCHANGE USED  
+OBTAIN AND RETURN  HYPODERMIC NEEDLES A ND SYRINGES AT ANY EXCHANGE 
+PROGRAM LOCATION, IF MORE THAN ONE LOCATION IS AVAILABLE; 
+ 
+  (3) INCLUDE APPROPRIATE L EVELS OF STAFF EXPER TISE IN 
+WORKING WITH INDIVIDUALS WHO INJECT DRUGS;  
+ 
+  (4) INCLUDE ADEQUATE STAFF TRAINING IN PROVIDING COMMUNITY 
+REFERRALS, COUNSELING, AND PREVENTIVE EDUCATION; 
+ 
+  (5) PROVIDE FOR THE DISSE MINATION OF OTHER PR EVENTIVE 
+MEANS FOR CURTAILING THE SPREAD OF HIV AND THE HEPATITIS C VIRUS VIRAL 
+HEPATITIS; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 7 – 
+  (6) PROVIDE LINKAGE TO SUBSTANCE–RELATED DISORDER  
+COUNSELING, TREATMENT, AND RECOVERY SERVICE S; ADDITIONAL SERVICES , 
+INCLUDING: 
+ 
+   (I) SUBSTANCE–RELATED DISORDER COU NSELING, 
+TREATMENT, AND RECOVERY SERVICES; 
+ 
+   (II) TESTING FOR HIV, VIRAL HEPATITIS , AND SEXUALLY 
+TRANSMITTED DISEASES; 
+ 
+   (III) REPRODUCTIVE HEALTH EDUCATION AND SERVICES; 
+ 
+   (IV) WOUND CARE; AND 
+ 
+   (V) THE SERVICES OF AN OV ERDOSE RESPONSE PROG RAM 
+UNDER TITLE 13, SUBTITLE 31 OF THIS ARTICLE;  
+ 
+ 
+  (7) EDUCATE INDIVIDUALS WHO INJE CT DRUGS  PARTICIPANTS ON 
+THE DANGERS OF CONTRACTING HIV, THE HEPATITIS B VIRUS, AND THE HEPATITIS 
+C VIRUS THROUGH NEEDLE–SHARING PRACTICES AND UNSAFE SEXUAL BEHAVIORS 
+HIV AND VIRAL HEPATITIS; 
+ 
+  (8) PROVIDE OVERDOSE PREV ENTION EDUCATION AND  ACCESS TO 
+NALOXONE, OR A REFERRAL FOR A PARTICIPANT TO OBTAIN NALOXONE;  
+ 
+  (8) (9) ESTABLISH PROCEDURES FOR IDENTIFYING PROGRAM 
+PARTICIPANTS THAT ARE CONSISTENT WITH THE CONFIDENTIALITY PROVISIONS OF 
+THIS SUBTITLE;  
+ 
+  (9) (10) ESTABLISH A METHOD OF  IDENTIFICATION AND 
+AUTHORIZATION FOR PROGRAM STAFF MEMBERS  AND PROGRAM VOLUNTEERS  
+WHO HAVE ACCESS TO HYPODERMIC NEEDLES, SYRINGES, OR PROGRAM RECORDS; 
+AND 
+ 
+  (10) (11) DEVELOP A PLAN FOR DA TA COLLECTION AND PROGRAM 
+EVALUATION IN ACCORDANCE WITH REGULATIONS ADOPTED BY THE DEPARTMENT. 
+ 
+ (B) A PROGRAM MAY OFFER ADDITIONAL SERVICES, INCLUDING: 
+ 
+  (1) SUBSTANCE–RELATED DISORDER COU NSELING, TREATMENT, 
+AND RECOVERY SERVICES; 
+ 
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 8 – 
+  (2) TESTING FOR HIV, VIRAL HEPATITIS , AND SEXUALLY 
+TRANSMITTED DISEASES; 
+ 
+  (3) REPRODUCTIVE HEALTH EDUCATION AND SERVICES; 
+ 
+  (4) WOUND CARE; AND 
+ 
+  (5) THE SERVICES OF AN OV ERDOSE RESPONSE PROG RAM UNDER 
+TITLE 13, SUBTITLE 31 OF THIS ARTICLE.  
+ 
+ (B) (C) WITH THE ADVICE TECHNICAL ASSISTANCE  OF THE STANDING 
+ADVISORY COMMITTEE, A PROGRAM SHALL DEVELOP: 
+ 
+  (1) PROGRAM OPERATING PRO CEDURES FOR THE FURNISHING AND 
+EXCHANGE DISTRIBUTION, COLLECTION, AND SAFE DISPOSAL  OF HYPODERMIC 
+NEEDLES AND SYRINGES TO INDIVIDUALS WHO INJECT DRUGS; 
+ 
+  (2) A COMMUNITY OUTREACH AND EDUCATION PLAN; AND 
+ 
+  (3) A PROTOCOL FOR LINKING  PROGRAM PARTICIPANTS TO 
+SUBSTANCE–RELATED DISORDER TREATMENT AND RECOVERY SERVICES. 
+ 
+ (C) (D) ON THE RECOMMENDATION  OF AFTER RECEIVING TECHN ICAL 
+ASSISTANCE FROM  THE STANDING ADVISORY COMMITTEE, A PROGRAM SHALL 
+SUBMIT THE OPERATING  PROCEDURES, PLAN FOR COMM UNITY OUTREACH AND 
+EDUCATION, AND PROTOCOL FOR LIN KING PROGRAM PARTICIPANTS TO 
+SUBSTANCE–RELATED DISORDER TRE ATMENT AND RECOVERY SERVICES 
+DEVELOPED UNDER SUBS ECTION (B) (C) OF THIS SECTION FOR APPROVAL OR 
+DISAPPROVAL BEFORE IMPLEMENTATION TO: 
+ 
+  (1) THE LO CAL HEALTH OFFICER F OR EACH COUNTY IN WH ICH A 
+PROGRAM IS ESTABLISHED; AND 
+ 
+  (2) THE DEPARTMENT. 
+ 
+24–904.  
+ 
+ (A) THE DEPARTMENT SHALL APPO INT A STANDING ADVISORY 
+COMMITTEE ON OPIOID–ASSOCIATED DISEASE PREVENTION AND OUTREACH 
+PROGRAMS.  
+ 
+ (B) THE STANDING ADVISORY COMMITTEE SHALL CONSIST OF: 
+ 
+  (1) THE DEPUTY SECRETARY FOR PUBLIC HEALTH SERVICES; 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 9 – 
+ 
+  (2) ONE INDIVIDUAL FROM A CADEMIA WHO SPECIALIZES IN PUBLIC 
+HEALTH ISSUES RELATED TO SUBSTANCE –RELATED DISORDERS OR  INFECTIOUS 
+DISEASES; 
+ 
+  (3) ONE REPRESENTATIVE FROM LAW ENFORCEMENT, NOMINATED 
+BY THE EXECUTIVE DIRECTOR OF THE GOVERNOR’S OFFICE OF CRIME CONTROL 
+AND PREVENTION; 
+ 
+  (4) ONE INDIVIDUAL WITH E XPERTISE IN THE PREV ENTION OF HIV 
+OR THE HEPATITIS C VIRUS VIRAL HEPATITIS; 
+ 
+  (5) ONE SUBSTANCE–RELATED DISORDER COUNSELOR HEALTH CARE 
+PRACTITIONER WITH EX PERIENCE PROVIDING S ERVICES TO INDIVIDUA LS WHO 
+INJECT DRUGS;  
+ 
+  (6) ONE INDIVIDUAL IN RECOVERY WHO INJE CTED DRUGS  WITH 
+SUBSTANCE USE EXPERIENCE;  
+ 
+  (7) ONE FAMILY MEMBER OF AN INDIVIDUAL WHO INJECTS OR HAS 
+INJECTED DRUGS;  
+ 
+  (7) (8) ONE REPRESENTATIVE OF LOCAL LAW ENFORCEMENT; 
+ 
+  (8) (9) ONE LOCAL HEALTH OFFICER; 
+ 
+  (9) (10) ONE REPRESENTATIVE OF  A LOCAL OR REGIONAL 
+HOSPITAL; 
+ 
+  (10) (11) ONE INDIVIDUAL WITH EXPERIENCE IN SYRINGE EXCHANGE 
+SERVICES PROGRAMS; AND  
+ 
+  (11) (12) ANY ADDITIONAL MEMBER S RECOMMENDED BY THE  
+DEPARTMENT. 
+ 
+ (C) THE DEPUTY SECRETARY FOR PUBLIC HEALTH SERVICES SHALL 
+SERVE AS CHAIR OF THE STANDING ADVISORY COMMITTEE. 
+ 
+ (D) THE STANDING ADVISORY COMMITTEE SHALL: 
+ 
+  (1) ADVISE PROVIDE TECHNICAL ASS ISTANCE TO  EACH PROGRAM 
+ON DEVELOPING: 
+ 
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 10 – 
+   (I) PROGRAM OPERATING PROCEDURES FOR THE FURNISHING 
+AND EXCHANGE COLLECTION AND DISTR IBUTION OF HYPODERMIC NEEDLE S AND 
+SYRINGES TO INDIVIDUALS WHO INJECT DRUGS; 
+ 
+   (II) A PLAN FOR COMMUNITY OUTREACH AND EDUCATION; AND  
+ 
+   (III) A PROTOCOL FOR LINKING  PROGRAM PARTICIPANTS TO 
+SUBSTANCE–RELATED DISORDER TREATMENT AND RECOVERY SERVICES; AND  
+ 
+  (2) BEFORE A PROGRAM BEGINS OPERAT ING, REVIEW AND MAKE A  
+RECOMMENDATION FOR T HE A PPROVAL OR DISAPPROV AL OF THE OPERATING  
+PROCEDURES, PLAN FOR COMMUNITY OUTREACH AND EDUCATION, AND PROTOCOL 
+FOR LINKING PROGRAM PARTICIPANTS TO SUBSTANCE –RELATED DISORDER  
+TREATMENT AND RECOVERY SERVICES TO: 
+ 
+   (I) THE LOCAL HEALTH OFFICER FOR EACH COUNTY IN WHICH 
+A PROGRAM IS LOCATED; AND 
+ 
+   (II) THE DEPARTMENT; AND  
+ 
+  (3) (2) MAKE RECOMMENDATIONS TO A PROGRAM REGARDING 
+ANY ASPECT OF PROGRAM PROCEDURES OR OPERATION. 
+ 
+24–905. 
+ 
+ (A) THE DEPARTMENT SHALL: 
+ 
+  (1) ADOPT REGULATIONS FOR  THE IMPLEMENTATION O F THIS 
+SUBTITLE, IN CONSULTATION WITH THE STANDING ADVISORY COMMITTEE AND THE 
+MARYLAND ASSOCIATION OF COUNTY HEALTH OFFICERS; AND 
+ 
+  (2) ENSURE THE PROVISION OF TECHNICAL ASSISTA NCE TO A 
+PROGRAM ABOUT BEST PR ACTICES, BEST PRACTICE PROTOC OLS, AND OTHER 
+SUBJECT AREAS. 
+ 
+ (B) THE REGULATIONS ADOPT ED UNDER SUBSECTION (A)(1) OF THIS 
+SECTION SHALL INCLUDE A PLAN FOR S ECURITY OF EXCHANGE LOCATIONS AND 
+EQUIPMENT, DATA COLLECTION, AND PROGRAM EVALUATION. ESTABLISH: 
+ 
+  (1) PROCEDURES FOR ENSURI NG THE SECURITY OF PROGRAM 
+LOCATIONS AND EQUIPMENT; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 11 – 
+  (2) AN APPEALS PROCESS FO R APPEALS AUTHORIZED  BY §  
+29–902(B)(4) OF THIS SUBTITLE, INCLUDING THE STANDARD OF REVIEW THAT THE 
+DEPUTY SECRETARY FOR PUBLIC HEALTH SERVICES MUST APPLY W HEN 
+REVIEWING A DECISION OF THE DEPARTMENT AND A LOCAL HEALTH OFFICER; AND 
+ 
+  (3) PROCEDURES FOR DATA C OLLECTION AND PROGRAM 
+EVALUATION.  
+ 
+ 
+24–906. 
+ 
+ (A) (1) EACH PROGRAM PARTICIPANT S HALL BE ISSUED AN A UNIQUE 
+IDENTIFICATION CARD WITH AN A UNIQUE IDENTIFICATION NUMBER. 
+ 
+  (2) THE UNIQUE IDENTIFICATION NUMBE R SHALL MAY NOT  BE 
+CROSS–INDEXED TO A CONFIDENTIAL RECORD CONTAINING PERTINENT  ANY 
+PERSONAL IDENTIFYING DATA ON THE PARTICIPANT. 
+ 
+ (B) ANY INFORMATION OBTAI NED BY A PROGRAM THAT IDENTIFI ES 
+PROGRAM PARTICIPANTS, INCLUDING PROGRAM RECORDS, IS: 
+ 
+  (1) CONFIDENTIAL; 
+ 
+  (2) NOT OPEN TO PUBLIC INSPECTION OR DISCLOSURE; AND 
+ 
+  (3) NOT DISCOVERABLE IN ANY CRIMINAL OR CIVIL PROCEEDING. 
+ 
+ (C) (1) NOTWITHSTANDING THE PROVISIONS OF SUBSECTION (B) OF THIS 
+SECTION, ON THE WRITTEN CONSENT OF A PROGRAM PARTICIPANT, INFORMATION 
+OBTAINED BY A PROGRAM THAT IDENTIFIES THE PROGRAM PARTICIPANT MAY BE 
+RELEASED OR DISCLOSE D TO AN INDIVIDUAL O R AGENCY PARTICIPATING IN A  
+PROGRAM FOR PURPOSES OF LINKING TO SERVICES UNDER § 24–903(A)(6) OF THIS 
+SUBTITLE. 
+ 
+  (2) IN ADDITION TO THE PR OVISIONS OF PARAGRAP H (1) OF THIS 
+SUBSECTION, IF A PROGRAM PARTICIPANT RAISES THE ISSUE OF PARTICIPATION IN 
+A PROGRAM EITHER AS A S UBJECT MATTER OR LEGAL DEFE NSE IN AN 
+ADMINISTRATIVE, CIVIL, OR CRIMINAL PROCEEDING, THE PROGRAM PARTICIPANT 
+WAIVES THE CONFIDENTIALITY AS TO IDENTITY PROVIDED UNDER SUBSECTION (B) 
+OF THIS SECTION. 
+ 
+  (3) SUBSTANCE–RELATED TREATMENT RE CORDS REQUESTED OR 
+PROVIDED UNDER THIS SECTION A RE SUBJECT TO ANY AD DITIONAL LIMITATIONS 
+ON DISCLOSURE OR RE –DISCLOSURE OF A MEDI CAL RECORD DEVELOPED  IN 
+
+Ch. 348 2016 LAWS OF MARYLAND  
+ 
+– 12 – 
+CONNECTION WITH THE PROVISION OF SUBSTAN CE–RELATED TREATMENT 
+SERVICES UNDER STATE LAW OR 42 U.S.C. § 290DD–2 AND 42 C.F.R. PART 2. 
+ 
+24–907. 
+ 
+ A PROGRAM SHALL COLLECT  AND REPORT AT LEAST ANNUALLY THE 
+FOLLOWING DATA TO THE DEPARTMENT: 
+ 
+  (1) THE NUMBER OF PARTICIPANTS SERVED BY THE PROGRAM; 
+ 
+  (2) THE NUMBER OF NEW PAR TICIPANTS REGISTERED  BY THE 
+PROGRAM DURING THE REPORTING PERIOD; 
+ 
+  (3) DEMOGRAPHIC PROFILES OF PARTICIPANTS SERV ED BY THE 
+PROGRAM, INCLUDING: 
+ 
+   (I) AGE; 
+ 
+   (II) GENDER; 
+ 
+   (III) RACE; 
+ 
+   (IV) ZIP CODE; AND 
+ 
+   (V) TYPES OF DRUGS USED; 
+ 
+  (4) THE NUMBER OF HYPODER MIC NEEDLES AND SYRI NGES 
+DISTRIBUTED AND COLLECTED; 
+ 
+  (5) EACH LOCATION AT WHIC H HYPODERMIC NEEDLES  AND 
+SYRINGES WERE DISTRIBUTED; AND 
+ 
+  (6) THE NUMBER OF LINKAGES PROVIDED TO PARTICIPANTS UNDER 
+§ 24–903(A)(6) OF THIS SUBTITLE. 
+ 
+24–907. 24–908. 
+ 
+ (A) NO A PROGRAM STAFF MEMBER, PROGRAM VOLUNTEER, OR PROGRAM 
+PARTICIPANT MAY NOT BE FOUND GUILTY OF  ARRESTED, CHARGED, OR 
+PROSECUTED FOR VIOLATING § 5–601, § 5–619, § 5–620, § 5–902, OR § 5–904 OR §  
+5–902(C) OR (D) OF THE CRIMINAL LAW ARTICLE FOR POSSESSIN G OR 
+DISTRIBUTING CONTROL LED PARAPHERNALIA OR  DRUG PARAPHERNALIA 
+WHENEVER THE POSSESS ION OR DISTRIBUTION OF THE CONTROLLED 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 348 
+ 
+– 13 – 
+PARAPHERNALIA OR DRU G PARAPHERNALIA IS A  DIRECT RESULT OF THE  
+EMPLOYEE’S, VOLUNTEER’S, OR PARTICIPANT’S ACTIVITIES IN CONN ECTION WITH 
+THE WORK OF A PROGRAM AUTHORIZED UNDER THIS SUBTITLE. 
+ 
+ (B) NOTWITHSTANDING THE P ROVISIONS OF SUBSECT ION (A) OF THIS 
+SECTION, A PROGRAM STAFF MEMBER , PROGRAM VOLUNTEER , OR PROGRAM 
+PARTICIPANT IS NOT IMMUNE FROM CRIMINAL PROSECUTION FOR: 
+ 
+  (1)  ANY ANY ACTIVITIES NOT AUTHO RIZED OR APPROVED BY  A 
+PROGRAM; PROGRAM. OR 
+ 
+  (2) THE POSSESSION OR DIS TRIBUTION OF CONTROL LED 
+PARAPHERNALIA OR DRU G PARAPHERNALIA OR A NY OTHER UNLAWFUL AC TIVITY 
+OUTSIDE THE COUNTY L IMITS FOR ANY COUNTY  IN WHICH A PROGRAM IS 
+ESTABLISHED. 
+ 
+24–908. 24–909. 
+ 
+ EXCEPT FOR VIOLATIONS  OF ANY LAWS THAT COU LD ARISE FROM RESIDU E 
+ATTACHED TO OR CONTAINED WITHIN HYPODERMIC NEEDLES OR SYRINGES BEING 
+RETURNED OR ALREADY RETURNED TO A PROGRAM, NOTHING IN THIS SUBT ITLE 
+PROVIDES IMMUNITY TO  A PROGRAM STAFF MEMBER, PROGRAM VOLUNTEER, OR 
+PROGRAM PARTICIPANT FROM CRIMINAL PROSECUTION FOR A VIOLATION OF ANY 
+LAW PROHIBITING OR R EGULATING THE USE , POSSESSION, DISPENSING, 
+DISTRIBUTION, OR PROMOTION OF CONT ROLLED DANGEROUS SUB STANCES, 
+DANGEROUS DRUGS , DETRIMENTAL DRUGS , OR HARMFUL DRUGS OR ANY 
+CONSPIRACY OR ATTEMPT TO COMMIT ANY OF THOSE OFFENSES. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2016.  
+ 
+Approved by the Governor, May 10, 2016.
