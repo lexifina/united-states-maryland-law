@@ -1,0 +1,98 @@
+# Legislation - HB0523
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 107 
+ 
+– 1 – 
+Chapter 107 
+(House Bill 523) 
+ 
+AN ACT concerning 
+ 
+E–ZPass Accounts – Transponder Theft – Notice Reporting and Unauthorized 
+Charges 
+ 
+FOR the purpose of requiring authorizing the holder of an E –ZPass account to report the 
+theft of a certain transponder to the Maryland Transportation Authority and a local 
+law enforcement agency and to report certain charges assessed to the Authority; 
+requiring the Authority to review certain re cords following the reported theft of a 
+transponder and provide copies of certain records to the account holder under certain 
+circumstances; providing that an account holder is not responsible for certain tolls 
+under certain circumstances; requiring the Authority to provide certain notice to an 
+account holder under certain circumstances;  defining certain terms; and generally 
+relating to the theft of transponders associated with E–ZPass accounts. 
+ 
+BY adding to 
+ Article – Transportation 
+Section 21–1416 
+ Annotated Code of Maryland 
+ (2012 Replacement Volume and 2015 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Transportation 
+ 
+21–1416. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANI NGS 
+INDICATED. 
+ 
+  (2) “AUTHORITY” MEANS THE MARYLAND TRANSPORTATION 
+AUTHORITY. 
+ 
+  (3) “E–ZPASS ACCOUNT ” MEANS A FINANCIAL RE LATIONSHIP 
+BETWEEN THE AUTHORITY AND A PERSO N WHO AGREES TO ABID E BY THE TERMS 
+AND CONDITIONS ESTABLISHED FOR THE ELECTRONIC COLLECTION OF TOLLS.  
+ 
+  (4) “TRANSPONDER” MEANS A DEVICE THAT IS DESIGNED TO 
+TRANSMIT INFORMATION  USED TO COLLECT TOLL S AND IS ASSOCIATED WITH A 
+PARTICULAR ACCOUNT.  
+ 
+
+Ch. 107 2016 LAWS OF MARYLAND  
+ 
+– 2 – 
+ (B) A HOLDER OF AN E–ZPASS ACCOUNT SHALL MAY: 
+ 
+  (1) REPORT A THEFT OF A T RANSPONDER ASSOCIATE D WITH THE  
+E–ZPASS ACCOUNT TO A LOCAL LAW ENFORCEMENT AGENCY AND THE AUTHORITY 
+WITHIN 2 WEEKS OF THE FIRST ACCOUNT STATEMENT AFTER THE THEFT; AND 
+ 
+  (2) IDENTIFY ANY UNAUTHOR IZED CHARGES TO THE HOLDER’S  
+E–ZPASS AC COUNT AND REPORT THE  UNAUTHORIZED CHARGES  TO THE 
+AUTHORITY FOR VERIFICATION. 
+ 
+ (C) ON RECEIPT OF A TIMEL Y REPORT OF THEFT OF  A TRANSPONDER AND 
+UNAUTHORIZED E–ZPASS ACCOUNT CHARGES, THE AUTHORITY SHALL:  
+ 
+  (1) REVIEW RETAINED RECOR DS TO VERIFY THE UNAUTHORIZED 
+TOLL CHARGES; AND 
+ 
+  (2) PROVIDE THE E–ZPASS ACCOUNT HOLDER WITH COPIES OF ANY 
+RECORDS VERIFYING UNAUTHORIZED CHARGES. 
+ 
+ (D) A HOLDER OF AN E–ZPASS ACCOUNT WHO REPO RTS THE THEFT OF A 
+TRANSPONDER IN ACCOR DANCE WITH THIS SECT ION IS NOT RESPONSIB LE FOR 
+UNAUTHORIZED TOLL CHARGES: 
+ 
+  (1) VERIFIED UNAUTHORIZED TOLL CHARGES OVER $50 INCURRED 
+BEFORE THE DATE THE THEFT WAS REPORTED IF THE AUTHORITY: 
+ 
+   (I) IDENTIFIES THE INDIVIDUAL WHO UNLAWFULLY USED THE 
+TRANSPONDER; AND 
+ 
+   (II) COLLECTS THE PROPER TOLL CHARGES FROM TH E 
+INDIVIDUAL; OR 
+ 
+  (2) UNAUTHORIZED TOLL CHA RGES INCURRED  INCURRED AFTER 
+THE DATE THE THEFT WAS REPORTED TO THE AUTHORITY. 
+ 
+ (E) THE AUTHORITY SHALL NOTIFY A PERSON WITH AN E–ZPASS ACCOUNT 
+WHEN A TOLL IS CHARG ED TO THE ACCOUNT FO R A VEHICLE WITH A DIFFE RENT 
+NUMBER OF AXLES THAN THE MOTOR VEHICLE GENERALLY ASSOCIATED WITH THE 
+E–ZPASS ACCOUNT. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2016.  
+ 
+Approved by the Governor, April 12, 2016.
