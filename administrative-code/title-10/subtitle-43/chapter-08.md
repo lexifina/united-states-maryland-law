@@ -1,0 +1,57 @@
+# COMAR 10.43.08 - Chapter 08 Licensure and Registration Examination — Special Needs Applicants
+
+Code of Maryland Regulations
+
+## Chapter 08 Licensure and Registration Examination — Special Needs Applicants
+
+### Administrative History
+
+Effective date: October 26, 1992 (19:21 Md. R. 1892)
+
+Regulation .01 amended effective January 24, 2000 (27:1 Md. R. 77)
+
+Regulation .02 amended effective August 6, 2001 (28:15 Md. R. 1398)
+
+Regulation .02A amended effective January 24, 2000 (27:1 Md. R. 77)
+
+——————
+
+Subtitle and Chapter name amended to be, Board of Chiropractic Examiners, Licensure and Registration Examination — Special Needs Applicants, effective January 2, 2017 (43:26 Md. R. 1446)
+
+### Authority
+
+Health Occupations Article, §§ 3-205 and 3-304 , Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Scope.
+
+These regulations establish the procedures to be followed by examination applicants who have special needs because of a handicap or religious convictions.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Eligibility Requirements.
+
+A. An applicant with a disability may request modifications in examination materials or procedures by making a written request to the Board that includes:
+
+(1) The applicant's name;
+
+(2) The date of the examination to be modified;
+
+(3) A letter from the appropriate medical professional that:
+
+(a) Confirms the disability; and
+
+(b) Provides information describing the accommodations required; and
+
+(4) A letter from the applicant's education program, indicating what modifications, if any, were granted by the program.
+
+B. The applicant shall send the request for modification and supporting documentation to the Board by the application deadline.
+
+C. The Board reserves the right to review each special needs application and evaluate each on its individual merit.
+
+D. The applicant may be required to bear the cost of special arrangements or procedures to accommodate the applicant's special needs.
