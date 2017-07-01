@@ -1,0 +1,249 @@
+# Legislation - SB0872
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 612 
+ 
+– 1 – 
+Chapter 612 
+(Senate Bill 872) 
+ 
+AN ACT concerning 
+ 
+James W. Hubbard Inclusive Higher Education Grant Program 
+ 
+FOR the purpose of establishing the James W. Hubbard Inclusive Higher Education Grant 
+Program; providing for the purpose of the Program; requiring the Program to be 
+administered jointly by the Maryland Higher Education Commission, in consultation 
+with the Department of Disabilities, the State Department of Education,  and the 
+Developmental Disabilities Administration; providing for the duties of the 
+Commission, the Department, and the Administration under the Program; requiring 
+the Governor to include a certain appropriation in the annual budget bill in certain 
+fiscal years providing that funding for the Program shall be as provided in the State 
+budget; establishing qualifications for an institution of higher education to be 
+awarded a grant under the Program; requiring certain institutions of higher 
+education to submit a certain report to the Commission, the Department, and the 
+Administration beginning on a certain date and at certain intervals thereafter, that 
+includes certain information on certain dates ; requiring the Commission, after 
+consultation with  the Department, State Department of Education,  and the 
+Administration to submit a certain report to  the General Assembly on or before a 
+certain date and each year thereafter; defining certain terms; and generally relating 
+to the James W. Hubbard Inclusive Higher Education Grant Program. 
+ 
+BY adding to 
+ Article – Education 
+Section 11–1201 through 11–1205 to be under the new subtitle “Subtitle 12. James 
+W. Hubbard Inclusive Higher Education Grant Program” 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2016 Supplement) 
+ 
+Preamble 
+ 
+ WHEREAS, In 2014, the State Department of Education estimated there were 5,338 
+students in Maryland public schools classified as having an intellectual disability, of which 
+947 were students between the ages of 18 and 21 years, nearing the age when they will be 
+leaving high school; and 
+ 
+ WHEREAS, Maryland students with intellectual and developmental disabilities lack 
+access to higher education in Maryland despite their desire to attend college with their 
+nondisabled peers because no inclusive higher education options exist in Maryland; and 
+ 
+ WHEREAS, The development of an inclusive higher education program for students 
+with intellectual and developmental disabilities would allow a student to attend an 
+
+Ch. 612 2017 LAWS OF MARYLAND  
+ 
+– 2 – 
+institution of higher education, pay tuition, and have access to undergraduate courses that 
+support the student’s desired outcomes and job aspirations; and 
+ 
+ WHEREAS, Only 32% of adults with an intellectual disability between the ages of 
+20 and 30 years are employed compared to 74% of people without disabilities; and 
+ 
+ WHEREAS, Inclusive higher education programs in oth er states have been proven 
+to significantly increase rates of employment for people with an intellectual disability; and 
+ 
+ WHEREAS, Data from existing programs in other states shows that 77% of students 
+with an intellectual disability who attend college receive a credential and 41% leave with a 
+meaningful job; and 
+ 
+ WHEREAS, Opportunities for inclusive higher education exist in 31 other states, but 
+not in Maryland; now, therefore, 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+SUBTITLE 12. JAMES W. HUBBARD INCLUSIVE HIGHER EDUCATION GRANT 
+PROGRAM. 
+ 
+11–1201. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “ADMINISTRATION” MEANS THE DEVELOPMENTAL DISABILITIES 
+ADMINISTRATION. 
+ 
+ (C) “DEPARTMENT” MEANS THE DEPARTMENT OF DISABILITIES. 
+ 
+ (D) (1) “INCLUSIVE HIGHER EDUCATION” MEANS ACCESS TO A PROGRAM 
+OF HIGHER EDUCATION FOR STUDENTS WITH INTELLECTUAL AND DEVELOPMENTAL 
+DISABILITIES THAT ALLOWS FOR, TO THE GREATEST EXTENT POSSIBLE, THE SAME 
+RIGHTS, PRIVILEGES, EXPERIENCES, BENEFITS, AND OUTCOMES THAT RE SULT 
+FROM A COLLEGE EXPERIENCE AS THEIR PEER STUDENTS WITHOUT DISABILITIES. 
+ 
+  (2) “INCLUSIVE HIGHER EDUCATION” INCLUDES: 
+ 
+   (I) ACADEMIC ACCESS AND INCLUSIVE INSTRUCTION; 
+ 
+   (II) CAREER DEVELOPMENT; 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 612 
+ 
+– 3 – 
+ 
+   (III) CAMPUS ENGAGEMENT; 
+ 
+   (IV) SELF–DETERMINATION; 
+ 
+   (V) PARTICIPATION IN PAID WORK EXPERIENCES; 
+ 
+   (VI) ON– OR OFF–CAMPUS LIVING, WHEN AVAILABLE TO OTHER 
+STUDENTS; AND 
+ 
+   (VII) INCLUSIVE SOCIAL ACTIVITIES. 
+ 
+ (E) “PROGRAM” MEANS THE JAMES W. HUBBARD INCLUSIVE HIGHER 
+EDUCATION GRANT PROGRAM ESTABLISHED UNDER THIS SUBTITLE. 
+ 
+11–1202. 
+ 
+ (A) THERE IS A JAMES W. HUBBARD INCLUSIVE HIGHER EDUCATION 
+GRANT PROGRAM. 
+ 
+ (B) THE PROGRAM SHALL AWARD COMPETITIVE GRANTS TO INSTITUTIONS 
+OF HIGHER EDUCATION TO DEVELOP AND IMPLE MENT PILOT PROGRAMS THAT 
+PROVIDE INCLUSIVE HI GHER EDUCATION OPPOR TUNITIES FOR STUDENT S WITH 
+INTELLECTUAL AND DEVELOPMENTAL DISABILITIES. 
+ 
+11–1203. 
+ 
+ (A) THE PROGRAM SHALL BE ADMI NISTERED JOINTLY BY THE 
+COMMISSION, IN CONSULTATION WITH  THE DEPARTMENT, THE STATE 
+DEPARTMENT OF EDUCATION, AND THE ADMINISTRATION. 
+ 
+ (B) TO CARRY OUT THE PURP OSE OF THE PROGRAM, THE COMMISSION, 
+THE DEPARTMENT, AND THE ADMINISTRATION SHALL: 
+ 
+  (1) DEVELOP AND SEND TO EACH INSTITUTION OF HIGHER 
+EDUCATION IN THE STATE A DESCRIPTION O F THE PROGRAM, INCLUDING 
+MATERIALS DESCRIBING  THE PURPOSE AND GOAL S OF THE PROGRAM, AN 
+APPLICATION, COMPLIANCE REQUIREMENTS, AND AVAILABLE FUNDING; 
+ 
+  (2) DEVELOP APPLICATION R EQUIREMENTS AND REVIEW AND 
+APPROVE APPLICATIONS; AND 
+ 
+  (3) AWARD GRANTS TO INSTI TUTIONS OF HIGHER ED UCATION ON A 
+COMPETITIVE BASIS. 
+
+Ch. 612 2017 LAWS OF MARYLAND  
+ 
+– 4 – 
+ 
+ (C) FOR FISCAL YEARS 2019, 2020, AND 2021, THE GOVERNOR SHALL  
+INCLUDE IN THE ANNUAL BUDGET BILL AN APP ROPRIATION OF $250,000 FOR THE 
+PROGRAM FUNDING FOR THE PROGRAM SHALL BE AS P ROVIDED IN THE STATE 
+BUDGET. 
+ 
+11–1204. 
+ 
+ TO QUALIFY FOR A GRANT UNDER THE PROGRAM, AN INSTITUTION OF HIGHER 
+EDUCATION SHALL DEVELOP A PILOT PROGRAM OF INCLUSIVE HIGHER EDUCATION 
+THAT: 
+ 
+  (1) OFFERS THE NECESSARY  SUPPORTS TO STUDENTS  WITH 
+INTELLECTUAL AND DEV ELOPMENTAL DISABILITIES TO ALLOW THESE S TUDENTS, 
+TO THE GREATEST EXTE NT POSSIBLE , TO HAVE THE SAME RIG HTS, PRIVILEGES, 
+EXPERIENCES, BENEFITS, AND OUTCOMES AS THEI R PEER STUDENTS WITH OUT 
+DISABILITIES; 
+ 
+  (2) ENSURES THAT STUDENTS WITH INTELLECTUAL AN D 
+DEVELOPMENTAL DISABILITIES: 
+ 
+   (I) HAVE ACCESS TO A WIDE  ARRAY OF ACADEMIC CO URSES 
+THAT ARE ATTENDED BY STUDENTS WITHOUT DISABILITIES; 
+ 
+   (II) HAVE ACCESS AND SUPPO RT FOR PARTICIPATION  IN 
+CAMPUS LIFE, INCLUDING SOCIAL ACTIVITIES AND  ORGANIZATIONS, INSTITUTION 
+FACILITIES, AND TECHNOLOGY; AND 
+ 
+   (III) ARE ABLE TO ACCESS AN D USE CAMPUS RESOURC ES 
+AVAILABLE TO STUDENTS WITHOUT DISABILITIES; 
+ 
+  (3) PROVIDES STUDENTS WIT H INTELLECTUAL AND 
+DEVELOPMENTAL DISABI LITIES WITH  THE SUPPORTS AND EXP ERIENCES 
+NECESSARY TO SEEK AND SUSTAIN COMPETITIVE EMPLOYMENT; 
+ 
+  (4) DEVELOPS AND PROMOTES  THE SELF –DETERMINATION SKILLS  
+OF STUDENTS WITH INTELLECTUAL AND DEVELOPMENTAL DISABILITIES; 
+ 
+  (5) OFFERS PEER MENTORING; 
+ 
+  (6) COORDINATES WITH THE STATE DEPARTMENT OF EDUCATION, 
+INCLUDING THE DIVISION OF REHABILITATION SERVICES AND OTHER 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 612 
+ 
+– 5 – 
+STAKEHOLDERS IN THE DEVELOPMENT OF THE I NCLUSIVE HIGHER EDUC ATION 
+PILOT PROGRAM; 
+ 
+  (7) ADOPTS ADMISSIONS STA NDARDS THAT DO NOT R EQUIRE A 
+STUDENT WITH INTELLECTUAL AND DEVELOPMENTAL DI SABILITIES TO 
+PARTICIPATE IN A CURRICULUM–BASED, ACHIEVEMENT COLLEGE ENTRANCE EXAM 
+THAT IS ADMINISTERED NATIONWIDE;  
+ 
+  (8) INCLUDES THE DEVELOPM ENT OF A MEANINGFUL CREDENTIAL 
+FOR STUDENTS WITH INTELLECTUAL AND DEVELOPMENTAL DISABILITIES TO EARN 
+ON SUCCESSFUL COMPLE TION OF THE INCLUSIV E HIGHER EDUCATION PILOT 
+PROGRAM; AND 
+ 
+  (9) MEETS THE REQUIREMENTS OF A COMPREHENSIVE TRANSITION 
+PROGRAM UNDER THE FEDERAL HIGHER EDUCATION OPPORTUNITY ACT SO THAT 
+STUDENTS ENROLLED IN THE INCLUSIVE HIGHER EDUCATION PILOT PROGRAM ARE 
+ELIGIBLE FOR FEDERAL FINANCIAL AID. 
+ 
+11–1205. 
+ 
+ (A) BEGINNING JANUARY 1, 2019, AND EACH 6 MONTHS THEREAFTER, AN 
+INSTITUTION OF HIGHE R EDUCATION AWARDED A GRANT UNDER THE PROGRAM 
+SHALL SUBMIT TO THE COMMISSION, THE DEPARTMENT, AND THE  
+ADMINISTRATION A REPORT THAT INCLUDES: 
+ 
+  (1) A PLAN FOR THE SUSTAIN ABILITY OF THE INCLU SIVE HIGHER 
+EDUCATION PILOT PROGRAM, INCLUDING ENROLLMENT PROJECTIONS; 
+ 
+  (2) ANY NEEDS FOR TRAINING, TECHNICAL ASSISTANCE, AND OTHER 
+CAPACITY NECESSARY TO PROVIDE FOR CONTINUATION OF THE INCLUSIVE HIGHER 
+EDUCATION PILOT PROGRAM; AND 
+ 
+  (3) LESSONS LEARNED BY THE INSTITUTION AND IDENTIFICATION OF 
+BEST PRACTICES WITH THE GOAL OF PROMOTIN G THE DEVELOPMENT OF  A 
+STATEWIDE MODEL PROG RAM OF INCLUSIVE HIGHER EDU CATION FOR USE BY 
+OTHER INSTITUTIONS OF HIGHER EDUCATION IN THE STATE. 
+ 
+ (B) ON OR BEFORE JUNE 30, 2019, AND EACH YEAR THEREA FTER, THE 
+COMMISSION, AFTER CONSULTATION W ITH THE DEPARTMENT, THE STATE 
+DEPARTMENT OF EDUCATION, AND THE ADMINISTRATION SHALL SUBMIT A 
+REPORT TO THE GENERAL ASSEMBLY, IN ACCORDANCE WITH § 2–1246 OF THE 
+STATE GOVERNMENT ARTICLE, ON THE EFFECTIVENESS  AND SUCCESS OF THE 
+PROGRAM. 
+ 
+
+Ch. 612 2017 LAWS OF MARYLAND  
+ 
+– 6 – 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2017.  
+ 
+Approved by the Governor, May 25, 2017.
