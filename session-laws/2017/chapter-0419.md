@@ -1,0 +1,164 @@
+# Legislation - HB1300
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 419 
+ 
+– 1 – 
+Chapter 419 
+(House Bill 1300) 
+ 
+AN ACT concerning 
+ 
+Charles County – Garbage Disposal Services – Provider Displacement 
+ 
+FOR the purpose of requiring the County Commissioners of Charles County to hold a 
+certain public hearing and provide certain notice before taking any action that 
+results in a certain displacement of a person that has been providing garbage 
+collection, removal, or disposal services in Charles County; requiring th e county 
+commissioners to provide written notice of a certain displacement to a certain person 
+within a certain time period under certain circumstances; defining a certain term; 
+providing for the application of this Act; and generally relating to the provi sion of 
+garbage collection, removal, and disposal services in Charles County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Local Government 
+Section 9–302(a) 
+ Annotated Code of Maryland 
+ (2013 Volume and 2016 Supplement) 
+ 
+BY adding to 
+ Article – Local Government 
+Section 13–402.1 
+ Annotated Code of Maryland 
+ (2013 Volume and 2016 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Local Government 
+ 
+9–302. 
+ 
+ (a) (1) There are four classes of code counties, based on the geographic region 
+of the State where the county is located. 
+ 
+  (2) The geographic regions of the State are: 
+ 
+   (i) Central Maryland, consisting of Anne Arundel County, 
+Baltimore City, Baltimore Cou nty, Carroll County, Frederick County, Harford County, 
+Howard County, Montgomery County, and Prince George’s County; 
+ 
+
+Ch. 419 2017 LAWS OF MARYLAND  
+ 
+– 2 – 
+   (ii) Eastern Shore, consisting of Caroline County, Cecil County, 
+Dorchester County, Kent County, Queen Anne’s County, Somerset County, Talbot County, 
+Wicomico County, and Worcester County; 
+ 
+   (iii) Southern Maryland, consisting of Calvert County, Charles 
+County, and St. Mary’s County; and 
+ 
+   (iv) Western Maryland, consisting of Allegany County, Garrett 
+County, and Washington County. 
+ 
+13–402.1. 
+ 
+ (A) (1) IN THIS SECTION , “DISPLACEMENT” MEANS THE PROVISION OF 
+GARBAGE COLLECTION, REMOVAL, OR DISPOSAL SERVICES BY A GOVERNING BODY 
+OF A COUNTY IN A MAN NER THAT PRECLUDES A  PRIVATE PERSON THAT HAS BEEN 
+PROVIDING THE SERVIC ES AND IS LICENSED AN D INSPECTED BY THE CHARLES 
+COUNTY HEALTH DEPARTMENT FROM CONTINUING TO PROVIDE THE SERVICES. 
+ 
+  (2) “DISPLACEMENT” DOES NOT INCLUDE CIR CUMSTANCES IN 
+WHICH: 
+ 
+   (I) A GOVERNING BODY OF A COUNTY: 
+ 
+    1. DOES NOT RENEW A CON TRACT FOR GARBAGE 
+COLLECTION, REMOVAL, OR DISPOSAL SERVICES  AND, AT THE END OF THE 
+CONTRACT TERM, PROVIDES THE SERVICES ITSELF OR CONTRACTS WITH ANOTHER 
+PERSON TO PROVIDE THE SERVICES; OR 
+ 
+    2. ENTERS INTO A CONTRA CT WITH ANOTHER PERS ON 
+TO PROVIDE OTHER GARBAGE COLLECTION, REMOVAL, OR DISPOSAL SERVICES; 
+ 
+   (II) THE PERSON THAT HAS BEEN PROVIDING THE G ARBAGE 
+COLLECTION, REMOVAL, OR DISPOSAL SERVICES: 
+ 
+    1. HAS ACTED IN A MANNE R THREATENING TO PUB LIC 
+HEALTH OR SAFETY; 
+ 
+    2. HAS ACTED IN A MANNE R RESULTING IN A 
+SUBSTANTIAL PUBLIC NUISANCE; 
+ 
+    3. HAS COMMITTED A MATE RIAL BREACH OF A 
+CONTRACT FOR GARBAGE COLLECTION, REMOVAL, OR DISPOSAL SERVICES; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 419 
+ 
+– 3 – 
+    4. REFUSES TO CONTINUE TO PROVIDE GARBAGE 
+COLLECTION, REMOVAL, OR DISPOSAL SERVICES  UNDER THE TERMS AND 
+CONDITIONS OF AN EXISTING AGREEMENT; OR 
+ 
+    5. HAS BEEN AUTHORIZED TO PROVIDE GARBAGE 
+COLLECTION, REMOVAL, OR DISPOSAL SERVICES  UNDER A LICENSE OR P ERMIT 
+THAT WILL EXPIRE AND NOT BE RENEWED; OR 
+ 
+   (III) A MAJORITY OF THE PR OPERTY OWNERS IN THE  DEFINED 
+SERVICE AREA REQUEST IN WRITING THAT THE GOVERNING BODY OF THE COUNTY 
+TAKE OVER THE GARBAGE COLLECTION, REMOVAL, OR DISPOSAL SERVICES. 
+ 
+ (B) THIS SECTION APPLIES ONLY TO A CODE COUNT Y IN THE SOUTHERN 
+MARYLAND CLASS, AS PROVIDED IN § 9–302(A) OF THIS ARTICLE. 
+ 
+ (C) BEFORE TAKING ANY ACTION THAT RESULTS IN THE DISPLACEMENT OF 
+A PERSON THAT HAS BE EN PROVIDING GARBAGE  COLLECTION, REMOVAL, OR 
+DISPOSAL SERVICES IN THE COUNTY, THE COUNTY COMMISSIONERS SHALL: 
+ 
+  (1) HOLD AT LEAST ONE PU BLIC HEARING ON THE ADVISABILITY OF 
+THE COUNTY PROVIDING  THE GARBAGE COLLECTION , REMOVAL, OR DISPOSAL 
+SERVICES; AND 
+ 
+  (2) PROVIDE NOTICE OF THE HEARING TO: 
+ 
+   (I) EACH PERSON THAT PRO VIDES THE SERVICES I N THE 
+COUNTY, IN WRITING SENT BY F IRST–CLASS MAIL AT LEAST 45 DAYS BEFORE THE 
+HEARING; AND 
+ 
+   (II) THE PUBLIC , BY PUBLISHING A NOTI FICATION IN A 
+NEWSPAPER OF GENERAL  CIRCULATION IN THE C OUNTY ONCE EACH WEEK  FOR 2 
+SUCCESSIVE WEEKS BEFORE THE HEARING. 
+ 
+ (D) (1) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION , WITHIN 1 
+YEAR AFTER THE PUBLI C HEARING , AND AT LEAST 5 3 YEARS BEFORE ANY 
+DISPLACEMENT, THE COUNTY COMMISSIO NERS SHALL PROVIDE W RITTEN NOTICE 
+BY REGISTERED MAIL  OF THE DISPLACEMENT TO THE PERSON PROVID ING THE 
+GARBAGE COLLECTION, REMOVAL, OR DISPOSAL SERVICES. 
+ 
+  (2) THE COUNTY MAY BEGIN PROVIDING GARBAGE CO LLECTION, 
+REMOVAL, OR DISPOSAL SERVICES  OR CONTRACT WITH ANO THER PERSON TO 
+PROVIDE THE SERVICES  LESS THAN 5 4 YEARS AFTER PROVIDIN G THE NOTICE 
+REQUIRED UNDER PARAGRAPH (1) OF THIS SUBSECTION IF: 
+ 
+
+Ch. 419 2017 LAWS OF MARYLAND  
+ 
+– 4 – 
+   (I) THE COUNTY PAYS THE DISPLACED PERSON THAT HAS BEEN 
+PROVIDING THE SERVICES AN AMOUNT EQUAL T O THE PERSON’S GROSS RECEIPTS 
+FOR PROVIDING THE SE RVICES IN THE COUNTY  FOR THE PRECEDING 15–MONTH  
+12–MONTH PERIOD; 
+ 
+   (II) THE COUNTY COMMISSIONERS AND THE PERSON THAT HAS 
+BEEN PROVIDING THE S ERVICES AGREE TO A DI FFERENT NOTICE PERIO D OR 
+COMPENSATION AMOUNT; OR 
+ 
+   (III) THE PERSON STOPS PRO VIDING THE SERVICES IN THE 
+COUNTY. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2017. 
+ 
+Approved by the Governor, May 4, 2017.
