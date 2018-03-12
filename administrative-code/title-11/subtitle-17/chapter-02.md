@@ -1,0 +1,79 @@
+# COMAR 11.17.02 - Chapter 02 Expiration and Renewal of Driver's License
+
+Code of Maryland Regulations
+
+## Chapter 02 Expiration and Renewal of Driver's License
+
+### Administrative History
+
+Effective date: December 28, 1979 (6:26 Md. R. 2075)
+
+Regulation .01 amended effective January 1, 1992 (18:25 Md. R. 2755); March 12, 2018 (45:5 Md. R. 286)
+
+Regulation .01B , C amended effective May 2, 2011 (38:9 Md. R. 553)
+
+Regulation .02 adopted effective October 11, 1993 (20:20 Md. R. 1573)
+
+Regulation .02E amended effective March 12, 2018 (45:5 Md. R. 286)
+
+### Authority
+
+Transportation Article, §§ 12-104 (b), 16-110 (b), 16-111 .1, and 16-115, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Expired Driver's License.
+
+Previously licensed Maryland drivers who fail to renew their driver's licenses within 1 year after expiration are required to:
+
+A. Apply for their license in person.
+
+B. Pay the license fee for issuance of an original license, as set forth in COMAR 11.11.05 . Applicants eligible for a Class M license in combination with any other license classification enumerated under Transportation Article, §16-104 .1, Annotated Code of Maryland, shall pay an original license fee as set forth in COMAR 11.11.05 for issuance of a new license for each classification of license issued.
+
+C. Be examined as required by Transportation Article, §§ 16-110 and 16 .115(c), Annotated Code of Maryland, for each classification of license issued.
+
+D. Present documentation in accordance with COMAR 11.17.09 .
+
+---
+
+Code of Maryland Regulations
+
+## .02 Armed Forces Licensees Absent from the State.
+
+A. An individual's driver's license remains in full force and effect if the individual is:
+
+(1) Absent from this State on active duty in the armed forces of the United States; or
+
+(2) A dependent of and residing with a member of the armed forces of the United States, on active duty outside this State.
+
+B. If a license is valid under §A of this regulation , but that license would otherwise have expired, the license remains in effect until the earlier of the following dates:
+
+(1) 30 days following the date of the licensee's return to this State; or
+
+(2) 30 days following the licensee's discharge from active duty.
+
+C. The provisions of §B of this regulation do not apply if the license is suspended, revoked, or canceled during the 30-day period following the licensee's return to this State.
+
+D. Although the driver's license remains in effect while a member of the armed forces is absent from this State, a member of the armed forces on active duty and the member's dependents, whose driver's licenses will expire while they are absent from the State, are encouraged to renew their driver's licenses by mail and receive valid, without photo, licenses.
+
+E. If a license has expired, a member of the armed forces and the member's dependents shall, upon returning to the State, present documents in accordance with COMAR 11.17.09.06 for purposes of renewing their driver's licenses.
+
+F. A member of the armed forces renewing a license under §E of this regulation may verify temporary out-of-State residency by presenting the following documents:
+
+(1) The member's military identification card; and
+
+(2) A copy of the armed forces member's military orders indicating active duty outside this State.
+
+G. A dependent of a member of the armed forces renewing a license under §E of this regulation may verify temporary out-of-State residency by presenting the following documents:
+
+(1) The dependent's military dependent identification card;
+
+(2) A copy of the armed forces member's military orders indicating active duty outside this State; and
+
+(3) A certified statement from the armed forces member verifying that the:
+
+(a) Dependent has been residing outside this State with the member; and
+
+(b) Member was on active duty.
