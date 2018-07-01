@@ -1,0 +1,516 @@
+# Legislation - HB0016
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 1 – 
+Chapter 554 
+(House Bill 16) 
+ 
+AN ACT concerning 
+ 
+Community Colleges – Near Completers and Maryland Community College 
+Promise Scholarships 
+ 
+FOR the purpose of requiring the Governor to include a certain amount in the State budget 
+for certain fiscal years for the Maryland Higher Education Commission to establish 
+a near completer communication campaign; requiring the Commission to develop 
+and implement a certain web –based match program for near completers; requiring 
+the Commission to encourage certain institutions of higher education to participate 
+in a certain program; requiring certain institutions to provide the Commission with 
+certain information in a certain format; requiring the Commission to make a certain 
+determination and send certain information to near completers; requiring the 
+Governor to include a certain amount in the State budget for certain fiscal years for 
+the Commission to develop and implement a certain match program; establishing 
+eligibility requirements for a certain match program; requiring the Governor to 
+include a certain amount in the State budget for certain fiscal years for the 
+Commission to provide certain awards to certain students subject to certain 
+limitations; requiring certain grants to be provided on a first –come, first –served 
+basis; requiring the Commission and certain community colleges to make certain 
+reports to the General Assembly on or before certain dates; prohibiting certain 
+community colleges from  increasing certain tuition rates more than the higher of 
+certain amounts beginning in a certain academic year;  establishing a Maryland 
+Community College Promise Scholarship program; requiring the Office of Student 
+Financial Assistance in the Maryland Higher Education Commission to publicize the 
+availability of certain scholarships; requiring the Office to annually  select and offer 
+a certain scholarship award to certain applicants; establishing the eligibility 
+requirements for receiving a certain scholarship; requiring a certain community 
+college to assist certain applicants with a certain application on request; re quiring 
+the scholarship award to be not more than a certain amount beginning in a certain 
+academic year; specifying how certain financial aid shall be credited to the tuition of 
+a scholarship recipient; specifying that initial awards shall be provided to recipients 
+on a first–come, first–served basis; based on greatest demonstrated financial need; 
+specifying a priority for awards in subsequent years;  requiring eligible applicants 
+who do not receive a certain award to be notified and placed on a waiting list ; 
+prohibiting a certain scholarship award from being made unless a recipient signs a 
+certain agreement; providing for the duration of the scholarship award; authorizing 
+the Office to extend the duration of the award under certain circumstances; 
+establishing the requirements for a recipient to hold a scholarship award; requiring 
+that a certain scholarship award be converted into a student loan under certain 
+circumstances; authorizing the Office to waive or defer repayment of a certain 
+student loan under cert ain circumstances; requiring the Governor to include a 
+certain annual appropriation in the State budget for the scholarship program; 
+
+Ch. 554 2018 LAWS OF MARYLAND  
+ 
+– 2 – 
+requiring the Commission to adopt certain regulations; requiring the Commission to 
+report certain information to the Genera l Assembly on or before certain dates; 
+providing for the termination of certain provisions of this Act; defining certain terms; 
+and generally relating to near completers and community college scholarships. 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Education 
+ Section 11–209 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2017 Supplement)  
+ 
+BY adding to 
+ Article – Education 
+Section 16–317 and 16 –514; and  18–3401 through 18 –3407 to be under the new 
+subtitle “Subtitle 34. Maryland Community College Promise Scholarships” 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2017 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+11–209. 
+ 
+ (a) In this section, “near completer” means an individual who has completed some 
+college credits but does not have a college degree and is no longer attending an institution 
+of higher education. 
+ 
+ (b) (1) (I) The Commission, in collaboration with institutions of higher 
+education, shall create a statewide communication campaign to identify near completers in 
+the State and to encourage near completers to re –enroll in an institution  of higher 
+education to earn a degree. 
+ 
+   (II) FOR EACH OF FISCAL YE ARS 2020 THROUGH 2024, THE 
+GOVERNOR SHALL INCLUDE IN THE STATE BUDGET $125,000 TO THE COMMISSION 
+TO FUND A STATEWIDE COMMUNICATION CAMPAIGN. 
+ 
+ [(c)] (2) The communication campaign shall: 
+ 
+  [(1)] (I) Make use of a variety of marketing media, including billboards, 
+brochures, and electronic resources; 
+ 
+  [(2)] (II) Provide a centralized contact point for near completers to get 
+information about and assistance with re–enrolling; 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 3 – 
+ 
+  [(3)] (III) Make readily available contact information for each public 
+institution of higher education in the State; and 
+ 
+  [(4)] (IV) Focus on near completers who: 
+ 
+   [(i)] 1. Earned a minimum grade point average of 2.0 on a scale 
+of 4.0 while in college; and 
+ 
+   [(ii) 1.] 2. A. Earned at least 45 credit hours if the individual 
+attended a community college; or 
+ 
+    [2.] B. Earned at least 90 credit hours if the individual 
+attended a senior higher education institution. 
+ 
+ [(d) (1) The Commission shall develop an d implement a plan that would 
+provide an incentive to: 
+ 
+   (i) A near completer to re–enroll and earn a degree; and 
+ 
+   (ii) A college to identify and graduate near completers. 
+ 
+  (2) The incentive plan shall use all available resources, including 
+institutional funds, private sector funds, and State funds.] 
+ 
+ (C) (1) THE COMMISSION SHALL DEVE LOP AND IMPLEMENT A 
+CENTRALIZED WEB –BASED MATCH PROGRAM FOR NEAR COMPLETERS THAT 
+FACILITATES THE MATC HING OF A NEAR COMPL ETER WITH ANY INSTIT UTION OF 
+HIGHER EDUCATION AT WHICH THE NEAR CO MPLETER WOULD BE ABL E TO 
+COMPLETE THE DEGREE. 
+ 
+  (2) THE COMMISSION SHALL ENCO URAGE EACH INSTITUTI ON OF 
+HIGHER EDUCATION IN THE STATE TO PARTICIPATE IN THE MATCH PROGRAM AT NO 
+COST TO THE INSTITUTION. 
+ 
+  (3) (I) AN INSTITUTION THAT P ARTICIPATES IN THE MATC H 
+PROGRAM SHALL PROVID E THE COMMISSION WITH INFOR MATION REGARDING 
+NEAR COMPLETERS WHO ATTENDED THE INSTITU TION, AS REQUESTED BY THE 
+COMMISSION AND IN THE FORMAT IDENTIFIED BY THE COMMISSION. 
+ 
+   (II) ON RECEIPT OF INFORMA TION UNDER SUBPARAGRAPH (I) 
+OF THIS PARAGRAPH, THE COMMISSION SHALL: 
+ 
+    1. DETERMINE ANY MATCHES  BETWEEN A NEAR 
+COMPLETER AND INSTITUTIONS; AND 
+
+Ch. 554 2018 LAWS OF MARYLAND  
+ 
+– 4 – 
+ 
+    2. SEND INFORMATION TO T HE NEAR COMPLETER 
+REGARDING THE MATCHES, ANY INCENTIVES OFFERED FOR NEAR COMPLETERS BY 
+THE STATE OR BY THE INSTI TUTIONS, AND ANY OTHER FINANC IAL AID AVAILABLE 
+TO THE NEAR COMPLETER.  
+ 
+  (4) FOR EACH OF FISCAL YE ARS 2020 THROUGH 2024, THE 
+GOVERNOR SHALL INCLUDE IN THE STATE BUDGET $50,000 TO THE COMMISSION 
+TO DEVELOP AND IMPLE MENT THE MATCH PROGR AM FOR NEAR COMPLETER S 
+DESCRIBED UNDER THIS SUBSECTION. 
+ 
+ (D) (1) A NEAR COMPLETER IS EL IGIBLE FOR A GRANT U NDER THIS  
+SECTION IF THE NEAR COMPLETER: 
+ 
+   (I) EARNED A MINIMUM GRAD E POINT AVERAGE OF 2.0 ON A 
+SCALE OF 4.0 WHILE IN COLLEGE; AND 
+ 
+   (II) 1. EARNED AT LEAST 45 CREDIT HOURS IF THE 
+INDIVIDUAL ATTENDED A COMMUNITY COLLEGE; OR 
+ 
+    2. EARNED AT LEAST 90 CREDIT HOURS IF THE 
+INDIVIDUAL ATTENDED A SENIOR HIGHER EDUCATION INSTITUTION. 
+ 
+  (2) THE GOVERNOR SHALL INCLUD E IN THE STATE BUDGET THE 
+AMOUNT SPECIFIED IN PARAGRAPH (3) OF THIS SUBSECTION TO THE COMMISSION 
+TO PROVIDE TO A NEAR COMPLETER THE FOLLOWING AMOUNT:  
+ 
+   (I) FOR A NEAR COMPLETER WHO RE –ENROLLS IN A 
+COMMUNITY COLLEGE, UP TO ONE–THIRD OF THE IN–COUNTY TUITION CHARGE; OR 
+ 
+   (II) FOR A NEAR COMPLETER WHO RE –ENROLLS IN A PUBLIC  
+SENIOR HIGHER EDUCAT ION INSTITUTION, UP TO ONE –THIRD OF THE RESIDEN T 
+UNDERGRADUATE TUITION CHARGE. 
+ 
+  (3) THE GOVERNOR SHALL INCLUD E THE FOLLOWING AMOU NTS IN 
+THE STATE BUDGET TO THE COMMISSION FOR NEAR C OMPLETER GRANTS UNDER 
+PARAGRAPH (2) OF THIS SUBSECTION: 
+ 
+   (I) FOR FISCAL YEAR 2020, $250,000; AND 
+ 
+   (II) FOR EACH OF FISCAL YE ARS 2021 THROUGH 2024, 
+$375,000. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 5 – 
+  (4) A GRANT PROVIDED UNDER THIS SUBSECTION MAY BE USED ONLY 
+FOR TUITION AND MAY NOT BE USED FOR FEES OR OTHER CH ARGES OR EXPENSES 
+RELATED TO ATTENDING AN INSTITUTION OF HIGHER EDUCATION. 
+ 
+  (5) ALL NONLOAN AID RECEIVED BY THE NEAR COMPLETER SHALL BE 
+CREDITED TO THE NEAR COMPLETER’S TUITION BEFORE THE CALCULATION OF THE 
+GRANT AMOUNT PROVIDED UNDER THIS SUBSECTION. 
+ 
+  (6) GRANTS SHALL BE PROVI DED ON A FIRST –COME, FIRST–SERVED 
+BASIS. 
+ 
+ (e) The Commission and institutions of higher education may implement other 
+near completer initiatives in addition to the campaign and [incentive plan ] MATCH 
+PROGRAM required under this section. 
+ 
+ (f) By December 1, [2013] 2019, AND EVERY DECEMBER 1 THROUGH 2025, 
+the Commission shall submit a report, in accordance with § 2 –1246 of the State 
+Government Article, to the General Assembly on the details of the statewide 
+communication campaign and the [incentive plan ] MATCH PROGRAM , including [the 
+expected timeline for] implementation OF THE CAMPAIGN AND MATCH PROGRAM AND 
+A DETAILED ACCOUNT O F THE EXPENDITURES U NDER THE GRANT PROGR AM 
+ESTABLISHED IN SUBSECTION (D) OF THIS SECTION.  
+ 
+SUBTITLE 34. MARYLAND COMMUNITY COLLEGE PROMISE SCHOLARSHIPS. 
+ 
+18–3401. 
+ 
+ (A) IN THIS SUB TITLE THE FOLLOWING WORDS HAVE THE MEANI NGS 
+INDICATED. 
+ 
+ (B) “ANNUAL ADJUSTED GROSS  INCOME” MEANS THE TOTAL OF T HE 
+COMBINED ADJUSTED GR OSS INCOME OF THE AP PLICANT AND THE APPL ICANT’S 
+PARENTS, OR THE APPLICANT AND THE APPLICANT’S SPOUSE IF THE APPLICANT IS 
+MARRIED, AS REPORTED ON THE M OST RECENT FEDERAL OR STATE INCOME TAX 
+RETURN.  
+ 
+ (C) “COMMUNITY COLLEGE ” INCLUDES BALTIMORE CITY COMMUNITY 
+COLLEGE. 
+ 
+ (D) (1) “TUITION” MEANS THE BASIC INST RUCTIONAL CHARGE FOR  
+COURSES OFFERED AT A COMMUNITY COLLEGE. 
+ 
+  (2) “TUITION” INCLUDES ANY FEES FOR: 
+ 
+
+Ch. 554 2018 LAWS OF MARYLAND  
+ 
+– 6 – 
+   (I) REGISTRATION; 
+ 
+   (II) APPLICATION; 
+ 
+   (III) ADMINISTRATION;  
+ 
+   (IV) LABORATORY WORK; AND 
+ 
+   (V) OTHER MANDATORY FEES. 
+ 
+18–3402. 
+ 
+ (A) THERE IS A PROGRAM OF MARYLAND COMMUNITY COLLEGE PROMISE 
+SCHOLARSHIPS IN THE STATE THAT ARE AWARDED UNDER THIS SUBTITLE.  
+ 
+ (B) THE PURPOSE OF THE PR OGRAM IS TO PROVIDE TUITION ASSISTANCE 
+FOR STUDENTS TO ATTEND A COMMUNITY COLLEGE IN THE STATE. 
+ 
+ (C) THE OFFICE SHALL PUBLICIZ E THE AVAILABILITY O F MARYLAND 
+COMMUNITY COLLEGE PROMISE SCHOLARSHIPS. 
+ 
+18–3403. 
+ 
+ (A) (1) A STUDENT MUST APPLY A NNUALLY TO THE COMMISSION TO 
+RECEIVE A MARYLAND COMMUNITY COLLEGE PROMISE SCHOLARSHIP AWARD. 
+ 
+  (2) THE OFFICE ANNUALLY SH ALL SELECT ELIGIBLE APPLICANTS 
+AND OFFER A MARYLAND COMMUNITY COLLEGE PROMISE SCHOLARSHIP AWARD 
+TO EACH SELECTED APP LICANT TO BE USED FO R TUITION AT A COMMU NITY 
+COLLEGE OF THE APPLICANT’S CHOICE. 
+ 
+ (B) AN APPLICANT IS ELIGI BLE FOR A MARYLAND COMMUNITY COLLEGE 
+PROMISE SCHOLARSHIP IF THE APPLICANT: 
+ 
+  (1) IS A RESIDENT OF THE STATE FOR THE 12–MONTH PERIOD  
+IMMEDIATELY BEFORE E NROLLING IN A COMMUN ITY COLLEGE  ELIGIBLE  
+FOR IN–STATE TUITION; 
+ 
+  (2) ENROLLS AS A CANDIDAT E FOR A VOCATIONAL C ERTIFICATE, A 
+CERTIFICATE, OR AN ASSOCIATE ’S DEGREE AT A COMMUN ITY COLLEGE IN THE 
+STATE WITHIN 2 YEARS AFTER GRADUATING FROM A HIGH SCHOO L IN THE STATE 
+OR SUCCESSFULLY COMPLETING A GED IN THE STATE; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 7 – 
+  (3) HAS EARNED AN OVERALL HIGH SCHOOL GRADE POINT AVERAGE 
+OF AT LEAST 2.3 ON A 4.0 SCALE OR ITS EQUIVALENT;  
+ 
+  (4) HAS AN ANNUAL ADJUSTED GROSS INCOME OF NOT MORE THAN: 
+ 
+   (I) $100,000 $90,000 $100,000 IF THE APPLICANT IS SINGLE 
+OR RESIDES IN A SINGLE–PARENT HOUSEHOLD; OR 
+ 
+   (II) $150,000 $125,000 $150,000 IF THE APPLICANT IS 
+MARRIED OR RESIDES IN A TWO–PARENT HOUSEHOLD;  
+ 
+  (5) ENROLLS IN AT LEAST 12 CREDITS PER SEMESTER  AT THE 
+COMMUNITY COLLEGE; AND 
+ 
+  (6) (I) TIMELY SUBMITS A FREE APPLICATION FOR FEDERAL 
+STUDENT AID (FAFSA) OR ANY OTHER APPLICATIONS FOR ANY STATE OR FEDERAL 
+STUDENT FINANCIAL AI D, OTHER THAN A STUDENT  LOAN, FOR WHICH THE 
+APPLICANT MAY QUALIFY; OR 
+ 
+   (II) IS INELIGIBLE TO SUBM IT A FAFSA, QUALIFIES  
+FOR IN–STATE TUITION UNDER § 15–106.8 OF THIS ARTICLE, AND TIMELY SUBMITS 
+AN APPLICATION FOR ANY STATE STUDENT FINANCIAL AID, OTHER THAN A STUDENT 
+LOAN, FOR WHICH THE APPLICANT MAY QUALIFY. 
+ 
+ (C) (1) AN APPLICANT WHO RECE IVES ANY OTHER EDUCA TIONAL 
+GRANTS OR SCHOLARSHI PS THAT COVER THE AP PLICANT’S FULL COST OF 
+ATTENDANCE AT THE COMMUNITY COLLEGE IS INELIGIBLE TO RECEIVE AN AWARD 
+UNDER THIS SUBTITLE. 
+ 
+  (2) AN APPLICANT WHO HAS EARNED A BACHELOR’S DEGREE OR AN 
+ASSOCIATE’S DEGREE IS INELIGIBLE TO RECEIVE AN AWARD UNDER THIS SUBTITLE. 
+ 
+ (D) ON REQUEST THE COMMUN ITY COLLEGE SHALL AS SIST AN APPLICANT 
+TO SUBMIT A FAFSA OR ANY OTHER APPLICA TIONS FOR STATE OR FEDERAL 
+STUDENT FINANCIAL AID. 
+ 
+18–3404. 
+ 
+ (A) BEGINNING IN THE 2019–2020 ACADEMIC YEAR , THE ANNUAL 
+SCHOLARSHIP AWARD SH ALL BE NOT MORE THAN  $5,000 PER RECIPIENT , OR 
+ACTUAL TUITION, WHICHEVER IS LESS. 
+ 
+ (B) (1) ANY STUDENT FINANCIAL  AID, OTHER THAN A STUDENT  LOAN, 
+RECEIVED BY THE RECI PIENT SHALL BE CREDI TED TO THE RECIPIENT ’S TUITION 
+
+Ch. 554 2018 LAWS OF MARYLAND  
+ 
+– 8 – 
+BEFORE THE CALCULATI ON OF ANY AWARD AMOU NT PROVIDED UNDER TH IS 
+SUBTITLE.  
+ 
+  (2) (I) 1. AWARDS INITIAL AWARDS SHALL BE PROVIDED TO 
+RECIPIENTS ON A FIRST –COME, FIRST–SERVED BASIS  BASED ON GREATEST 
+DEMONSTRATED FINANCIAL NEED. 
+ 
+    2. PRIORITY FOR AWARDS I N SUBSEQUENT YEARS 
+SHALL BE GIVEN TO PR IOR YEAR RECIPIENTS WHO REMAIN ELIGIBLE FOR THE 
+PROGRAM.  
+ 
+   (II) ELIGIBLE APPLICANTS WHO DO  NOT RECEIVE AN AWARD  
+UNDER THIS SUBTITLE SHALL BE NOTIFIED AND PLACED ON A WAITING LIST. 
+ 
+ (C) AN AWARD UNDER THIS S UBTITLE MAY BE MADE ONLY IF A RECIPIENT 
+SIGNS AN AGREEMENT AT THE TIME OF THE INITIAL AWARD TO: 
+ 
+  (1) RESIDE EXCLUSIVE LY IN THE STATE USE AN ADDRESS IN THE  
+STATE ON THE RECIPIEN T’S STATE INCOME TAX RETU RN AND COMMENCE  
+FULL–TIME EMPLOYMENT IN T HE STATE WITHIN 1 YEAR AFTER COMPLETIO N OF 
+THE VOCATIONAL CERTIFICATE, CERTIFICATE, OR ASSOCIATE’S DEGREE; 
+ 
+  (2) MAINTAIN RESIDEN CY AND  CONTINUE TO USE AN AD DRESS IN 
+THE STATE ON THE RECIPIEN T’S STATE INCOME TAX RETU RN AND MAINTAIN  
+EMPLOYMENT IN THE STATE FOR AT LEAST 1 YEAR FOR EACH YEAR T HAT THE 
+SCHOLARSHIP WAS AWARDED; AND 
+ 
+  (3) HAVE THE SCHOLARSHIP AWARD CONVERTED INTO  A STUDENT 
+LOAN PAYABLE TO THE STATE IF THE RECIPIEN T FAILS TO FULFILL T HE SERVICE 
+OBLIGATION REQUIRED IN ITEMS (1) AND (2) OF THIS SUBSECTION.  
+ 
+ (D) (1) SUBJECT TO PARAGRAPHS  (2) AND (3) OF THIS SUBSECTION , 
+EACH RECIPIENT MAY HOLD THE AWARD UNTIL THE EARLIER OF: 
+ 
+   (I) 2 3 YEARS AFTER FIRST ENROLLING AS A CANDIDATE FOR A 
+VOCATIONAL CERTIFICA TE, A CERTIFICATE , OR AN ASSOCIATE ’S DEGREE AT A 
+COMMUNITY COLLEGE IN THE STATE; OR 
+ 
+   (II) THE DATE THAT THE IND IVIDUAL IS AWARDED A 
+VOCATIONAL CERTIFICATE OR AN ASSOCIATE’S DEGREE.  
+ 
+  (2) THE OFFICE MAY EXTEND THE  DURATION OF AN AWARD FOR AN 
+ALLOWABLE INTERRUPTION OF STUDY IF THE RECIPIENT PROVIDES TO THE OFFICE 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 9 – 
+SATISFACTORY EVIDENCE OF EXTENUATING CIR CUMSTANCES THAT PREVENT THE 
+RECIPIENT FROM CONTINUOUS ENROLLMENT. 
+ 
+  (3) EACH RECIPIENT MAY HO LD THE AWARD IN ACCO RDANCE WITH 
+PARAGRAPH (1) OF THIS SUBSECTION ONLY IF THE RECIPIENT: 
+ 
+   (I) CONTINUES TO BE A RESIDENT OF THE STATE ELIGIBLE 
+FOR IN–STATE TUITION; 
+ 
+   (II) CONTINUES TO ENROLL IN AND COM PLETE AT LEAST 12 
+CREDITS PER SEMESTER OR ITS EQUIVALENT AS DETERMINED BY THE OFFICE; 
+ 
+   (III) MAINTAINS A CUMULATIV E GRADE POINT AVERAG E OF AT 
+LEAST 2.5 ON A 4.0 SCALE OR ITS EQUIVALENT FOR THE REMAINDER OF THE AWARD 
+OR, FAILING TO D O SO , PROVIDES TO THE OFFICE SATISFACTORY E VIDENCE OF 
+EXTENUATING CIRCUMSTANCES;  
+ 
+   (IV) MAKES SATISFACTORY PROGRESS TOWARD A VOCA TIONAL 
+CERTIFICATE, A CERTIFICATE, OR AN ASSOCIATE’S DEGREE; 
+ 
+   (V) CONTINUES TO MEET THE  INCOME LIMITATIONS U NDER § 
+18–3403(B)(4) OF THIS SUBTITLE; AND 
+ 
+   (VI) CONTINUES TO TIMELY S UBMIT AN APPLICATION UNDER § 
+18–3403(B)(6). 
+ 
+ (E) (1) IF THE RECIPIENT DOES NOT PERFORM THE SERVICE OBLIGATION 
+REQUIRED UNDER SUBSE CTION (C) OF THIS SECTION , THE SCHOLARSHIP AWAR D 
+SHALL BE CONVERTED INTO A STUDENT LOAN.  
+ 
+  (2) THE OFFICE MAY WAIVE OR DEFER REPAYMENT OF THE STUDENT 
+LOAN IF THE RECIPIEN T PROVIDES SATISFACT ORY EVIDENCE OF EXTE NUATING 
+CIRCUMSTANCES THAT PREVENT THE RECIPIENT FROM FULFILLING THE SERVICE 
+OBLIGATION.  
+ 
+18–3405. 
+ 
+ THE GOVERNOR SHALL INCLUD E AN ANNUAL APPROPRI ATION OF AT LEAST 
+$10,000,000 $15,000,000 IN THE STATE BUDGET FOR THE COMMISSION TO 
+DISBURSE MARYLAND COMMUNITY COLLEGE PROMISE SCHOLARSHIPS UNDER 
+THIS SUBTITLE.  
+ 
+18–3406. 
+ 
+
+Ch. 554 2018 LAWS OF MARYLAND  
+ 
+– 10 – 
+ (A) THE COMMISSION SHALL ADOP T REGUL ATIONS NECESSARY TO 
+IMPLEMENT THE PROVISIONS OF THIS SUBTITLE. 
+ 
+ (B) THE REGULATIONS SHALL INCLUDE THE TERMS AND CONDITIONS FOR 
+REPAYMENT OF ANY AWA RD AMOUNT THAT IS CO NVERTED TO A LOAN UN DER §  
+18–3404 OF THIS SUBTITLE. 
+ 
+18–3407. 
+ 
+ ON OR BEFORE DECEMBER 1, 2020, AND EACH DECEMBER 1 THEREAFTER, 
+THE COMMISSION SHALL REPO RT TO THE GENERAL ASSEMBLY, IN ACCORDANCE 
+WITH § 2–1246 OF THE STATE GOVERNMENT ARTICLE, ON THE IMPLEMENTATION 
+OF THE  MARYLAND COMMUNITY COLLEGE PROMISE SCHOLARSHIP PROGRAM , 
+INCLUDING: 
+ 
+  (1) THE NUMBER OF APPLICA NTS WHO RECEIVED A MARYLAND 
+COMMUNITY COLLEGE PROMISE SCHOLARSHIP IN THE ACADEMIC YEAR; 
+ 
+  (2) THE NUMBER OF SCHOLAR SHIP RECIPIENTS ENRO LLED IN AN 
+ASSOCIATE’S DEGREE PROGRAM;  
+ 
+  (3) THE NUMBER OF SCHOLAR SHIP RECIPIENTS ENRO LLED IN A 
+VOCATIONAL CERTIFICATE PROGRAM; 
+ 
+  (4) THE NUMBER OF SCHOLAR SHIP RECIPIENTS ENRO LLED IN A 
+CERTIFICATE PROGRAM; 
+ 
+  (5) THE AMOUNT OF THE AWA RD MADE TO EACH SCHOLARSHIP 
+RECIPIENT; AND 
+ 
+  (3) (6) THE NUMBER OF ELIGIBLE APPLICANTS, IF ANY, WHO WERE 
+PLACED ON A WAITING LIST AND THE AMOUNT OF DEMONSTRATED FINANCIAL NEED, 
+IN THE AGGREGATE, OF THOSE APPLICANTS; 
+ 
+  (7) THE NUMBER OF SCHOLAR SHIP RECIPIENTS WHO EARNED AN 
+ASSOCIATE’S DEGREE WITHIN 2, 3, OR 4 YEARS AFTER RECEIVING AN AWARD; 
+ 
+  (8) THE NUMBER OF SCHOLAR SHIP RECIPIENTS WHO E ARNED A 
+VOCATIONAL CERTIFICATE WITHIN 1, 2, OR 3 YEARS AFTER RECEIVING AN AWARD; 
+ 
+  (9) THE NUMBER OF SCHOLARSHIP RECIPIENTS WHO TRANSFERRED 
+TO A 4–YEAR INSTITUTION IN THE STATE; AND 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 554 
+ 
+– 11 – 
+  (10) THE ACTUAL AND POTENT IAL IMPACT OF THE PROGRAM ON 
+ENROLLMENT RATES AT COMMUNITY COLLEGES AND 4–YEAR PUBLIC INSTITUTIONS 
+IN THE STATE. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the Laws of Maryland read 
+as follows: 
+ 
+Article – Education 
+ 
+16–317. 
+ 
+ BEGINNING IN THE 2019–2020 ACADEMIC YEAR, A COMMUNITY COLLEGE IN 
+THE STATE MAY NOT INCREAS E THE IN –COUNTY TUITION RATE OVER THE PRIOR 
+YEAR BY MORE THAN TH E HIGHER OF THE INCR EASE IN THE 3–YEAR ROLLING 
+AVERAGE OF THE STATE’S MEDIAN FAMILY INCO ME OR 4% OVER THE PRIOR YEAR 
+TUITION RATE. 
+ 
+16–514. 
+ 
+ BEGINNING IN THE 2019–2020 ACADEMIC YEAR , BALTIMORE CITY 
+COMMUNITY COLLEGE MAY NOT INCRE ASE THE TUITION RATE  OVER THE PRIOR 
+YEAR BY MORE THAN TH E HIGHER OF THE INCR EASE IN THE 3–YEAR ROLLING 
+AVERAGE OF THE STATE’S MEDIAN FAMILY INCO ME OR 4% OVER THE PRIOR YEAR  
+TUITION RATE. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2018. Section 2 of this Act shall remain effective for a period of 3 years and, at the end of 
+June 30, 2021, Section 2 of this Act, with no further action requir ed by the General 
+Assembly, shall be abrogated and of no further force and effect.  
+ 
+Approved by the Governor, May 8, 2018.
