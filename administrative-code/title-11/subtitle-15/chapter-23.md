@@ -1,0 +1,145 @@
+# COMAR 11.15.23 - Chapter 23 Special Registration Plates for Recipients of Combat-Related Armed Forces Medals and Honorably Discharged Veterans
+
+Code of Maryland Regulations
+
+## Chapter 23 Special Registration Plates for Recipients of Combat-Related Armed Forces Medals and Honorably Discharged Veterans
+
+### Administrative History
+
+Effective date: July 9, 1990 (17:13 Md. R. 1612)
+
+Regulation .02A amended effective January 1, 1992 (18:25 Md. R. 2755)
+
+——————
+
+Regulations .01 — .04 , Special Registration Plates for Recipients of the Purple Heart, repealed, and new Regulations .01 — .06 , Special Registration Plates for Recipients of Combat-Related Armed Forces Medals, adopted effective June 20, 1994 (21:12 Md. R. 1061)
+
+Regulation .02B amended effective December 29, 1997 (24:26 Md. R. 1759)
+
+——————
+
+Chapter revised effective January 9, 2000 (26:27 Md. R. 2015)
+
+Regulation .01 amended effective July 30, 2018 (45:15 Md. R. 725)
+
+Regulation .01B amended effective May 23, 2005 (32:10 Md. R. 925); October 20, 2008 (35:21 Md. R. 1825)
+
+Regulation .01D adopted effective October 20, 2008 (35:21 Md. R. 1825)
+
+Regulation .02 repealed effective July 30, 2018 (45:15 Md. R. 725)
+
+Regulation .02B amended effective May 23, 2005 (32:10 Md. R. 925)
+
+Regulation .04 amended effective May 23, 2005 (32:10 Md. R. 925); October 20, 2008 (35:21 Md. R. 1825)
+
+Regulation .04H repealed effective July 30, 2018 (45:15 Md. R. 725)
+
+Regulation .05 amended effective May 23, 2005 (32:10 Md. R. 925); October 20, 2008 (35:21 Md. R. 1825)
+
+Regulation .07 adopted effective December 7, 2006 (33:24 Md. R. 1906)
+
+### Authority
+
+Transportation Article, §§ 12-104 (b) and 13-619 .1, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Scope.
+
+A. The Administration, in cooperation with the U.S. Department of Defense, the Maryland Department of Veterans Affairs, and appropriate representatives of the various branches of the armed forces, shall maintain a list of combat-related medals which, when awarded to an individual who registers a vehicle in this State, qualify that individual for special registration under this chapter.
+
+B. An individual who was honorably discharged from a branch of the armed forces of the United States may apply for special registration.
+
+C. An individual who is the surviving spouse, parent, child, or sibling of a person who served in the Armed Forces of the United States and lost their life may apply for special registration plates depicting the Gold Star.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Eligible Classes of Vehicles — Repealed.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Fees.
+
+A. In addition to the annual registration fee required for a vehicle, a nonrefundable fee as set forth in COMAR 11.11.05 shall be paid for special registration plates under this chapter.
+
+B. The nonrefundable fee shall be assessed each time new or substitute special registration plates are issued.
+
+---
+
+Code of Maryland Regulations
+
+## .04 Special Registration Number and Plates.
+
+A. A special registration number as specified by the Administration and assigned under this chapter consists of a logo depicting the medal, the alpha characters CR, five numeric characters, and the name, initials, or abbreviation of the name of the medal awarded on the bottom of the special registration plates, unless otherwise specified in this regulation.
+
+B. Individuals awarded the Medal of Honor or the Purple Heart or who are honorably discharged veterans shall be assigned special registration plates depicting the Medal of Honor and the alpha characters MH or a Purple Heart Medal and the alpha characters PH. The bottom of the special registration plates shall reflect the Medal of Honor or Purple Heart respectively.
+
+C. Individuals who are honorably discharged veterans of the Armed Forces of the United States shall be assigned special registration plates depicting the American flag, the alpha characters HDV, and the words Honorably Discharged Veteran on the bottom of the plates.
+
+D. Individuals awarded the Combat Infantry Badge shall be assigned special registration plates depicting the Combat Infantry Insignia, the alpha characters CIB, and the words Combat Infantry on the bottom of the plates.
+
+E. Individuals who are veterans of World Ward II shall be assigned special registration plates depicting the World War II Victory Medal, the alpha characters WWV, and the words World War II Veteran on the bottom of the plates.
+
+F. Special registration plates depicting the Gold Star shall have the alpha characters GS, and the words Gold Star on the bottom of the plates.
+
+G. A special registration plate issued for a Class D motorcycle may not have the words describing the medal printed across the bottom of the plate.
+
+H. Upon receipt of the special registration plates, the individual shall return previously issued registration plates to any Administration office for cancellation of the previous registration.
+
+---
+
+Code of Maryland Regulations
+
+## .05 Certification of Combat-Related Medal.
+
+The owner, co-owner, or lessee of the vehicle to be registered under this chapter shall provide proof that is satisfactory to the Administration with the application for registration as follows:
+
+A. For a combat-related registration, proof shall be one of the following:
+
+(1) Copy of military discharge record (Form DD 214);
+
+(2) Copy of permanent combat-related award certificate; or
+
+(3) Written proof from the National Personnel Records Center that the owner, co-owner, or lessee of the vehicle has been awarded the combat-related medal or qualifies for other combat-related plates under this chapter;
+
+B. For an honorably discharged veteran registration, proof shall be a copy of the military record (Form DD 214) evidencing an honorable discharge; or
+
+C. For a Gold Star registration, proof shall be one of the following;
+
+(1) Copy of the application for a Gold Star Lapel Button (Form DD-3) approved by the Department of Defense;
+
+(2) Copy of the casualty report issued by the military indicating the name and date of death;
+
+(3) Copy of an overseas death certificate issued by the military indicating the name and date of death; or
+
+(4) Self-certification by the applicant for a casualty that occurred in World War I, World War II, or the Korean War.
+
+---
+
+Code of Maryland Regulations
+
+## .06 Cancellation of Registration.
+
+The Administration has the right to suspend a registration granted under this chapter if the applicant for registration is found, after hearing, to have perpetrated a fraud against the Administration in obtaining the special registration.
+
+---
+
+Code of Maryland Regulations
+
+## .07 Retention of Special Registration Plates.
+
+A. A family member of the deceased owner of special registration plates issued under Transportation Article, §13-619 .1, Annotated Code of Maryland, may retain the special registration plate displayed on the front of the deceased owner's vehicle as a keepsake after providing satisfactory proof that the:
+
+(1) Owner of the special registration plates is deceased;
+
+(2) Special registration plates have been cancelled or are expired; and
+
+(3) Special registration plate with the validation tabs displayed on the rear of the deceased owner's vehicle has been surrendered to the Administration.
+
+B. A special registration plate retained under the provisions of this regulation may not be displayed on any vehicle.
