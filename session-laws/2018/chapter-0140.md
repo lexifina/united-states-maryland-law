@@ -1,0 +1,131 @@
+# Legislation - HB1180
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 140 
+ 
+– 1 – 
+Chapter 140 
+(House Bill 1180) 
+ 
+AN ACT concerning 
+ 
+Howard County Student Loan Assistance Repayment Program for Teachers 
+ 
+Ho. Co. 14–18 
+ 
+FOR the purpose of establishing the Howard County Student Loan Assistance Repayment 
+Program for Teachers; authorizing the governing body of Howard County to establish 
+the Program for teachers employed by the Howard County Public School System; 
+providing for the purpose of the Program; requiring Howard County to assist in the 
+repayment of certain student loans owed by certain teachers who meet certain 
+eligibility requirements; requiring certain loan assistance repayment applicants to 
+demonstrate a certain us e of certain loans; requiring the county to establish the 
+amount and terms and conditions of the Program; requiring the county to administer 
+the Program; providing for funding for the Program; authorizing the Howard County 
+Public School System to use Progr am funds for administrative expenses of the 
+Program; defining certain terms; and generally relating to the establishment of the 
+Howard County Student Loan Assistance Repayment Program for Teachers. 
+ 
+BY adding to 
+ Article – Education 
+ Section 18–3401 through 18–3405 to be under the new subtitle “Subtitle 34. Howard
+  County Student Loan Assistance Repayment Program for Teachers” 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2017 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+SUBTITLE 34. HOWARD COUNTY STUDENT LOAN ASSISTANCE REPAYMENT 
+PROGRAM FOR TEACHERS. 
+ 
+18–3401. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “HIGHER EDUCATION LOAN” MEANS ANY LOAN FOR U NDERGRADUATE 
+OR GRADUATE STUDY TH AT IS OBTAINED FOR T UITION, EDUCATIONAL EXPENSES, 
+OR LIVING EXPENSES FROM: 
+
+Ch. 140 2018 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+  (1) A COLLEGE OR UNIVERSIT Y, GOVERNMENT, OR COMMERCIAL 
+SOURCE; OR 
+ 
+  (2) AN ORGANIZATION , AN INSTITUTION , AN ASSOCIATION, A 
+SOCIETY, OR A CORPORATION THAT IS EXEMPT FROM TAXATION UNDER § 501(C)(3) 
+OR (4) OF THE INTERNAL REVENUE CODE OF 1986. 
+ 
+ (C) “PROGRAM” MEANS THE HOWARD COUNTY STUDENT LOAN 
+ASSISTANCE REPAYMENT PROGRAM FOR TEACHERS. 
+ 
+18–3402. 
+ 
+ (A) IN HOWARD COUNTY, THE GOVERNING BOARD OF THE COUNTY MAY 
+ESTABLISH A STUDENT LOAN ASSISTANCE REPAYMENT PROGRAM FOR TEACHERS 
+EMPLOYED BY THE HOWARD COUNTY PUBLIC SCHOOL SYSTEM. 
+ 
+ (B) THE PURPOSE OF THE PROGRAM IS TO ATTRACT, RECRUIT, AND RETAIN 
+A DIVERSE CADRE OF Q UALIFIED TEACHERS IN TH E HOWARD COUNTY PUBLIC 
+SCHOOL SYSTEM THAT IS REFLECTIVE OF THE STUDENT POPULATION WITHIN THE 
+COUNTY SCHOOLS.  
+ 
+ (C) SUBJECT TO SUBSECTION  (D) OF THIS SECTION , THE COUNTY SHALL 
+ASSIST IN THE REPAYMENT OF HIGHER EDUCATION LOANS OWED BY AN INDIVIDUAL 
+WHO: 
+ 
+  (1) RECEIVES A GRADUATE , PROFESSIONAL, OR UNDERGRADUATE 
+DEGREE FROM AN ACCREDITED COLLEGE OR UNIVERSITY; 
+ 
+  (2) OBTAINS EMPLOYMENT AS  A FULL –TIME TEACHER IN THE 
+HOWARD COUNTY PUBLIC SCHOOL SYSTEM;  
+ 
+  (3) COMMITS TO TEACH IN T HE HOWARD COUNTY PUBLIC SCHOOL 
+SYSTEM FOR A PERIOD OF NOT LESS THAN 5 YEARS; 
+ 
+  (4) RECEIVES AN INCOME TH AT IS LESS THAN THE MAXIMUM 
+ELIGIBLE TOTAL INCOM E LEVELS ESTABLISHED  BY THE COUNTY , INCLUDING ANY 
+ADDITIONAL SOURCES OF INCOME;  
+ 
+  (5) IS NOT IN DEFAULT ON ANY STUDENT LOAN; AND 
+ 
+  (6) SATISFIES ANY OTHER C RITERIA ESTABLISHED UNDER THE 
+PROGRAM BY THE COUNTY. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 140 
+ 
+– 3 – 
+ (D) AN APPLICANT FOR ASSISTANCE IN THE REPAYMENT OF A COMMERCIAL 
+LOAN SHALL DEMONSTRA TE TO THE COUNTY THA T THE COMMERCIAL LOA N WAS 
+USED FOR TUITION, EDUCATIONAL EXPENSES, OR LIVING EXPENSES FOR GRADUATE 
+OR UNDERGRADUATE STUDY. 
+ 
+18–3403. 
+ 
+ LOAN ASSISTANCE UNDER THE PROGRAM SHALL BE IN THE AMOUNT AND ON 
+THE TERMS AND CONDITIONS ESTABLISHED BY THE COUNTY. 
+ 
+18–3404. 
+ 
+ THE PROGRAM SHALL BE ADMINISTERED BY THE HOWARD COUNTY PUBLIC 
+SCHOOL SYSTEM. 
+ 
+18–3405. 
+ 
+ (A) FUNDS FOR THE PROGRAM SHALL BE AS P ROVIDED ON AN ANNUAL  
+BASIS IN THE COUNTY BUDGET IN AN APPROPRIATION SEPARATE FROM THE 
+COUNTY’S APPROPRIATION TO THE OPERATING BUDGET OF THE HOWARD COUNTY 
+BOARD OF EDUCATION. 
+ 
+ (B) FUNDS FOR THE PROGRAM MAY BE USED T O COVER ADMINISTRATIVE 
+EXPENSES OF THE PROGRAM. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2018.  
+ 
+Approved by the Governor, April 10, 2018.
