@@ -1,0 +1,90 @@
+# Legislation - HB0847
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 471 
+ 
+– 1 – 
+Chapter 471 
+(House Bill 847) 
+ 
+AN ACT concerning 
+ 
+Health Insurance – Coverage for Lymphedema Diagnosis, Evaluation, and 
+Treatment 
+ 
+FOR the purpose of requiring insurers, nonprofit health service plans, and health 
+maintenance organizations that provide certain health insurance benefits under 
+certain insurance policies or contracts to provide coverage for certain diagnosis, 
+evaluation, and treatment of lymphedema; providing that the required coverage may 
+be subject to certain deductibles, copayments, and coinsurance; providing for the 
+application of this Act; defining a certain term; providing for a delayed effective date; 
+and generally relating to coverage for lymphedema diagnosis, ev aluation, and 
+treatment under health insurance. 
+ 
+BY adding to 
+ Article – Insurance 
+Section 15–853 
+ Annotated Code of Maryland 
+ (2017 Replacement Volume) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Insurance 
+ 
+15–853. 
+ 
+ (A) (1) IN THIS SECTION, “GRADIENT COMPRESSION GARMENT” MEANS A 
+GARMENT THAT: 
+ 
+   (I) IS USED FOR THE TREATMENT OF LYMPHEDEMA; 
+ 
+   (II) REQUIRES A PRESCRIPTION; AND 
+ 
+   (III) IS CUSTOM FIT FOR TH E INDIVIDUAL FOR WHOM THE 
+GARMENT IS PRESCRIBED. 
+ 
+  (2) “GRADIENT COMPRESSION GARMENT” DOES NOT INCLUDE 
+DISPOSABLE MEDICAL SUPPLIES, INCLUDING OVER–THE–COUNTER COMPRESSION 
+OR ELASTIC KNEE–HIGH OR OTHER STOCKING PRODUCTS. 
+ 
+ (B) THIS SECTION APPLIES TO: 
+
+Ch. 471 2018 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+  (1) INSURERS AND N ONPROFIT HEALTH SERV ICE PLANS THAT 
+PROVIDE HOSPITAL, MEDICAL, OR SURGICAL BENEFITS TO INDIVIDUALS OR GROUPS 
+ON AN EXPENSE –INCURRED BASIS UNDER  HEALTH INSURANCE POL ICIES OR 
+CONTRACTS THAT ARE ISSUED OR DELIVERED IN THE STATE; AND 
+ 
+  (2) HEALTH MAINTENANCE ORGANIZATIONS THAT P ROVIDE 
+HOSPITAL, MEDICAL, OR SURGICAL BENEFITS TO INDIVIDUALS OR GROUPS UNDER 
+CONTRACTS THAT ARE ISSUED OR DELIVERED IN THE STATE. 
+ 
+ (C) AN ENTITY SUBJECT TO THIS SECTION SHALL PROVIDE COVERAGE FOR 
+THE MEDICALLY NECESS ARY DIAGNOSIS , EVALUATION, AND TREATMENT OF 
+LYMPHEDEMA, INCLUDING EQUIPMENT , SUPPLIES, COMPLEX DECONGESTIVE  
+THERAPY, GRADIENT COMPRESSION  GARMENTS, AND SELF –MANAGEMENT 
+TRAINING AND EDUCATION. 
+ 
+ (D) (1) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION , THE 
+COVERAGE REQUIRED UN DER THIS SECTION MAY BE SUBJECT TO THE ANNUA L 
+DEDUCTIBLES, COPAYMENTS, OR COINSURANCE REQUI REMENTS IMPOSED BY A N 
+ENTITY SUBJECT TO TH IS SECTION FOR SIMIL AR COVERAGES UNDER T HE SAME 
+HEALTH INSURANCE POLICY OR CONTRACT. 
+ 
+  (2) THE ANNUAL DEDUCTIBLE S, COPAYMENTS, OR COINSURANCE 
+REQUIREMENTS IMPOSED UNDER PARAGRAPH (1) OF THIS SUBSECTION F OR THE 
+COVERAGE REQUIRED UN DER THIS SECTION MAY  NOT BE GREATER THAN THE 
+ANNUAL DEDUCTIBLES, COPAYMENTS, OR COINSURANCE REQUIREMENTS IMPOSED 
+BY THE ENTITY FOR SIMILAR COVERAGES.  
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall apply to all 
+policies, contracts, and health benefit plans issued, delivered, or renewed in the State on or 
+after January 1, 2019. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+January 1, 2019.  
+ 
+Approved by the Governor, May 8, 2018.
