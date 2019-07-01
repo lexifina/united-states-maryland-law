@@ -1,0 +1,140 @@
+# Legislation - HB0869
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 701 
+ 
+– 1 – 
+Chapter 701 
+(House Bill 869) 
+ 
+AN ACT concerning 
+ 
+Howard County – Alcoholic Beverages – Marketplace License 
+ 
+Ho. Co. 06–19 
+ 
+FOR the purpose of establishing a marketplace license in Howard County; authorizing the 
+Board of License Commissioners to issue the license to certain individuals; specifying 
+the scope, hours of sale, and fees for the license; authorizing the license holder to sell 
+beer, wine, and liquor within the marketplace under certain conditions; authorizing 
+a license holder to obtain a refillable container permit and a nonrefillable container 
+permit under certain conditions; specifying certain standards to be met by the 
+marketplace; requiring an applicant for a marketplace license to include a certain 
+list with an application submitted to the Board of License Commissioners of Howard 
+County; prohibiting a certain license holder from exercising the privileges of the 
+license on a certain day when a ticketed public even t is held that meets certain 
+conditions, except under certain circumstances; defining a certain term; and 
+generally relating to alcoholic beverages in Howard County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages 
+Section 23–102 
+ Annotated Code of Maryland 
+ (2016 Volume and 2018 Supplement) 
+ 
+BY adding to 
+ Article – Alcoholic Beverages 
+Section 23–1004.1 
+ Annotated Code of Maryland 
+ (2016 Volume and 2018 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages 
+ 
+23–102. 
+ 
+ This title applies only in Howard County. 
+ 
+23–1004.1. 
+ 
+
+Ch. 701 2019 LAWS OF MARYLAND  
+ 
+– 2 – 
+ (A) IN THIS SECTION, “MARKETPLACE” MEANS A PREMISES THAT: 
+ 
+  (1) ACCOMMODATES THE PUBLIC; AND 
+ 
+  (2) IS EQUIPPED WITH FIVE OR MORE OUTLETS FOR PREPARING AND 
+SERVING REGULAR MEAL S THAT MAY BE CONSUM ED BY PATRONS IN A C OMMON 
+SEATING AREA OR ANYWHERE ELSE ON THE PREMISES. 
+ 
+ (B) THERE IS A MARKETPLACE LICENSE. 
+ 
+ (C) THE BOARD MAY ISSUE A MAR KETPLACE LICENSE ONL Y TO 
+INDIVIDUALS ON BEHAL F OF THE PERSON , FIRM, OR CORPORATION THAT OWNS, 
+MANAGES, OR LEASES THE MARKETPLACE. 
+ 
+ (D) (1) THE LICENSE AUTHORIZES THE LICENSE HOLDER TO SELL BEER, 
+WINE, AND LIQUOR THROUGH VENDORS OR AGENTS FROM ONE OR MORE OUT LETS 
+WITHIN THE MARKETPLACE BY THE DRINK OR B Y THE BOTTLE FOR ON –PREMISES 
+CONSUMPTION. 
+ 
+  (2) A LICENSE HOLDER MAY OBTAIN: 
+ 
+   (I)  A REFILLABLE CONTAIN ER PERMIT UNDER § 23–1102 OF 
+THIS TITLE TO SELL DRAFT BEER FOR OFF–PREMISES CONSUMPTION; AND 
+ 
+   (II) A NONREFILLABLE CONT AINER PERMIT UNDER § 23–1104 
+OF THIS TITLE TO SELL DRAFT BEER FOR OFF–PREMISES CONSUMPTION. 
+ 
+ (E) THE MARKETPLACE SHALL HAVE: 
+ 
+  (1) A MINIMUM CAPITAL INVESTMENT, NOT INCLUDING THE COST OF 
+LAND AND BUILDINGS, OF $1,000,000 FOR MARKETPLACE FACILITIES; 
+ 
+  (2) A MINIMUM SEATING CAPACITY OF 75 INDIVIDUALS; 
+ 
+  (3) A MINIMUM CAPACITY O F 200 INDIVIDUALS AND A MA XIMUM 
+CAPACITY OF 500 INDIVIDUALS, AS DETERMINED BY THE COUNTY DEPARTMENT OF 
+FIRE AND RESCUE SERVICES; AND 
+ 
+  (4) AVERAGE DAILY RECEIPTS FROM THE SALE OF FOOD THAT ARE AT 
+LEAST 51% OF THE TOTAL DAILY RECEIPTS OF THE MARKETPLACE. 
+ 
+ (F) AN APPLICANT FOR A MARKETPLACE LICENSE SHALL INCLUDE WITH AN 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 701 
+ 
+– 3 – 
+APPLICATION SUBMITTED TO THE BOARD A LIST OF THE N AMES OF EACH VENDOR 
+OR AGENT FROM THE OU TLETS WITHIN THE MAR KETPLACE THAT WILL B E 
+AUTHORIZED TO SELL BEER, WINE, AND LIQUOR UNDER THE LICENSE. 
+ 
+ (G) (1) EXCEPT AS PROVIDED IN  PARAGRAPH (2) OF THIS SUBSECTION , 
+THE HOURS OF SALE FOR THE LICENSE ARE THE SAME AS THE HOURS OF SALE FOR 
+CLASS B BEER, WINE, AND LIQUOR LICENSES UNDER § 23–2004(B) OF THIS TITLE. 
+ 
+  (2) (I) THE LICENSE HOLDER MAY NOT EXERCISE THE PRIVILEGES 
+OF THE LICENSE ON A DAY WHEN A TICKETED PUBLIC EVENT IS HELD: 
+ 
+    1. ON A PROPERTY ADJACE NT TO THE LICENSED 
+PREMISES, IF THE ADJACENT PROP ERTY HAS A CAPACITY OF AT LEAST 4,000 
+INDIVIDUALS; OR 
+ 
+    2. ON THE SAME PROPERTY AS THE LICENSED PREMISES 
+BUT UNDER A DIFFERENT LICENSE, IF THE PROPERTY HAS A CAPACITY OF AT LEAST 
+4,000 INDIVIDUALS. 
+ 
+   (II) NOTWITHSTANDING SUBPA RAGRAPH (I) OF THIS 
+PARAGRAPH, A LICENSE HOLDER MAY EXERCISE THE PRIVILEGES OF THE LICENSE 
+ON A DAY WHEN A TICK ETED PUBLIC EVENT IS  HELD IF THE LICENSE HOLDER 
+OBTAINS THE WRITTEN PERMISSION OF THE PR OMOTER OR PRODUCER O F THE 
+EVENT BEFORE THE EVENT TAKES PLACE. 
+ 
+ (H) (1) THE ANNUAL LICENSE FEE IS $6,000. 
+ 
+  (2) IN ADDITION TO THE ANNUAL LICENSE FEE, THE LICENSE HOLDER 
+SHALL PAY ANNUALLY: 
+ 
+   (I) $500, IF THE LICENSE HOLDE R PROVIDES LIVE 
+ENTERTAINMENT; AND 
+ 
+   (II) $200, IF THE LICENSE HOLDER PROVIDES OUTDOOR TABLE 
+SERVICE. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2019. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 25, 2019.
