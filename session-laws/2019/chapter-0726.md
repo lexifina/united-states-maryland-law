@@ -1,0 +1,116 @@
+# Legislation - HB1167
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 726 
+ 
+– 1 – 
+Chapter 726 
+(House Bill 1167) 
+ 
+AN ACT concerning 
+ 
+Labor and Employment – Apprenticeship Career Training Pilot Program for 
+Formerly Incarcerated Individuals – Establishment 
+ 
+FOR the purpose of  establishing the Apprenticeship Career Training Pilot Program for 
+Formerly Incarcerated  Individuals; establishing the purpose s and method for 
+administering the Program; requiring the Department of Labor, Licensing, and 
+Regulation to administer the Program; establishing certain standards under which 
+certain employers may be eligible to receive certain grants; requiring the 
+Department to adopt certain regulations; specifying the method for awarding certain 
+grants to certain eligible employers a nd determining the amount of the grant for 
+each eligible employer; requiring the Governor to include a certain appropriation in 
+the proposed budget for certain fiscal years for certain purposes; defining a certain 
+term; and generally relating to the Apprenticeship Career Training Pilot Program 
+for Formerly Incarcerated Individuals. 
+ 
+BY adding to 
+ Article – Labor and Employment 
+Section 11–603 
+ Annotated Code of Maryland 
+ (2016 Replacement Volume and 2018 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Labor and Employment 
+ 
+11–603. 
+ 
+ (A) IN THIS SECTION, “PROGRAM” MEANS THE APPRENTICESHIP CAREER 
+TRAINING PILOT PROGRAM FOR FORMERLY INCARCERATED INDIVIDUALS. 
+ 
+ (B) THERE IS AN APPRENTICESHIP CAREER TRAINING PILOT PROGRAM 
+FOR FORMERLY INCARCERATED INDIVIDUALS IN THE DEPARTMENT. 
+ 
+ (C) THE PURPOSES OF THE PROGRAM ARE: 
+ 
+  (1) TO DEVELOP A WELL –TRAINED, PRODUCTIVE CONSTRUCT ION 
+WORKFORCE WHICH MEETS THE NEEDS OF THE STATE’S ECONOMY; 
+ 
+
+Ch. 726 2019 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (2) TO ENCOURAGE EMPLOYERS TO HIRE FORMERLY INCARCERATED 
+INDIVIDUALS IN THE CONSTRUCTION INDUSTRY; AND 
+ 
+  (3) TO HELP EMPLOYERS OF FSET ADDITIONAL COST S, IF ANY , 
+ASSOCIATED WITH HIRING APPRENTICES. 
+ 
+ (D) (1) THE DEPARTMENT SHALL ADMI NISTER THE  PROGRAM AND 
+PROVIDE GRANTS ON A COMPETITIVE BASIS TO  EMPLOYERS THAT MEET THE 
+REQUIREMENTS UNDER PARAGRAPH (2) OF THIS SUBSECTION. 
+ 
+  (2) AN EMPLOYER IS ELIGIB LE TO RECEIVE A GRAN T IF THE 
+EMPLOYER EMPLOYS ONE OR MORE FORMERLY INCARCERATED APPRENTICES WHO: 
+ 
+   (I) HAVE BEEN EMPLOYED BY THE EMPLOYER FOR AT LEAST 7 
+MONTHS; 
+ 
+   (II) ARE ENGAGED IN A BUILDING OR CONSTRUCTION TRADE; 
+ 
+   (III) ARE ENROLLED IN THE FIRST YEAR OF AN APPRENTICESHIP 
+PROGRAM REGISTERED W ITH THE DIVISION OF WORKFORCE DEVELOPMENT AND 
+ADULT LEARNING UNDER § 11–405(B) OF THIS TITLE; AND 
+ 
+   (IV) LIVE IN BALTIMORE CITY OR DORCHESTER COUNTY. 
+ 
+ (E) (1) AS PROVIDED IN THE STATE BUDGET , THE PROGRAM SHALL 
+AWARD GRANTS TO ELIGIBLE EMPLOYERS. 
+ 
+  (2) FOR FISCAL YEARS 2021, 2022, AND 2023, THE GOVERNOR SHALL 
+INCLUDE IN THE ANNUAL STATE BUDGET AN APPROPRIATION OF AT LEAST $100,000 
+FOR THE PROGRAM TO: 
+ 
+   (I) PROVIDE GRANTS TO ELIGIBLE EMPLOYERS; AND 
+ 
+   (II) COVER ADMINISTRATIVE COSTS. 
+ 
+ (F) THE AMOUNT OF A GRANT  AWARDED BY THE PROGRAM UNDER 
+SUBSECTION (E) OF THIS SECTION SHAL L BE BASED ON THE NU MBER OF 
+APPRENTICES THAT AN ELIGIBLE EMPLOYER EM PLOYS WHO MEET THE 
+DESCRIPTION IN SUBSECTION (D)(2) OF THIS SECTION. 
+ 
+ (G) A GRANT SHALL CONSIST OF A MAXIMUM OF $1,000 FOR EACH 
+APPRENTICE THAT AN ELIGIBLE EMPLOYER EMPLOYS WHO MEET THE DESCRIPTION 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 726 
+ 
+– 3 – 
+IN SUBSECTION (D)(2) OF THIS SECTION. 
+ 
+ (H) THE DEPARTMENT SHALL ADOPT REGULATIONS NECESSARY TO CARRY 
+OUT THIS SECTION, INCLUDING REGULATIONS TO: 
+ 
+  (1) DEVELOP REQUIREMENTS FOR GRANT APPLICATIONS; 
+ 
+  (2) DEVELOP A PROCESS FOR REVIEWING GRANT APPLICATIONS AND 
+AWARDING GRANTS TO ELIGIBLE EMPLOYERS; AND 
+ 
+  (3) DETERMINE A CAP FOR THE MAXIMUM AMOUNT OF A GRANT THAT 
+AN ELIGIBLE EMPLOYER MAY RECEIVE EACH YEAR. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall t ake effect 
+October 1, 2019. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 25, 2019.
