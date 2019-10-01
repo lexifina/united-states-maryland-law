@@ -1,0 +1,173 @@
+# Legislation - SB0653
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 528 
+ 
+– 1 – 
+Chapter 528 
+(Senate Bill 653) 
+ 
+AN ACT concerning 
+ 
+Carroll and Howard County Boards of Education – Establishing Innovative 
+Regional Schools – Authority 
+(Cross–County Attendance to Achieve Efficiency Act of 2019) 
+ 
+FOR the purpose of authorizing the county boards of education of Carroll County and 
+Howard County  to establish innovative regional schools subject to certain 
+requirements and approval; providing that innovative regional schools are eligible 
+for certain public school construction funding; requiring the Interagency Commission 
+on School Construction to adopt certain regulations;  requiring a certain 
+memorandum of understanding to include certain provisions; authorizing the 
+memorandum of understanding to establish a geographic area of attendance; 
+specifying a process for the admission of certain students under certain 
+circumstances; exempting innovative regional schools from certain provisions of law; 
+requiring a certain collective bargaining agreement to govern working conditions in 
+innovative regional schools, subject to a certain exception;  requiring innovative 
+regional schools to comply with certain regulations and provisions of law; limiting 
+the source of funds for certain payments to innovative regional schools; requiring the 
+Interagency Commission on School Construction to study and develop a certain  
+cost–share formula for certain county boards of education; requiring the Commission 
+to submit a report with its findings an d recommendations to the Governor and the 
+General Assembly on or before a certain date; providing for the application of this Act; 
+defining a certain term; and generally relating to establishing innovative regional 
+schools in Carroll County and Howard County.  
+ 
+BY adding to 
+ Article – Education 
+Section 4–110 
+ Annotated Code of Maryland 
+ (2018 Replacement Volume and 2018 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+4–110. 
+ 
+ (A) IN THIS SECTION , “INNOVATIVE REGIONAL SCHOOL” MEANS A PUBLIC 
+SCHOOL THAT: 
+ 
+
+Ch. 528 2019 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (1) ADMITS STUDENTS FROM ONE OR MORE LOCAL SCHOOL SYSTEMS 
+THAT ARE A PARTY TO THE CARROLL COUNTY OR HOWARD COUNTY PUBLIC SCHOOL 
+SYSTEMS UNDER  A MEMORANDUM OF UNDE RSTANDING AGREED TO UNDER 
+SUBSECTION (C) (D) OF THIS SECTION; AND 
+ 
+  (2) OFFERS SPECIAL COURSE S OR CURRICULA FOR A N INNOVATIVE 
+EDUCATION PROGRAM. 
+ 
+ (B) THIS SECTION APPLIES ONLY IN CARROLL COUNTY AND HOWARD 
+COUNTY. 
+ 
+ (B) (C) THROUGH A MEMORANDUM OF UNDERSTANDING AGR EED TO 
+UNDER SUBSECTION (C) (D) OF THIS SECTION, THE COUNTY BOARDS OF CARROLL 
+COUNTY AND HOWARD COUNTY MAY ESTABLISH INNOVATIVE REGIONAL SCHOOLS. 
+ 
+ (C) (D) (1) (I) BEFORE ESTABLISHING A N INNOVATIVE REGIONA L 
+SCHOOL, EACH COUNTY BOARD  BOTH COUNTY BOARDS  SHALL ENTER INTO A 
+BINDING MEMORANDUM O F UNDERSTANDING OUTL INING EACH COUNTY BO ARD’S 
+RESPONSIBILITIES IN GOVERNING AND FINANC ING THE GOVERNANCE , 
+OPERATIONS, MAINTENANCE, AND FINANCING OF  THE INNOVATIVE REGIO NAL 
+SCHOOL. 
+ 
+   (II) THE MEMORANDUM OF UND ERSTANDING AND ANY 
+AMENDMENTS TO THE COLLECTIVE BARGAINING AGREEMENT THAT IS NEGOTIATED 
+UNDER SUBSECTION (D)(2) OF THIS SECTION SHALL BE SUBJECT TO THE APPROVAL 
+OF THE COUNTY GOVERN ING BODY OF EACH COUNTY WHOSE CO UNTY BOARD IS  A 
+PARTY TO THE MEMORAN DUM OF UNDERSTANDING  CARROLL COUNTY AND 
+HOWARD COUNTY. 
+ 
+  (2) THE PARTIES TO THE MEMORANDUM OF UNDERSTANDING SHALL 
+IDENTIFY ONE OF THE COUNTY BOARDS TO GOV ERN THE INNOVATIVE R EGIONAL 
+SCHOOL.  
+ 
+  (2) (3) THE MEMORANDUM OF UNDERSTANDING BETWEE N THE 
+COUNTY BOARDS OF CARROLL COUNTY AND HOWARD COUNTY SHALL INCLUDE 
+PROVISIONS FOR: 
+ 
+   (I) EQUITABLE ACCESS TO T HE INNOVATIVE REGION AL 
+SCHOOL FOR STUDENTS WITH DISABILITIES AND STUDENTS WHO ARE ELIGIBLE FOR 
+FREE AND REDUCED PRICE MEALS; 
+ 
+   (II) TRANSPORTATION TO ENSURE STUDENTS WITHOUT ACCESS 
+TO A VEHICLE ARE ABLE TO ATTEND THE INNOVATIVE REGIONAL SCHOOL; AND 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 528 
+ 
+– 3 – 
+ 
+   (III) COST SHARING RESPONSI BILITIES BETWEEN THE  TWO 
+COUNTY BOARDS RELATED TO MAINTENANCE OF THE SCHOOL BUILDING. 
+ 
+  (4) (I) THE MEMORANDUM OF UNDERSTANDING MAY ESTABLISH A 
+GEOGRAPHIC AREA OF ATTENDANCE FOR THE INNOVATIVE REGIONAL SCHOOL. 
+ 
+   (II) IF MORE STUDENTS APPL Y FOR ATTENDANCE AT THE 
+INNOVATIVE REGIONAL SCHOOL THAN CAN BE A CCOMMODATED, THE INNOVATIVE 
+REGIONAL SCHOOL SHALL ADMIT STUDENTS ON A LOTTERY BASIS. 
+ 
+  (5) (I) NOTWITHSTANDING § 4–121 OF THIS SUBTITLE , AND 
+SUBJECT TO SUBPARAGR APH (II) OF THIS PARAGRAPH , THE MEMORANDUM OF 
+UNDERSTANDING MAY ESTABLISH REQUIRED PAYMENTS OF EACH COUNTY SERVED 
+BY THE INNOVATIVE REGIONAL SCHOOL.  
+ 
+   (II) THE SOURCE OF FUNDS FOR ANY PAYMENTS MADE BY EACH 
+COUNTY SERVED BY THE  INNOVATIVE REGIONAL SCHOOL SHALL BE LIMI TED TO 
+COUNTY APPROPRIATIONS ONLY.  
+ 
+  (3) (4) (6) THE MEMORANDUM OF UND ERSTANDING MAY CONTA IN 
+ANY OTHER AGREEMENTS EACH COUNTY BOARD CONSIDERS NECESSARY.  
+ 
+ (D) (E) (1) EXCEPT AS PROVIDED IN  PARAGRAPH (2) OF THIS 
+SUBSECTION, THE COLLECTIVE BARGA INING AGREEMENT ESTA BLISHED UNDER 
+TITLE 6, SUBTITLE 4 OR SUBTITLE 5 OF THIS ARTICLE IN T HE COUNTY THAT IS 
+IDENTIFIED UNDER SUB SECTION (C)(2) (D)(2) OF THIS SECTION SHAL L GOVERN 
+WORKING CONDITIONS AT THE INNOVATIVE REGIONAL SCHOOL. 
+ 
+  (2) THE EMPLOYEE ORGANIZA TION AND THE PUBLIC SCHOOL 
+EMPLOYER IN THE COUNTY THAT IS IDENTIFIE D UNDER SUBSECTION (C)(2) (D)(2) 
+OF THIS SECTION MAY MUTUALLY AGREE TO NE GOTIATE AMENDMENTS T O THE 
+EXISTING BARGAINING AGREEMENT T O ADDRESS THE NEEDS OF THE INNOVATIVE 
+REGIONAL SCHOOL.  
+ 
+ (D) (E) (1) INNOVATIVE REGIONAL SCHOOLS SHALL BE ELIG IBLE FOR 
+FUNDING UNDER THE PUBLIC SCHOOL CONSTRUCTION PROGRAM IN ACCORDANCE 
+WITH TITLE 5, SUBTITLE 3 OF THIS ARTICLE. 
+ 
+  (2) THE INTERAGENCY COMMISSION ON SCHOOL CONSTRUCTION 
+SHALL ADOPT REGULATI ONS FOR FUNDING SCHO OL CONSTRUCTION AND SCHOOL 
+CAPITAL IMPROVEMENTS AT AN INNOVATIVE REG IONAL SCHOOL IN ACCO RDANCE 
+WITH THE REQUIREMENT S SET FORTH IN TITLE 5, SUBTITLE 3 OF THIS ARTICLE  
+
+Ch. 528 2019 LAWS OF MARYLAND  
+ 
+– 4 – 
+THAT APPLY TO SCHOOL  CONSTRUCTION AND SCH OOL CAPITAL IMPROVEM ENT 
+PROJECTS FUNDED FOR COUNTY BOARDS. 
+ 
+ (E) (F) INNOVATIVE REGIONAL S CHOOLS ESTABLISHED U NDER THIS 
+SECTION ARE NOT SUBJECT TO THE APPROVAL OF THE STATE BOARD OR THE STATE 
+SUPERINTENDENT UNDER § 4–109 OF THIS SUBTITLE. 
+ 
+ (F) (G) EXCEPT AS OTHERWISE PROVIDED IN THIS SECTION, INNOVATIVE 
+REGIONAL SCHOOLS SHALL COMPLY WITH THE R EGULATIONS AND PROVISIONS OF 
+LAW GOVERNING OTHER PUBLIC SCHOOLS. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That: 
+ 
+ (a) The Interagency Commission on School Construction shall study and develop 
+a State and local cost –share formula for county boards of education that choose to 
+collaborate and operate a regional school involving more than one county board. 
+ 
+ (b) On or before January 1, 2020, the Interagency Commission on School 
+Construction shall submit a report with its findings and recommendations to the Governor 
+and, in accordance with § 2–1246 of the State Government Article, the General Assembly. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That  this Act shall take effect 
+October 1, 2019. 
+ 
+Approved by the Governor, May 13, 2019.
