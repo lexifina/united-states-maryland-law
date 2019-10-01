@@ -1,0 +1,152 @@
+# Legislation - HB0671
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 684 
+ 
+– 1 – 
+Chapter 684 
+(House Bill 671) 
+ 
+AN ACT concerning 
+ 
+Household Goods Movers Registration 
+ 
+FOR the purpose of prohibiting a person from providing household goods moving services 
+using a certain commercial motor vehicle in the State unless the person is registered 
+as a household goods mover under this Act; requiring a person to submit to the 
+Department of Labor, Licensing, and Regulation a certain application and a certain 
+fee to apply f or a certain registration; establishing certain requirements and 
+procedures for the registration of household goods movers under this Act; requiring 
+the Department to issue a certain annual registration under certain circumstances; 
+requiring a household goods mover to pay a certain fee each year and to retain a copy 
+of a certain registration in certain vehicles; requiring the Department to adopt 
+certain regulations; authorizing the Department to impose a certain penalty for 
+certain violations of this Act; d efining certain terms; and generally relating to 
+household goods moving services and the registration of household goods movers. 
+ 
+BY adding to 
+ Article – Business Regulation 
+Section 8.5 –101 through 8.5 –107 to be under the new title “Title 8.5. Household 
+Goods Movers” 
+ Annotated Code of Maryland 
+ (2015 Replacement Volume and 2018 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Business Regulation 
+ 
+TITLE 8.5. HOUSEHOLD GOODS MOVERS. 
+ 
+8.5–101. 
+ 
+ (A) IN THIS TITLE THE FOL LOWING WORDS HAVE TH E MEANINGS 
+INDICATED. 
+ 
+ (B) “HOUSEHOLD GOODS MOVER S” HAS THE MEANING STAT ED IN §  
+14–3101 OF THE COMMERCIAL LAW ARTICLE. 
+ 
+ (C) “HOUSEHOLD GOODS MOVING SERVICES” HAS THE MEANING STATED IN 
+§ 14–3101 OF THE COMMERCIAL LAW ARTICLE. 
+ 
+
+Ch. 684 2019 LAWS OF MARYLAND  
+ 
+– 2 – 
+8.5–102. 
+ 
+ (A) A PERSON MAY NOT PROVI DE OR OFFER TO PROVI DE HOUSEHOLD 
+GOODS MOVING SERVICES IN THE STATE USING A COMMERCIAL MOTOR VEHICLE, AS 
+DEFINED IN 49 C.F.R. 390.5 OF THE FEDERAL MOTOR CARRIER SAFETY 
+REGULATIONS, UNLESS THE PERSON IS  REGISTERED AS A HOUS EHOLD GOODS 
+MOVER UNDER THIS TITLE. 
+ 
+ (B) THIS TITLE MAY NOT BE CONSTRUED TO REQUIRE REGISTRATION OF: 
+ 
+  (1) EMPLOYEES OF A PERSO N REQUIRED TO REGIST ER UNDER 
+SUBSECTION (A) OF THIS SECTION; OR 
+ 
+  (2) AN EMPLOYEE OF A PERSON WHOSE GOODS ARE BEING MOVED. 
+ 
+8.5–103. 
+ 
+ TO APPLY FOR REGISTRA TION AS A HOUSEHOLD GOODS MOVER , AN 
+APPLICANT SHALL: 
+ 
+  (1) SUBMIT TO THE DEPARTMENT AN APPLICA TION ON THE FORM 
+PROVIDED BY THE DEPARTMENT; AND 
+ 
+  (2) PAY THE DEPARTMENT AN APPLICA TION FEE ESTABLISHED B Y 
+THE DEPARTMENT. 
+ 
+8.5–104. 
+ 
+ AN APPLICANT FOR REGISTRATION SHALL PROVIDE: 
+ 
+  (1) THE APPLICANT ’S NAME AND ALL TRADE  NAMES UNDER WHICH 
+THE APPLICANT INTEND S TO PROVIDE HOUSEHO LD GOODS MOVING SERV ICES IN 
+THE STATE; 
+ 
+  (2) THE APPLICANT ’S PHYSICAL ADDRESS , TELEPHONE NUMBER , 
+AND, IF APPLICABLE, E–MAIL ADDRESS; 
+ 
+  (3) (I) THE NAME OF ALL PERS ONS WITH AT LEAST 25% 
+OWNERSHIP IN THE APPLICANT’S BUSINESS; AND 
+ 
+   (II) IF A PERSON IDENTIFIED UNDER ITEM (I) OF THIS ITEM HAS 
+PREVIOUSLY APPLIED FOR REGISTRATION FOR ANOTHER ENTITY, IDENTIFICATION 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 684 
+ 
+– 3 – 
+OF THAT PERSON AND T HE DISPOSITION OF TH E APPLICATION FOR TH E OTHER 
+ENTITY; 
+ 
+  (4) THE APPLICANT ’S FEDERAL EMPLOYEE I DENTIFICATION 
+NUMBER; 
+ 
+  (5) THE NAME OF THE APPL ICANT’S REGISTERED AGENT I N THE 
+STATE; 
+ 
+  (6) THE APPLICANT ’S U.S. DEPARTMENT OF TRANSPORTATION OR 
+STATE DEPARTMENT OF TRANSPORTATION NUMBER; 
+ 
+  (7) INSURANCE CARRIER AN D POLICY NUMBER SHOW ING LIABILITY 
+AND CARGO COVERAGE WITH THE MINIMUM STANDARDS IN 49 C.F.R. PART 387.303; 
+AND 
+ 
+  (8) PROOF OF WO RKERS’ COMPENSATION COVERAG E FOR ALL 
+COVERED EMPLOYEES. 
+ 
+8.5–105. 
+ 
+ (A) A HOUSEHOLD GOODS MOVE R SHALL PAY AN ANNUA L REGISTRATION 
+FEE ESTABLISHED BY THE DEPARTMENT. 
+ 
+ (B) ON APPROVAL OF A NEW OR RENEWAL APPLICATION, THE DEPARTMENT 
+SHALL ASSIGN A UNIQU E REGI STRATION NUMBER AND ISSUE AN ANNUAL 
+REGISTRATION TO THE APPLICANT. 
+ 
+ (C) A HOUSEHOLD GOODS MOVE R SHALL RETAIN A COP Y OF ITS ANNUAL 
+REGISTRATION IN EACH VEHICLE USED TO PERFORM HOUSEHOLD GOODS MOVING 
+SERVICES. 
+ 
+8.5–106. 
+ 
+ THE DEPARTMENT SHALL ADOPT REGULATIONS TO CARRY OUT THI S TITLE, 
+INCLUDING REGULATIONS ESTABLISHING REQUI REMENTS AND PROCEDUR ES FOR 
+THE REGISTRATION OF HOUSEHOLD GOODS MOVE RS AND PROVIDING FOR  THE 
+ENFORCEMENT OF THIS TITLE. 
+ 
+8.5–107. 
+ 
+ THE DEPARTMENT MAY IMPOSE  ON A PERSON WHO VIOL ATES THIS TITLE A 
+CIVIL PENALTY NOT EXCEEDING $5,000 FOR EACH VIOLATION. 
+
+Ch. 684 2019 LAWS OF MARYLAND  
+ 
+– 4 – 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2019. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 25, 2019.
