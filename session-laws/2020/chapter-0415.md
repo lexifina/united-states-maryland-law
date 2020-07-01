@@ -1,0 +1,80 @@
+# Legislation - HB1061
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 415 
+ 
+– 1 – 
+Chapter 415 
+(House Bill 1061) 
+ 
+AN ACT concerning 
+ 
+Capital Funding – Deferred Maintenance – Reporting Requirements 
+ 
+FOR the purpose of requiring certain entities that receive in a prior fiscal year  a certain 
+amount of State capital funding for certain facilities to submit a report on deferred 
+maintenance; requiring certain entities to report to certain committees of the 
+General Assembly on or before a certain date; requiring the report to include certain 
+information; defining certain terms; and generally relating to a report on deferred 
+maintenance. 
+ 
+BY adding to 
+ Article – State Finance and Procurement 
+Section 8–304 
+ Annotated Code of Maryland 
+ (2015 Replacement Volume and 2019 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – State Finance and Procurement 
+ 
+8–304. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “CONVENTION FACILITY” HAS THE MEANING STATED IN § 10–601 
+OF THE ECONOMIC DEVELOPMENT ARTICLE. 
+ 
+  (3) “INSTITUTION OF HIGHER  EDUCATION” HAS THE MEANING 
+STATED IN § 10–101 OF THE EDUCATION ARTICLE. 
+ 
+ (B) THIS SECTION APPLIES TO A CONVENTION FACILITY AND A FACILITY AT 
+AN INSTITUTION OF HIGHER EDUCATION THAT RECEIVES STATE CAPITAL FUNDING 
+TOTALING AT LEAST $2,000,000 IN THE OPERATING OR CAPITAL BUDGET BILLS IN 
+THE PRIOR FISCAL YEAR. 
+ 
+ (C) SUBJECT TO SUBSECTION  (D) OF THIS SECTION , ON OR BEFORE 
+OCTOBER 1 EACH YEAR, THE ENTITY RESPONSIBLE FOR FACILITIES MAINTENANCE 
+FOR A FACILITY SPECIFIED IN SUBSECTION (B) OF THIS SECTION SHALL SUBMIT A 
+
+Ch. 415 2020 LAWS OF MARYLAND  
+ 
+– 2 – 
+REPORT IN ACCORDANCE WITH § 2–1257 OF THE STATE GOVERNMENT ARTICLE TO 
+THE SENATE BUDGET AND TAXATION COMMITTEE AND THE HOUSE 
+APPROPRIATIONS COMMITTEE ON THE ENTITY’S DEFERRED MAINTENANCE PLAN. 
+ 
+ (D) THE REPORT REQUIRED U NDER SUBSECTION (C) OF THIS  SECTION 
+SHALL INCLUDE: 
+ 
+  (1) THE DOLLAR  AMOUNT THAT THE ENTI TY SPENDS PER SQUARE 
+FOOT ON DEFERRED MAINTENANCE; 
+ 
+  (2) THE TOTAL DOLLAR VALUE OF THE BACKLOG FOR DEFERRED  
+MAINTENANCE; 
+ 
+  (3) THE PROCESS FOR FACI LITY CONDITION ASSES SMENT, 
+INCLUDING THE PROCESS FOR RATING A ND ASSESSING DEFERRE D MAINTENANCE 
+PROJECTS; 
+ 
+  (4) THE NUMBER OF STAFF HOURS DEVOTED TO INS PECTING AND 
+ANALYZING THE NEED FOR FACILITY REPAIR AND MAINTENANCE; AND 
+ 
+  (5) THE ENTITY’S PLAN TO ADDRESS AL L DEFERRED MAINTENAN CE 
+PROJECTS. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2020. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 8, 2020.
