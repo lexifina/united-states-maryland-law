@@ -1,0 +1,1295 @@
+# Legislation - SB0082
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 1 – 
+Chapter 800 
+(Senate Bill 82) 
+ 
+AN ACT concerning 
+ 
+State Board of Professional Counselors and Therapists Examiners for 
+Audiologists, Hearing Aid Dispensers, and Speech–Language Pathologists – 
+Maryland Music Therapists Act 
+ 
+FOR the purpose of establishing the Music Therapist Advisory Committee within the State 
+Board of Professional Counselors and Therapists  renaming the State Board of 
+Examiners for Audiologists, Hearing Aid Dispensers, and Speech –Language 
+Pathologists to be the State Board of Examiners for Audiologists, Hearing Aid 
+Dispensers, Speech –Language Pathologists, and Music Therapists; adding music 
+therapist members to the Board and providing for the appointment of the members; 
+requiring the Board to adopt certain regulations and a certain code of ethics; 
+authorizing the Board to facilitate the dissemination of certain information to certain 
+persons; requiring the Board to set certain fees for services provided by the Board to 
+music therapists; requiring the Board to pay the fees to the Comptroller; requiring 
+the Comptroller to distribute the fees to the Board; requiring the fees to be used to 
+cover certain costs; providing for the composition, appointment, terms, 
+compensation, and removal of the Committee members; requiring the Committee to 
+elect a chair and a vice chair and to determine the manner of election of officers and 
+the duties of each officer; providing that a majority of the members then serving on 
+the Committee is a quorum; providing for meetings of the Committee; establishing 
+certain powers and duties of the Committee;  requiring individuals, beginning on a 
+certain date, to be licensed by the Board as music therapists before performing 
+certain work in the St ate except under certain circumstances; establishing certain 
+certification, education, training, and other requirements to qualify for a license; 
+establishing certain application fees and requirements for obtaining a license; 
+establishing certain license t erms and procedures for the renewal of a license; 
+requiring the Board to issue a license to certain applicants; providing that a music 
+therapist license authorizes the licensee to engage in the practice of music therapy; 
+specifying the contents of a licens e; prohibiting the Board from issuing a license if 
+certain information has not been received; requiring the Board to place a licensee on 
+inactive status under certain circumstances; providing that a license may not lapse 
+under certain circumstances; requiring a licensee to notify the Board of a change of 
+name or address in a certain manner and within a certain time period; authorizing 
+the Board to deny a license to an applicant, reprimand a licensee, place a licensee on 
+probation, or suspend or revoke a lic ense under certain circumstances; establishing 
+certain requirements for reinstatement of a license; providing for certain criminal, 
+civil, and administrative penalties; establishing certain hearing and appeal 
+procedures for certain persons; authorizing the  Board to issue a cease and desist 
+order under certain circumstances; authorizing a certain action to be maintained to 
+enjoin the unauthorized practice of music therapy or certain conduct; providing for 
+a certain music therapist rehabilitation subcommittee ; specifying the manner in 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 2 – 
+which the music therapist rehabilitation subcommittee may function; providing that 
+the proceedings, records, and files of the music therapist rehabilitation 
+subcommittee are not discoverable or admissible in evidence in certain actions under 
+certain circumstances; providing that a certain individual is not civilly liable for 
+certain action as a member of the music therapist rehabilitation subcommittee; 
+prohibiting a person from practicing, attempting to practice, or offering to pr actice 
+music therapy in the State unless licensed by the Board except under certain 
+circumstances; prohibiting an individual from representing to the public that the 
+individual is a licensed music therapist or using certain titles, abbreviations, signs, 
+cards, or other representations except under certain circumstances; prohibiting an 
+individual licensed under a certain provision of law from representing to the public 
+that the individual is authorized to treat a certain disorder;  establishing a and 
+altering certain short title titles; providing that the Committee is subject to the 
+provisions of the Maryland Program Evaluation Act; providing for the application of 
+certain provisions of law;  defining certain terms; specifying the terms of the initial 
+members of the Committee; providing for the termination of certain provisions of this 
+Act; requiring the publisher of the Annotated Code of Maryland, in consultation with 
+and subject to the approval of the Department of Legislative Services, to correct any 
+cross–references or terminology rendered incorrect by this Act and to describe any 
+corrections made in an editor’s note following the section affected;  and generally 
+relating to the licensing and regulation of music therapists and the Music Therapist 
+Advisory Committee. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Health Occupations 
+ Section 2–101(a) 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2020 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Health Occupations 
+Section 2–101(c) and 2–102(a) to be under the amended title “Title 2. Audiologists, 
+Hearing Aid Dispensers, Speech –Language Pathologists, and Music 
+Therapists”; 2–201, 2–202(a), and 2–206(a) and (d)(2) to be under the amended 
+subtitle “Subtitle 2. State Board of Examiners for Audiologists, Hearing Aid 
+Dispensers, Speech–Language Pathologists, and Music Therapists”;  2–402.2 
+and 2–501 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2020 Supplement)  
+ 
+BY adding to 
+ Article – Health Occupations 
+Section 17–6B–01 2–4A–01 through 17–6B–31 2–4A–25 to be under the new subtitle 
+“Subtitle 6B. 4A. Music Therapists” 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2020 Supplement) 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 3 – 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Government 
+ Section 8–403(14) 
+ Annotated Code of Maryland 
+ (2014 Replacement Volume and 2020 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Health Occupations 
+ 
+Title 2. Audiologists, Hearing Aid Dispensers, [and] Speech–Language Pathologists, AND 
+MUSIC THERAPISTS. 
+ 
+2–101. 
+ 
+ (a) In this title the following words have the meanings indicated. 
+ 
+ (c) “Board” means the State Board of Examiners for Audiologists, Hearing Aid 
+Dispensers, [and] Speech–Language Pathologists, AND MUSIC THERAPISTS. 
+ 
+2–102. 
+ 
+ (a) This title applies to an individual who practices audiology, hearing aid 
+dispensing, [or] speech–language pathology, OR MUSIC THERAPY , or assists in the 
+practice of speech–language pathology in the State. 
+ 
+Subtitle 2. State Board of Examiners for Audiologists, Hearing Aid Dispensers,[and] 
+Speech–Language Pathologists, AND MUSIC THERAPISTS. 
+ 
+2–201. 
+ 
+ There is a State Board of Examiners for Audiologists, Hearing Aid Dispensers, [and] 
+Speech–Language Pathologists, AND MUSIC THERAPISTS in the Department. 
+ 
+2–202. 
+ 
+ (a) (1) The Board consists of [13] 15 members. 
+ 
+  (2) Of the [13] 15 Board members: 
+ 
+   (i) 3 shall be licensed audiologists who have at least 5 years’ paid 
+work experience in audiology and are currently practicing audiology in the State; 
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 4 – 
+   (ii) 3 shall be licensed speech –language pathologists who have at 
+least 5 years’ paid work experience in speech–language pathology and are currently 
+practicing speech–language pathology in the State; 
+ 
+   (iii) 2 shall be physicians who shall be voting members of the Board, 
+except on proposals that expand or restrict the practice of audiology as defined in § 2–101(q) 
+of this title or that expand or restrict the practice of speech–language pathology as defined 
+in § 2–101(r) of this title, and who: 
+ 
+    1. Are licensed to practice medicine in the State; 
+ 
+    2. Hold a certificate of qualification from the American Board 
+of Otolaryngology; and 
+ 
+    3. Are currently practicing in the State; 
+ 
+   (iv) 2 shall be consumer members, 1 of whom shall be a consumer of 
+services provided by an individual licensed by the Board; [and] 
+ 
+   (v) 3 shall be licensed hearing aid dispensers who have at least 5 
+years’ paid work experience in dispensing hearing aids and are currently practicing hearing 
+aid dispensing in the State; AND 
+ 
+   (VI) 2 SHALL BE LICENSED MU SIC THERAPISTS WHO H AVE AT 
+LEAST 5 YEARS’ PAID WORK EXPERIENCE IN MUSIC THERAPY AND ARE CURRENTLY 
+PRACTICING MUSIC THERAPY IN THE STATE. 
+ 
+  (3) The Governor shall appoint the physician members, with the advice of 
+the Secretary, from a list submitted to the Secretary and the Governor by the Maryland 
+Society of Otolaryngology. There shall be at least 3 names on the list. 
+ 
+  (4) The Governor shall appoint the speech–language pathologist members, 
+with the advice of the Secretary, from a list submitted to the Secretary and the Governor 
+by the Maryland Speech–Language and Hearing Association. The number of names on the 
+list shall be at least 3 times the number of vacancies. 
+ 
+  (5) (i) Subject to subparagraph (ii) of this paragraph, the Governor 
+shall appoint the audiologist members, with the advice of the Secretary, from a list 
+submitted to the Secretary and the Governor, jointly by the Maryland Academy of 
+Audiology and the Maryland Speech –Language and Hearing Association. The number of 
+names on the list shall be at least 3 times the number of vacancies. 
+ 
+   (ii) For each audiologis t vacancy, the Maryland Academy of 
+Audiology and the Maryland Speech–Language and Hearing Association shall: 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 5 – 
+    1. Notify all licensed audiologists in the State of the vacancy 
+to solicit nominations to fill the vacancy; and 
+ 
+    2. Conduct a balloting process by which every licensed 
+audiologist in the State is eligible to vote on the names of the licensed audiologists to be 
+submitted to the Secretary and the Governor. 
+ 
+  (6) (i) The Governor shall appoint the hearing aid dispenser members, 
+with the advice of the Secretary, from a list submitted to the Secretary and the Governor 
+by the Maryland members of the Hearing Society of Maryland, Washington, D.C., and 
+Delaware. 
+ 
+   (ii) The number of names on the list shall be at least 3 times the 
+number of vacancies. 
+ 
+  (7) (i) The Governor shall appoint the consumer members with the 
+advice of the Secretary and the advice and consent of the Senate. 
+ 
+   (ii) 1. The Governor shall appoint the consumer member who is 
+a consumer of services provided by an individual licensed by the Board from a list submitted 
+to the Secretary and the Governor by the Department of Disabilities. 
+ 
+    2. The Department of Disabilities shall solicit nominees from 
+associations representing hearing or communication impaired individuals in the State. 
+ 
+  (8) (I) THE GOVERNOR SHALL APPOIN T THE MUSIC THERAPIS T 
+MEMBERS, WITH THE ADVICE OF THE SECRETARY, FROM A LIST SUBMITTED TO THE 
+SECRETARY AND THE GOVERNOR BY THE MARYLAND ASSOCIATION FOR MUSIC 
+THERAPY. 
+ 
+   (II) THE NUMBER OF NAMES ON THE LIST SHALL BE AT LEAST 3 
+TIMES THE NUMBER OF VACANCIES. 
+ 
+   (III) ON OR BEFORE DECEMBER 31, 2021, THE MUSIC 
+THERAPIST MEMBERS SHALL BE BOARD CERTIFIED MUSIC THERAPISTS, AS DEFINED 
+IN § 2–4A–01 OF THIS TITLE. 
+ 
+   (IV) ON OR AFTER JANUARY 1, 2022, THE MUSIC THERAP IST 
+MEMBERS SHALL BE LICENSED PROFESSIONAL MUSIC THERAPISTS, AS DEFINED IN 
+§ 2–4A–01 OF THIS TITLE. 
+ 
+2–206. 
+ 
+ (a) There is a State Board of Examiners for Audiologists, Hearing Aid Dispensers, 
+[and] Speech–Language Pathologists, AND MUSIC THERAPISTS Fund. 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 6 – 
+ 
+ (d) (2) The Comptroller shall distribute the fees to the State Board of 
+Examiners for Audiologists, Hearing Aid Dispensers, [and] Speech–Language 
+Pathologists, AND MUSIC THERAPISTS Fund.  
+ 
+2–402.2. 
+ 
+ (a) [Unless] SUBJECT TO SUBSECTION  (D) OF THIS SECTION , UNLESS 
+authorized to practice speech –language pathology under this title or unless otherwise 
+provided for under this article, a person may not represent to the public by title, by 
+description of services, methods, or procedures, or otherwise that the person: 
+ 
+  (1) Is authorized to practice speech–language pathology in this State; or 
+ 
+  (2) Evaluates, examines, instructs, or counsels individuals suffering from 
+disorders or conditions that affect speech, language, communication, and swallowing. 
+ 
+ (b) [Unless] SUBJECT TO SUBSECTION  (D) OF THIS SECTION , UNLESS 
+authorized to practice speech –language pathology under this title or unless otherwise 
+provided for under this article, a person may not use any word or term con noting 
+professional proficiency in speech–language pathology, including but not limited to: 
+ 
+  (1) “Communication disorders”; 
+ 
+  (2) “Communicologist”; 
+ 
+  (3) “Dysphagist”; 
+ 
+  (4) “Language pathologist”; 
+ 
+  (5) “Logopedist”; 
+ 
+  (6) “Speech and language clinician”; 
+ 
+  (7) “Speech and language therapist”; 
+ 
+  (8) “Speech clinic”; 
+ 
+  (9) “Speech clinician”; 
+ 
+  (10) “Speech correction”; 
+ 
+  (11) “Speech correctionist”; 
+ 
+  (12) “Speech pathology”; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 7 – 
+  (13) “Speech–language pathology”; 
+ 
+  (14) “Speech therapist”; 
+ 
+  (15) “Speech therapy”; or 
+ 
+  (16) “Swallowing therapist”. 
+ 
+ (c) While performing the duties of that employment, an individual employed by 
+any agency of the federal government may use any of the titles listed in subsection (b) of this 
+section. 
+ 
+ (D) (1) EXCEPT AS PROVIDED IN  PARAGRAPH (2) OF THIS SUBSECTION , 
+AN INDIVIDUAL LICENSED UNDER SUBTITLE 4A OF THIS TITLE TO ENG AGE IN THE 
+PRACTICE OF MUSIC TH ERAPY MAY NOT REPRES ENT TO THE PUBLIC TH AT THE 
+INDIVIDUAL IS AUTHORIZED TO TREAT A COMMUNICATION DISORDER. 
+ 
+  (2) THIS SECTION MAY NOT BE CONSTRUED TO PROH IBIT AN 
+INDIVIDUAL LICENSED UNDER SUBTITLE 4A OF THIS TITLE TO ENG AGE IN THE 
+PRACTICE OF MUSIC TH ERAPY FROM REPRESENT ING TO THE PUBLIC TH AT THE 
+INDIVIDUAL MAY WORK WITH A CLIENT WHO HAS A COMMUNICATION DISORDER AND 
+ADDRESS COMMUNICATION SKILLS.  
+ 
+SUBTITLE 6B. 4A. MUSIC THERAPISTS. 
+ 
+17–6B–01. 2–4A–01. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “BOARD CERTIFIED MUSIC THERAPIST” MEANS AN INDIVIDUAL WHO: 
+ 
+  (1) HAS COMPLETED THE EDUCATION AND CLINIC AL TRAINING 
+REQUIREMENTS ESTABLISHED BY THE AMERICAN MUSIC THERAPY ASSOCIATION; 
+AND 
+ 
+  (2) HOLDS CURRENT BOARD C ERTIFICATION FROM TH E 
+CERTIFICATION BOARD FOR MUSIC THERAPISTS. 
+ 
+ (C) “COMMITTEE” MEANS THE MUSIC THERAPIST ADVISORY COMMITTEE 
+ESTABLISHED UNDER § 17–6B–05 OF THIS SUBTITLE. 
+ 
+ (D) (C) “INDIVIDUALIZED MUSIC THERAPY TREATMENT PL AN” MEANS A 
+MUSIC THERAPY TREATM ENT PLAN FOR A CLIEN T THAT IDENTIFIES TH E GOALS, 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 8 – 
+OBJECTIVES, AND POTENTIAL STRATE GIES FOR THE MUSIC T HERAPY SERVICES 
+APPROPRIATE FOR THE CLIEN T USING MUSIC THERAP Y INTERVENTIONS , 
+INCLUDING: 
+ 
+  (1) MUSIC IMPROVISATION; 
+ 
+  (2) RECEPTIVE MUSIC LISTENING; 
+ 
+  (3) SONGWRITING; 
+ 
+  (4) LYRIC DISCUSSION; 
+ 
+  (5) MUSIC AND IMAGERY; 
+ 
+  (6) MUSIC PERFORMANCE; 
+ 
+  (7) LEARNING THROUGH MUSIC; AND 
+ 
+  (8) MOVEMENT TO MUSIC. 
+ 
+ (E) (D) “LICENSE” MEANS A LICENSE ISSUED BY THE BOARD TO ENGAGE 
+IN THE PRACTICE OF MUSIC THERAPY. 
+ 
+ (F) (E) “LICENSED PROFESSIONAL  MUSIC THERAPIST ” OR “LICENSEE” 
+MEANS AN INDIVIDUAL WHO IS LICENSED BY T HE BOARD TO ENGAGE IN THE 
+PRACTICE OF MUSIC THERAPY. 
+ 
+ (G) (F) (1) “PRACTICE OF MUSIC THERAPY” MEANS THE CLINICAL AND 
+EVIDENCE–BASED USE OF MUSIC T HERAPY INTERVENTIONS  TO ACCOMPLISH 
+INDIVIDUALIZED GOALS  FOR INDIVIDUALS OF A LL AGES AND ABILITY LEVELS 
+WITHIN A THERAPEUTIC RELATIONSHIP. 
+ 
+  (2) “PRACTICE OF MUSIC THERAPY” INCLUDES: 
+ 
+   (I) ACCEPTING REFERRALS F OR MUSIC THERAPY SER VICES 
+FROM: 
+ 
+    1. MEDICAL, DEVELOPMENTAL, MENTAL HEALTH , OR 
+EDUCATION PROFESSIONALS; 
+ 
+    2. FAMILY MEMBERS;  
+ 
+    3. CLIENTS;  
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 9 – 
+    4. CAREGIVERS; OR 
+ 
+    5. OTHERS INVOLVED WITH THE PROVISION OF AND  
+AUTHORIZED TO PROVIDE CLIENT SERVICES; 
+ 
+   (II) COLLABORATING WITH A CLIENT’S TREATMENT TEAM TO 
+REVIEW THE CLIENT ’S DIAGNOSIS , TREATMENT NEEDS , AND TREATMENT PLAN  
+BEFORE PROVIDING MUS IC THERAPY SERVICES TO A CLIENT  FOR AN IDENTIFIED 
+CLINICAL OR DEVELOPMENTAL NEED; 
+ 
+   (III) COLLABORATING WITH A CLIENT’S TREATMENT TEAM 
+DURING THE PROVISION OF MUSIC THERAPY SERVICES TO THE CLIENT, INCLUDING 
+COLLABORATING WITH A ND DISCUSSING THE MU SIC THERAPY TREATM ENT PLAN 
+WITH THE AUDIOLOGIST OR SPEECH–LANGUAGE PATHOLOGIST OF A CLIENT WITH A 
+COMMUNICATION DISORD ER SO THAT A MUSIC THER APIST MAY WORK WITH THE 
+CLIENT AND ADDRESS COMMUNICATION SKILLS; 
+ 
+   (IV) CONDUCTING A MUSIC THERAPY ASSESSMENT OF A CLIENT 
+TO COLLEC T SYSTEMATIC , COMPREHENSIVE, AND ACCURATE INFORMA TION 
+NECESSARY TO DETERMINE THE APPROPRIATE TYPE OF MUSIC THERAPY SERVICES 
+TO PROVIDE FOR THE CLIENT; 
+ 
+   (V) DEVELOPING AN INDIVID UALIZED MUSIC THERAP Y 
+TREATMENT PLAN FOR A  CLIENT THAT IS BASED  ON THE MUSIC  THERAPY 
+ASSESSMENT; 
+ 
+   (VI) IMPLEMENTING AN INDIV IDUALIZED MUSIC THER APY 
+TREATMENT PLAN THAT: 
+ 
+    1. IS CONSISTENT WITH AN Y OTHER DEVELOPMENTA L, 
+REHABILITATIVE, HABILITATIVE, MEDICAL, MENTAL HEALTH , PREVENTIVE, OR 
+WELLNESS CARE OR EDUCATIONAL SERVICES BEING PROVIDED TO A CLIENT; AND 
+ 
+    2. DOES NOT REPLACE THE SERVICES PROVIDED BY AN 
+AUDIOLOGIST OR A SPEECH–LANGUAGE PATHOLOGIST; 
+ 
+   (VII) EVALUATING A CLIENT ’S RESPONSE TO MUSIC THERAPY 
+AND THE INDIVIDUALIZ ED MUSIC THERAPY TRE ATMENT PLAN , DOCUMENTING 
+CHANGE AND PROGRESS, AND SUGGESTING MODIFICATIONS, AS APPROPRIATE; 
+ 
+   (VIII) DEVELOPING A PLAN FOR  DETERMINING WHEN THE  
+PROVISION OF MUSIC T HERAPY SERVICES IS N O LONGER NEEDED IN 
+COLLABORATION WITH A CLIENT, THE CLIENT’S PHYSICIAN OR ANOTHER PROVIDER 
+OF HEALTH CARE OR EDUCATIO N FOR THE CLIENT , AN APPROPRIATE MEMBER OF 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 10 – 
+THE CLIENT’S FAMILY, AND ANY OTHER APPROP RIATE INDIVIDUAL ON WHOM THE 
+CLIENT RELIES FOR SUPPORT; 
+ 
+   (IX) MINIMIZING ANY BARRIE RS TO ENSURE THAT A CLIENT 
+RECEIVES MUSIC THERAPY SERVICES IN THE LEAST RESTRICTIVE ENVIRONMENT;  
+ 
+   (X) COLLABORATING WITH AN D EDUCATING A CLIENT , THE 
+FAMILY OR CAREGIVER OF THE CLIENT, OR ANY OTHER APPROPRIATE INDIVIDUAL 
+ABOUT THE NEEDS OF THE CLIENT THAT ARE BEING ADDRESSED IN MUSIC THERAPY 
+AND THE MANNER IN WHICH THE MUSIC THERAPY ADDRESSES THOSE NEEDS; AND 
+ 
+   (XI) USING APPROPRIATE KNOWLEDGE AND SKILLS, INCLUDING 
+RESEARCH, REASONING, AND PROBLEM –SOLVING SKILLS , TO INFORM PRACTICE 
+AND DETERMINE APPROP RIATE ACTIONS IN THE  CONTEXT OF EACH SPEC IFIC 
+CLINICAL SETTING.  
+ 
+  (3) “PRACTICE OF MUSIC THE RAPY” DOES NOT INCLUDE THE  
+SCREENING, DIAGNOSIS, OR ASSESSMENT OF ANY  PHYSICAL, MENTAL, OR 
+COMMUNICATION DISORDER. 
+ 
+17–6B–02. 2–4A–02. 
+ 
+ THIS SUBTITLE DOES NOT PROHIBIT OR RESTRICT THE PRACTICE, SERVICES, 
+OR ACTIVITIES OF: 
+ 
+  (1) AN INDIVIDUAL LICENSE D, CERTIFIED, OR REGULATED UNDER 
+THE LAWS OF THE STATE IN ANOTHER PROFESSION OR OCCUPATION OR PERSONNEL 
+SUPERVISED BY A LICE NSED PROFESSIONAL IN  THE STATE PERFORMING WORK  
+INCLUDING THE USE OF MUSIC INCIDENTAL TO THE PRACTICE OF THE INDIVIDUAL’S 
+LICENSED, CERTIFIED, OR REGULATED PROFESS ION OR OCCUPATION , IF THE 
+INDIVIDUAL DOES NOT REPRESENT THAT THE I NDIVIDUAL IS A LICEN SED MUSIC 
+THERAPIST; 
+ 
+  (2) ANY INDIVIDUAL WHOSE TRAINING AND NATIONA L 
+CERTIFICATION ATTEST  TO THE INDIVIDUAL ’S PREPA RATION AND ABILITY T O 
+PRACTICE THE CERTIFI ED PROFESSION OR OCC UPATION OF THE INDIV IDUAL, IF 
+THE INDIVIDUAL DOES NOT REPRESENT THAT T HE INDIVIDUAL IS A L ICENSED 
+MUSIC THERAPIST; 
+ 
+  (3) ANY PRACTICE OF MUSIC  THERAPY AS AN INTEGR AL PART OF A 
+PROGRAM OF STUDY FOR STUDENTS ENROLLED IN AN ACCREDITED MUSIC THERAPY 
+PROGRAM, IF THE STUDENT DOES NOT REPRESENT THAT T HE STUDENT IS A 
+LICENSED MUSIC THERAPIST; OR 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 11 – 
+ 
+  (4) ANY INDIVIDUAL WHO EN GAGES IN THE PRACTIC E OF MUSIC 
+THERAPY UNDER THE SU PERVISION OF A LICEN SED MUSIC THERAPIST, IF THE 
+INDIVIDUAL DOES NOT REPRESENT THAT THE I NDIVIDUAL IS A LICEN SED MUSIC 
+THERAPIST. 
+ 
+17–6B–03. 2–4A–03. 
+ 
+ THE BOARD SHALL ADOPT: 
+ 
+  (1) REGULATIONS SHALL ADOPT REGULATIONS FOR THE LICENSURE 
+AND PRACTICE OF MUSIC THERAPY; AND 
+ 
+  (2) A SHALL ADOPT A CODE OF ETHICS FOR THE PRACTICE OF MUSIC 
+THERAPY; AND 
+ 
+  (3) MAY FACILITATE THE ST ATEWIDE DISSEMINATIO N OF MUSIC 
+THERAPY INFORMATION TO MUSIC THERAPISTS, THE AMERICAN MUSIC THERAPY 
+ASSOCIATION OR ANY SU CCESSOR ORGANIZATION , AND THE CERTIFICATION 
+BOARD FOR MUSIC THERAPISTS OR ANY SUCCESSOR ORGANIZATION. 
+ 
+17–6B–04. 2–4A–04. 
+ 
+ (A) (1) THE BOARD SHALL SET REASO NABLE FEES FOR THE I SSUANCE 
+AND RENEWAL OF LICEN SES AND THE OTHER SE RVICES THE BOARD PROVIDES TO 
+MUSIC THERAPISTS. 
+ 
+  (2) THE FEES CHARGED SHALL BE SET SO AS TO PRODUCE FUNDS TO 
+APPROXIMATE THE COST  OF MAINTAINING THE L ICENSURE PROGRAM AND  THE 
+OTHER SERVICES PROVIDED TO MUSIC THERAPISTS. 
+ 
+ (B) (1) THE BOARD SHALL PAY ALL F EES COLLECTED UNDER THE 
+PROVISIONS OF THIS SUBTITLE TO THE COMPTROLLER. 
+ 
+  (2) THE COMPTROLLER SHALL DIS TRIBUTE ALL FEES TO THE 
+BOARD. 
+ 
+ (C) THE FEES SHALL BE USE D TO COVER THE ACTUA L DOCUMENTED 
+DIRECT AND INDIRECT COSTS OF FULFILLING THE STATUTORY AND RE GULATORY 
+DUTIES OF THE BOARD UNDER THIS SUBTITLE. 
+ 
+17–6B–05. 
+ 
+ THERE IS A MUSIC THERAPIST ADVISORY COMMITTEE WITHIN THE BOARD. 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 12 – 
+ 
+17–6B–06. 
+ 
+ (A) THE COMMITTEE CONSISTS OF  FIVE MEMBERS APPOINT ED BY THE  
+BOARD WHO ARE FAMILIAR WITH THE PRACTICE OF MUSIC THERAPY, INCLUDING: 
+ 
+  (1) THREE MEMBERS WHO PRA CTICE AS MUSIC THERA PISTS IN THE 
+STATE;  
+ 
+  (2) ONE MEMBER WHO IS A L ICENSED HEALTH CARE PRACTITIONER 
+WHO IS NOT A MUSIC THERAPIST; AND 
+ 
+  (3) ONE MEMBER WHO IS A CONSUMER. 
+ 
+ (B) (1) ON OR BEFORE DECEMBER 31, 2021, THE MUSIC THERAPIST  
+MEMBERS OF THE COMMITTEE SHALL BE BOARD CERTIFIED MUSIC THERAPISTS. 
+ 
+  (2) ON AND AFTER JANUARY 1, 2022, THE MUSIC THERAPIST  
+MEMBERS OF THE COMMITTEE SHALL BE LICENSED MUSIC THERAPISTS. 
+ 
+ (C) THE CONSUMER MEMBER OF THE COMMITTEE: 
+ 
+  (1) SHALL BE A MEMBER OF THE GENERAL PUBLIC; 
+ 
+  (2) MAY NOT BE OR EVER HA VE BEEN A MUSIC THERAPI ST OR IN  
+TRAINING TO BECOME A MUSIC THERAPIST; 
+ 
+  (3) MAY NOT HAVE A HOUSEH OLD MEMBER WHO IS A MUSIC 
+THERAPIST OR IN TRAINING TO BECOME A MUSIC THERAPIST; AND 
+ 
+  (4) MAY NOT HAVE HAD WITH IN 2 YEARS BEFORE APPOINTMENT TO 
+THE COMMITTEE A SUBSTANTIAL FINANCIAL INTEREST IN A PERS ON REGULATED 
+BY THE BOARD. 
+ 
+ (D) (1) THE TERM OF A MEMBER IS 4 YEARS. 
+ 
+  (2) THE TERMS OF MEMBERS ARE STAGGERED AS REQUIRED BY THE 
+TERMS PROVIDED FOR MEMBERS OF THE COMMITTEE ON OCTOBER 1, 2021. 
+ 
+  (3) AT THE END OF A TERM, A MEMBER CONTINUES TO SERVE UNTIL 
+A SUCCESSOR IS APPOINTED AND QUALIFIES. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 13 – 
+  (4) A MEMBER WHO IS APPOINTED AFTER A TERM HAS BEGUN SERVES 
+ONLY FOR THE REST OF  THE TERM AND UNTIL A  SUCCESSOR IS APPOINT ED AND 
+QUALIFIES. 
+ 
+  (5) A MEMBER MAY NOT SERVE MORE THAN TWO CONSECUTIVE FULL 
+TERMS. 
+ 
+ (E) THE BOARD MAY REMOVE A ME MBER FOR INCOMPETENC E OR  
+MISCONDUCT. 
+ 
+17–6B–07. 
+ 
+ (A) FROM AMONG ITS MEMBERS, THE COMMITTEE SHALL ELECT ANNUALLY 
+A CHAIR AND A VICE CHAIR. 
+ 
+ (B) THE COMMITTEE SHALL DETERMINE: 
+ 
+  (1) THE MANNER OF ELECTION OF OFFICERS; AND 
+ 
+  (2) THE DUTIES OF EACH OFFICER. 
+ 
+17–6B–08. 
+ 
+ (A) A MAJORITY OF THE MEMBERS THEN SERVING ON THE COMMITTEE IS A 
+QUORUM. 
+ 
+ (B) (1) THE COMMITTEE SHALL MEET AT LEAST ONCE A YEAR , AT THE 
+TIMES AND PLACES THAT IT DETERMINES. 
+ 
+  (2) THE COMMITTEE MAY HOLD SPECIAL MEETINGS IF: 
+ 
+   (I) REQUESTED BY THE BOARD; OR 
+ 
+   (II) THE CHAIR OR A MAJORI TY OF THE MEMBERS TH EN 
+SERVING ON THE COMMITTEE CONSIDER A MEETING TO BE NECESS ARY OR  
+ADVISABLE. 
+ 
+  (3) REASONABLE NOTICE OF ALL COMMITTEE MEETINGS SH ALL BE 
+GIVEN IN THE MANNER DETERMINED BY THE COMMITTEE. 
+ 
+ (C) A MEMBER OF THE COMMITTEE: 
+ 
+  (1) MAY NOT RECEIVE COMPE NSATION AS A MEMBER OF THE  
+COMMITTEE; BUT 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 14 – 
+ 
+  (2) IS ENTITLED TO REIMBU RSEMENT FOR EXPENSES  UNDER THE  
+STANDARD STATE TRAVEL REGULATIONS, AS PROVIDED IN THE STATE BUDGET. 
+ 
+17–6B–09. 
+ 
+ IN ADDITION TO THE PO WERS AND DUTIES SET FORTH ELSEWHERE IN T HIS 
+SUBTITLE, THE COMMITTEE: 
+ 
+  (1) SHALL DEVELOP AND RECOMMEND TO THE BOARD REGULATIONS 
+TO CARRY OUT THIS SUBTITLE; 
+ 
+  (2) SHALL DEVELOP AND RECOMMEN D TO THE BOARD A CODE OF  
+ETHICS FOR THE PRACTICE OF MUSIC THERAPY; 
+ 
+  (3) SHALL PROVIDE TO THE BOARD RECOMMENDATIONS  
+CONCERNING: 
+ 
+   (I) THE PRACTICE OF MUSIC THERAPY; AND 
+ 
+   (II) REASONABLE FEES FOR T HE ISSUANCE AND RENE WAL OF 
+LICENSES AND THE OTHER SERV ICES THAT THE BOARD PROVIDES TO MUS IC 
+THERAPISTS; 
+ 
+  (4) SHALL KEEP A RECORD OF ITS PROCEEDINGS;  
+ 
+  (5) SHALL REPORT TO THE BOARD AS REQUIRED IN REGULATIONS 
+ADOPTED BY THE BOARD; 
+ 
+  (6) MAY FACILITATE THE DE VELOPMENT OF MATERIA LS THAT THE 
+BOARD MAY USE TO EDUC ATE THE PUBLIC CONCE RNING MUSIC THERAPIS T 
+LICENSURE, THE BENEFITS OF MUSIC THERAPY, AND THE USE OF MUSIC THERAPY; 
+AND 
+ 
+  (7) MAY ACT AS A FACILITA TOR OF STATEWIDE DIS SEMINATION OF 
+INFORMATION AMONG MU SIC THERAPISTS , THE AMERICAN MUSIC THERAPY 
+ASSOCIATION OR ANY SU CCESSOR ORGANIZATION , THE CERTIFICATION BOARD 
+FOR MUSIC THERAPISTS OR ANY SUCCESSOR ORGANIZATION, AND THE BOARD. 
+ 
+17–6B–10. 2–4A–05. 
+ 
+ EXCEPT AS OTHERWISE PROVIDED IN THIS SUBTITLE, BEGINNING JANUARY 1, 
+2022, AN INDIVIDUAL SHALL BE LICENSED BY THE BOARD BEFORE THE INDIVIDUAL 
+MAY ENGAGE IN THE PRACTICE OF MUSIC THERAPY IN THE STATE. 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 15 – 
+ 
+17–6B–11. 2–4A–06. 
+ 
+ (A) TO QUALIFY FOR A LICE NSE, AN APPLICANT SHALL B E AN INDIVIDUAL 
+WHO MEETS THE REQUIREMENTS OF THIS SECTION. 
+ 
+ (B) THE APPLICANT SHALL: 
+ 
+  (1) BE OF GOOD MORAL CHARACTER; AND 
+ 
+  (2) BE AT LEAST 18 YEARS OLD. 
+ 
+ (C) THE APPLICANT SHALL: 
+ 
+  (1) (I) BE A BOARD CERTIFIED MUSIC THERAPIST; AND 
+ 
+   (II) PROVIDE PROOF: 
+ 
+    1. A. OF PASSING THE EXAMIN ATION FOR BOARD 
+CERTIFICATION OFFERED BY THE CERTIFICATION BOARD FOR MUSIC THERAPISTS 
+OR ANY SUCCESSOR ORGANIZATION; OR 
+ 
+    B. OF BEING TRANSITIONED  INTO BOARD 
+CERTIFICATION; AND 
+ 
+    2. THAT THE APPLICANT IS  CURRENTLY A BOARD 
+CERTIFIED MUSIC THERAPIST;  
+ 
+  (2) HOLD A BACHELOR’S DEGREE OR HIGHER IN MUSIC THERAPY, OR 
+ITS EQUIVALENT , INCLUDING CLINICAL T RAINING, FROM AN EDUCATIONAL 
+PROGRAM THAT IS: 
+ 
+   (I) APPROVED BY THE AMERICAN MUSIC THERAPY 
+ASSOCIATION OR ANY SUCCESSOR ORGANIZATION; AND 
+ 
+   (II) WITHIN AN ACCREDITED COLLEGE OR UNIVERSITY; 
+ 
+  (3) HAVE SUCCESSFULLY COM PLETED AT LEAST 1,200 HOURS OF  
+CLINICAL TRAINING, INCLUDING: 
+ 
+   (I) AT LEAST 180 HOURS OF PRE –INTERNSHIP EXPERIENC E; 
+AND  
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 16 – 
+   (II) AT LEAST 900 HOURS OF EXPERIENCE IN INTERNSHIPS  
+APPROVED BY: 
+ 
+    1. AN ACADEMIC INSTITUTION; OR  
+ 
+    2. THE AMERICAN MUSIC THERAPY ASSOCIATION OR  
+ANY SUCCESSOR ORGANIZATION;  
+ 
+  (4) (3) BE IN GOOD STANDING B ASED ON A REVIEW OF THE 
+APPLICANT’S MUSIC THERAPY LICE NSURE, CERTIFICATION, OR REGISTRATION 
+HISTORY IN OTHER JUR ISDICTIONS, INCLUDING A REVIEW O F ANY DISCIPLINARY 
+ACTIONS IN THE PRACTICE OF MUSIC THERAPY; AND 
+ 
+  (5) (4) MEET ANY OTHER REQUIR EMENTS ESTABLISHED B Y THE 
+BOARD. 
+ 
+17–6B–12. 2–4A–07. 
+ 
+ TO APPLY FOR A LICENSE, AN APPLICANT SHALL: 
+ 
+  (1) SUBMIT AN APPLICATION TO THE BOARD ON THE FORM THAT THE 
+BOARD REQUIRES; 
+ 
+  (2) PAY TO THE BOARD THE APPLICATION FEE SET BY THE BOARD; 
+AND 
+ 
+  (3) SUBMIT TO A CRIMINAL HISTORY RECORDS CHEC K IN 
+ACCORDANCE WITH § 17–501.1 § 2–303.1 OF THIS TITLE. 
+ 
+17–6B–13. 2–4A–08. 
+ 
+ (A) THE BOARD SHALL ISSUE A LICENSE TO ANY APPLICANT WHO: 
+ 
+  (1) MEETS THE REQUIREMENTS OF THIS SUBTITLE; OR 
+ 
+  (2) (I) MEETS THE REQUIREMENTS OF § 17–6B–12 § 2–4A–07 OF 
+THIS SUBTITLE; AND 
+ 
+   (II) PROVIDES EVIDENCE SATISFACTORY TO THE BOARD THAT 
+THE APPLICANT IS LIC ENSED AND IN GOOD STANDING AS A MUSIC THERAPIST IN  
+ANOTHER JURISDICTION WHERE THE QUALIFICAT IONS REQUIRED ARE EQ UAL TO 
+OR GREATER THAN THOSE REQUIRED IN THIS SUBTITLE. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 17 – 
+ (B) THE BOARD SHALL INCLUDE O N EACH LICENSE THAT THE BOARD 
+ISSUES: 
+ 
+  (1) THE FULL NAME OF THE LICENSED MUSIC THERAPIST; 
+ 
+  (2) THE DATES OF ISSUANCE AND EXPIRATION; AND 
+ 
+  (3) A SERIAL LICENSE NUMBER; 
+ 
+  (4) THE SIGNATURES OF THE  CHAIR AND THE VICE C HAIR OF THE  
+BOARD; AND 
+ 
+  (5) THE SEAL OF THE BOARD. 
+ 
+ (C) (1) ON RECEIPT OF THE CRI MINAL HISTORY RECORD INFORMATION 
+OF AN APPLICANT FOR LICENSURE FORWARDED TO THE BOARD IN ACCORDANCE 
+WITH § 17–501.1 § 2–303.1 OF THIS TITLE, IN DETERMINING WHETHER TO GRANT A 
+LICENSE, THE BOARD SHALL CONSIDER: 
+ 
+   (I) THE AGE AT WHICH THE CRIME WAS COMMITTED; 
+ 
+   (II) THE CIRCUMSTANCES SURROUNDING THE CRIME; 
+ 
+   (III) THE LENGTH OF TIME THAT HAS PASSED SINCE THE CRIME; 
+ 
+   (IV) SUBSEQUENT WORK HISTORY; 
+ 
+   (V) EMPLOYMENT AND CHARACTER REFERENCES; AND 
+ 
+   (VI) OTHER EVIDENCE THAT D EMONSTRATES WHETHER THE 
+APPLICANT POSES A THREAT TO THE PUBLIC HEALTH OR SAFETY. 
+ 
+  (2) THE BOARD MAY NOT ISSUE A LICENSE IF THE CRIMINAL HISTORY 
+RECORD INFORMATION REQUIRED UNDER § 17–501.1 § 2–303.1 OF THIS TITLE HAS 
+NOT BEEN RECEIVED. 
+ 
+17–6B–14. 2–4A–09. 
+ 
+ A MUSIC THERAPIST LICENSE AUTHORIZES THE LICENSEE TO ENGAGE IN THE 
+PRACTICE OF MUSIC THERAPY WHILE THE LICENSE IS EFFECTIVE. 
+ 
+17–6B–15. 2–4A–10. 
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 18 – 
+ (A) (1) A LICENSE EXPIRES ON A  DATE SET BY THE BOARD UNLESS THE 
+LICENSE IS RENEWED FOR AN ADDITIONAL TERM AS PROVIDED IN THIS SECTION. 
+ 
+  (2) A LICENSE MAY NOT BE R ENEWED FOR A TERM LO NGER THAN 2 
+YEARS. 
+ 
+ (B) AT LEAST 1 MONTH BEFORE A LICEN SE EXPIRES, THE BOARD SHALL 
+SEND TO THE LICENSEE , BY FIRST –CLASS MAIL OR E –MAIL TO THE LAST KNO WN 
+ADDRESS OF THE LICENSEE, A RENEWAL NOTICE THAT STATES: 
+ 
+  (1) THE DATE ON WHICH THE CURRENT LICENSE EXPIRES; 
+ 
+  (2) THE DATE BY WHICH THE  RENEWAL APPLICATION MUST BE 
+RECEIVED BY THE BOARD FOR THE RENEWAL  TO BE ISSUED AND MAI LED BEFORE 
+THE LICENSE EXPIRES; AND 
+ 
+  (3) THE AMOUNT OF THE RENEWAL FEE. 
+ 
+ (C) BEFORE A LICENSE EXPI RES, THE LICENSEE PERIODI CALLY MAY 
+RENEW THE LICENSE FOR AN ADDITIONAL TERM IF THE LICENSEE: 
+ 
+  (1) OTHERWISE IS ENTITLED TO BE LICENSED; 
+ 
+  (2) PAYS TO THE BOARD A RENEWAL FEE SET BY THE BOARD; AND 
+ 
+  (3) SUBMITS TO THE BOARD: 
+ 
+   (I) A RENEWAL APPLICATION ON THE FORM THAT THE BOARD 
+REQUIRES; AND 
+ 
+   (II) SATISFACTORY EVIDENCE  OF COMPLIANCE WITH A NY 
+CONTINUING EDUCATION  REQUIREMENTS ESTABLI SHED BY THE BOARD UNDER 
+SUBSECTION (D) OF THIS SECTION. 
+ 
+ (D) (1) THE BOARD SHALL ESTABLISH CONT INUING EDUCATION 
+REQUIREMENTS AS A CO NDITION OF THE RENEW AL OF LICENSES UNDER  THIS 
+SECTION. 
+ 
+  (2) THE CONTINUING EDUCAT ION REQUIREMENTS SHA LL INCLUDE 
+PROOF OF COMPLETION OF AT LEAST 40 HOURS OF CONTINUING EDUCATION IN A 
+PROGRAM APPROVED BY THE CERTIFICATION BOARD OF MUSIC THERAPISTS OR 
+ANY SUCCESSOR ORGANIZATION. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 19 – 
+ (E) THE BOARD SHALL RENEW THE  LICENSE OF EACH LICE NSEE WHO 
+MEETS THE REQUIREMENTS OF THIS SECTION. 
+ 
+17–6B–16. 2–4A–11. 
+ 
+ (A) (1) THE BOARD SHALL PLACE A L ICENSEE ON IN ACTIVE STATUS IF 
+THE LICENSEE SUBMITS TO THE BOARD: 
+ 
+   (I) AN APPLICATION FOR IN ACTIVE STATUS ON THE  FORM 
+THAT THE BOARD REQUIRES; AND 
+ 
+   (II) THE INACTIVE STATUS FEE SET BY THE BOARD. 
+ 
+  (2) (I) THE BOARD SHALL LICENSE A N INDIVIDUAL ON INAC TIVE 
+STATUS WHO APPLIES FOR A LICENSE IF THE INDIVIDUAL: 
+ 
+    1. MEETS THE RENEWAL REQ UIREMENTS OF §  
+17–6B–15 § 2–4A–10 OF THIS SUBTITLE; AND 
+ 
+    2. MEETS ANY CONTINUING EDUCATION 
+REQUIREMENTS ESTABLISHED BY THE BOARD. 
+ 
+   (II) THE BOARD MAY NOT REQUIRE PAYMENT OF A LATE FEE BY 
+AN INDIVIDUAL AS A CONDITION TO LICENSING UNDER THIS PARAGRAPH. 
+ 
+ (B) THE BOARD SHALL REINSTATE  THE LICENSE OF AN IN DIVIDUAL WHO 
+HAS NOT BEEN PUT ON INACTIVE STATUS AND WHO HAS FAILED TO RE NEW THE 
+LICENSE FOR ANY REASON IF THE INDIVIDUAL: 
+ 
+  (1) MEETS THE RENEWAL REQUIREMENTS OF § 17–6B–15 § 2–4A–10 
+OF THIS SUBTITLE; 
+ 
+  (2) PAYS TO THE BOARD A REINSTATEMENT FEE SET BY THE BOARD; 
+AND 
+ 
+  (3) APPLIES TO THE BOARD FOR REINSTATEME NT OF THE LICENSE 
+WITHIN 5 YEARS AFTER THE LICENSE EXPIRES. 
+ 
+ (C) (1) THE BOARD MAY NOT REINSTATE THE LICENSE OF AN INDIVIDUAL 
+WHO FAILS TO APPLY FOR REINSTATEMENT OF THE LICENSE WITHIN 5 YEARS AFTER 
+THE LICENSE EXPIRES. 
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 20 – 
+  (2) NOTWITHSTANDING PARAG RAPH (1) OF THIS SUBSECTION , AN 
+INDIVIDUAL MAY BECOM E LICENSED BY MEETIN G THE  REQUIREMENTS OF §  
+17–6B–11 § 2–4A–06 OF THIS SUBTITLE FOR OBTAINING A NEW LICENSE. 
+ 
+17–6B–17. 2–4A–12. 
+ 
+ (A) A LICENSEE SHALL NOTIF Y THE BOARD IN WRITING OF A  CHANGE IN 
+NAME OR ADDRESS WITHIN 60 DAYS AFTER THE CHANGE OCCURS. 
+ 
+ (B) A LICENSEE WHO FAILS T O COMPLY WITH SUBSECTI ON (A) OF THIS 
+SECTION IS SUBJECT TO AN ADMINISTRATIVE PENALTY OF $100. 
+ 
+ (C) THE BOARD SHALL PAY ANY P ENALTY COLLECTED UND ER THIS 
+SECTION TO THE GENERAL FUND OF THE STATE. 
+ 
+17–6B–18. 2–4A–13. 
+ 
+ UNLESS THE BOARD ACCEPTS THE SURRENDER OF A LICENSE, THE LICENSE 
+MAY NOT LAPSE BY OPE RATION OF LAW WHILE THE LICENSEE IS UNDE R 
+INVESTIGATION OR WHILE CHARGES ARE PENDING AGAINST THE LICENSEE.  
+ 
+17–6B–19. 2–4A–14. 
+ 
+ SUBJECT TO THE HEARIN G PROVISIONS OF § 17–6B–21 § 2–4A–16 OF THIS 
+SUBTITLE, THE BOARD, ON THE AFFIRMATIVE V OTE OF A MAJORITY OF  ITS 
+MEMBERS THEN SERVING, MAY DENY A LICENSE T O AN APPLICANT, REPRIMAND A 
+LICENSEE, PLACE A LICENSEE ON PROBATION, OR SUSPEND OR REVOKE  THE 
+LICENSE OF A LICENSEE IF THE APPLICANT OR LICENSEE: 
+ 
+  (1) FRAUDULENTLY OR DECEP TIVELY OBTAINS OR AT TEMPTS TO 
+OBTAIN A LICENSE FOR THE APPLICANT OR LICENSEE OR FOR ANOTHER; 
+ 
+  (2) FRAUDULENTLY OR DECEPTIVELY USES A LICENSE; 
+ 
+  (3) IS CONVICTED OF OR PL EADS GUILTY OR NOLO CONTENDERE TO 
+A FELONY OR A CRIME INVOLVING MORAL TURPITUDE , WHETHER OR NOT AN 
+APPEAL OR OTHER PROC EEDING IS PENDING TO  HAVE THE CONVICTION OR PLEA 
+SET ASIDE; 
+ 
+  (4) AIDS OR ABETS AN UNAU THORIZED PERSON IN P RACTICING 
+MUSIC THERAPY OR SELF–REPRESENTING AS A MUSIC THERAPIST; 
+ 
+  (5) PRACTICES MUSIC THERAPY FRAUDULENTLY OR DECEITFULLY; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 21 – 
+  (6) VIOLATES THE CODE OF ETHICS ADOPTED BY THE BOARD UNDER 
+§ 17–6B–03(2) § 2–4A–03(2) OF THIS SUBTITLE; 
+ 
+  (7) WILLFULLY FAILS TO FILE OR RECORD ANY REPORT AS REQUIRED 
+UNDER LAW, WILLFULLY IMPEDES OR OBSTRUCTS THE FILING OR RECORDING OF A 
+REPORT, OR INDUCES ANOTHER TO FAIL TO FILE OR RECORD A REPORT; 
+ 
+  (8) SUBMITS A FALSE STATEMENT TO COLLECT A FEE; 
+ 
+  (9) WILLFULLY MAKES OR FILES A FALSE REPORT OR RECORD IN THE 
+PRACTICE OF MUSIC THERAPY; 
+ 
+  (10) IS DISCIPLINED BY A LICENSING OR DISCIPLINARY AUTHORITY OF 
+ANY STATE OR COUNTRY , CONVICTED OR DISCIPLINED BY A COURT OF A NY STATE 
+OR COUNTRY , OR DISCIPLINED BY AN Y BRANCH OF THE UNITED STATES 
+UNIFORMED SERVICES O R THE UNITED STATES DEPARTMENT OF VETERANS 
+AFFAIRS FOR AN ACT THAT WOULD BE GROUNDS FOR DISCIPLINARY ACTION UNDER 
+THIS SECTION; 
+ 
+  (11) VIOLATES ANY PROVISIO N OF THIS SUBTITLE O R ANY 
+REGULATION ADOPTED BY THE BOARD; 
+ 
+  (12) USES OR PROMOTES OR CAUSES THE USE OR PROMOTION OF ANY 
+MISLEADING, DECEIVING, OR UNTRUTHFUL ADVERTISING MATTER, PROMOTIONAL 
+LITERATURE, OR TESTIMONIAL; 
+ 
+  (13) IS PROFESSIONALLY, PHYSICALLY, OR MENTALLY INCOMPETENT; 
+ 
+  (14) PROMOTES THE SALE OF DEVICES, APPLIANCES, OR GOODS TO A 
+PATIENT SO AS TO EXPLOIT THE PATIENT FOR FINANCIAL GAIN; 
+ 
+  (15) BEHAVES IMMORALLY IN THE PRACTICE OF MUSIC THERAPY; 
+ 
+  (16) COMMITS AN ACT OF UNP ROFESSIONAL CONDUCT IN THE 
+PRACTICE OF MUSIC THERAPY; 
+ 
+  (17) REFUSES, WITHHOLDS FROM , DENIES, OR DISCRIMINATES 
+AGAINST AN INDIVIDUA L WITH REGARD TO THE  PROVISION OF PROFESS IONAL 
+SERVICES FOR WHICH THE LICENSEE IS LICENSED  AND QUALIFIED TO REN DER 
+BECAUSE THE INDIVIDUAL IS HIV POSITIVE; 
+ 
+  (18) FAILS TO COOPERATE WI TH A LAWFUL INVESTIG ATION 
+CONDUCTED BY THE BOARD; 
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 22 – 
+  (19) COMMITS AN ACT THAT I S INCONSISTENT WITH GENERALLY 
+ACCEPTED PROFESSIONAL STANDARDS IN THE PRACTICE OF MUSIC THERAPY; 
+ 
+  (20) FAILS TO SUBMIT TO A CRIMINAL HISTORY REC ORDS CHECK IN 
+ACCORDANCE WITH § 17–501.1 § 2–303.1 OF THIS TITLE; 
+ 
+  (21) HABITUALLY IS INTOXICATED; 
+ 
+  (22) PROVIDES PROFESSIONAL  SERVICES WHILE UNDER THE 
+INFLUENCE OF ALCOHOL  OR WHILE USING ANY N ARCOTIC OR CONTROLLE D 
+DANGEROUS SUBSTANCE, AS DEFINED IN § 5–101 OF THE CRIMINAL LAW ARTICLE, 
+OR OTHER DRUG THAT IS IN EXCESS OF THERAPEUTIC AMOUNTS OR WITHOUT VALID 
+MEDICAL INDICATION; OR 
+ 
+  (23) KNOWINGLY FAILS TO REPORT SU SPECTED CHILD ABUSE IN 
+VIOLATION OF § 5–704 OF THE FAMILY LAW ARTICLE. 
+ 
+17–6B–20. 2–4A–15. 
+ 
+ (A) IF, AFTER A HEARING UNDER § 17–6B–21 § 2–4A–16 OF THIS SUBTITLE, 
+THE BOARD FINDS THAT THER E ARE GROUNDS UNDER § 17–6B–19 § 2–4A–14 OF 
+THIS SUBTITLE TO SUSPEND OR REVOKE A LICENSE OR TO REPRIMAND A LICENSEE, 
+THE BOARD MAY IMPOSE A MONETARY PENALTY NOT EXCEEDING $10,000 $5,000: 
+ 
+  (1) INSTEAD OF SUSPENDING THE LICENSE; OR 
+ 
+  (2) IN ADDITION TO SUSPENDING OR REVOKING THE LICENSE. 
+ 
+ (B) THE BOARD SHALL ADOPT REGULATIONS TO SET STANDARDS FOR THE 
+IMPOSITION OF MONETARY PENALTIES UNDER THIS SECTION. 
+ 
+ (C) THE BOARD SHALL PAY ANY P ENALTY COLLECTED UND ER THIS 
+SECTION INTO THE GENERAL FUND OF THE STATE. 
+ 
+17–6B–21. 2–4A–16. 
+ 
+ (A) EXCEPT AS OTHERWISE P ROVIDED IN THE ADMINISTRATIVE 
+PROCEDURE ACT, BEFORE THE BOARD TAKES ANY ACTIO N UNDER § 17–6B–19 §  
+2–4A–14 OF THIS SUBTITLE , IT SHALL GIVE THE IN DIVIDUAL AGAINST WHOM THE 
+ACTION IS CONTEMPLATED AN OPPORTUNITY FOR A HEARING BEFORE THE BOARD. 
+ 
+ (B) THE BOARD SHALL GIVE NOTI CE AND HOLD THE HEAR ING IN 
+ACCORDANCE WITH THE ADMINISTRATIVE PROCEDURE ACT. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 23 – 
+ (C) THE INDIVIDUAL MAY BE REPRESENTED AT THE HEARING BY COUNSEL. 
+ 
+ (D) (1) OVER THE SIGNATURE OF  AN OFFICER OR THE AD MINISTRATOR 
+OF THE BOARD, THE BOARD MAY ISSUE SUBPO ENAS AND ADMINISTER OATHS IN 
+CONNECTION WITH ANY INVESTIGATION UNDER THIS SUBTITLE AND ANY HEARINGS 
+OR PROCEEDINGS BEFORE THE BOARD. 
+ 
+  (2) THE BOARD SHALL ISSUE SUB POENAS ON BEHALF OF THE 
+INDIVIDUAL IF THE INDIVIDUAL: 
+ 
+   (I) REQUESTS THAT THE BOARD DO SO; AND 
+ 
+   (II) STATES UNDER OATH THA T THE TESTIMONY OR E VIDENCE 
+SOUGHT IS NECESSARY TO THE INDIVIDUAL’S DEFENSE. 
+ 
+  (3) IF, WITHOUT LAWFUL EXCUS E, AN INDIVIDUAL DISOBE YS A 
+SUBPOENA FROM THE BOARD OR AN ORDER BY THE BOARD TO TAK E AN OATH , 
+TESTIFY, OR ANSWER A QUESTION , A COURT OF COMPETENT  JURISDICTION MAY 
+COMPEL, ON PETITION OF THE BOARD, COMPLIANCE WITH THE SUBPOENA. 
+ 
+ (E) IF, AFTER DUE NOTICE, THE INDIVIDUAL AGAINST WHOM THE ACTION IS 
+CONTEMPLATED FAILS OR REFUSES TO APPEAR , THE BOARD NEVERTHELESS MAY 
+HEAR AND DETERMINE THE MATTER. 
+ 
+ (F) THE HEARING OF CHARGE S MAY NOT BE STAYED OR CHALLENGED BY 
+ANY PROCEDURAL DEFECT ALLEGED TO HAVE OC CURRED BEFORE THE FI LING OF 
+CHARGES. 
+ 
+17–6B–22. 2–4A–17. 
+ 
+ (A) EXCEPT AS PROVIDED IN  THIS SECTION FOR AN ACTION UNDER §  
+17–6B–19 § 2–4A–14 OF THIS SUBTITLE , A PERSON AGGRIEVED B Y A FINAL 
+DECISION OF THE  BOARD IN A CONTESTED CASE, AS DEFINED IN THE 
+ADMINISTRATIVE PROCEDURE ACT, MAY PETITION FOR JUD ICIAL REVIEW AS 
+ALLOWED BY THE ADMINISTRATIVE PROCEDURE ACT. 
+ 
+ (B) A PERSON AGGRIEVED BY A FINAL DECISION OF THE BOARD UNDER § 
+17–6B–19 § 2–4A–14 OF THIS SUBTITLE MAY NOT APPEAL TO THE SECRETARY BUT 
+MAY TAKE A DIRECT JU DICIAL APPEAL AS PRO VIDED BY THE ADMINISTRATIVE 
+PROCEDURE ACT. 
+ 
+ (C) A DECISION OF THE BOARD TO DENY A LICEN SE, ENFORCE A 
+SUSPENSION OF A LICE NSE FOR MORE THAN 1 YEAR, OR REVOKE A LICENSE MAY 
+NOT BE STAYED PENDING JUDICIAL REVIEW. 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 24 – 
+ 
+17–6B–23. 2–4A–18. 
+ 
+ FOR REASONS THE BOARD CONSIDERS SUFFI CIENT, AND ON THE 
+AFFIRMATIVE VOTE OF A MAJORITY OF ITS ME MBERS THEN SERVING, THE BOARD 
+MAY: 
+ 
+  (1) REINSTATE A LICENSE THAT HAS BEEN REVOKED; 
+ 
+  (2) REDUCE THE PERIOD OF A SUSPENSION; OR 
+ 
+  (3) WITHDRAW A REPRIMAND. 
+ 
+17–6B–24. 2–4A–19. 
+ 
+ THE BOARD MAY ISSUE A CEASE AND DESIST ORDER FOR A VIOLATION OF THIS 
+SUBTITLE. 
+ 
+17–6B–25. 2–4A–20. 
+ 
+ (A) AN ACTION MAY BE MAIN TAINED IN THE NAME O F THE STATE OR THE 
+BOARD TO ENJOIN: 
+ 
+  (1) THE UNAUTHORIZED PRACTICE OF MUSIC THERAPY; OR 
+ 
+  (2) CONDUCT THAT IS A GROUND FOR DISCIPLINARY ACTION UNDER 
+§ 17–6B–19 § 2–4A–14 OF THIS SUBTITLE. 
+ 
+ (B) AN ACTION UNDER THIS SECTION MAY BE BROUGHT BY: 
+ 
+  (1) THE BOARD, IN ITS OWN NAME; 
+ 
+  (2) THE ATTORNEY GENERAL, IN THE NAME OF THE STATE; OR 
+ 
+  (3) A STATE’S ATTORNEY, IN THE NAME OF THE STATE. 
+ 
+ (C) AN ACTION UNDER THIS SECTION SHALL BE BROUGHT IN THE COUNTY 
+WHERE THE DEFENDANT: 
+ 
+  (1) RESIDES; OR 
+ 
+  (2) ENGAGES IN THE ACTS SOUGHT TO BE ENJOINED. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 25 – 
+ (D) PROOF OF ACTUAL DAMAG E OR THAT ANY PERSON  WILL SUSTAIN ANY 
+DAMAGE IF AN INJUNCT ION IS NOT GRANTED I S NOT REQUIRED FOR AN ACTION 
+UNDER THIS SECTION. 
+ 
+ (E) AN ACTION UNDER THIS SECTION IS IN ADDITION TO AND NOT INSTEAD 
+OF CRIMINAL PROSECUT ION FOR THE UNAUTHOR IZED PRACTICE OF MUS IC 
+THERAPY UNDER § 17–6B–27 § 2–4A–22 OF THIS SUBTITLE OR DISCIPLINARY 
+ACTION UNDER § 17–6B–19 § 2–4A–14 OF THIS SUBTITLE. 
+ 
+17–6B–26. 2–4A–21. 
+ 
+ (A) IN THIS SECTION , “MUSIC THERAPIST REHA BILITATION 
+SUBCOMMITTEE” MEANS A SUBCOMMITTEE OF THE COMMITTEE BOARD THAT: 
+ 
+  (1) IS RECOGNIZED BY THE BOARD; 
+ 
+  (2) INCLUDES MUSIC THERAPISTS; AND 
+ 
+  (3) EVALUATES AND PROVIDE S ASSISTANCE TO ANY MUSIC 
+THERAPIST IN NEED OF TREATMENT AND REHABILITATION FOR ALCOHOLISM, DRUG 
+ABUSE, CHEMICAL DEPENDENCY, OR OTHER PHYSICAL , EMOTIONAL, OR MENTAL 
+CONDITION. 
+ 
+ (B) THE M USIC THERAPIST REHAB ILITATION SUBCOMMITT EE MAY 
+FUNCTION: 
+ 
+  (1) SOLELY FOR THE COMMITTEE BOARD; OR 
+ 
+  (2) JOINTLY WITH A REHABI LITATION COMMITTEE R EPRESENTING 
+ANOTHER BOARD OR BOARDS. 
+ 
+ (C) (1) EXCEPT AS OTHERWISE P ROVIDED IN THIS SUBS ECTION, THE 
+PROCEEDINGS, RECORDS, AND FILES OF THE MUS IC THERAPIST REHABIL ITATION 
+SUBCOMMITTEE ARE NOT DISCOVERABLE AND ARE NOT ADMISSIBLE IN EV IDENCE 
+IN ANY CIVIL ACTION ARISING OUT OF THE MATTERS THAT ARE BEING OR HAVE BEEN 
+REVIEWED AND EVALUAT ED BY THE MUSIC THER APIST REHABILITATION 
+SUBCOMMITTEE. 
+ 
+  (2) PARAGRAPH (1) OF THIS SUBSECTION D OES NOT APPLY TO ANY  
+RECORD OR DOCUMENT T HAT IS CONSIDERED BY  THE MUSIC THERAPIST 
+REHABILITATION SUBCOMMITTEE AND THAT OTH ERWISE WOULD BE SUBJ ECT TO 
+DISCOVERY OR INTRODUCTION INTO EVIDENCE IN A CIVIL ACTION. 
+ 
+
+Ch. 800 2021 LAWS OF MARYLAND  
+ 
+– 26 – 
+  (3) FOR PURPOSES OF THIS SUBSECTION, CIVIL ACTION DOES NO T 
+INCLUDE A PROCEEDING  BEFORE THE BOARD OR JUDICIAL REV IEW OF A 
+PROCEEDING BEFORE THE BOARD. 
+ 
+ (D) AN INDIVIDUAL WHO ACT S IN GOOD FAITH AND WITHIN THE SCOPE OF 
+JURISDICTION OF THE MUSIC THERAPIST REHABILITATION SUBCOMMITTEE IS NOT 
+CIVILLY LIABLE FOR A NY ACTION AS A MEMBE R OF THE MUSIC THERA PIST 
+REHABILITATION SUBCO MMITTEE OR FOR GIVIN G INFORMATION TO , 
+PARTICIPATING IN, OR CONTRIBUTING TO THE FUNCTION OF THE MUSIC THERAPIST 
+REHABILITATION SUBCOMMITTEE. 
+ 
+17–6B–27. 2–4A–22. 
+ 
+ (A) EXCEPT AS OTHERWISE P ROVIDED IN THIS SUBT ITLE, AN INDIVIDUAL 
+MAY NOT PRACTICE , ATTEMPT TO PRACTICE , OR OFFER TO PRACTICE  MUSIC 
+THERAPY IN THE STATE UNLESS LICENSED BY THE BOARD. 
+ 
+ (B) EACH VIOLATION OF THIS SECTION IS A SEPARATE OFFENSE. 
+ 
+17–6B–28. 2–4A–23. 
+ 
+ UNLESS AUTHORIZED TO PRACTICE MUSIC THERAPY UNDER THIS SUBTITLE, 
+AN INDIVIDUAL MAY NOT: 
+ 
+  (1) REPRESENT TO THE PUBLIC THAT THE INDIVIDUAL IS A LICENSED 
+MUSIC THERAPIST; OR 
+ 
+  (2) USE ANY TITLE , ABBREVIATION, SIGN, CARD, OR OTHER 
+REPRESENTATION THAT THE INDIVIDUAL IS A LICENSED MUSIC THERAPIST. 
+ 
+17–6B–29. 2–4A–24. 
+ 
+ (A) AN INDIVIDUAL WHO VIO LATES ANY PROVISION OF THIS SUBTITLE IS 
+GUILTY OF A MISDEMEA NOR AND ON CONVICTIO N IS SUBJECT TO A FI NE NOT 
+EXCEEDING $10,000 $5,000 OR IMPRISONMENT NOT EXCEEDING 1 YEAR OR BOTH. 
+ 
+ (B) AN INDIVIDUAL WHO VIO LATES § 17–6B–27 § 2–4A–22 OF THIS 
+SUBTITLE IS SUBJECT TO A CIVIL FINE OF NOT MORE THAN $50,000 TO BE ASSESSED 
+BY THE BOARD IN ACCORDANCE WITH REGULATIONS ADOPTED BY THE BOARD. 
+ 
+17–6B–30. 2–4A–25. 
+ 
+ THIS SUBTITLE MAY BE CITED AS THE MARYLAND MUSIC THERAPISTS ACT. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 800 
+ 
+– 27 – 
+17–6B–31. 
+ 
+ SUBJECT TO THE EVALUATION AN D REESTABLISHMENT PROVISIONS OF THE 
+MARYLAND PROGRAM EVALUATION ACT, THIS SUBTITLE AND AL L RULES AND  
+REGULATIONS ADOPTED UNDER THIS SUBTITLE SHALL TERMINATE AND BE OF NO 
+EFFECT AFTER JULY 1, 2031. 
+ 
+2–501. 
+ 
+ This title may be cited as th e “Maryland Audiology, Hearing Aid Dispensing, [and] 
+Speech–Language Pathology, AND MUSIC THERAPY Act”.  
+ 
+Article – State Government 
+ 
+8–403. 
+ 
+ This subtitle applies only to the following governmental activities and units: 
+ 
+  (14) Counselors and Therapists, State Board of Professional (§ 17–201 of the 
+Health Occupations Article) , INCLUDING THE MUSIC THERAPIST ADVISORY 
+COMMITTEE; 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the terms of the initial 
+members of the Music Therapist Advisory Committee shall expire as follows:  
+ 
+  (1) one music therapist member in 2022; 
+ 
+  (2) one music therapist member and the consumer member in 2023; and 
+ 
+  (3) one music therapist member and the licensed health care practitioner 
+who is not a music therapist member in 2024. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the publisher of the 
+Annotated Code of Maryland, in consultation with and subject to the approval of the 
+Department of Legislative Services, shall correct, with no further action required by the 
+General Assembly, cross–references and terminology rendered incorrect by this Act or by 
+any other Act of the General Assembly of 2021 that affects provisions enacted by the Act. 
+The publisher shall adequately describe any correction that is made in an editor’s note 
+following the section affected.  
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2021. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 30, 2021.
