@@ -1,0 +1,94 @@
+# Legislation - HB1248
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 391 
+ 
+– 1 – 
+Chapter 391 
+(House Bill 1248) 
+ 
+AN ACT concerning 
+ 
+Public Safety – Law Enforcement Police Officer – Data Collection and Reporting 
+ 
+FOR the purpose of requiring certain law enforcement agencies to report by certain dates 
+certain information to the Governor’s Office of Crime Prevention, Youth, and Victim 
+Services regarding certain law enforcement  police officer–involved incidents; 
+requiring the Governor’s Office of Crime Prevention, Youth, and Victim Services to 
+adopt certain procedures and compile and report certain information to the General 
+Assembly by a certain date; requiring the Governor’s Office o f Crime Prevention, 
+Youth, and Victim Services to post a certain report on its public website; defining 
+certain terms; and generally relating to police–involved incidents.  
+ 
+BY adding to 
+ Article – Public Safety 
+Section 3–523 
+ Annotated Code of Maryland 
+ (2018 Replacement Volume and 2020 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Public Safety 
+ 
+3–523. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “LAW ENFORCEMENT AGENC Y” HAS THE MEANING STAT ED IN §  
+2–101 3–201 OF THIS ARTICLE TITLE. 
+ 
+  (3) “LAW ENFORCEMENT  POLICE OFFICER” HAS THE MEANING 
+STATED IN § 3–101 3–201 OF THIS TITLE. 
+ 
+ (B) (1) ON OR BEFORE MARCH 1, 2022, AND EACH MARCH 1 
+THEREAFTER, EACH LOCAL LAW ENFOR CEMENT AGENCY SHALL REPORT TO THE 
+GOVERNOR’S OFFICE OF CRIME PREVENTION, YOUTH, AND VICTIM SERVICES 
+INFORMATION, FOR THE PREVIOUS CAL ENDAR YEAR , ON EACH USE OF FORCE  
+INCIDENT INVOLVING A LAW ENFORCEMENT POLICE OFFICER EMPLOYED BY THE 
+
+Ch. 391 2021 LAWS OF MARYLAND  
+ 
+– 2 – 
+LAW ENFORCEMENT AGEN CY THAT RESULTED IN A MONETARY SETTLEMEN T OR 
+JUDGMENT AGAINST THE LAW ENFORCEMENT AGENCY. 
+ 
+  (2) THE INFORMATION REPORTED SHALL INCLUDE: 
+ 
+   (I) THE AGE , GENDER, ETHNICITY, AND RACE  OF EACH 
+INDIVIDUAL INVOLVED IN THE INCIDENT; 
+ 
+   (II) THE AGE , GENDER, ETHNICITY, AND RACE OF THE LAW 
+ENFORCEMENT POLICE OFFICER INVOLVED IN THE INCIDENT; 
+ 
+   (III) A BRIEF DESCRIPTION OF THE CIRCUMSTANCES  
+SURROUNDING THE INCIDENT; 
+ 
+   (IV) THE DATE, TIME, AND LOCATION OF THE INCIDENT; 
+ 
+   (V) THE DATE ON WHICH THE CIVIL ACTION WAS FILED; 
+ 
+   (VI) THE DATE ON WHICH TH E CIVIL ACTION WAS R ESOLVED; 
+AND 
+ 
+   (VII) THE AMOUNT OF THE SE TTLEMENT OR JUDGMENT  
+AWARDED TO THE PLAINTIFF. 
+ 
+ (C) THE GOVERNOR’S OFFICE OF CRIME PREVENTION, YOUTH, AND 
+VICTIM SERVICES SHALL ADOPT PROCEDURES FOR THE C OLLECTION AND 
+ANALYSIS OF THE INFORMATION REQUIRED UNDER THIS SECTION. 
+ 
+ (D) ON OR BEFORE JUNE 30 EACH YEAR , THE GOVERNOR’S OFFICE OF 
+CRIME PREVENTION, YOUTH, AND VICTIM SERVICES SHALL COMPILE AND SUBMIT 
+AN ANNUAL REPORT ON THE INFORMATION REQUIRED UNDER THIS SECTION TO THE 
+GENERAL ASSEMBLY, IN ACCORDANCE WITH § 2–1257 OF THE STATE GOVERNMENT 
+ARTICLE. 
+ 
+ (E) THE GOVERNOR’S OFFICE OF CRIME PREVENTION, YOUTH, AND 
+VICTIM SERVICES S HALL POST ANNUALLY T HE REPORT REQUIRED U NDER THIS 
+SECTION ON ITS WEBSITE.  
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2021. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 30, 2021.
