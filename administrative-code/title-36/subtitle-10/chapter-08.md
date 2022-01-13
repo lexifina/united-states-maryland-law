@@ -1,0 +1,395 @@
+# COMAR 36.10.08 - Chapter 08 Enforcement
+
+Code of Maryland Regulations
+
+## Chapter 08 Enforcement
+
+### Administrative History
+
+Effective date:
+
+Regulations .01 — .11 adopted as an emergency provision effective August 5, 2021 (48:18 Md. R. 690); adopted permanently effective January 13, 2022 (49:1 Md. R. 16)
+
+### Authority
+
+State Government Article, §§ 9-1 A- 02 , 9-1 A- 04 , 9-1 A- 20 , 9-1 A- 25 and 9-1 E-01—9-1E-15, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 General.
+
+This chapter establishes a framework within which the Commission may take enforcement action against a licensee that results in a reprimand, penalty, or condition placed on a licensee, or a suspension or revocation of a license.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Violations.
+
+A licensee may not:
+
+A. Violate:
+
+(1) A provision of State Government Article, Title 9, Subtitle 1E, Annotated Code of Maryland ;
+
+(2) A regulation adopted under State Government Article, Title 9, Subtitle 1E, Annotated Code of Maryland ; or
+
+(3) A directive of the Commission or the Director;
+
+B. Take, or attempt to take, any action that is:
+
+(1) Cheating;
+
+(2) Influence the governing entity of a sporting event;
+
+(3) Influence any person or unit of government that is involved in implementing or enforcing State Government Article, Title 9, Subtitle 1E, Annotated Code of Maryland ; or
+
+(4) Interfere with the regular operation of:
+
+(a) A sports wagering platform or its software;
+
+(b) Sports wagering equipment; or
+
+(c) A sports wagering website; or
+
+C. Fail to:
+
+(1) Conform to the information contained in its license application;
+
+(2) Meet a licensing requirement;
+
+(3) Promptly submit to the Commission a change to the information contained in its license application;
+
+(4) Adequately remedy a deficiency of which the licensee has received notice under Regulation .03(B) of this chapter ; or
+
+(5) Maintain a sports wagering employee license in good standing.
+
+### Cross References
+
+36.10.08.03A
+
+36.10.08.06A(1)
+
+36.10.08.07B(2)
+
+36.10.08.08C(2)(a)
+
+---
+
+Code of Maryland Regulations
+
+## .03 Notice of Violation.
+
+A. After receiving a report of a licensee’s alleged violation of Regulation .02 of this chapter , the Agency shall:
+
+(1) Investigate the report; and
+
+(2) Provide the licensee with written notice of the alleged violation, including:
+
+(a) Description of the law, regulation, condition, or directive allegedly violated: and
+
+(b) Staff recommendation for addressing the alleged violation.
+
+B. Nothing in this chapter shall be construed to require that the licensee receives an opportunity to meet with staff to discuss an informal settlement of a violation.
+
+C. The Agency may undertake a corrective action plan or attempt to reach a settlement with the licensee before the Director, or the Director’s designee, initiates proceedings for imposition of a sanction against a licensee.
+
+### Cross References
+
+36.10.08.02C(4)
+
+---
+
+Code of Maryland Regulations
+
+## .04 Corrective Action Plan.
+
+A. If the Director, or the Director’s designee, directs staff to implement a corrective action plan with a licensee, Agency staff shall give written notice to a licensee that includes:
+
+(1) A description of the alleged violation;
+
+(2) A description of the possible sanctions; and
+
+(3) The requirement for the licensee to submit a corrective action plan to the Director.
+
+B. Contents of Corrective Action Plan. A corrective action plan shall include:
+
+(1) Periodic monitoring or progress reports;
+
+(2) Timelines for completing corrective action;
+
+(3) Implementation of measures to guard against recurrence of the alleged violation; and
+
+(4) Any other measures necessary to resolve the alleged violation.
+
+C. Time for Implementing a Corrective Action Plan.
+
+(1) Within 10 days of receipt of a notice under §A of this regulation , the licensee shall submit a corrective action plan to the Director, or the Director’s designee.
+
+(2) The Director, or the Director’s designee, shall review the corrective action plan and inform the licensee whether the corrective action plan is acceptable and:
+
+(a) If the corrective action plan is acceptable, the licensee shall execute it immediately; or
+
+(b) If the corrective action plan is not acceptable, the licensee shall submit a revised plan within 7 days of being notified by the Director or the Director’s designee.
+
+(3) If the licensee fails to submit an acceptable corrective action plan within the time described under §C(1) of this regulation , the Director, or the Director’s designee, may:
+
+(a) Provide the licensee with additional time within which to submit a revised corrective action plan; or
+
+(b) Recommend the imposition of a sanction available in Regulation .10 of this chapter on the licensee in accordance with Regulation .06 of this chapter .
+
+(4) If the Director, or the Director’s designee, provided a licensee with a notice under §A of this regulation and did not receive a timely written response, the Commission may adopt a recommendation made pursuant to §C(3)(b) as the final action by the Commission on the license.
+
+D. Corrective Action Plan Outcome.
+
+(1) After a licensee has completed a corrective action plan, to the satisfaction of the Director or the Director’s designee, the alleged violation will be deemed resolved, except that the alleged violation may be:
+
+(a) The basis of a subsequent corrective action plan, settlement, penalty, or sanction if a similar violation occurs; or
+
+(b) Raised during a Commission hearing as part of the Agency’s enforcement record for the licensee.
+
+(2) If at any time during the corrective action period the Director, or the Director’s designee, determines that the licensee has not made sufficient progress toward fulfilling a requirement of the corrective action plan, the Director may:
+
+(a) For good cause, extend the time for completion of a corrective action plan; or
+
+(b) Recommend the imposition of a sanction on the licensee pursuant to Regulation .06A of this chapter .
+
+(3) If at the end of the corrective action period the licensee has failed to satisfactorily complete the corrective action plan, the Director, or the Director’s designee, may recommend the imposition of a sanction on the licensee under Regulation .06A of this chapter .
+
+---
+
+Code of Maryland Regulations
+
+## .05 Settlement.
+
+A. The Commission may provide a licensee with the opportunity to discuss with staff a means of entering into a settlement agreement between the licensee and the Commission by which the violation is settled without a sanction.
+
+B. A settlement agreement:
+
+(1) Shall be signed by an authorized representative of the licensee and the Director or the Director’s designee; and
+
+(2) May not be considered final and binding until approved by the Commission.
+
+C. If a licensee violates a term of a settlement agreement, nothing in this regulation shall be construed to prevent the Commission from imposing a sanction against the licensee for violating a term of the agreement or the underlying violation.
+
+---
+
+Code of Maryland Regulations
+
+## .06 Recommended Sanction.
+
+A. General. The Director or the Director’s designee may recommend the imposition of any sanction deemed appropriate against a licensee if the licensee:
+
+(1) Violates a provision of Regulation .02 of this chapter ;
+
+(2) Fails to timely or satisfactorily complete a corrective action plan required by the Commission;
+
+(3) Violates a term of a settlement agreement; or
+
+(4) Engages in any conduct that exposes the State’s Sports Wagering Program to a serious and imminent risk of harm to its integrity, security, or profitability.
+
+B. Notice of Recommended Sanction. The Director, or the Director’s designee shall provide the licensee written notice of a recommended sanction, including the:
+
+(1) Recommended sanction;
+
+(2) Basis for the recommended sanction;
+
+(3) Consequences of the recommended sanction if it becomes the Commission’s final action on the license; and
+
+(4) Licensee’s applicable hearing rights.
+
+C. If a licensee is dissatisfied with the recommended sanction, the applicant may submit a written request to the Commission to contest the recommended sanction:
+
+(1) Within 15 days of the date of the recommended sanction; and
+
+(2) That states the licensee’s legal and factual bases for contesting the sanction.
+
+D. If a licensee fails to timely submit a written hearing request under §C of this regulation , the recommended sanction:
+
+(1) Becomes final; and
+
+(2) Constitutes the Commission’s final action on the license.
+
+### Cross References
+
+36.10.08.04C(3)(b)
+
+36.10.08.04D(2)(b)
+
+36.10.08.04D(3)
+
+36.10.08.07B
+
+36.10.08.08A(1)
+
+36.10.08.08B(1)(a)
+
+36.10.08.08C(2)(a)
+
+---
+
+Code of Maryland Regulations
+
+## .07 Emergency Suspension.
+
+A. The Director may emergently suspend a license if the Director determines that suspension is necessary in order to protect the State’s Sports Wagering Program against a serious and imminent risk of harm to its integrity, security, or profitability.
+
+B. Emergency Suspension — Process. If the Director emergently suspends a license, the Director shall promptly schedule a hearing before the Commission in accordance with COMAR 36.01.02.06 on the emergency suspension and provide the licensee with the written notice required under Regulation .06A of this chapter , along with notice directing the licensee that:
+
+(1) The licensee shall immediately cease performing operations under the license; and
+
+(2) Failure to comply with the Director’s directive to cease performing operations under the license constitutes a separate violation of Regulation .02 of this chapter for which an additional sanction may be imposed.
+
+### Cross References
+
+36.10.08.08A(2)
+
+36.10.08.08B(1)(b)
+
+---
+
+Code of Maryland Regulations
+
+## .08 Hearings.
+
+A. The Commission shall provide the applicant a hearing notice for a hearing held under COMAR 36.01.02.06 :
+
+(1) Upon receipt of a timely written hearing request submitted under Regulation .06C of this chapter ; or
+
+(2) For hearings held under Regulation .07B of this chapter .
+
+B. Hearings Before the Commission. For any hearing under this regulation held before the Commission, the Commission shall:
+
+(1) Determine if the licensee is subject to sanction pursuant to the:
+
+(a) Notice of recommended sanction issued under Regulation .06B of this chapter ; or
+
+(b) Notice of emergency suspension issued under Regulation .07B of this chapter ;
+
+(2) Impose the sanction the Commission deems appropriate, if the Commission determines that a licensee is subject to sanction;
+
+(3) If a sanction is imposed, prepare an order stating the Commission’s findings of fact, conclusions of law, and basis for the sanction; and
+
+(4) Provide the licensee with written notification of the sanction as the Commission’s final action on the license.
+
+C. Hearings Delegated to the Office of Administrative Hearings.
+
+(1) For any hearing held under this regulation and delegated to the Office of Administrative Hearings for a final action on the license under COMAR 36.01.02.06O :
+
+(a) The decision issued by Office of Administrative Hearings is the Commission’s final action on the license; and
+
+(b) The Commission reserves the right to seek judicial review of the decision issued by Office of Administrative Hearings under Regulation .09 of this chapter .
+
+(2) For any hearing delegated to the Office of Administrative Hearings for a recommended decision under COMAR 36.01.02.06O :
+
+(a) The Director may designate a staff member to review the recommended decision who has not reviewed the license under Regulations .02 — .06 of this chapter; and
+
+(b) The Director or the Director’s designee shall review the Administrative Law Judge’s recommended decision consistent with the terms of the delegation made and:
+
+(i) Provide the applicant and staff an opportunity to present exceptions pursuant to State Government Article §10-216, Annotated Code of Maryland ; and
+
+(ii) After reviewing any exceptions filed by the applicant and staff, issue an order pursuant to State Government Article §10-220, Annotated Code of Maryland , that constitutes the Commission’s final action on the license.
+
+---
+
+Code of Maryland Regulations
+
+## .09 Petition for Judicial Review.
+
+The Commission’s final action on a license is subject to judicial review as provided in State Government Article, Title 10, Subtitle 2, Annotated Code of Maryland .
+
+### Cross References
+
+36.10.08.08C(1)(b)
+
+---
+
+Code of Maryland Regulations
+
+## .10 Imposition of Sanctions.
+
+A. Permissible Sanctions. The Commission may:
+
+(1) Impose a penalty on the licensee not exceeding $5,000 for each day and each violation; and
+
+(2) In addition to any penalty assessed:
+
+(a) Revoke the licensee’s license;
+
+(b) Suspend the licensee’s license for a period of time;
+
+(c) Reprimand the licensee; or
+
+(d) Impose conditions upon the licensee that must be met within a specified time as to:
+
+(i) Training;
+
+(ii) Staffing;
+
+(iii) Supervision;
+
+(iv) Compliance with internal controls;
+
+(v) Probationary periods; or
+
+(vi) Any other directive to address the violation.
+
+B. Penalty — Required Considerations. To determine the amount of a penalty to impose on a licensee, the Commission shall consider:
+
+(1) The seriousness of the violation;
+
+(2) The harm caused by the violation; and
+
+(3) Whether the person who committed the violation acted in good faith.
+
+C. Sanction — Considerations. To determine the appropriate sanction to impose on a licensee, the Commission may consider the factors in §B of this regulation , and:
+
+(1) Whether a violation was willful;
+
+(2) Whether the licensee had, or should have had, control of the situation;
+
+(3) Whether the violation may have occurred in connection with unclear or insufficient:
+
+(a) Information;
+
+(b) Training;
+
+(c) Communication; or
+
+(d) Requirements;
+
+(4) Any extraordinary circumstances;
+
+(5) Prior disciplinary history with the Commission;
+
+(6) Profit that resulted, or may have resulted, from the violation;
+
+(7) Harm that resulted, or may have resulted, from the violation;
+
+(8) How the violation was detected;
+
+(9) Action taken by the licensee to prevent recurrence of the violation;
+
+(10) Action taken by the Commission to address similar violations; and
+
+(11) Any other information that the Commission finds relevant.
+
+D. Ignorance No Defense. A licensee is presumed to be familiar with applicable statutes and regulations governing the State’s Sports Wagering Program, and a claim of ignorance of the statutes and regulations may not be used as a defense to a finding of a violation or to the imposition of a sanction.
+
+E. Imposition of Sanction. A separate sanction may be imposed for each violation.
+
+### Cross References
+
+36.10.08.04C(3)(b)
+
+---
+
+Code of Maryland Regulations
+
+## .11 Commission Action.
+
+A. A licensee whose license has been suspended or revoked by the Commission’s final action on the license shall immediately cease sports wagering activity.
+
+B. A licensee against whom the Commission imposed a penalty shall remit to the Commission payment in full of the penalty within 30 calendar days.
