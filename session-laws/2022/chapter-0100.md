@@ -1,0 +1,103 @@
+# Legislation - HB0302
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 100 
+ 
+– 1 – 
+Chapter 100 
+(House Bill 302) 
+ 
+AN ACT concerning 
+ 
+Baltimore County – Property Tax – Credit for Homeowners Who Have Suffered 
+a Hardship 
+ 
+FOR the purpose of authorizing the governing body of Baltimore County to grant, by law, 
+a property tax credit against the county property tax imposed on a dwelling that is 
+owned by a homeowner whose combined gross income exceeds a certain amount if 
+the hom eowner demonstrates certain criteria, including that the homeowner 
+suffered a certain hardship; and generally relating to a property tax credit for 
+homeowners in Baltimore County who have suffered a hardship.  
+ 
+BY adding to 
+ Article – Tax – Property 
+Section 9–305(h) 
+ Annotated Code of Maryland 
+ (2019 Replacement Volume and 2021 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Tax – Property 
+ 
+9–305. 
+ 
+ (H) (1) (I) IN THIS SUBSECTION THE FOLLO WING WORDS HAVE THE 
+MEANINGS INDICATED. 
+ 
+   (II) “COMBINED INCOME” HAS THE MEANING STATED IN § 9–104 
+OF THIS TITLE. 
+ 
+   (III) “DWELLING” HAS THE MEANING STATED IN § 9–104 OF THIS 
+TITLE. 
+ 
+   (IV) “HARDSHIP” MEANS: 
+ 
+    1. AN ILLNESS OR A CCIDENT–RELATED INJURY OF A 
+HOMEOWNER OR A MEMBER OF THE HOMEOWNER’S IMMEDIATE FAMILY; OR 
+ 
+    2. A PROPERTY CASUALTY EVENT AT A HOMEOWNER ’S 
+DWELLING. 
+ 
+
+Ch. 100 2022 LAWS OF MARYLAND  
+ 
+– 2 – 
+   (V) “HOMEOWNER” HAS THE MEANING STAT ED IN § 9–104 OF 
+THIS TITLE. 
+ 
+  (2) THE GOVERNING BODY OF  BALTIMORE COUNTY MAY GRANT, BY 
+LAW, A PROPERTY TAX CREDIT AGAINST THE COUNTY PROPERTY TAX IMPOSED ON A 
+DWELLING THAT IS OWNED BY A HOMEOWNER WHOSE COMBINED INCOME EXCEEDS 
+$60,000 IF THE HOMEOWNER DEMONSTRATES THAT: 
+ 
+   (I) THE HOMEOWNER WAS DENIED THE PROPERTY TAX CREDIT 
+UNDER § 9–104 OF THIS TITLE FOR HA VING A COMBINED INCO ME THAT EXCEEDS 
+$60,000; 
+ 
+   (II) THE HOMEOWNER SUFFER ED A HARDSHIP IN THE  
+CALENDAR YEAR THAT P RECEDES THE YEAR IN WHICH THE HOMEOWNER APPLIES 
+FOR THE CREDIT; AND 
+ 
+   (III) THE HOMEOWNER PAID OR INCURRED EXPENSES RELATING 
+TO THE HARDSHIP THAT RESULTED IN SIGNIFICANT FINANCIAL DISTRESS FOR THE 
+HOMEOWNER; AND 
+ 
+   (IV) THE HOMEOWNER’S COMBINED INCOME WO ULD NOT HAVE 
+EXCEEDED $60,000 IF NOT FOR EXPENSES RELATED TO THE HARDSHIP. 
+ 
+  (3) THE HOMEOWNER SHALL INCL UDE, IN THE FORM REQUIRED  BY 
+THE GOVERNING BODY O F THE COUNTY , AN ITEMIZED LIST OF ALL SOURCES OF 
+INCOME AND EXPENSES OF THE HOMEOWNER, INCLUDING EXPENSES RELATED TO 
+THE HARDSHIP. 
+ 
+  (4) THE GOVERNING BODY OF BALTIMORE COUNTY MAY ESTABLISH, 
+BY LAW: 
+ 
+   (I) THE AMOUNT AND DURATION OF THE TAX CREDIT; 
+ 
+   (II) ADDITIONAL ELIGIBILITY CRITERIA FOR THE TAX CREDIT; 
+ 
+   (III) REGULATIONS AND PROC EDURES FOR THE APPLI CATION 
+AND UNIFORM PROCESSING OF REQUESTS FOR THE TAX CREDIT; AND 
+ 
+   (IV) ANY OTHER PROVISION NECESSARY TO CARRY OUT THE TAX 
+CREDIT. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect June 
+1, 2022, and shall be applicable to all taxable years beginning after June 30, 2022.  
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 100 
+ 
+– 3 – 
+Approved by the Governor, April 12, 2022.
