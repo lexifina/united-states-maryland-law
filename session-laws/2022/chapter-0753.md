@@ -1,0 +1,93 @@
+# Legislation - HB0464
+
+LAWRENCE J. HOGAN, JR., Governor  Ch. 753 
+ 
+– 1 – 
+Chapter 753 
+(House Bill 464) 
+ 
+AN ACT concerning 
+ 
+Baltimore City – 41st Legislative District – Alcoholic Beverages – Marketplace 
+License 
+ 
+FOR the purpose of establishing a marketplace license in a certain geographic area located 
+in a certain legislative district in Baltimore City; authorizing the Board of License 
+Commissioners for Baltimore City to issue the license; and generally relating to 
+alcoholic beverages licenses in Baltimore City. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages 
+Section 12–102 
+ Annotated Code of Maryland 
+ (2016 Volume and 2021 Supplement) 
+ 
+BY adding to 
+ Article – Alcoholic Beverages 
+Section 12–1001.4 
+ Annotated Code of Maryland 
+ (2016 Volume and 2021 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages 
+ 
+12–102.  
+ 
+ This title applies only in Baltimore City. 
+ 
+12–1001.4. 
+ 
+ (A) IN THIS SECTION, “MARKETPLACE ” MEANS PREMISES THAT : 
+ 
+  (1) ACCOMMODATE THE PUBL IC; AND 
+ 
+  (2) ARE MADE UP OF AT LE AST THREE FOOD AND B EVERAGE 
+ESTABLISHMENTS, AT LEAST ONE OF WHIC H IS LICENSED TO CON DUCT  
+OFF–PREMISES SALES, THAT OPENED TO THE PUBLIC ON OR BEFORE JULY 1, 2022, 
+OR ARE EXPECTED TO OPEN WITHIN 6 MONTHS OF ISSUANCE OF THE MARKETPLACE 
+LICENSE UNDER THIS SECTION.  
+
+Ch. 753 2022 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+ (B) THERE IS A MARKETPLAC E LICENSE IN THE 41ST LEGISLATIVE 
+DISTRICT IN AN AREA BOUNDED BY CROSS KEYS ROAD ON THE EAST , VILLAGE 
+SQUARE ON THE SOUTH, INTERSTATE 83 ON THE WEST, AND HAMLET HILL ROAD 
+ON THE NORTH. 
+ 
+ (C) THE BOARD MAY ISSUE A MARKETPLACE LICENSE ONLY TO THE PERSON 
+THAT OWNS OR LEASES THE MARKETPLACE . 
+ 
+ (D) THE LICENSE AUTHORIZES THE LICENSE HOLDER TO SELL BEER, WINE, 
+AND LIQUOR FROM ONE OR MORE ESTABLISHMENTS WITHIN THE MARKETPLACE BY 
+THE DRINK OR BY THE BOTTLE FOR ON–PREMISES CONSUMPTION.  
+ 
+ (E) THE MARKETPLACE SHALL  HAVE: 
+ 
+  (1) A MINIMUM CAPITAL INVESTMENT, NOT INCLUDING THE COST OF 
+LAND AND BUILDINGS, OF $5,000,000  FOR MARKETPLACE FACI LITIES; AND 
+ 
+  (2) AVERAGE DAILY RECEIPTS FROM THE SALE OF FOOD THAT ARE AT 
+LEAST 51% OF THE TOTAL DAILY RECEIPTS OF THE MARKE TPLACE.  
+ 
+ (F) THE MARKETPLACE MAY ACCOMMODATE MORE THAN 500 INDIVIDUALS, 
+AS DETERMINED BY THE BALTIMORE CITY FIRE DEPARTMENT. 
+ 
+ (G) (1) THE ANNUAL LICENSE FEE IS $6,000. 
+ 
+  (2) IN ADDITION TO THE ANNUAL LICENSE FEE, THE LICENSE HOLDER 
+SHALL PAY ANNUALLY: 
+ 
+   (I) $500, IF THE LICENSE HOLDE R PROVIDES LIVE 
+ENTERTAINMENT; AND 
+ 
+   (II) $200, IF THE LICENSE HOLDER PROVIDES OUTDOOR TABLE 
+SERVICE.  
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2022. 
+ 
+Enacted under Article II, § 17(c) of the Maryland Constitution, May 29, 2022.
