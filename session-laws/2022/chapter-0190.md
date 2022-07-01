@@ -1,0 +1,755 @@
+# Legislation - SB0357
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 1 – 
+Chapter 190 
+(Senate Bill 357) 
+ 
+AN ACT concerning 
+ 
+Adult Protective Services – Vulnerable Adults Registry – Investigations and 
+Records of Abuse and Neglect and Workgroup to Study Best Practices for a 
+Vulnerable Adult Registry in Maryland 
+ 
+FOR the purpose of establishing certain requirements and procedures within local 
+departments of social services, the Department of Human Services, and the Office of 
+Administrative Hearings relating to the reporting, disclosure, investigation, and 
+appeal of allegations and findings of abuse and neglect of vulnerable adults; 
+authorizing the Social Services Administration of the Department to establish and 
+maintain a centralized confidential da tabase for abused and neglected vulnerable 
+adults; requiring and authorizing the Secretary of Human Services to adopt 
+regulations necessary to protect the rights of individuals suspected of abuse or 
+neglect and implement the centralized database; prohibiting a person from disclosing 
+certain reports or records concerning vulnerable adult abuse or neglect except under 
+certain circumstances; providing that an official or employee of the Department or a 
+local department who releases information from the central ized confidential 
+database is guilty of a misdemeanor; requiring, under certain circumstances, that 
+the State’s Attorney provide certain information to the Secretary or a local director 
+of a local department within a certain time after the conclusion of a certain 
+investigation; establishing a Workgroup to Study Best Practices for a Vulnerable 
+Adult Registry in Maryland; and generally relating to investigations and records of 
+alleged abuse and neglect of  vulnerable adults and a statewide vulnerable adult 
+registry.  
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Family Law 
+Section 14–101 
+ Annotated Code of Maryland 
+ (2019 Replacement Volume and 2021 Supplement) 
+ 
+BY adding to 
+ Article – Family Law 
+Section 14–305.1, 14–306, and 14–306.1 
+ Annotated Code of Maryland 
+ (2019 Replacement Volume and 2021 Supplement) 
+ 
+BY adding to 
+ Article – Human Services 
+Section 1–202.1 and 1–203.1 
+ Annotated Code of Maryland 
+ (2019 Replacement Volume and 2021 Supplement) 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBL Y OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Family Law 
+ 
+14–101. 
+ 
+ (a) In this title the following words have the meanings indicated. 
+ 
+ (b) “Abuse” means the sustaining of any physical injury by a vulnerable adult as 
+a result of cruel or inhumane treatment or as a result of a malicious act by any person. 
+ 
+ (C) “ADMINISTRATION” MEANS THE SOCIAL SERVICES ADMINISTRATION 
+OF THE DEPARTMENT. 
+ 
+ (D) “CAREGIVER” MEANS A FAMILY MEMBE R, PARTNER, FRIEND, 
+NEIGHBOR, OR PAID PROVIDER WHO CARES FOR A VULNERABLE ADULT. 
+ 
+ (E) “CENTRALIZED CONFIDENTIAL DATABASE” MEANS THE DEPARTMENT’S 
+CONFIDENTIAL COMPUTE RIZED DATA SYSTEM TH AT CONTAINS INFORMAT ION 
+REGARDING VULNERABLE  ADULT ABUSE AND NEGL ECT INVESTIGATIONS A ND 
+ASSESSMENTS.  
+ 
+ (F) “DEPARTMENT” MEANS THE DEPARTMENT OF HUMAN SERVICES. 
+ 
+ [(c)] (G) “Director” means the director of the local department in the county 
+where the vulnerable adult lives. 
+ 
+ [(d)] (H) “Disabled person” has the meaning stated in § 13–101(e) of the Estates 
+and Trusts Article. 
+ 
+ [(e)] (I) “Emergency” means any condition in which an individual is living that 
+presents a substantial risk of death or immediate and serious physical harm to the 
+individual or others. 
+ 
+ [(f)] (J) “Exploitation” means any action which involves the misuse of a 
+vulnerable adult’s funds, property, or person. 
+ 
+ [(g)] (K) “Health practitioner” includes any person who is authorized to practice 
+healing under the Health Occupations Article. 
+ 
+ [(h)] (L) (1) “Human service worker” means any professional employee of any 
+public or private health or social services agency or provider. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 3 – 
+  (2) “Human service worker” includes: 
+ 
+   (i) any social worker; and 
+ 
+   (ii) any caseworker. 
+ 
+ [(i)] (M) “Law enforcement agency” means a State, county, or municipal police 
+department, bureau, or agency. 
+ 
+ [(j)] (N) Except as provided in §§ 14–201, 14–402, and 14–403 of this title, “local 
+department” means the local department that has jurisdiction in the county: 
+ 
+  (1) where the vulnerable adult lives; 
+ 
+  (2) for purposes of a notice received under § 11–307 of the Corporations and 
+Associations Article, where an individual who is at least 65 years old lives; or 
+ 
+  (3) where the abuse is alleged to have taken place. 
+ 
+ [(k)] (O) “Local State’s Attorney” means the State’s Attorney for the county: 
+ 
+  (1) where the vulnerable adult lives; or 
+ 
+  (2) where the abuse is alleged to have taken place. 
+ 
+ [(l)] (P) (1) “Neglect” means the willful deprivation of a vulnerable adult of 
+adequate food, clothing, essential medical treatment or habilitative therapy, shelter, or 
+supervision. 
+ 
+  (2) “Neglect” does not include the providing of nonmedical remedial care 
+and treatment for the healing of injury or disease, with the consent of the vulnerable adult, 
+recognized by State law instead of medical treatment. 
+ 
+ [(m)] (Q) “Police officer” means any State or local officer who is authorized to 
+make arrests as part of the officer’s official duty. 
+ 
+ [(n)] (R) “Review board” means the adult public guardianship review board. 
+ 
+ [(o)] (S) “Secretary” means the Secretary of Human Services. 
+ 
+ [(p)] (T) “Self–neglect” means the inability of a vulnerable adult to provide the 
+vulnerable adult with the services: 
+ 
+  (1) that are necessary for the vulnerable adult’s physical and mental 
+health; and 
+ 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 4 – 
+  (2) the absence of which impairs or threatens the vulnerable adult’s  
+well–being. 
+ 
+ (U) (1) “SEXUAL ABUSE ” MEANS ANY ACT THAT I NVOLVES SEXUAL  
+MOLESTATION OR EXPLO ITATION OF A VULNERA BLE ADULT BY A CAREG IVER, A 
+HOUSEHOLD OR FAMILY MEMBER, OR ANY OTHER PERSON WHO HAS PERMANENT OR 
+TEMPORARY CARE OR RE SPONSIBILITY FOR THE SUPERVISION OF A VUL NERABLE 
+ADULT. 
+ 
+  (2) “SEXUAL ABUSE” INCLUDES: 
+ 
+   (I) INCEST; 
+ 
+   (II) RAPE; 
+ 
+   (III) SEXUAL OFFENSE IN ANY DEGREE; 
+ 
+   (IV) SODOMY; AND 
+ 
+   (V) UNNATURAL OR PERVERTED SEXUAL PRACTICES.  
+ 
+ [(q)] (V) “Vulnerable adult” means an adult who lacks the physical or mental 
+capacity to provide for the adult’s daily needs. 
+ 
+14–305.1. 
+ 
+ (A) WITHIN 30 DAYS AFTER THE COMPL ETION OF AN INVESTIG ATION IN  
+WHICH THERE HAS BEEN  A FINDING OF INDICATED OR UNSUBST ANTIATED ABUSE 
+OR NEGLECT, THE LOCAL DEPARTMENT SHALL NOTIFY IN WRITING THE INDIVIDUAL 
+ALLEGED TO HAVE ABUSED OR NEGLECTED A VULNERABLE ADULT: 
+ 
+  (1) OF THE FINDING; 
+ 
+  (2) OF THE OPPORTUNITY TO APPEAL THE FINDING IN ACCORDANCE 
+WITH THIS SECTION; AND 
+ 
+  (3) IF THE INDIVIDUAL HA S BEEN FOUND RESPONS IBLE FOR  
+INDICATED ABUSE OR N EGLECT, THAT THE INDIVIDUAL MAY BE IDENTIFIED AS  
+RESPONSIBLE FOR ABUS E OR NEGLECT IN THE CENTRALIZED CONFIDEN TIAL 
+DATABASE UNDER THE C IRCUMSTANCES SPECIFI ED IN § 14–306.1(D) OF THIS  
+SUBTITLE. 
+ 
+ (B) (1) IN THE CASE OF A FINDING OF INDICATED ABUSE OR NEGLECT, AN 
+INDIVIDUAL MAY REQUEST A CONTESTED CASE HEARING TO APPEAL TH E FINDING 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 5 – 
+IN ACCORDANCE WITH TITLE 10, SUBTITLE 2 OF THE STATE GOVERNMENT ARTICLE 
+BY RESPONDING TO THE NOTICE OF THE LOCAL DEPARTMENT IN WRITING WITHIN 
+60 DAYS. 
+ 
+  (2) UNLESS THE INDIVIDUAL  AND THE LOCAL DEPART MENT AGREE 
+ON ANOTHER LOCATION , A CONTESTED CASE HEA RING SHALL BE HELD I N THE  
+JURISDICTION IN WHIC H THE INDIVIDUAL ALL EGED TO HAVE ABUSED OR 
+NEGLECTED A VULNERABLE ADULT RESIDES. 
+ 
+  (3) (I) IF A CRIMINAL PROCEED ING IS PENDING ON CH ARGES 
+ARISING OUT OF THE A LLEGED ABUSE OR NEGL ECT, THE OFFICE OF  
+ADMINISTRATIVE HEARINGS SHALL STAY T HE HEARING UNTIL A F INAL 
+DISPOSITION IS MADE. 
+ 
+   (II) IF AFTER F INAL DISPOSITION OF THE CRIMINAL CHARGE  
+THE INDIVIDUAL REQUE STING THE HEARING IS  FOUND GUILTY OF ANY CRIMINAL 
+CHARGE ARISING OUT O F THE ALLEGED ABUSE OR NEGLECT , THE OFFICE OF  
+ADMINISTRATIVE HEARINGS SHALL DISMISS THE ADMINISTRATIVE APPEAL. 
+ 
+ (C) (1) IN TH E CASE OF A FINDING OF UNSUBSTANTIATED A BUSE OR  
+NEGLECT, AN INDIVIDUAL MAY RE QUEST A CONFERENCE W ITH A SUPERVISOR IN  
+THE LOCAL DEPARTMENT  BY RESPONDING TO THE  NOTICE OF THE LOCAL  
+DEPARTMENT IN WRITING WITHIN 60 DAYS. 
+ 
+  (2) IN RESPONSE TO A TIME LY REQUEST FOR A CONFERENCE , A 
+LOCAL DEPARTMENT SUP ERVISOR SHALL SCHEDU LE A CONFERENCE TO O CCUR 
+WITHIN 30 DAYS AFTER THE SUPERVISOR RECEIVES THE REQUEST, TO ALLOW THE 
+INDIVIDUAL AN OPPORT UNITY TO REVIEW THE REDACTED RECORD AND REQUEST 
+CORRECTIONS OR TO SUPPLEMENT THE RECORD. 
+ 
+  (3) WITHIN 10 DAYS AFTER THE CONFE RENCE, THE LOCAL  
+DEPARTMENT SHALL SEND TO THE INDIVIDUAL: 
+ 
+   (I) A WRITTEN SUMMARY OF  THE CONFERENCE AND O F ANY  
+MODIFICATIONS TO BE MADE IN THE RECORD; AND 
+ 
+   (II) NOTICE OF THE INDIVI DUAL’S RIGHT TO REQUEST A 
+CONTESTED CASE HEARI NG IN ACCORDANCE WIT H PARAGRAPH (4) OF THIS  
+SUBSECTION. 
+ 
+  (4) (I) THE INDIVIDUAL MAY RE QUEST A CONTESTED CA SE 
+HEARING IN ACCORDANCE WITH SUBSECTION (B) OF THIS SECTION TO APPEAL THE 
+OUTCOME OF THE CONFE RENCE BY RESPONDING TO THE SUMM ARY IN WRITING  
+WITHIN 60 DAYS. 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 6 – 
+ 
+   (II) IF THE INDIVIDUAL DOE S NOT RECEIVE THE WR ITTEN 
+SUMMARY AND NOTICE SPECIFIED IN PARAGRAPH (3) OF THIS SUBSECTION WITHIN 
+20 DAYS, THE INDIVIDUAL MAY REQUEST A CONTESTED CASE HEARING. 
+ 
+   (III) AN INDIVIDUAL MAY REQ UEST A CONTESTED CASE  
+HEARING IN THE CASE OF A FINDING OF UNSU BSTANTIATED ABUSE OR  NEGLECT 
+ONLY AS PROVIDED IN THIS PARAGRAPH. 
+ 
+14–306. 
+ 
+ (A) SUBJECT TO FEDERAL AN D STATE LAW, THE ADMINISTRATION SHALL 
+PROVIDE BY REGULATIONS ADOPTED IN ACCORDANCE WITH TITLE 10, SUBTITLE 1 
+OF THE STATE GOVERNMENT ARTICLE: 
+ 
+  (1) PROCEDURES FOR PROTE CTING THE CONFIDENTI ALITY OF  
+REPORTS AND RECORDS MADE IN ACCORDANCE WITH THIS SUBTITLE; 
+ 
+  (2) CONDITIONS UNDER WHICH INFORMATION MAY BE RELEASED; 
+ 
+  (3) CONDITIONS FOR DETER MINING IN CASES WHETHER ABUSE , 
+NEGLECT, OR SEXUAL ABUSE IS I NDICATED, RULED OUT, OR UNSUBSTANTIATED; 
+AND 
+ 
+  (4) PROCEDURES FOR THE A PPEAL PROCESSES PROV IDED IN THIS  
+SUBTITLE. 
+ 
+ (B) (1) THE LOCAL DEPARTMENT SHALL EXPUNGE A REPO RT OF  
+SUSPECTED ABUSE OR N EGLECT AND ALL  ASSESSMENTS AND INVE STIGATIVE 
+FINDINGS: 
+ 
+   (I) WITHIN 5 YEARS AFTER THE DATE  OF REFERRAL IF THE  
+INVESTIGATION UNDER § 14–303 OF THIS SUBTITLE CONCLUDES THAT THE REPORT 
+IS UNSUBSTANTIATED A ND NO FURTHER REPORT S OF ABUSE OR NEGLEC T ARE  
+RECEIVED DURING THE 5 YEARS; AND 
+ 
+   (II) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION, WITHIN 
+2 YEARS AFTER THE DATE  OF REFERRAL IF THE R EPORT IS RULED OUT A ND NO 
+FURTHER REPORTS OF ABUSE OR NEGLECT ARE RECEIVED DURING THE 2 YEARS. 
+ 
+  (2) IF A REPORT IS RULED OUT, THE LOCAL D EPARTMENT MAY, ON 
+GOOD CAUSE SHOWN, IMMEDIATELY EXPUNGE THE REPORT AND ALL ASSESSMENTS 
+AND INVESTIGATIVE FINDINGS. 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 7 – 
+ 
+14–306.1. 
+ 
+ (A) THE SOCIAL SERVICES ADMINISTRATION SHALL MAINTAIN A  
+CENTRALIZED CONFIDEN TIAL DATABASE OF CAS ES REPORTED UNDER TH IS 
+SUBTITLE. 
+ 
+ (B) EACH LOCAL DEPARTMENT  SHALL ENTER AND HAVE  ACCESS TO  
+INFORMATION IN THE C ENTRALIZED CONFIDENT IAL DATABASE RELATED  TO 
+REPORTS, INVESTIGATIONS, AND ASSESSMENTS OF SUSPECTED ABUSE OR NEGLECT. 
+ 
+ (C) THE INFORMATION IN TH E CENTRALIZED CONFID ENTIAL DATABASE 
+SHALL BE ACCESSIBLE ONLY TO: 
+ 
+  (1) THE PROTECTIVE SERVICES STAFF OF THE ADMINISTRATION; 
+ 
+  (2) THE PROTECTIVE SERVI CES STAFFS OF LOCAL DEPARTMENTS 
+WHO ARE INVESTIGATIN G OR ASSESSING A REP ORT OF SUSPECTED ABU SE OR  
+NEGLECT; AND 
+ 
+  (3) AN INDIVIDUAL OR ENTITY SPECIFICAL LY AUTHORIZED BY LAW  
+TO ACCESS THE INFORMATION. 
+ 
+ (D) THE DEPARTMENT OR A LOCAL  DEPARTMENT MAY IDENT IFY AN  
+INDIVIDUAL AS RESPON SIBLE FOR ABUSE OR N EGLECT IN THE CENTRA LIZED 
+CONFIDENTIAL DATABASE ONLY IF THE INDIVIDUAL: 
+ 
+  (1) HAS BEEN FOUND GUILTY OF ANY CRIMINAL CHARGE ARISING OUT 
+OF THE ALLEGED ABUSE OR NEGLECT; OR 
+ 
+  (2) HAS BEEN FOUND RESPO NSIBLE FOR THE INDIC ATED ABUSE OR  
+NEGLECT AND HAS: 
+ 
+   (I) UNSUCCESSFULLY APPEA LED THE FINDING IN  
+ACCORDANCE WITH THE PROCEDURES ESTABLISHED UNDE R § 14–305.1 OF THIS  
+SUBTITLE; OR 
+ 
+   (II) FAILED TO EXERCISE T HE INDIVIDUAL ’S APPEAL RIGHTS  
+WITHIN THE TIME FRAM ES SPECIFIED IN § 14–305.1 OF THIS SUBTITLE, TITLE 10, 
+SUBTITLE 2 OF THE STATE GOVERNMENT ARTICLE, OR THE MARYLAND RULES. 
+ 
+ (E) THE CENTRALIZED CONFIDENTIAL DATABASE MAY NOT CONTAIN AN Y 
+INFORMATION THAT IS REQUIRED TO BE EXPUN GED UNDER § 14–306 OF THIS  
+SUBTITLE. 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 8 – 
+ 
+ (F) (1) UNLESS AN INDIVIDUAL HAS BEEN IDENTIFIED AS RESPONSIBLE 
+FOR ABUSE OR NEGLECT  IN THE CENTRALIZED C ONFIDENTIAL DATABASE  IN 
+ACCORDANCE WITH SUBSECTIO N (D) OF THIS SECTION , INFORMATION IN THE  
+CENTRALIZED CONFIDENTIAL DATABASE MAY NO T BE PROVIDED IN RES PONSE TO 
+ANY REQUEST FOR BACKGROUND INFORMATION FOR EMPLOYMENT OR VOLUNTARY 
+SERVICE. 
+ 
+  (2) AN OFFICIAL OR EMPLOY EE OF THE DEPARTMENT OR A LOCAL  
+DEPARTMENT WHO RELEA SES INFORMATION FROM  THE CENTRALIZED  
+CONFIDENTIAL DATABASE IN VIOLATION OF PA RAGRAPH (1) OF THIS SUBSECTION 
+IS SUBJECT TO THE PENALTY PROVIDED IN § 1–202.1(E) OF THE HUMAN SERVICES 
+ARTICLE. 
+ 
+ (G) NOTWITHSTANDING ANY O THER PRO VISION OF LAW , AN INDIVIDUAL  
+MAY NOT BE IDENTIFIE D AS RESPONSIBLE FOR  ABUSE OR NEGLECT IN THE 
+CENTRALIZED CONFIDENTIAL DATABASE SOLELY BECAUSE: 
+ 
+  (1) A VULNERABLE ADULT HAS BEEN RELEASED FROM A HOSPITAL OR 
+OTHER FACILITY; 
+ 
+  (2) THE VULNERABLE ADULT HAS BEEN DIAGNOSED WITH A MENTAL 
+DISORDER OR DEVELOPMENTAL DISABILITY; AND 
+ 
+  (3) THE INDIVIDUAL HAS F AILED TO TAKE THE VU LNERABLE ADULT 
+HOME DUE TO A REASON ABLE FEAR FOR THE SA FETY OF THE VULNERABLE ADULT 
+OR THE VULNERABLE ADULT’S FAMILY. 
+ 
+ (H) THE SECRETARY: 
+ 
+  (1) SHALL ADOPT REGULATI ONS NECESSARY TO PRO TECT THE  
+RIGHTS OF INDIVIDUALS SUSPECTED OF ABUSE OR NEGLECT; AND 
+ 
+  (2) MAY ADOPT REGULATION S TO IMPLEMENT THE P ROVISIONS OF 
+THIS SECTION. 
+ 
+Article – Human Services 
+ 
+1–202.1. 
+ 
+ (A) EXCEPT AS OTHERWISE PROVIDED IN TITLE 14, SUBTITLE 3 OF THE  
+FAMILY LAW ARTICLE, § 1–203.1 OF THIS SUBTITLE, AND THIS SECTION, A PERSON 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 9 – 
+MAY NOT DISCLOSE A R EPORT OR RECORD CONCERNING ABUSE OR NEGLECT OF A 
+VULNERABLE ADULT. 
+ 
+ (B) A REPORT OR RECORD CON CERNING ABUSE OR NEG LECT O F A  
+VULNERABLE ADULT SHALL BE DISCLOSED: 
+ 
+  (1) UNDER A COURT ORDER; 
+ 
+  (2) UNDER AN ORDER OF AN ADMINISTRATIVE LAW JUDGE, IF: 
+ 
+   (I) THE REQUEST FOR DISC LOSURE CONCERNS A CA SE 
+PENDING BEFORE THE OFFICE OF ADMINISTRATIVE HEARINGS; AND 
+ 
+   (II) PROVISIONS ARE MADE TO COMPLY WITH OTHER STATE OR 
+FEDERAL CONFIDENTIAL ITY LAWS AND TO PROT ECT THE IDENTITY OF THE 
+REPORTER OR OTHER PE RSON WHOSE LIFE OR S AFETY IS LIKELY TO B E 
+ENDANGERED BY THE DISCLOSURE; OR 
+ 
+  (3) TO THE DIVISION OF PAROLE AND PROBATION IN THE  
+DEPARTMENT OF PUBLIC SAFETY AND CORRECTIONAL SERVICES IF, AS A RESULT 
+OF A REPORT OR INVES TIGATION OF SUSPECTE D ABUSE OR NEGLECT O F A  
+VULNERABLE ADULT, THE LOCAL DEPARTMENT OF SOCIAL SERVICES HAS REASON 
+TO BELIEVE THAT AN INDIVIDUAL WHO LIVES IN OR HAS A REGULAR PRESENCE IN A 
+VULNERABLE ADULT’S HOME IS REGISTERED UNDER TITLE 11, SUBTITLE 7 OF THE 
+CRIMINAL PROCEDURE ARTICLE BASED ON THE COMMISSION OF AN OFF ENSE 
+AGAINST A VULNERABLE ADULT. 
+ 
+ (C) A REPORT OR RECORD CON CERNING ABUSE OR NEG LECT OF A  
+VULNERABLE ADULT MAY BE DISCLOSED ON REQUEST TO: 
+ 
+  (1) PERSONNEL OF THE SOCIAL SERVICES ADMINISTRATION OR A  
+LOCAL DEPARTMENT OF SOCIAL SERVICES, LAW ENFORCEMENT PERSONNEL, AND 
+MEMBERS OF MULTIDISC IPLINARY CASE CONSUL TATION TEAMS WHO ARE  
+INVESTIGATING A REPO RT OF KNOWN OR  SUSPECTED ABUSE OR N EGLECT OF A  
+VULNERABLE ADULT OR PROVIDING SERVICES T O OR ASSESSING A VUL NERABLE 
+ADULT OR FAMILY THAT IS THE SUBJECT OF THE REPORT; 
+ 
+  (2) LOCAL OR STATE OFFICIALS RESPO NSIBLE FOR THE  
+ADMINISTRATION OF VULNERABLE ADULT PROTECTIVE SERVICES OR VULNERABLE 
+ADULT CARE OR REGULA TIONS, AS NECESSARY TO CARR Y OUT THEIR OFFICIAL  
+FUNCTIONS; 
+ 
+  (3) A PERSON WHO IS THE ALLEGED ABUSER OR NEGLECTER, IF THAT 
+PERSON IS RESPONSIBL E FOR THE VULNERABLE  ADULT’S WELFARE AND  
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 10 – 
+PROVISIONS ARE MADE FOR THE PROTECTION OF THE IDENTITY OF THE REPORTER 
+OR ANY OTHER PERSON WHOSE LIFE OR SAFETY IS LIKELY TO BE ENDANGERED BY 
+DISCLOSING THE INFORMATION; 
+ 
+  (4) A LICENSED PRACTITIO NER, AN AGENCY, AN INSTITUTION, OR A 
+PROGRAM THAT IS PROVIDING TREATMENT OR CARE TO A VULNERABLE ADULT WHO 
+IS THE SUBJECT OF A REPORT OF VULNERABLE ADULT ABUSE OR NEGLE CT FOR A 
+PURPOSE RELEVANT TO THE TREATMENT OR CARE; 
+ 
+  (5) A PARENT OR OTHER PE RSON WHO HAS PERMANE NT OR  
+TEMPORARY CARE AND CUSTODY OF THE VULNERABLE ADULT, IF PROVISIONS ARE 
+MADE FOR THE PROTECTION O F THE IDENTITY OF TH E REPORTER OR ANY OT HER 
+PERSON WHOSE LIFE OR SAFETY IS LIKELY TO BE ENDANGERED BY DISCLOSING THE 
+INFORMATION; 
+ 
+  (6) THE DIRECTOR OF A LI CENSED ADULT CARE FACILITY TO CARRY 
+OUT APPROPRIATE PERS ONNEL ACTIONS FOLLOW ING A REPORT OF SUSPECTE D 
+ABUSE OR NEGLECT OF A VULNERABLE ADULT ALLEGED TO HAVE BEEN COMMITTED 
+BY AN EMPLOYEE OF THE FACILITY AND INVOLVING A VULNERABLE ADULT WHO IS 
+CURRENTLY OR WAS PREVIOUSLY UNDER THE CARE OF THAT FACILITY; OR 
+ 
+  (7) SUBJECT TO SUBSECTIO N (D) OF THIS SECTION , A LICENSED  
+PRACTITIONER OF A HO SPITAL TO MAKE DISCH ARGE DECISIONS CONCE RNING A  
+VULNERABLE ADULT, WHEN THE PRACTITIONER SUSPECTS THAT THE VULNERABLE 
+ADULT MAY BE IN DANG ER AFTER DISCHARGE B ASED ON THE PRACTITI ONER’S 
+OBSERVATION OF THE BEHAVIOR OF THE VULN ERABLE ADULT ’S PARENTS , 
+GUARDIAN, OR IMMEDIATE FAMILY MEMBERS. 
+ 
+ (D) ONLY THE FOLLOWING IN FORMATION CONCERNING  ABUSE AND  
+NEGLECT OF A VULNERA BLE ADULT MAY BE DIS CLOSED TO A PRACTITI ONER OF A 
+HOSPITAL UNDER SUBSECTION (C)(7) OF THIS SECTION: 
+ 
+  (1) WHETHER THERE IS A P RIOR FINDING OF INDI CATED ABUSE OR  
+NEGLECT OF A VULNERABLE ADULT BY A PARENT OR CAREGIVER; AND 
+ 
+  (2) WHETHER THERE IS AN OPEN INVESTIGATION O F ABUSE OR  
+NEGLECT OF A VULNERABLE ADULT PENDING AGAINST A PARENT OR CAREGIVER. 
+ 
+ (E) A PERSON WHO VIOLATES THIS SECTION IS GUILTY OF A MISDEMEANOR 
+AND ON CONVICTION IS SUBJECT TO IMPRISONMENT NOT EXCEEDING 90 DAYS OR A 
+FINE NOT EXCEEDING $500 OR BOTH. 
+ 
+1–203.1. 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 11 – 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “LOCAL DEPARTMENT ” MEANS THE DEPARTMENT  OF SOCIAL  
+SERVICES THAT HAS JURISDICTION IN THE COUNTY: 
+ 
+   (I) WHERE THE ALLEGEDLY ABUSED OR NEGLECTED  
+VULNERABLE ADULT LIVES; OR 
+ 
+   (II) IF DIFFERENT, WHERE THE ABUSE OR NEGLECT IS ALLEGED 
+TO HAVE TAKEN PLACE. 
+ 
+  (3) “LOCAL DIRECTOR ” MEANS THE DIRECTOR O F THE LOCAL  
+DEPARTMENT. 
+ 
+  (4) “MEDICAL REPORT ” MEANS A PSYCHOLOGICA L, PSYCHIATRIC, 
+THERAPEUTIC, CLINICAL, OR MEDICAL REPORT OR  EVALUATION RELATED TO THE 
+ALLEGEDLY ABUSED OR NEGLECTED VULNERABLE  ADULT OR ANOTHER 
+VULNERABLE ADULT IN THE CARE OF THE ALLEGED ABUSER OR NEGLECTER. 
+ 
+  (5) “SECRETARY” MEANS THE SECRETARY OF HUMAN SERVICES. 
+ 
+ (B) (1) NOTWITHSTANDING ANY OTHER PROVISION OF LA W, THE LOCAL 
+DIRECTOR OR THE SECRETARY SHALL , ON REQUEST , DISCLOSE INFORMA TION 
+CONCERNING ABUSE OR NEGLECT OF A VULNERABLE ADULT IN ACCORDANCE WITH 
+SUBSECTION (C) OF THIS SECTION IF: 
+ 
+   (I) THE INFORMATION IS L IMITED TO ACTIONS OR  OMISSIONS 
+OF THE LOCAL DEPARTM ENT, THE DEPARTMENT OF HUMAN SERVICES, OR AN  
+AGENT OF THE DEPARTMENT OF HUMAN SERVICES; 
+ 
+   (II) THE VULNERABLE ADULT NAMED IN A REPORT OF ABUSE OR 
+NEGLECT HAS SUFFERED A FATALITY OR NEAR FATALITY; AND 
+ 
+   (III) 1. THE LOCAL DIRECTOR O R THE SECRETARY HAS  
+CONSULTED THE STATE’S ATTORNEY’S OFFICE; AND 
+ 
+    2. THE STATE’S ATTORNEY’S OFFICE HAS ADVISED THE 
+LOCAL DIRECTOR OR TH E SECRETARY THAT DISCLO SURE OF THE INFORMAT ION 
+WOULD NOT JEOPARDIZE  OR PREJUDICE A RELAT ED INVESTIGATION OR  
+PROSECUTION. 
+ 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 12 – 
+  (2) (I) IF THE LOCAL DIRECTOR  OR THE SECRETARY DOES NOT  
+DISCLOSE INFORMATION  UNDER PARAGRAPH (1) OF THIS SUBSECTION B ECAUSE 
+THE STATE’S ATTORNEY HAS ADVISED THAT DISCLOSURE OF T HE INFORMATION 
+WOULD JEOPARDIZE OR PREJUDICE A RELATED INVESTIGATION OR PROSECUTION, 
+THE STATE’S ATTORNEY SHALL NOTIFY THE LOCAL DIRECTOR OR THE SECRETARY 
+WITHIN 10 DAYS AFTER THE CONCL USION OF THE RELATED  INVESTIGATION OR  
+PROSECUTION. 
+ 
+   (II) WITHIN 30 DAYS AFTER NOTIFICATION FROM THE STATE’S 
+ATTORNEY UNDER SUBPARAGRAPH (I) OF THIS PARAGRAPH, THE LOCAL DIRECTOR 
+OR THE SECRETARY SHALL DISCL OSE INFORMATION IN  ACCORDANCE WITH THIS  
+SECTION. 
+ 
+ (C) BEFORE DISCLOSING THE INFORMATION: 
+ 
+  (1) THE LOCAL DIRECTOR OR THE SECRETARY SHALL CONSULT THE 
+STATE’S ATTORNEY’S OFFICE; AND 
+ 
+  (2) THE LOCAL DIRECTOR A ND THE SECRETARY SHALL CONSU LT 
+EACH OTHER. 
+ 
+ (D) SUBJECT TO SUBSECTION (E) OF THIS SECTION, THE LOCAL DIRECTOR 
+OR THE SECRETARY SHALL DISCLOSE: 
+ 
+  (1) THE NAME OF THE ALLE GEDLY ABUSED OR NEGL ECTED 
+VULNERABLE ADULT WHO HAS SUFFERED A FATALITY; 
+ 
+  (2) THE DATE OF THE REPORT OF THE ALLEGED ABUSE OR NEGLECT 
+OF A VULNERABLE ADULT AND OF ANY PRIOR OR SUBSEQUENT REPORTS; 
+ 
+  (3) THE FINDINGS MADE BY  THE LOCAL DEPARTMENT  AT THE  
+CONCLUSION OF ITS IN VESTIGATION AND THE DISPOSITION MADE BY THE LOCAL 
+DEPARTMENT BASED ON ITS FINDINGS; 
+ 
+  (4) ANY SERVICES PROVIDE D TO THE ALLEGED A BUSER OR  
+NEGLECTER, THE ALLEGEDLY ABUSED  OR NEGLECTED VULNERA BLE ADULT, AND 
+THE HOUSEHOLD OR FAMILY MEMBERS; 
+ 
+  (5) THE NUMBER OF REFERRALS FOR PROFESSIONAL SERVICES FOR 
+THE ALLEGED ABUSER O R NEGLECTER, THE ALLEGEDLY ABUSED  OR NEGLECTED 
+VULNERABLE ADULT, AND THE HOUSEHOLD OR FAMILY MEMBERS; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 13 – 
+  (6) THE STATUS OF ANY CA SE INVOLVING THE VUL NERABLE ADULT 
+THAT WAS OPEN AT THE TIME OF THE FATALITY OR NEAR FATALITY; 
+ 
+  (7) A SUMMARY OF THE FACTS OF THE FATALITY OR NEAR FATALITY, 
+INCLUDING THE DATE OF THE FATALITY OR NEAR FATALITY AND, IN THE CASE OF A 
+FATALITY, THE CAUSE OF DEATH REPORTED BY THE MEDICAL EXAMINER; AND 
+ 
+  (8) ANY INFORMATION CONC ERNING THE CIRCUMSTA NCES OF THE  
+ALLEGED ABUSE OR NEG LECT OF THE VULNERAB LE ADULT AND THE  
+INVESTIGATION OF THE  CIRCUMSTANCES, IF THE LOCAL DIRECTO R OR THE  
+SECRETARY DETERMINES THAT THE DISCLOSURE IS CONSISTENT WITH THE PUBLIC 
+INTEREST. 
+ 
+ (E) (1) THE LOCAL DIRECTOR OR THE SECRETARY MAY NOT: 
+ 
+   (I) DISCLOSE THE IDENTIT Y OR PROVIDE AN IDEN TIFYING 
+DESCRIPTION OF THE PERSON WHO MADE THE REPORT; 
+ 
+   (II) DISCLOSE THE NAME OF  A VULNERABLE ADULT W HO HAS 
+SUFFERED A NEAR FATA LITY, A PARENT OF THE ALLE GEDLY ABUSED OR  
+NEGLECTED VULNERABLE ADULT, AN INDIVIDUAL LEGALLY RESPONSIBLE FOR THE 
+VULNERABLE ADULT , THE ALLEGED ABUSER O R NEGLECTER , OR ANOTHER  
+HOUSEHOLD OR FAMILY MEMBER; 
+ 
+   (III) EXCEPT AS PROVIDED I N PARAGRAPH (2) OF THIS  
+SUBSECTION, DISCLOSE A MEDICAL REPORT; OR 
+ 
+   (IV) EXCEPT FOR THE INFOR MATION DESCRIBED IN  
+SUBSECTION (D) OF THIS SECTION , DISCLOSE THE FILE RE LATING TO THE  
+ALLEGEDLY ABUSED OR NEGLECTED VULNERABLE ADULT. 
+ 
+  (2) NOTWITHSTANDING TITLE 4, SUBTITLE 3 OF THE  
+HEALTH – GENERAL ARTICLE, THE LOCAL DIRECTOR O R THE SECRETARY MAY  
+DISCLOSE A MEDICAL R EPORT RELATED TO THE  CAUSE OF THE VULNERA BLE 
+ADULT’S INJURY OR DEATH AS A RESULT OF THE ALLEGED ABUSE OR NEGLECT. 
+ 
+ (F) IN CONSULTATION WITH THE LOCAL DIRECTORS , THE SECRETARY 
+SHALL DEVELOP A FORM  FOR DISCLOSURE OF TH E INFORMATION DESCRI BED IN 
+SUBSECTION (D) OF THIS SECTION. 
+ 
+ (G) THIS SECTION DOES NOT GRANT A RIGHT TO ANY  PERSON TO RECEIVE 
+THE INFORMATION DESCRIBED IN SUBSECTION (D) OF THIS SECTION. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That: That: 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 14 – 
+ 
+ (a) There is a Workgroup to Study Best Practices for a Vulnerable Adult Registry 
+in Maryland. 
+ 
+ (b) The Workgroup consists of the following members: 
+ 
+  (1) two members of the Senate of Maryland, appointed by the President of 
+the Senate; 
+ 
+  (2) two members of the House of Delegates, appointed by the Speaker of 
+the House; 
+ 
+  (3) the Secretary of Human Services, or the Secretary’s designee;  
+ 
+  (4) (2) the Secretary of Aging, or the Secretary’s designee; 
+ 
+  (5) (3) the Secretary of Disabilities, or the Secretary’s designee; 
+ 
+  (6) (4) the Secretary of Health, or the Secretary’s designee; 
+ 
+  (7) (5) the Secretary of State Police, or the Secretary’s designee; 
+ 
+  (8) (6) the Attorney General, or the Attorney General’s designee; 
+ 
+  (9) (7) the Secretary of Budget and Management, or the Secretary’s designee; 
+ 
+  (10) (8) one member from law enforcement, designated by the Executive 
+Director of the Governor’s Office of Crime Prevention, Youth, and Victim Services; 
+ 
+  (11) (9) one member of the Office of Adult Services, designated by the 
+Secretary of Human Services, or the Secretary’s designee; and 
+ 
+  (12) (10) one local director of a local department of social services, as 
+defined in § 3 –101 of the Human Services Article, appointed by the Secretary of Human 
+Services, or the Secretary’s designee; and 
+ 
+  (13) (11) the following members, appointed by the Governor: 
+ 
+   (i) two members of a legal services program who work directly with 
+vulnerable adults; 
+ 
+   (ii) two members of the public with an expertise in electronic 
+databases, data collection, and data storage; and 
+ 
+   (iii) one member of the public with an expertise in data privacy. 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 190 
+ 
+– 15 – 
+ (c) The Secretary of Human Services, or the Secretary’s designee, shall designate 
+the chair of the Workgroup. 
+ 
+ (d) The Department of Human Services shall provide staff for the Workgroup. 
+ 
+ (e) A member of the Workgroup: 
+ 
+  (1) may not receive compensation as a member of the Workgroup; but 
+ 
+  (2) is entitled to reimbursement for expenses under the Standard State 
+Travel Regulations, as provided in the State budget. 
+ 
+ (f) The Workgroup shall: 
+ 
+  (1) study best practices for implementation of a statewide vulnerable adult 
+registry, including: 
+ 
+   (i) technological considerations; 
+ 
+   (ii) legal considerations;  
+ 
+   (iii) financial considerations;  
+ 
+   (iv) practical considerations; and 
+ 
+   (v) practices among other states that have adopted a similar 
+registry; 
+ 
+  (2) identify the appropriate State agency to operate a State vulnerable 
+adult registry; 
+ 
+  (3) study and identify, to the extent possible, how $1,400,000 in 2012 grant 
+funds, awarded by the Centers for Medicare and Medicaid Services and designated for aid 
+in the creation of a national criminal background check program by the Office of Health 
+Care Quality and the Department of Public Safety and Correctional Services, was allocated 
+and used, if ever awarded; and  
+ 
+  (4) study and make recommendations regarding any changes or 
+improvements to State law; and 
+ 
+  (5) identify an appropriate effective date for Section 1 of this Act. 
+ 
+ (g) On or before December 1, 2022, June 1, 2023, the Workgroup shall report its 
+findings and recommendations to the Governor and, in accordance with § 2 –1257 of the 
+State Government Article, the General Assembly and the Departme nt of Legislative 
+Services. 
+
+Ch. 190 2022 LAWS OF MARYLAND  
+ 
+– 16 – 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That: 
+ 
+ (a) Section 1 of this Act shall take effect contingent on the receipt by the 
+Department of Legislative Services of a report providing a recommended effective date for 
+Section 1 of this Act by the Workgroup to Study Best Practices for a Vulnerable Adult 
+Registry in Maryland. 
+ 
+ (b) If the Department of Legislative Services receives the Workgroup’s report on 
+or before December 1, 2022, Section 1 of this Act shall take effect on the rec ommended 
+effective date or October 1, 2023, whichever is later.  
+ 
+ (c) If the Department of Legislative Services does not receive the Workgroup’s 
+report on or before December 1, 2022, Section 1 of this Act, with no further action required 
+by the General Assembly, shall be null and void. 
+ 
+ SECTION 4. AND BE IT FURTHER ENACTED, That, subject to Section 3 of this 
+Act, this Act shall take effect July 1, 2022. Section 2 of this Act shall remain effective for a 
+period of 1 year and, at the end of June 30, 2023, S ection 2 of this Act, with no further 
+action required by the General Assembly, shall be abrogated and of no further force and 
+effect. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2022. It shall remain effective for a peri od of 2 years 1 year and, at the end of June 30, 
+2023, this Act, with no further action required by the General Assembly, shall be abrogated 
+and of no further force and effect.  
+ 
+Approved by the Governor, April 21, 2022.
