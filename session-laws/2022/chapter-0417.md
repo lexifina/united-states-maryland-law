@@ -1,0 +1,160 @@
+# Legislation - SB0146
+
+LAWRENCE J. HOGAN, JR., Governor Ch. 417 
+ 
+– 1 – 
+Chapter 417 
+(Senate Bill 146) 
+ 
+AN ACT concerning 
+ 
+Vehicle Laws – Plug–In Electric Drive Vehicles – Reserved Parking Spaces 
+ 
+FOR the purpose of prohibiting a person from stopping, standing, or parking a vehicle that 
+is not a plug–in electric drive vehicle plugged into charging equipment in a parking 
+space that is designated in a certain manner for the use of plug –in electric dri ve 
+vehicles; authorizing a parking facility to have a vehicle that is stopped, standing, or 
+parked in violation of this Act towed or removed under certain circumstances;  and 
+generally relating to reserved parking spaces for plug–in electric drive vehicles. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Transportation 
+Section 11–145.1 
+ Annotated Code of Maryland 
+ (2020 Replacement Volume and 2021 Supplement) 
+ 
+BY adding to 
+ Article – Transportation 
+Section 21–1003.2 
+ Annotated Code of Maryland 
+ (2020 Replacement Volume and 2021 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Transportation 
+ 
+11–145.1. 
+ 
+ (a) “Plug–in electric drive vehicle” means a motor vehicle that: 
+ 
+  (1) Is made by a manufacturer; 
+ 
+  (2) Is manufactured primarily for use on public streets, roads, and 
+highways; 
+ 
+  (3) Is rated at not more than 8,500 pounds unloaded gross vehicle weight; 
+ 
+  (4) Has a maximum speed capability of at least 55 miles per hour; and 
+ 
+  (5) Is propelled to a significant extent by an electric motor that draws 
+electricity from a battery that: 
+
+Ch. 417 2022 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+   (i) Has a capacity of not less than 4 kilowatt –hours for 4–wheeled 
+motor vehicles and not less than 2.5 kilowatt –hours for 2–wheeled or 3 –wheeled motor 
+vehicles; and 
+ 
+   (ii) Is capable of being recharged from an external source of 
+electricity. 
+ 
+ (b) “Plug–in electric drive vehicle” includes a qualifying vehicle that has been 
+modified from original manufacturer specifications. 
+ 
+21–1003.2. 
+ 
+ (A) (1) IN THIS SECTION, “PLUG–IN ELECTRIC SECTION THE FOLLOWING 
+WORDS HAVE THE MEANINGS INDICATED. 
+ 
+  (2) “PLUG–IN ELECTRIC DRIVE VEHICLE” MEANS A MOTOR VEHICLE: 
+ 
+   (I) THAT IS MADE BY A MANUFACTURER; 
+ 
+   (II) THAT IS PROPELLED TO A SIGNIFICANT EXTENT B Y AN 
+ELECTRIC MOTOR THAT DRAWS ELECTRICITY FR OM A BATTERY THAT CA N BE 
+RECHARGED FROM AN EXTERNAL SOURCE OF ELECTRICITY; 
+ 
+   (III) FOR WHICH THE EXTERNA L SOURCE OF ELECTRIC ITY IS 
+UNABLE TO BE CONNECTED TO THE MOTOR VEHICLE WHILE THE MOTOR VEHICLE IS 
+IN MOTION; AND 
+ 
+   (IV) THAT IS PROPERLY REGISTERED. 
+ 
+  (3) “PLUG–IN ELECTRIC DRIVE VEHICLE CHARGING SPACE” MEANS A 
+PARKING SPACE THAT P ROVIDES ACCESS TO CH ARGING EQUIPMENT THA T 
+TRANSFERS ELECTRICAL ENERGY TO A PLUG–IN ELECTRIC DRIVE VEHICLE. 
+ 
+ (B) UNLESS THE VEHICLE IS A PLUG–IN ELECTRIC DRIVE VEHICLE THAT IS 
+PLUGGED INTO CHARGING EQUIPMENT, A PERSON MAY NOT STOP, STAND, OR PARK 
+A VEHICLE IN A DESIGNATED PLUG–IN ELECTRIC DRIVE VEHICLE CHARGING SPACE. 
+ 
+ (C) A SIGN DESIGNATING A PLUG–IN ELECTRIC DRIVE VEHICLE CHARGING 
+SPACE SHALL: 
+ 
+  (1) BE AT LEAST 18 INCHES HIGH AND 12 INCHES WIDE; 
+ 
+
+ LAWRENCE J. HOGAN, JR., Governor Ch. 417 
+ 
+– 3 – 
+  (2) BE CLEARLY VISIBLE TO  THE DRIVER OF A MOTO R VEHICLE  
+ENTERING THE PLUG–IN ELECTRIC DRIVE VEHICLE CHARGING SPACE; A PUBLICLY 
+ACCESSIBLE PLUG –IN ELECTRIC DRIVE VEHICLE CHARGING SPA CE SHALL BE 
+DESIGNATED BY A SIGN THAT: 
+ 
+  (1) INDICATES THAT THE CH ARGING SPACE IS ONLY  FOR ELECTRIC 
+VEHICLE CHARGING; 
+ 
+  (2) INCLUDES ANY DAY OR TIME RESTRICTIONS;  
+ 
+  (3) STATE STATES THE MAXIMUM FINE THAT MAY BE INCURRED FOR 
+A VIOLATION; AND 
+ 
+  (4) MEET ANY APPLICABLE STATE AND FEDERAL REQ UIREMENTS 
+FOR PARKING SIGNS  IS CONSISTENT WITH TH E DESIGN AND PLACEME NT 
+SPECIFICATIONS ESTABLISHED IN THE MANUAL ON UNIFORM TRAFFIC CONTROL 
+DEVICES FOR STREETS AND HIGHWAYS ADOPTED BY T HE STATE HIGHWAY 
+ADMINISTRATION UNDER § 25–104 OF THIS ARTICLE. 
+ 
+ (D) A PLUG–IN ELECTRIC DRIVE VE HICLE CHARGING SPACE  SHALL BE  
+INDICATED BY PAVEMENT MARKINGS THAT MEET REQUIREMENTS ESTABLISHED BY 
+THE DEPARTMENT. 
+ 
+ (E) (1) A PRIVATELY OWNED PARK ING FACILITY MAY HAV E A VEHICLE 
+THAT IS STOPPED, STANDING, OR PARKED IN VIOLATI ON OF THIS SECTION T OWED 
+OR REMOVED IN ACCORDANCE WITH SUBTITLE 10A OF THIS TITLE. 
+ 
+  (2) (I) A PARKING FACILITY OWN ED BY A LOCAL JURISD ICTION 
+MAY HAVE A VEHICLE T HAT IS STOPPED, STANDING, OR PARKED IN VIOLATION OF 
+THIS SECTION TICKETED, TOWED, OR REMOVED IF AUTHORIZED BY LOCAL LAW. 
+ 
+   (II) A LOCAL LAW AUTHORIZING THE TOWING OR REMO VAL OF 
+A VEHICLE AS DESCRIB ED IN SUBPARAGRAPH (I) OF THIS PARAGRAPH SH ALL BE 
+EQUIVALENT TO OR EXC EED THE STANDARDS AN D REQUIREMENTS ESTABLISHED 
+UNDER SUBTITLE 10A OF THIS TITLE. 
+ 
+ (F) A PLUG–IN ELECTRIC DRIVE VE HICLE CHARGING SPACE  SHALL BE 
+COUNTED AS PART OF T HE OVERALL NUMBER OF  PARKING SPACES IN A PARKING 
+LOT FOR THE PURPOSE OF COMPLYING WITH AN Y ZONING OR PARKING LAWS 
+INTENDED TO MEET REQ UIREMENTS FOR COMMER CIAL AND INDUSTRIAL USES 
+UNDER THE AMERICANS WITH DISABILITIES ACT. 
+ 
+ (G) (E) A PERSON WHO VIOLATES THIS SECTION IS SUBJ ECT TO A CIVIL 
+PENALTY EQUAL TO THE PENALTY  ISSUED IN THAT LOCAL JURISDICTION FOR THE 
+
+Ch. 417 2022 LAWS OF MARYLAND  
+ 
+– 4 – 
+UNAUTHORIZED USE OF A SPACE DESIGNATED FOR THE USE OF INDIVIDUALS WITH 
+DISABILITIES OF $100. 
+ 
+ (H) THE DEPARTMENT SHALL ADOP T REGULATIONS TO CAR RY OUT THIS  
+SECTION. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2022. 
+ 
+Approved by the Governor, May 16, 2022.
