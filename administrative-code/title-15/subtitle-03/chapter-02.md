@@ -1,0 +1,33 @@
+# COMAR 15.03.02 - Chapter 02 Packaging and Labeling
+
+Code of Maryland Regulations
+
+## Chapter 02 Packaging and Labeling
+
+### Administrative History
+
+Effective date: February 1, 1973
+
+Regulations .01 —.13 repealed and new Regulation .01 adopted effective April 17, 2000 (27:7 Md. R. 706)
+
+Regulation .01 amended effective August 5, 2002 (29:15 Md. R. 1143); March 6, 2023 (50:4 Md. R. 122)
+
+### Authority
+
+Agriculture Article, §§ 11-203 and 11-207 , Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Incorporation by Reference.
+
+A. The following sections of NIST (National Institute of Standards and Technology) Handbook 130, 2022 Edition, are incorporated by reference:
+
+(1) The section titled “Uniform Packaging and Labeling Regulation”; and
+
+(2) The section titled “Examination Procedure for Price Verification”.
+
+B. The requirements applicable to packaged commodities that are produced, kept, offered, or exposed for sale in this State are set forth in the section of Handbook 130 titled “Uniform Packaging and Labeling Regulation”.
+
+C. The requirements applicable to examination procedures for price accuracy in retail stores in this State are set forth in the section of Handbook 130 titled “Examination Procedure for Price Verification”.
