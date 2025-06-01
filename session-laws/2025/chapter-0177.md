@@ -1,0 +1,104 @@
+# Legislation - HB0598
+
+WES MOORE, Governor Ch. 177 
+ 
+– 1 – 
+Chapter 177 
+(House Bill 598) 
+ 
+AN ACT concerning 
+ 
+Anne Arundel County – Property Tax Credit – Supermarkets 
+ 
+FOR the purpose of authorizing the governing body of Anne Arundel County or a municipal 
+corporation in Anne Arundel County to grant, by law, a property tax credit against 
+the personal property tax imposed on personal property of a supermarket that 
+completes certain construction and is located in a certain food desert retail incentive 
+area; requiring the governing body of Anne Arundel County or a municipal 
+corporation in Anne Arundel County to designate what constitutes a food desert 
+retail incentive area for purposes of the tax credit; and generally relating to a 
+personal property tax credit for supermarkets in Anne Arundel County. 
+ 
+BY adding to 
+ Article – Tax – Property 
+Section 9–303(b)(8) 
+ Annotated Code of Maryland 
+ (2019 Replacement Volume and 2024 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND,  
+That the Laws of Maryland read as follows: 
+ 
+Article – Tax – Property 
+ 
+9–303. 
+ 
+ (b) (8) (I) 1. IN THIS PARAGRAPH THE  FOLLOWING WORDS HAVE  
+THE MEANINGS INDICATED. 
+ 
+    2. “ELIGIBLE CONSTRUCTION ” MEANS CONSTRUCTION 
+OF A NEW SUPERMARKET  OR ANY SUBSTANTIAL R ENOVATION OF AN EXIS TING 
+SUPERMARKET.  
+ 
+    3. “SUPERMARKET” MEANS A GROCERY STOR E THAT 
+HAS: 
+ 
+    A. ALL MAJOR FOOD DEPAR TMENTS, INCLUDING 
+PRODUCE, MEAT, SEAFOOD, DAIRY, AND CANNED AND PACKAGED GOODS;  
+ 
+    B. MORE THAN 50% OF TOTAL SALES DERIV ED FROM 
+FOOD SALES; AND  
+ 
+
+Ch. 177 2025 LAWS OF MARYLAND  
+ 
+– 2 – 
+    C. MORE THAN 50% OF TOTAL FLOOR SPACE DEDICATED 
+TO FOOD SALES.  
+ 
+   (II) THE GOVERNING BODY OF ANNE ARUNDEL COUNTY OR OF 
+A MUNICIPAL CORPORAT ION IN ANNE ARUNDEL COUNTY MAY GRANT , BY LAW, A 
+PROPERTY TAX CREDIT UNDER THIS PARAGRAPH  AGAINST THE COUNTY O R 
+MUNICIPAL CORPORATIO N PERSONAL PROPERTY TAX IMPOSED ON PERSO NAL 
+PROPERTY THAT IS OWNED BY A SUPERMARKET THAT: 
+ 
+    1. COMPLETES ELIGIBLE CONSTRUCTION; AND  
+ 
+    2. IS LOCATED IN A FOOD  DESERT RETAIL INCENT IVE 
+AREA.  
+ 
+   (III) THE GOVERNING BODY OF ANNE ARUNDEL COUNTY OR OF 
+A MUNICIPAL CORPORAT ION IN ANNE ARUNDEL COUNTY SHALL , BY LAW , 
+DESIGNATE WHAT CONST ITUTES A FOOD DESERT  RETAIL INCENTIVE ARE A FOR 
+PURPOSES OF THE TAX CREDIT UNDER THIS PARAGRAPH.  
+ 
+   (IV) A PROPERTY TAX CREDIT GRANTED UNDER THIS 
+PARAGRAPH FOR A TAXA BLE YEAR MAY NOT EXC EED THE AMOUNT OF PR OPERTY 
+TAX IMPOSED ON THE PERSONAL PROPERTY OF A SUPERMARKET IN THAT YEAR.  
+ 
+   (V) THE GOVERNING BODY OF ANNE ARUNDEL COUNTY OR OF 
+A MUNICIPAL CORPORATION IN ANNE ARUNDEL COUNTY MAY ESTABLISH, BY LAW: 
+ 
+    1. LIMITS ON THE CUMULA TIVE AMOUNT OF PROPE RTY 
+TAX CREDITS GRANTED UNDER THIS PARAGRAPH; 
+ 
+    2. ADDITIONAL LIMITATIONS ON THE AMOUNT OF THE 
+CREDIT;  
+ 
+    3. ADDITIONAL ELIGIBILI TY REQUIREMENTS FOR 
+SUPERMARKETS TO QUALIFY FOR THE TAX CREDIT UNDER THIS PARAGRAPH;  
+ 
+    4. ADDITIONAL CRITERIA FOR WHAT CONSTITUTES  
+ELIGIBLE CONSTRUCTIO N THAT MAY QUALIFY A  SUPERMARKET FOR THE TAX 
+CREDIT UNDER THIS PARAGRAPH; AND  
+ 
+    5. ANY OTHER PROVISIONS  NECESSARY TO CARRY O UT 
+THIS PARAGRAPH.  
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect June 
+1, 2025, and shall be applicable to all taxable years beginning after June 30, 2025.  
+
+ WES MOORE, Governor Ch. 177 
+ 
+– 3 – 
+ 
+Approved by the Governor, April 22, 2025.
