@@ -1,0 +1,267 @@
+# Legislation - SB0369
+
+WES MOORE, Governor Ch. 613 
+ 
+– 1 – 
+Chapter 613 
+(Senate Bill 369) 
+ 
+AN ACT concerning 
+ 
+Public Libraries – Automated External Defibrillator Program 
+(Raymono A. Russell Act) 
+ 
+FOR the purpose of requiring operators of certain libraries, beginning on a certain date, to 
+place an automated external defibrillator in a certain area, maintain the 
+functionality of the automated external defibrillator, and ensure a trained individual 
+is present under certain circumstances  comply with the Public Access Automated 
+External Defibrillator Program ; granting certain immunities to libraries and 
+individuals for certain acts or omissions under certain circumstances; altering the 
+definition of “facility” for the purpose of excluding certa in libraries from the Public 
+Access Automated External Defibrillator Program; requiring the Maryland 
+Department of Health and the Maryland Institute for Emergency Medical Services 
+Systems jointly to adopt certain regulations; and generally relating to an automated 
+external defibrillator program for libraries. 
+ 
+BY repealing and reenacting, with without amendments, 
+ Article – Education 
+ Section 13–517(a) 13–517(a)(1) and (2) 
+ Annotated Code of Maryland 
+ (2022 Replacement Volume and 2024 Supplement) 
+ 
+BY adding to 
+ Article – Education 
+ Section 23–102.2 
+ Annotated Code of Maryland 
+ (2022 Replacement Volume and 2024 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Education 
+ 
+13–517. 
+ 
+ (a) (1) In this section the following words have the meanings indicated. 
+ 
+  (2) “Automated external defibrillator (AED)” means a medical heart 
+monitor and defibrillator device that: 
+ 
+   (i) Is cleared for market by the federal Food and Drug 
+Administration; 
+
+Ch. 613 2025 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+   (ii) Recognizes the presence or absence of ventricular fibrillation or 
+rapid ventricular tachycardia; 
+ 
+   (iii) Determines, without intervention by an operator, whether 
+defibrillation should be performed; 
+ 
+   (iv) On determining that defibrillation should be performed, 
+automatically charges; and 
+ 
+   (v) 1. Requires operator intervention to deliver the electrical 
+impulse; or 
+ 
+    2. Automatically continues with delivery of electrical 
+impulse. 
+ 
+  (3) “Certificate” means a certificate iss ued by the EMS Board to a 
+registered facility. 
+ 
+  (4) (i) “Facility” means an agency, an association, a corporation, a firm, 
+a partnership, or any other entity. 
+ 
+   (ii) “Facility” does not include [a]: 
+ 
+    1. A grocery store or restaurant that is subject  to §  
+21–330.3 of the Health – General Article; OR 
+ 
+    2. A LIBRARY THAT IS SUBJ ECT TO § 23–102.2 OF THIS 
+ARTICLE. 
+ 
+  (5) “Jurisdictional emergency medical services operational program” 
+means the institution, agency, corporation, or other entity that has  been approved by the 
+EMS Board to provide oversight of emergency medical services for each of the local 
+government and State and federal emergency medical services programs. 
+ 
+  (6) “Program” means the Public Access Automated External Defibrillator 
+Program. 
+ 
+  (7) “Regional administrator” means the individual employed by the 
+Institute as regional administrator in each EMS region. 
+ 
+  (8) “Regional council” means an EMS advisory body as created by the Code 
+of Maryland Regulations 30.05. 
+ 
+  (9) “Regional council AED committee” means a committee appointed by the 
+regional council consisting of: 
+
+ WES MOORE, Governor Ch. 613 
+ 
+– 3 – 
+ 
+   (i) The regional medical director; 
+ 
+   (ii) The regional administrator; and 
+ 
+   (iii) Three or more individuals with knowledge of and expertise in 
+AEDs. 
+ 
+  (10) “Registered facility” means an organization, a business association, an 
+agency, or any other entity that meets the requirements of the EMS Board for registering 
+with the Program. 
+ 
+23–102.2. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “AUTOMATED EXTERNAL DE FIBRILLATOR (AED)” MEANS A HAS 
+THE MEANING STATED IN § 13–517 OF THIS ARTICLE. MEDICAL HEART MONITOR AND 
+DEFIBRILLATOR DEVICE THAT: 
+ 
+   (I) IS CLEARED FOR MARKET  BY THE FEDERAL FOOD AND  
+DRUG ADMINISTRATION; 
+ 
+   (II) RECOGNIZES THE PRESEN CE OR ABSENCE OF  
+VENTRICULAR FIBRILLATION OR RAPID VENTRICULAR TACHYCARDIA; 
+ 
+   (III) DETERMINES, WITHOUT INTERVENTION BY AN OPERATOR, 
+WHETHER DEFIBRILLATION SHOULD BE PERFORMED; 
+ 
+   (IV) ON DETERMINING THAT D EFIBRILLATION SHOULD  BE 
+PERFORMED, AUTOMATICALLY CHARGES; AND 
+ 
+   (V) 1. REQUIRES OPERATOR INT ERVENTION TO DELIVER  
+THE ELECTRICAL IMPULSE; OR 
+ 
+    2. AUTOMATICALLY CONTINUES WITH DELIVERY OF THE 
+ELECTRICAL IMPULSE. 
+ 
+  (3) (I) “LIBRARY” INCLUDES: 
+ 
+    1. THE STATE LIBRARY RESOURCE CENTER; 
+ 
+    2. A REGIONAL RESOURCE CENTER; 
+ 
+
+Ch. 613 2025 LAWS OF MARYLAND  
+ 
+– 4 – 
+    3. A CORRECTIONAL FACILITY LIBRARY; 
+ 
+    4. 3. A COUNTY LIBRARY SYSTEM AND THE ENOCH PRATT 
+FREE LIBRARY IN BALTIMORE; 
+ 
+    5. 4. THE MARYLAND STATE LIBRARY FOR THE BLIND 
+AND PRINT DISABLED; 
+ 
+    6. 5. THE MARYLAND DEAF CULTURE DIGITAL LIBRARY; 
+AND 
+ 
+    7. 6. A METROPOLITAN COOPERATIVE SERVICE PROGRAM 
+MEANS: 
+ 
+    1. EACH BRANCH OF A COUNTY LIBRARY SYSTEM; OR 
+ 
+    2. THE ENOCH PRATT FREE LIBRARY. 
+ 
+   (II) “LIBRARY” DOES NOT INCLUDE A: 
+ 
+    1. A SCHOOL LIBRARY MEDIA PROGRAM ESTABLISHED 
+BY A LOCAL SCHOOL SYSTEM; 
+ 
+    2. A MOBILE LIBRARY UNIT; OR 
+ 
+    3. A CORRECTIONAL FACILITY LIBRARY. 
+ 
+ (B) BEGINNING JANUARY 1, 2026, EACH OPERATOR OF A LIBRARY SHALL: 
+ 
+  (1) PLACE AN AUTOMATED EX TERNAL DEFIBRILLATOR IN A 
+PROMINENT AREA, ACCESSIBLE TO EMPLOYEES AND LIBRARY USERS; 
+ 
+  (2) COMPLY WITH § 13–517 OF THIS ARTICLE; AND  
+ 
+  (2) (3) MAINTAIN THE FUNCTION ALITY OF THE AUTOMAT ED 
+EXTERNAL DEFIBRILLATOR; AND 
+ 
+  (3) ENSURE THAT AN INDIVI DUAL TRAINED IN T HE OPERATION OF  
+THE AUTOMATED EXTERN AL DEFIBRILLATOR IS PRESENT AT ANY TIME DURING 
+WHICH THE LIBRARY IS OPEN TO USE. 
+ 
+ (C) IN ADDITION TO ANY OT HER IMMUNITIES AVAIL ABLE UNDER 
+STATUTORY OR COMMON LAW: 
+ 
+
+ WES MOORE, Governor Ch. 613 
+ 
+– 5 – 
+  (1) A LIBRARY IS NOT CIVILLY LIABLE FOR ANY ACT OR OMISSION IN 
+THE PROVISION OF AUT OMATED EXTERNAL DEFIBRILLATION IF THE LI BRARY HAS 
+SATISFIED THE REQUIREMENTS UNDER THIS SECTION; 
+ 
+  (2) AN INDIVIDUAL IS NOT CIVILLY LIABLE FOR A NY ACT OR 
+OMISSION IF: 
+ 
+   (I) THE INDIVIDUAL IS ACT ING IN GOOD FAITH WH ILE 
+RENDERING AUTOMATED EXT ERNAL DEFIBRILLATION  TO ANOTHER INDIVIDUA L 
+WHO IS THE VICTIM OR  IS REASONABLY BELIEV ED BY THE INDIVIDUAL  TO BE A 
+VICTIM OF A SUDDEN CARDIAC ARREST; 
+ 
+   (II) THE ASSISTANCE OR AID  IS PROVIDED IN A REA SONABLY 
+PRUDENT MANNER; AND 
+ 
+   (III) THE AUTOMATED EXTERNAL DEFIBRILLATION IS PROVIDED 
+WITHOUT FEE OR OTHER COMPENSATION; AND 
+ 
+  (3) A LIBRARY OR INDIVIDUAL IS NOT CIVILLY LIA BLE FOR FAILING 
+TO RENDER AUTOMATED EXTERNAL DEFIBRILLATION TO AN INDIVIDUAL WHO IS A 
+VICTIM OR IS REASONA BLY BELIEVE D TO BE A VICTIM OF A SUDDEN CARDIAC 
+ARREST. 
+ 
+ (D) THE MARYLAND DEPARTMENT OF HEALTH AND THE MARYLAND 
+INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS JOINTLY SHALL ADOPT 
+REGULATIONS THAT: 
+ 
+  (1) ESTABLISH GUIDELINES FOR PERIODIC INSPECT IONS AND  
+ANNUAL MAINTENANCE OF THE AUTOMATED EXTERNAL DEFIBRILLATORS; 
+ 
+  (2) ASSIST THE OPERATOR O F A LIBRARY IN CARRY ING OUT THE  
+PROVISIONS OF THIS SECTION; AND 
+ 
+  (3) REQUIRE EACH LIBRARY SUBJECT TO THIS SECTION TO REGISTER 
+WITH THE MARYLAND INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS 
+IN ORDER TO: 
+ 
+   (I) MAKE ITS LOCATION PUBLICLY AVAILABLE TO EMERGENCY 
+DISPATCHERS; AND 
+ 
+   (II) RECEIVE MAINTENANCE A ND RECALL NOTICES FR OM THE 
+MARYLAND INSTITUTE FOR EMERGENCY MEDICAL SERVICES SYSTEMS. 
+ 
+
+Ch. 613 2025 LAWS OF MARYLAND  
+ 
+– 6 – 
+ SECTION 2. AND BE IT FURTHER ENA CTED, That, on or before December 1, 
+2026, the Maryland Institute for Emergency Medical Services Systems shall report to the 
+Senate Committee on Education, Energy, and the Environment and  the House Economic 
+Matters Ways and Means Committee, in accordance with § 2–1257 of the State Government 
+Article, on: 
+ 
+  (1) the libraries that registered automated external defibrillators in 
+accordance with regulations adopted under § 23–102.2 of the Education Article, as enacted 
+by Section 1 of this Act; and 
+ 
+  (2) the n umber of adverse cardiac events that required the use of an 
+automated external defibrillator experienced in the libraries that registered the automated 
+external defibrillators. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2025. 
+ 
+Approved by the Governor, May 20, 2025.
