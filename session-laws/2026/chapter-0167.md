@@ -1,0 +1,742 @@
+# Legislation - SB0831
+
+WES MOORE, Governor Ch. 167 
+ 
+– 1 – 
+Chapter 167 
+(Senate Bill 831) 
+ 
+AN ACT concerning 
+ 
+Labor Law – Child Labor Penalties, Private Sector Employee Labor Relations, 
+and State Employee Labor Standards 
+ 
+FOR the purpose of establishing certain civil penalties for violations of law involving the 
+employment of minors; prohibiting employers in the State from allowing the 
+formation of a certain organization or entity that is expressly exempt from or not 
+subject to the federal National Labor Relations Act or the jurisdiction of the National 
+Labor Relations Board; authorizing certain private employees to petition the Public 
+Employee Relations Board to resolve certain matters under certain circumstances; 
+authorizing the Public Employee Relations Board to resolve the petitions of private 
+employees in a certain manner; prohibiting a unit of State government in the 
+Executive Branch from applying to the federal government for a waiver of any 
+applicable provision of the federal Fair Labor Standards Act; requiring the Maryland 
+Department of Labor to monitor certain action by the federal government for a 
+certain purpose;  and generally relating to labor protections for minors, private 
+employees, and State employees. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Labor and Employment 
+Section 3–213 and 3–216 
+ Annotated Code of Maryland 
+ (2025 Replacement Volume) 
+ 
+BY adding to 
+ Article – Labor and Employment 
+Section 3–217 and 4–406 
+ Annotated Code of Maryland 
+ (2025 Replacement Volume) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Personnel and Pensions 
+Section 2–201 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Government 
+Section 22–101 
+ Annotated Code of Maryland 
+ (2021 Replacement Volume and 2025 Supplement) 
+ 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+BY adding to 
+ Article – State Government 
+Section 22 –2A–01 through 22 –2A–04 to be under the new subtitle “Subtitle 2A. 
+Private Employees” 
+ Annotated Code of Maryland 
+ (2021 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – State Personnel and Pensions 
+Section 2–201 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Labor and Employment 
+ 
+3–213. 
+ 
+ (a) Except as otherwise provided in this subtitle, a minor may not be employed or 
+allowed to work: 
+ 
+  (1) in, about, or in connection with the manufacturing of a hazardous 
+substance; 
+ 
+  (2) in, about, or in connection with: 
+ 
+   (i) a blast furnace; 
+ 
+   (ii) a distillery where an alcoholic beverage is manufactured, bottled, 
+wrapped, or packed; 
+ 
+   (iii) a railroad; 
+ 
+   (iv) an engineer, firefighter, or pilot on a vessel that is engaged in 
+commerce; or 
+ 
+   (v) a dock or wharf other than a marina where pleasure vessels are 
+sold or served; or 
+ 
+  (3) in, about, or in connection with: 
+ 
+   (i) the erection or repair of an electrical wire; 
+ 
+   (ii) the cleaning, oiling, or wiping of machinery; or 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 3 – 
+ 
+   (iii) an occupation that is prohibited by law. 
+ 
+ (b) Except as otherwise provided in this subtitle, a minor under the age of 16 may 
+not be employed or allowed to work: 
+ 
+  (1) during the school hours set for that minor; 
+ 
+  (2) about or in connection with an acid, dye, gas, lye, or paint; 
+ 
+  (3) at, about, or in connection with: 
+ 
+   (i) an airport; 
+ 
+   (ii) a brickyard; 
+ 
+   (iii) a lumberyard; 
+ 
+   (iv) a workroom or work site where goods are manufactured or 
+processed; 
+ 
+   (v) scaffolding; or 
+ 
+   (vi) a vessel when engaged in navigation or commerce; or 
+ 
+  (4) in, about, or in connection with: 
+ 
+   (i) construction; 
+ 
+   (ii) an occupation that causes dust in an injurious quantity; 
+ 
+   (iii) a manufacturing occupation; 
+ 
+   (iv) a mechanical occupation; 
+ 
+   (v) a processing occupation; or 
+ 
+   (vi) the adjustment, cleaning, or operation of power –driven 
+machinery except: 
+ 
+    1. an office machine; or 
+ 
+    2. machinery used in a school or government institution as 
+part of vocational training. 
+ 
+ (c) The Commissioner may prohibit minors being employed in an occupation if: 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 4 – 
+ 
+  (1) after a public hearing, the Commissioner determines that employment 
+in the occupation should be prohibited to minors; 
+ 
+  (2) the Commissioner adopts by reference a determination by the United 
+States Secretary of Labor under the federal Fair Labor Standards Act of 1938 that the 
+occupation is hazardous; or 
+ 
+  (3) after investigation, the Commissioner d etermines that the occupation 
+is injurious to: 
+ 
+   (i) the health or welfare of minors; or 
+ 
+   (ii) the morals of minors under the age of 16 years. 
+ 
+3–216. 
+ 
+ (a) A person may not: 
+ 
+  (1) interfere with or hinder the performance of any duty of the 
+Commissioner under this subtitle; or 
+ 
+  (2) knowingly give false information to the Commissioner. 
+ 
+ (b) A person may not knowingly: 
+ 
+  (1) employ a minor in violation of a provision of this subtitle; or 
+ 
+  (2) allow a minor to be employed in violation of a provision of this subtitle. 
+ 
+ (c) (1) A person who violates any provision of subsection (a) of this section is 
+guilty of a misdemeanor and on conviction is subject to a fine not exceeding $1,000 or 
+imprisonment not exceeding 90 days or both. 
+ 
+  (2) A person who violates any provision of subsection (b) of this section is 
+guilty of a misdemeanor and on conviction is subject to a fine not exceeding $10,000 or 
+imprisonment not exceeding 1 year or both. 
+ 
+3–217. 
+ 
+ (A) THE COMMISSIONER MAY ASSESS A CIVIL PENALTY AGAINST A PERSON 
+WHO: 
+ 
+  (1) VIOLATES § 3–216(A) OR (B) OF THIS SUBTITLE; OR 
+ 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 5 – 
+  (2) WILLFULLY OR REPEATEDLY EMPLOYS A MINOR IN VIOLATION OF 
+§ 3–213 OF THIS SUBTITLE. 
+ 
+ (B) (1) EXCEPT AS PROVIDED IN PARAGRAPH (2) OF THIS SUBSECTION, A 
+CIVIL PENALTY ASSESS ED UNDER SUBSECTION (A)(1) OF THIS SECTION MAY NOT 
+EXCEED: 
+ 
+   (I) BEFORE JULY 15, 2027, $16,035 FOR EACH VIOLATION; OR 
+ 
+   (II) BEGINNING JULY 15, 2027, THE AMOUNT SET BY TH E 
+COMMISSIONER UNDER SUBSECTION (C) OF THIS SECTION FOR EACH VIOLATION. 
+ 
+  (2) A CIVIL PENALTY ASSESSED UNDER S UBSECTION (A)(2) OF THIS 
+SECTION MAY NOT EXCEED: 
+ 
+   (I) BEFORE JULY 15, 2027, $72,876 FOR EACH VIOLATION; OR 
+ 
+   (II) BEGINNING JULY 15, 2027, THE AMOUNT SET BY TH E 
+COMMISSIONER UNDER SUBSECTION (C) OF THIS SECTION FOR EACH VIOLATION. 
+ 
+ (C) (1) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION , BEGINNING 
+JANUARY 1, 2027, AND EACH CALENDAR YE AR THEREAFTER, THE COMMISSIONER 
+SHALL INCREASE THE MAXIMUM PENALTIES IN EFFECT UNDER SUBSECTION (A) OF 
+THIS SECTION BY INCREASING EACH CIVIL PENALTY AMOUNT BY THE PERCENTAGE 
+INCREASE, IF ANY, IN THE CONSUMER PRICE INDEX FOR ALL URBAN CONSUMERS 
+OR A SUCCESSOR INDEX  PUBLISHED BY THE FED ERAL BUREAU OF LABOR 
+STATISTICS AS NECESSARY TO COMPLY WITH FEDERAL LAW. 
+ 
+  (2) THE ADJUSTMENT UNDER PARAGRAPH (1) OF THIS SU BSECTION 
+SHALL BE EFFECTIVE JULY 15 EACH YEAR. 
+ 
+ (D) A CIVIL PENALTY UNDER THIS SECTION SHALL B E PAID INTO THE 
+GENERAL FUND OF THE STATE. 
+ 
+4–406. 
+ 
+ (A) (1) IN THIS SECTION THE F OLLOWING WORDS HAVE THE MEANINGS 
+INDICATED. 
+ 
+  (2) “FEDERAL ACT” MEANS THE FEDERAL NATIONAL LABOR 
+RELATIONS ACT. 
+ 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 6 – 
+  (3) “LABOR ORGANIZATION” HAS THE MEANING STATED IN § 152 OF 
+THE FEDERAL ACT. 
+ 
+  (4) “SUPERVISOR” HAS THE MEANING STAT ED IN § 152 OF THE 
+FEDERAL ACT. 
+ 
+ (B) AN EMPLOYER IN THE STATE MAY NOT ALLOW T HE FORMATION OF AN 
+ORGANIZATION OR ENTITY IN THE WORKPLACE: 
+ 
+  (1) THAT IS INITIATED THROUGH ACTION OF THE EMPLOYER OR THE 
+EMPLOYEES OF THE EMPLOYER AND ESTABLISHED THROUGH MUTUAL CONSENT OF 
+THE EMPLOYER AND ANY NUMBER OF EMPLOYEES; 
+ 
+  (2) IN WHICH SUPERVISORS AND EMPLOYEE MEMBERS PARTICIPATE 
+TO ADDRESS OR NEGOTI ATE WORKING CONDITIO NS OF MUTUAL INTERES T, 
+INCLUDING THE EMPLOY EES’ QUALITY OF WORK , PRODUCTIVITY, EFFICIENCY, 
+COMPENSATION, BENEFITS, RECRUITMENT, RETENTION, GRIEVANCES, CHILD CARE, 
+SAFETY, HEALTH, OR ACCOMMODATION OF RELIGIOUS BELIEFS AND PRACTICES; 
+ 
+  (3)  THAT MAY BE DISSOLVED UNILATERALLY BY THE EMPLOYER; AND 
+ 
+  (4) THAT, THROUGH ANY FEDERAL ACTION OCCURRING ON OR AFTER 
+JANUARY 1, 2026, IS, IN WHOLE OR IN PART , EXPRESSLY EXEMPT FRO M OR 
+OTHERWISE NOT SUBJECT TO: 
+ 
+   (I) THE FEDERAL ACT; OR  
+ 
+   (II) THE JURISDICTION OF THE NATIONAL LABOR RELATIONS 
+BOARD. 
+ 
+ (C) THIS SECTION MAY NOT BE CONSTRUED TO PRECLUDE: 
+ 
+  (1) THE FORMATION OF A LABOR ORGANIZATION THAT IS SUBJECT TO 
+THE FEDERAL ACT AND THE JURISDICTION OF THE NATIONAL LABOR RELATIONS 
+BOARD; OR 
+ 
+  (2) CERTIFICATION AS AN EXCLUSIVE REPRESENTATIVE UNDER THE 
+FEDERAL ACT; OR 
+ 
+  (3) THE FORMATION OF A COMMITTEE OR GOVERNANCE STRUCTURE 
+REQUIRED FOR ACCREDI TATION OR DESIGNATIO N BY A STATE OR NATI ONAL 
+ORGANIZATION. 
+ 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 7 – 
+Article – State Personnel and Pensions 
+ 
+2–201. 
+ 
+ (A) Except as otherwise provided by law, an employee in the Judicial, Legislative, 
+or Executive Branch of State government is governed by the laws and personnel policies 
+and procedures applicable in that branch. 
+ 
+ (B) A UNIT IN THE EXECUTIVE BRANCH OF STATE GOVERNMENT MAY NOT 
+PETITION OR APPLY TO  THE FEDERAL GOVERNME NT FOR A WAIVER OF A NY 
+PROVISION OF THE FEDERAL FAIR LABOR STANDARDS ACT THAT IS APPLICABLE TO 
+THE UNIT, EVEN IF THE WAIVER IS OTHERWISE AUTHORIZED UNDER FEDERAL LAW. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That the Laws of Maryland read 
+as follows: 
+ 
+Article – State Government 
+ 
+22–101. 
+ 
+ (a) In this title the following words have the meanings indicated. 
+ 
+ (b) “Board” means the Public Employee Relations Board. 
+ 
+ (c) Unless specifically provided otherwise, “day” means a calendar day. 
+ 
+ (d) “Employee organization” means: 
+ 
+  (1) a labor organization in which public employees participate and that has 
+as one of its primary purposes representing public employees; OR 
+ 
+  (2) FOR PURPOSES OF SUBTITLE 2A OF THIS TITLE , A LABOR 
+ORGANIZATION IN WHICH PRIVATE EMPLOYEES PARTICIPATE AND THAT HAS AS ONE 
+OF ITS PRIMARY PURPOSES REPRESENTING PRIVATE EMPLOYEES. 
+ 
+ (e) “Exclusive representative” means an employee organization that has been 
+certified by the Board as an exclusive representative FOR PUBLIC EMPLOYEES  under 
+Subtitle 4 of this title OR FOR PRIVATE EMPLO YEES UNDER SUBTITLE 2A OF THIS 
+TITLE. 
+ 
+ (f) “Interested employee organization” means: 
+ 
+  (1) an employee organization already representing employees in a 
+bargaining unit; or 
+ 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 8 – 
+  (2) a petitioner who has met the showing of interest requirement under § 
+22–402 of this title. 
+ 
+ (g) “Lockout” means action taken by a public employer to: 
+ 
+  (1) interrupt or prevent the continuity of the employees’ usual work for the 
+purpose and with the intent of coercing the employees into relinquishing rights guaranteed 
+by this title; or 
+ 
+  (2) bring economic pressure on employees for the purpose of securing the 
+agreement of their executive representative to collective bargaining agreement terms. 
+ 
+ (h) “PRIVATE EMPLOYEE” MEANS AN INDIVIDUAL WHO: 
+ 
+  (1) IS SUBJECT TO THE FEDERAL NATIONAL LABOR RELATIONS ACT; 
+OR 
+ 
+  (2) WOULD HAVE BEEN SUBJECT TO THE FEDERAL NATIONAL LABOR 
+RELATIONS ACT AS IT EXISTED ON JANUARY 1, 2025. 
+ 
+ (I) “Public employee” means an individual who holds a position by appointment 
+or employment in the service of a public empl oyer with collective bargaining rights under 
+Title 3 of the State Personnel and Pensions Article or Title 6, Subtitle 4 or 5 or Title 16, 
+Subtitle 7 of the Education Article. 
+ 
+ [(i)] (J) “Public employer” means: 
+ 
+  (1) the State, including any unit, department, or instrumentality of the 
+State; 
+ 
+  (2) a community college listed under § 16 –702(b) of the Education Article; 
+and 
+ 
+  (3) a county board of education or the Baltimore City Board of School 
+Commissioners. 
+ 
+ [(j)] (K) (1) “Showing of interest form ” means a written statement from a 
+public employee who wishes to be represented by a petitioning employee organization for 
+the purpose of collective bargaining. 
+ 
+  (2) “Showing of interest form” includes: 
+ 
+   (i) a union authorization card; or 
+ 
+   (ii) a union membership card. 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 9 – 
+ 
+ [(k)] (L) (1) “Strike” means any concerted action to impede the full and 
+proper performance of employment duties in order to induce, influence, coerce, or enforce 
+demands for a change in wages, hours, terms, or other conditions of employment. 
+ 
+  (2) “Strike” includes a total or partial: 
+ 
+   (i) refusal or failure to report to work; 
+ 
+   (ii) refusal or failure to perform employment duties; 
+ 
+   (iii) withdrawal from work; 
+ 
+   (iv) work stoppage; or 
+ 
+   (v) work slowdown. 
+ 
+SUBTITLE 2A. PRIVATE EMPLOYEES. 
+ 
+22–2A–01. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANINGS 
+INDICATED. 
+ 
+ (B) “CHARGING PARTY ” MEANS THE PARTY ALLE GING THAT AN UNFAIR 
+LABOR PRACTICE HAS OCCURRED. 
+ 
+ (C) “FEDERAL ACT” MEANS THE FEDERAL NATIONAL LABOR RELATIONS 
+ACT. 
+ 
+ (D) “NLRB” MEANS THE NATIONAL LABOR RELATIONS BOARD. 
+ 
+ (E) “RESPONDENT” MEANS THE PARTY THAT  ALLEGEDLY COMMITTED AN 
+UNFAIR LABOR PRACTICE. 
+ 
+22–2A–02. 
+ 
+ THIS SUBTITLE: 
+ 
+  (1) APPLIES ONLY TO PRIVATE EMPLOYEES AND THE EMPLOYERS OF 
+PRIVATE EMPLOYEES; AND 
+ 
+  (2) MAY NOT BE CONSTRUED  TO AFFECT THE RIGHTS  OF PRIVATE 
+EMPLOYEES UNDER ANY OTHER FEDERAL OR STATE LAW. 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 10 – 
+ 
+22–2A–03. 
+ 
+ (A) (1) THIS SUBTITLE SHALL B E CONSTRUED LIBERALL Y TO ENSURE 
+THAT ALL PRIVATE EMP LOYEES IN THE STATE CAN EFFECTIVELY  EXERCISE THE 
+FUNDAMENTAL RIGHT TO FULL FREEDOM OF ASSO CIATION, SELF–ORGANIZATION, 
+AND DESIGNATION OF R EPRESENTATIVES OF TH EIR OWN CHOOSING , FREE FROM 
+RETALIATION OR INTIMIDATION BY THEIR EMPLOYERS. 
+ 
+  (2) PRIVATE EMPLOYEES IN THE STATE HAVE THE RIGHT: 
+ 
+   (I) TO ENGAGE  IN COLLECTIVE ACTION  AND TO ORGANIZE , 
+FORM, JOIN, OR ASSIST EMPLOYEE ORGANIZATIONS; AND 
+ 
+   (II) WHEN PRIVATE EMPLOYE ES CHOOSE TO DO SO 
+COLLECTIVELY THROUGH  SELECTED OR DESIGNAT ED BARGAINING 
+REPRESENTATIVES, TO ENGAGE IN EFFECTI VE AND EXPEDITIOUS C OLLECTIVE 
+BARGAINING THAT RESU LTS IN A COLLECTIVE BARGAINING AGREEMENT  
+ADDRESSING THE PRIVATE EMPLOYEES’ TERMS AND CONDITIONS OF EMPLOYMENT. 
+ 
+  (3) THE STATE OR A POLITICAL SUBDIVISION OF THE STATE MAY 
+NOT, DIRECTLY OR INDIRECT LY, DENY, BURDEN, OR ABRIDGE THE RIG HTS 
+DESCRIBED UNDER PARA GRAPH (2) OF THIS SUBSECTION U NLESS NECESSARY TO 
+SERVE A COMPELLING STATE INTEREST ACHIEV ED BY THE LEAST REST RICTIVE 
+MEANS. 
+ 
+ (B) A PRIVATE EMPLOYEE MAY  PETITION THE BOARD TO PROTECT AND 
+ENFORCE THE RIGHTS DESCRIBED IN SUBSECTION (A)(2) OF THIS SECTION IF: 
+ 
+  (1) THE PRIVATE EMPLOYEE: 
+ 
+   (I) IS EMPLOYED IN A POSITION THAT LOSES COVERAGE UNDER 
+THE FEDERAL ACT BECAUSE THE FEDERAL ACT IS ENTIRELY REPEALED OR 
+NARROWED OR ITS ENFORCEMENT IS ENJOINED IN A CASE INVOLVING THE PRIVATE 
+EMPLOYEE RENDERED ENTIRELY NULL AND VOID; AND 
+ 
+   (II) IS NOT COVERED UNDER  THE FEDERAL RAILWAY LABOR 
+ACT; OR 
+ 
+  (2) SUBJECT TO SUBSECTION (C) OF THIS SECTION, THE NLRB HAS 
+EXPRESSLY OR IMPLIEDLY CEDED JURISDICTION TO THE STATES. 
+ 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 11 – 
+ (C) (1) THIS SUBSECTION APPLIES ONLY WITH RESPECT TO CASES THAT: 
+ 
+   (I) WERE PENDING BEFORE THE NLRB AS OF JUNE 1, 2026; OR 
+ 
+   (II) ARE FILED WITH THE NLRB ON OR AFTER JUNE 1, 2026. 
+ 
+  (2) THE NLRB SHALL BE DEEMED TO HAVE CEDED JURISDICTION TO 
+THE STATES IF: 
+ 
+   (I) FOR CASES WHERE A  CERTIFICATION OF THE  RESULTS OF 
+AN ELECTION, INCLUDING A CERTIFICATION OF A REPRESENTATIVE, IS IN DISPUTE, 
+A REGIONAL DIRECTOR OR AN ADMINISTRATIVE  LAW JUDGE HAS ISSUED  A 
+DECISION, OR WHERE CHALLENGES OR OBJECTIONS TO A R EPRESENTATIVE 
+ELECTION ARE PENDING BEFORE THE NLRB, THE NLRB: 
+ 
+    1. LACKS A QUORUM; 
+ 
+    2. HAS LOST ITS INDEPEN DENCE DUE TO THE U.S. 
+SUPREME COURT FINDING NLRB MEMBERS ARE UNLAWFULLY PROTECTED FROM 
+REMOVAL BY THE PRESIDENT OF THE UNITED STATES; OR 
+ 
+    3. IS FACING A CONSTITU TIONAL CHAL LENGE 
+REGARDING THE STRUCT URE AND AUTHORITY OF  THE NLRB AND, AS A RESULT , 
+THE CONTINUED PROCES SING OF A CASE BEFOR E THE NLRB IS ENJOINED BY A 
+COURT; 
+ 
+   (II) FOR CASES WHERE NO C ERTIFICATION, COMPLAINT, OR 
+DECISION HAS BEEN ISSUED, WHEN THERE IS A PROCESSING DELAY THAT RESULTS 
+IN THE PRIVATE EMPLOYEE’S CASE REMAINING PENDING: 
+ 
+    1. BEFORE A REGIONAL DI RECTOR OF THE NLRB FOR 
+MORE THAN 6 MONTHS WITHOUT ISSUANCE OF A COMPLAINT OR CERTIFICATION; OR 
+ 
+    2. FOR MORE THAN 6 MONTHS AFTER A COMPLAINT HAS 
+BEEN ISS UED WITHOUT THE SUBS EQUENT ISSUANCE OF A  DECISION BY AN 
+ADMINISTRATIVE LAW J UDGE OR , WITH RESPECT TO CERT IFICATION, WITHOUT 
+ISSUANCE OF A DECISION BY THE NLRB; 
+ 
+   (III) FOR CASES WHERE A CE RTIFICATION OF THE R ESULTS OF 
+AN ELECTION , INCLUDING A CERTIFIC ATION OF A REPRESENTATI VE, OR OTHER 
+REVIEWABLE ORDER HAS  BEEN ISSUED BY A REG IONAL DIRECTOR OF TH E NLRB 
+OR AN ADMINISTRATIVE LAW JUDGE, WHEN THERE IS A PROC ESSING DELAY THAT 
+RESULTS IN FAILURE BY THE NLRB TO: 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 12 – 
+ 
+    1. ACCEPT OR DECLINE REVIEW; OR  
+ 
+    2. GRANT SPECIAL PERMISSION  TO APPEAL FOR MORE 
+THAN 6 MONTHS FOLLOWING THE  FILING OF A REQUEST FOR REVIEW OR FOR 
+SPECIAL PERMISSION TO APPEAL; OR 
+ 
+   (IV) FOR CASES ON REVIEW OR EXCEPTION BEFORE THE NLRB, 
+WHEN THERE IS A PROC ESSING DELAY THAT RE SULTS IN THE CASE REMAINING 
+PENDING FOR MORE THAN 12 MONTHS WITHOUT ISSUANCE OF A FINAL DECISION. 
+ 
+ (D) IF THE BOARD DETERMINES THAT  ANY OF THE CONDITION S UNDER 
+SUBSECTION (C)(2) OF THIS SECTION NO LONGER APPLY, THE BOARD SHALL RETAIN 
+JURISDICTION OVER PE NDING MATTERS UNLES S ORDERED BY A COURT  OF 
+COMPETENT JURISDICTI ON TO CEDE JURISDICT ION TO THE FEDERAL 
+GOVERNMENT. 
+ 
+ (E) (C) (1) A PRIVATE EMPLOYEE MAY  PETITION THE BOARD UNDER 
+THIS SECTION TO: 
+ 
+   (I) PROCESS ANY REPRESEN TATION PETITION PREV IOUSLY 
+FILED WITH THE NLRB; 
+ 
+   (II) SUBJECT TO PARAGRAPH  (2) OF THIS SUBSECTION , 
+PROMPTLY CERTIFY AN EMPLOYEE ORGANIZATIO N AS AN EXCLUSIVE 
+REPRESENTATIVE IN AC CORDANCE WITH SUBSEC TION (G)(1)(II)1 (E)(1)(II)1 OF 
+THIS SECTION; OR 
+ 
+   (III) DECIDE AN UNFAIR LABOR PRACTICE CASE ARISING UNDER 
+THE FEDERAL ACT. 
+ 
+  (2) ANY EXISTING TERMS AN D CONDITIONS OF EMPL OYMENT 
+NEGOTIATED BETWEEN A  CERTIFIED EXCLUSIVE REPRESENTATIVE AND A N 
+EMPLOYER SHALL REMAIN IN FULL FORCE AND EFFECT DURING THE BA RGAINING 
+FOLLOWING CERTIFICATION. 
+ 
+ (F) (D) (1) TO PURSUE R ELIEF FROM THE BOARD UNDER THIS 
+SECTION, A PRIVATE EMPLOYEE O R THE PRIVATE EMPLOY EE’S REPRESENTATIVE 
+SHALL FILE WITH THE BOARD: 
+ 
+   (I) THE CHARGING PARTY’S NAME, ADDRESS, E–MAIL ADDRESS, 
+AND TELEPHONE NUMBER; 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 13 – 
+ 
+   (II) THE RESPONDENT ’S NAME , ADDRESS, E–MAIL ADDRESS , 
+AND TELEPHONE NUMBER; 
+ 
+   (III) WHERE APPLICABLE, THE ORIGINAL CHARGE OR PETITION 
+FILED WITH THE NLRB ALONG WITH ALL SUPPO RTING DOCUMENTATION AND 
+EVIDENCE THAT WAS SUBMITTED TO THE NLRB; AND 
+ 
+   (IV) ALL CORRESPONDENCE , COMMUNICATIONS, OR OTHER 
+COVERED MATERIALS RECEIVED BY THE CHARGING PARTY, OR OTHERWISE IN THE 
+CHARGING PARTY ’S POSSESSION , FROM THE NLRB REGARDING THE ORIGIN AL 
+CHARGE OR PETITION FILED WITH THE NLRB. 
+ 
+  (2) THE DOCUMENTATION AND  EVIDENCE FILED WITH THE BOARD 
+UNDER PARAGRAPH (1) OF THIS SUBSECTION MA Y NOT BE SERVED ON T HE 
+RESPONDENT. 
+ 
+  (3) THE SUPPORTING DOCUME NTATION AND EVIDENCE  SUBMITTED 
+TO THE BOARD UNDER PARAGRAPH (1) OF THIS SUBSECTION SHALL BE MAINTAINED 
+CONFIDENTIALLY AS PA RT OF THE BOARD’S INVESTIGATORY FILE  AND IS NOT 
+SUBJECT TO PUBLIC INSPECTION UNDER THE PUBLIC INFORMATION ACT. 
+ 
+ (G) (E) (1) TO CARRY OUT THIS SECTION, THE BOARD MAY: 
+ 
+   (I) CONDUCT ELECTIONS TO  DETERMINE WHETHER A 
+MAJORITY OF PRIVATE EMPLOYEES IN AN APPR OPRIATE BARGAINING U NIT HAVE 
+SELECTED AN EXCLUSIV E REPRESENTATIVE FOR P URPOSES OF COLLECTIV E 
+BARGAINING; 
+ 
+   (II) SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION: 
+ 
+    1. PROMPTLY CERTIFY AN EXCLUSIVE BARGAINING  
+REPRESENTATIVE BY DE TERMINING WHETHER A MAJORITY OF PRIVATE 
+EMPLOYEES IN AN APPROPRIATE BARGAINING UNIT HAVE SELECTED AN EXCLUSIVE 
+REPRESENTATIVE FOR PURPOSES OF COLLECTIVE BARGAINING; AND  
+ 
+    2. ORDER THAT AN EMPLOY ER BARGAIN WITH THAT  
+EXCLUSIVE BARGAINING REPRESENTATIVE; 
+ 
+   (III) ORDER THAT AN EMPLOY ER BARGAIN WITH AN E XCLUSIVE 
+BARGAINING REPRESEN TATIVE AND OTHERWISE  DECIDE UNFAIR LABOR 
+PRACTICES; 
+ 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 14 – 
+   (IV) ORDER THAT AN EMPLOY ER SUBMIT TO BINDING  
+ARBITRATION TO ASSIS T THE PARTIES IN FIN ALIZING NEGOTIATIONS  FOR A 
+COLLECTIVE BARGAINING AGREEMENT IF: 
+ 
+    1. THE NLRB OR THE BOARD HAS CERTIFIED A N 
+EXCLUSIVE BARGAINING REPRESENTATIVE; OR 
+ 
+    2. AN EMPLOYER HAS VOLU NTARILY RECOGNIZED T HE 
+EXCLUSIVE BARGAINING REPRESENTATIVE OF A GROUP OF PRIVATE EMP LOYEES 
+AND MORE THAN 6 MONTHS HAVE PASSED WITHOUT THE PARTIES AGREEING ON AND 
+EXECUTING A COLLECTIVE BARGAINING AGREEMENT; 
+ 
+   (V) ORDER ANY APPROPRIAT E REMEDY , INCLUDING 
+INJUNCTIVE RELIEF AN D CIVIL PENALTIES UN DER § 22–2A–04(A) OF THIS 
+SUBTITLE, NECESSARY TO EFFECTUATE THIS SECTION, INCLUDING IF AN EMPLOYER 
+REFUSES TO COMPLY WITH AN ORDER UNDER THIS SECTION; OR 
+ 
+   (VI) OTHERWISE DECIDE ALL EGATIONS OF UNFAIR L ABOR 
+PRACTICES. 
+ 
+  (2) (I) SELECTION OF AN EXCLU SIVE REPRESENTATIVE FOR 
+PURPOSES OF PARAGRAPH (1)(II)1 OF THIS SUBSECTION M AY BE DEMONSTRATED 
+THROUGH: 
+ 
+    1. A PREVIOUS CERTIFICA TION BY ANOTHER STAT E OR 
+FEDERAL AGENCY; 
+ 
+    2. AN ELECTION; 
+ 
+    3. A WRITTEN DESIGNATION; OR  
+ 
+    4. ANOTHER PROCESS RECO GNIZED BY THE BOARD OR 
+THE NLRB AT THE TIME THE SELECTION IS MADE. 
+ 
+   (II) A PENDING OBJECTION OR VOTER ELIGIBILITY CHALLENGE 
+IN AN ELECTION PREVIOUSLY PENDING WITH THE NLRB MAY BE RESOLVED BY THE 
+BOARD IN THE EXERCISE  OF AUTHORITY UNDER P ARAGRAPH (1)(II) OF THIS 
+SUBSECTION. 
+ 
+ (H) (F) TO RESOLVE A MATTER B ROUGHT BEFORE THE BOARD UNDER 
+THIS SECTION, THE BOARD: 
+ 
+
+ WES MOORE, Governor Ch. 167 
+ 
+– 15 – 
+  (1) MAY RELY ON ITS OWN PRIOR DECISIONS OR PRECEDENT UNDER 
+THE FEDERAL ACT; AND 
+ 
+  (2) SHALL EXERCISE THE A UTHORITY UNDER ITEM (1) OF THIS 
+SUBSECTION IN A MANN ER THAT MOST EXPANSI VELY EFFECTUATES THE  RIGHTS 
+ESTABLISHED UNDER THIS SECTION. 
+ 
+22–2A–04. 
+ 
+ (A) IF THE BOARD FINDS THAT AN E MPLOYER COMMITT ED AN UNFAIR 
+LABOR PRACTICE UNDER  THE FEDERAL ACT, THE BOARD MAY ASSESS A CI VIL 
+PENALTY NOT EXCEEDING $1,000 FOR EACH PRIVATE EMPLOYEE WITH RESPECT TO 
+WHOM THE VIOLATION OCCURRED. 
+ 
+ (B) CIVIL PENALTIES ASSESSED UNDER SUBSECTION (A) OF THIS SECTION 
+SHALL BE DISTRIBUTED TO A SPECIAL FUND TO BE USED ONLY FOR THE BOARD TO 
+CARRY OUT THE REQUIREMENTS OF THIS SECTION. 
+ 
+ (C) AN ORDER BY THE BOARD UNDER THIS SECT ION IS SUBJECT TO 
+JUDICIAL REVIEW BY T HE CIRCUIT COURT ON PETITION OF ANY PART Y TO THE 
+BOARD’S DECISION. 
+ 
+Article – State Personnel and Pensions 
+ 
+2–201. 
+ 
+ (A) Except as otherwise provided by law, an employee in the Judicial, Legislative, 
+or Executive Branch of State government is governed by the laws and personnel policies 
+and procedures applicable in that branch. 
+ 
+ (B) A UNIT IN THE EXECUTIVE BRANCH OF STATE GOVERNMENT MAY NOT 
+PETITION OR APPLY TO  THE FEDERAL GOVERNME NT FOR A WAIVER OF A NY 
+PROVISION OF THE FEDERAL FAIR LABOR STANDARDS ACT THAT IS APPLICABLE TO 
+THE UNIT, EVEN IF THE WAIVER IS OTHERWISE AUTHORIZED UNDER FEDERAL LAW. 
+ 
+ SECTION 3. AND BE IT FURTHER ENACTED, That: 
+ 
+ (a) Section 2 of this Act is contingent on: 
+ 
+  (1) the federal National Labor Relations Act being entirely repealed or 
+rendered entirely null and void; or 
+ 
+
+Ch. 167 2026 LAWS OF MARYLAND  
+ 
+– 16 – 
+  (2) the National Labor Relations Board expressly ceding jurisdiction to the 
+State regarding any employer, employees, trade, industry, or labor dispute covered under 
+the federal National Labor Relations Act. 
+ 
+ (b) (1) The Maryland Department of Labor shall monitor action by the federal 
+government to determine whether the contingency described under subsection (a) of this 
+section is met. 
+ 
+  (2) If the Maryland Department of Labor determines the contingency 
+described under subsection (a) of this section is met, the Secretary of Labor shall notify the 
+Department of Legislative Services within 30 days after the determination is made. 
+ 
+ (c) If the Department of Legislative Services receives notice from the Maryland 
+Department of Labor as described under subsection (b)(2) of this sec tion, Section 2 of this 
+Act shall take effect on the date the notice is received by the Department of Legislative 
+Services. 
+ 
+ SECTION 2. 4. AND BE IT FURTHER ENACTED, That, subject to Section 3 of this 
+Act, this Act shall take effect June 1, 2026. 
+ 
+Approved by the Governor, April 28, 2026.
