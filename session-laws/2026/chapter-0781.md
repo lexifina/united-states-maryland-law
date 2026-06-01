@@ -1,0 +1,76 @@
+# Legislation - HB0591
+
+WES MOORE, Governor Ch. 781 
+ 
+– 1 – 
+Chapter 781 
+(House Bill 591) 
+ 
+AN ACT concerning 
+ 
+Wicomico County – Highway Pedestrian Safety Act 
+ 
+FOR the purpose of prohibiting a person in Wicomico County from standing in a roadway, 
+shoulder, median divide, or intersection determined by the county or a municipal 
+corporation in the county in certain manners to be inherently dangerous; prohibiting 
+a p olice officer from issuing a citation for a violation of this Act unless certain 
+conditions are met; and generally relating to prohibiting standing in inherently 
+dangerous roadways, shoulders, median dividers, or intersections in Wicomico 
+County. 
+ 
+BY adding to 
+ Article – Transportation 
+Section 21–507.1 
+ Annotated Code of Maryland 
+ (2020 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Transportation 
+ 
+21–507.1. 
+ 
+ (A) THIS SECTION APPLIES ONLY IN WICOMICO COUNTY. 
+ 
+ (B) IN THIS SECTION , “INHERENTLY DANGEROUS ” MEANS POSING A 
+SERIOUS RISK OF INJURY TO A PEDESTRIAN, A DRIVER OR PASSENGER IN A VEHICLE, 
+OR OTHER PERSONS THA T CANNOT BE MITIGATE D WITH THE EXERCISE OF  
+ORDINARY CARE. 
+ 
+ (C) (1) A SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION, A PERSON 
+MAY NOT STAND IN A R OADWAY, SHOULDER, MEDIAN DIVIDER, OR INTERSECTION 
+DETERMINED BY THE CO UNTY OR A MUNICIPAL CORPORATION IN THE C OUNTY TO 
+BE INHERENTLY DANGEROUS. 
+ 
+  (2) THE COUNTY OR A MUNIC IPAL CORPORATION IN THE COUNTY 
+SHALL MAKE A DETERMI NATION ON WHETHER A STATE ROADWAY , SHOULDER, 
+MEDIAN DIVIDER , OR INTERSECTION IS I NHERENTLY DANGEROUS IN 
+CONSULTATION WITH THE STATE HIGHWAY ADMINISTRATION. 
+
+Ch. 781 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+ (D) (1) A POLICE OFFICER MAY NOT ISSUE A CITATION FOR A VIOLATION 
+OF THIS SECTION UNLESS: 
+ 
+  (1) (I) THE INHERENTLY DANGERO US ROADWAY , SHOULDER, 
+MEDIAN DIVIDER, OR INTERSECTION HAS APPROPRIATE SIGNS INSTALLED BY THE 
+COUNTY OR MUNICIPAL CORPORATION THAT NOTIFY THE PUBL IC THAT A PERSON 
+MAY NOT STAND IN VIOLATION OF THIS SECTION; AND 
+ 
+  (2) (II) THE SIGNS ARE INSTALLED IN ACCORDA NCE WITH THE 
+MANUAL AND SPECIFICA TIONS FOR A UNIFORM SYSTEM OF TRAFFIC CO NTROL 
+DEVICES ADOPTED BY THE STATE HIGHWAY ADMINISTRATION UNDER § 25–104 OF 
+THIS ARTICLE. 
+ 
+  (2) ON A STATE HIGHWAY , THE COUNTY OR A MUNI CIPAL 
+CORPORATION IN THE C OUNTY MAY INSTALL TH E SIGNS REQUIRED UND ER 
+PARAGRAPH (1) OF THIS SUBSECTION O NLY WITH THE APPROVA L OF THE STATE 
+HIGHWAY ADMINISTRATION. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect June 
+1, 2026. 
+ 
+Approved by the Governor, May 26, 2026.
