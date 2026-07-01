@@ -1,0 +1,75 @@
+# Legislation - HB0754
+
+WES MOORE, Governor Ch. 820 
+ 
+– 1 – 
+Chapter 820 
+(House Bill 754) 
+ 
+AN ACT concerning 
+ 
+Wicomico County – Alcoholic Beverages – Class B (Golf Course) License –  
+Hours of Sale 
+ 
+FOR the purpose of altering the hours during which a holder of a Class B beer, wine, and 
+liquor (golf course) license in Wicomico County may sell alcoholic beverages ; and 
+generally relating to alcoholic beverages licenses in Wicomico County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 32–102 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 32–1003 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages and Cannabis 
+ 
+32–102. 
+ 
+ This title applies only in Wicomico County. 
+ 
+32–1003. 
+ 
+ (a) There is a Class B beer, wine, and liquor (golf course) license. 
+ 
+ (b) The Board of License Commissioners may issue the license for the use of a golf 
+course or organization that: 
+ 
+  (1) is open to the public; 
+ 
+  (2) is operated for profit; 
+ 
+  (3) owns real estate in the county; and 
+ 
+
+Ch. 820 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (4) has a golf course with a minimum of 18 holes. 
+ 
+ (c) (1) The license holder may sell beer, wine, and liquor for consumption on 
+the land and in the buildings, including the clubhouse, used for golfing purposes. 
+ 
+  (2) A patron need not be seated to be served. 
+ 
+ (d) A holder of the license may sell beer, wine, and liquor: 
+ 
+  (1) on Monday through Saturday, from [10 a.m. ] 7 A.M. to 2 a.m. the 
+following day; and 
+ 
+  (2) on Sunday, from [10 a.m.] 7 A.M. to midnight. 
+ 
+ (e) The annual license fee is $2,200. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+Approved by the Governor, May 26, 2026.
