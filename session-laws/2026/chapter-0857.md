@@ -1,0 +1,69 @@
+# Legislation - SB0399
+
+WES MOORE, Governor Ch. 857 
+ 
+– 1 – 
+Chapter 857 
+(Senate Bill 399) 
+ 
+AN ACT concerning 
+ 
+Anne Arundel County – Alcoholic Beverages Licenses – Class C Per Diem 
+License Fees 
+ 
+FOR the purpose of altering the license fee structure for Class C per diem beer, beer and 
+wine, and beer , wine, and liquor licenses issued by the Board of License 
+Commissioners for Anne Arundel County; and generally relating to alcohol ic 
+beverages licenses in Anne Arundel County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 11–102 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 11–1311 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages and Cannabis 
+ 
+11–102. 
+ 
+ This title applies only in Anne Arundel County. 
+ 
+11–1311. 
+ 
+ (a) [The] FOR AN EVENT WITH AN ESTIMATED ATTENDANCE OF FEWER 
+THAN 500 INDIVIDUALS: 
+ 
+  (1) THE fee for a Class C per diem beer license and a Class C per diem beer 
+and wine license is $25 per day[.]; AND 
+ 
+ [(b)] (2) [The] THE fee for a Class C per diem beer, wine, and liquor license is 
+$50 per day. 
+ 
+
+Ch. 857 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+ (B) FOR AN EVENT WITH AN ESTIMATED ATTENDANCE OF 500 OR MORE  
+INDIVIDUALS: 
+ 
+  (1) THE FEE FOR A CLASS C PER DIEM BEER LICENSE AND A CLASS C 
+PER DIEM BEER AND WI NE LICENSE IS $25 PER POINT OF SALE LOCATION THAT 
+SERVES ALCOHOL AT THE EVENT PER DAY; AND 
+ 
+  (2) THE FEE FOR A CLASS C PER DIEM BEER , WINE, AND LIQUOR 
+LICENSE IS $50 PER POINT OF SALE LO CATION THAT SERVES A LCOHOL AT THE 
+EVENT PER DAY. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+Approved by the Governor, May 26, 2026.
