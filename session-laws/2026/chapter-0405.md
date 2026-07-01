@@ -1,0 +1,30 @@
+# Legislation - HB0732
+
+WES MOORE, Governor Ch. 405 
+ 
+– 1 – 
+Chapter 405 
+(House Bill 732) 
+ 
+AN ACT concerning 
+ 
+Baltimore County Code of Public Local Laws – 2025 Edition – Legalization 
+ 
+FOR the purpose of legalizing the 2025 Edition of the Baltimore County Code of Public 
+Local Laws and any supplement to the extent to which that code or supplement 
+contains laws enacted by the General Assembly; and generally relating to the 2025 
+Edition of the Baltimore County Code of Public Local Laws. 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the 2025 Edition of the Baltimore County Code of Public Local Laws and any 
+supplement to the 2025 Edition of the Baltimore County Code of Public Local Laws, to the 
+extent to which that code or supplement contains laws enacted by the General Assembly of 
+Maryland, is legalized. The 2025 Edition of the Baltimore County Code of Public Local Laws 
+and any supplement shall be deemed and taken in all the courts of the State and by all 
+public officials of the State and its political subdivisions to be evidence of the law enacted 
+by the General Assembly contained in the code or a supplement to it. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+Approved by the Governor, May 12, 2026.
