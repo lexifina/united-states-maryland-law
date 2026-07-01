@@ -1,0 +1,66 @@
+# Legislation - HB0583
+
+WES MOORE, Governor Ch. 837 
+ 
+– 1 – 
+Chapter 837 
+(House Bill 583) 
+ 
+AN ACT concerning 
+ 
+Prince George’s County – Alcoholic Beverages – Notice of Issuance of Class C 
+Per Diem Beer, Wine, and Liquor License 
+ 
+PG 319–26 
+ 
+FOR the purpose of updating the name of a certain office to which the Board of License 
+Commissioners for Prince George’s County must provide notice when issuing a Class 
+C per diem  beer, wine, and liquor license ; and generally relating to alcoholic 
+beverages licenses in Prince George’s County.  
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 26–102 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+Section 26–1311 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages and Cannabis 
+ 
+26–102.  
+ 
+ This title applies only in Prince George’s County. 
+ 
+26–1311.  
+ 
+ (a) When the Board issues a Class C per diem beer, wine, and liquor license, the 
+Board shall provide notice of the event for which the license is issued to: 
+ 
+  (1) the County Police Chief; 
+ 
+  (2) the County Fire Chief; 
+ 
+
+Ch. 837 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+  (3) the director of the [County Department of Environmental Resources ] 
+DEPARTMENT OF PERMITTING, INSPECTIONS, AND ENFORCEMENT; and 
+ 
+  (4) if applicable, the chief administrative officer of the municipality in 
+which the event is to be held. 
+ 
+ (b) The notice shall include the time, place, and expected size of the event. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+Approved by the Governor, May 26, 2026.
