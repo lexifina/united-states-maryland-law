@@ -1,0 +1,101 @@
+# Legislation - HB0443
+
+WES MOORE, Governor Ch. 838 
+ 
+– 1 – 
+Chapter 838 
+(House Bill 443) 
+ 
+AN ACT concerning 
+ 
+Prince George’s County – Alcoholic Beverages – Class B–SEC (Small Event 
+Center) License 
+ 
+PG 312–26 
+ 
+FOR the purpose of establishing a Class B–SEC (small event center) beer, wine, and liquor 
+license in Prince George’s County; authorizing the Board of License Commissioners 
+for Prince George’s County to issue the license for use in certain small event centers 
+in the county; limiting the number of Class B–SEC licenses that the Board may issue 
+per license year and per State legislative district; and generally relating to alcoholic 
+beverages licenses in Prince George’s County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+ Section 26–102 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY adding to 
+ Article – Alcoholic Beverages and Cannabis 
+Section 26–1013.1 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages and Cannabis 
+ 
+26–102.  
+ 
+ This title applies only in Prince George’s County. 
+ 
+26–1013.1. 
+ 
+ (A) IN THIS SECTION , “SMALL EVENT CENTER ” MEANS A VENUE THAT 
+OPERATES ON A PER –EVENT BASIS OR ON A LIMITED SCHEDULE AND  DOES NOT 
+MAINTAIN STANDARD DAILY HOURS OF OPERATION.  
+ 
+
+Ch. 838 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+ (B) THERE IS A CLASS B–SEC (SMALL EVENT CENTER ) BEER, WINE, AND 
+LIQUOR LICENSE. 
+ 
+ (C) THE BOARD MAY ISSUE THE L ICENSE FOR USE IN A SMALL EVENT 
+CENTER THAT HAS KITCHEN AND DINING FACILITIES TO ACCOMMODATE BETWEEN 
+75 AND 125 110 INDIVIDUALS, INCLUSIVE. 
+ 
+ (D) THE LICENSE AUTHORIZES THE LICENSE HOLDER TO SELL BEER, WINE, 
+AND LIQUOR FOR O N–PREMISES CONSUMPTION  TO INDIVIDUALS ATTEN DING AN 
+EVENT AT THE SMALL EVENT CENTER DESCRIBED IN THE LICENSE. 
+ 
+ (E) THE BOARD MAY NOT ISSUE MORE THAN: 
+ 
+  (1) 24 LICENSES IN A LICENSE YEAR; OR 
+ 
+  (2) 3 LICENSES TO APPLY IN  EACH STATE LEGISLATIVE DISTRICT IN 
+THE COUNTY AT ANY ONE TIME. 
+ 
+ (F) THE SMALL EVENT CENTER SHALL HAVE: 
+ 
+  (1) FOR A SMALL EVENT CE NTER APPROVED FOR OR  UNDER 
+CONSTRUCTION, A MINIMUM CAPITAL IN VESTMENT, NOT INCLUDING THE CO ST OF 
+LAND, BUILDINGS, OR LEASING, OF $500,000 $350,000 FOR SMALL EVENT CENTER 
+DINING FACILITIES AND KITCHEN EQUIPMENT; AND 
+ 
+  (2) FOR A SMALL EVENT CE NTER THAT IS OPEN TO  THE PUBLIC FOR 
+EVENTS, A MINIMUM APPRAISED VALUE, NOT INCLUDING THE CO ST OF LAND , 
+BUILDINGS, OR LEASING , OF $350,000 FOR SMALL EVENT CENT ER DINING 
+FACILITIES AND KITCHEN EQUIPMENT; AND 
+ 
+  (3) FOOD AVAILABLE DURIN G THE HOURS OF OPERA TION FOR AN 
+EVENT. 
+ 
+ (G) THE LICENSE HOLDER MAY SELL BEER, WINE, AND LIQUOR DURING THE 
+HOURS AND DAYS AS SE T OUT FOR A CLASS B BEER, WINE, AND LIQUOR LICENSE 
+UNDER § 26–2004 OF THIS TITLE, SUBJECT TO COUNTY USE AND OCCUPANCY LAWS 
+FOR HOURS OF OPERATION. 
+ 
+ (H) THE ANNUAL LICENSE FEE IS $3,500. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+
+ WES MOORE, Governor Ch. 838 
+ 
+– 3 – 
+Approved by the Governor, May 26, 2026.
