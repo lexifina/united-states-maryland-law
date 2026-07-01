@@ -1,0 +1,224 @@
+# Legislation - SB0825
+
+WES MOORE, Governor Ch. 446 
+ 
+– 1 – 
+Chapter 446 
+(Senate Bill 825) 
+ 
+AN ACT concerning 
+ 
+Public Safety – Critical Infrastructure Protection 
+ 
+FOR the purpose of establishing the Critical Infrastructure Protection Branch  in the 
+Maryland Coordination and Analysis Center; requiring the Department of 
+Emergency Management, in consultation with the Center, to take certain action in 
+response to an attack on the State’s critical infrastructure; requiring the Department 
+of Information Technology to allow the owner or operator of critical infrastructure to 
+become a member of the Maryland Information Sharing and Analysis Center and 
+provide certain cybersecurity reporting standards to the owner or operator; and 
+generally relating to critical infrastructure protection. 
+ 
+BY adding to 
+ Article – Public Safety 
+Section 14–1401 through 14–1404 to be under the new subtitle “Subtitle 14. Critical 
+Infrastructure”  
+ Annotated Code of Maryland 
+ (2022 Replacement Volume and 2025 Supplement) 
+ 
+Preamble 
+ 
+ WHEREAS, It is the government’s responsibility to plan and provide for public 
+safety, protection of public and private institutions and infrastructure, and continuity of 
+governance; and 
+ 
+ WHEREAS, Critical infrastructure forms the backbone of Ma ryland’s economy, 
+public safety, and quality of life and any disruption to these systems poses a direct threat 
+to the health, safety, and welfare of Maryland residents and visitors; and 
+ 
+ WHEREAS, Effective protection of critical infrastructure requires co ordinated 
+planning, information sharing, and preparedness among State and local governments, 
+private sector owners and operators, federal partners, and regional stakeholders to identify 
+vulnerabilities, mitigate risks, and respond rapidly to emerging threats; and 
+ 
+ WHEREAS, Maryland’s proximity to the nation’s capital, its many points of entry 
+into the United States, and the multitude of high –profile targets in the  
+Washington–Baltimore region require homeland security to be a top priority of the 
+Governor; now, therefore,  
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+
+Ch. 446 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+Article – Public Safety 
+ 
+SUBTITLE 14. CRITICAL INFRASTRUCTURE. 
+ 
+14–1401. 
+ 
+ (A) IN THIS SUBTITLE THE FOLLOWING WORDS HAVE  THE MEANIN GS 
+INDICATED. 
+ 
+ (B) “BRANCH” MEANS THE CRITICAL INFRASTRUCTURE PROTECTION 
+BRANCH.  
+ 
+ (C) “CENTER” MEANS THE MARYLAND COORDINATION AND ANALYSIS 
+CENTER.  
+ 
+ (D) (1) “CRITICAL INFRASTRUCTU RE” MEANS ASSETS , SYSTEMS, AND 
+NETWORKS, WHETHER PHYSICAL OR VIRTUAL, CONSIDERED BY THE U.S. 
+DEPARTMENT OF HOMELAND SECURITY TO BE SO VIT AL TO THE UNITED STATES 
+THAT THEIR INCAPACIT ATION OR DESTRUCTION  WOULD HAVE A DEBILIT ATING 
+EFFECT ON ONE OR MORE OF THE FOLLOWING: 
+ 
+   (I) SECURITY; 
+ 
+   (II) NATIONAL ECONOMIC SECURITY; 
+ 
+   (III) NATIONAL PUBLIC HEALTH; OR 
+ 
+   (IV) SAFETY. 
+ 
+  (2) “CRITICAL INFRASTRUCTU RE” INCLUDES A HOSPITAL OR 
+HEALTH CARE FACILITY. 
+ 
+ (E) “EXECUTIVE DIRECTOR” MEANS THE EXECUTIVE DIRECTOR OF THE 
+MARYLAND COORDINATION AND ANALYSIS CENTER.  
+ 
+14–1402. 
+ 
+ THERE IS  A CRITICAL INFRASTRUCTURE PROTECTION BRANCH IN THE 
+MARYLAND COORDINATION AND ANALYSIS CENTER.  
+ 
+14–1403. 
+ 
+ (A) THE EXECUTIVE DIRECTOR SHALL APPOIN T A CHIEF CRITICAL 
+
+ WES MOORE, Governor Ch. 446 
+ 
+– 3 – 
+INFRASTRUCTURE OFFICER FOR THE BRANCH. 
+ 
+ (B) THE CHIEF CRITICAL INFRASTRUCTURE OFFICER SHALL: 
+ 
+  (1) ADMINISTER AND OPERATE THE BRANCH, IN ACCORDANCE WITH 
+THIS SUBTITLE;  
+ 
+  (2) IMPLEMENT THE PROVISIONS OF THIS SUBTITLE; 
+ 
+  (3) DIRECT CRITICAL INFRASTRUCTURE SECURITY EFFORTS ACROSS 
+THE STATE; 
+ 
+  (4) COORDINATE WITH: 
+ 
+   (I) THE DIRECTOR OF T HE GOVERNOR’S OFFICE OF 
+HOMELAND SECURITY; 
+ 
+   (II) CRITICAL INFRASTRUCTURE INDUSTRY, LOCAL, AND 
+FEDERAL COUNTERPART ORGANIZATIONS; AND 
+ 
+   (III) THE DEPARTMENT OF INFORMATION TECHNOLOGY;  
+ 
+   (IV) THE NATIONAL GUARD; AND 
+ 
+   (V) OTHER KEY STAKEHOLDE RS IDENTIFIED BY THE  CHIEF 
+CRITICAL INFRASTRUCTURE OFFICER; AND  
+ 
+  (5) (I) ENGAGE WITH CRITICAL INFRASTRUCTURE PROVIDERS ON 
+VOLUNTARY CYBER AND PHYSICAL ASSESSMENTS; AND  
+ 
+   (II) PROVIDE CRITICAL INF RASTRUCTURE PROVIDER S WITH 
+BEST PRACTICES FOR SECURITY AND THE RESULTS OF V OLUNTARY ASSESSMENTS; 
+AND 
+ 
+  (6) ADVISE THE GOVERNOR AND THE DIRECTOR OF THE 
+GOVERNOR’S OFFICE OF HOMELAND SECURITY ON CRITICAL INFRASTRUCTURE 
+SECURITY ISSUES. 
+ 
+14–1404. 
+ 
+ (A) THE BRANCH SHALL:  
+ 
+  (1) IDENTIFY CURRENT AND  POTENTIAL THREATS TO  THE STATE’S 
+
+Ch. 446 2026 LAWS OF MARYLAND  
+ 
+– 4 – 
+CRITICAL INFRASTRUCTURE;  
+ 
+  (2) PRIORITIZE THE STATE’S CRITICAL INFRASTRUCTURE ASSETS BY:  
+ 
+   (I) IN COORDINATION WITH  THE DEPARTMENT OF 
+INFORMATION TECHNOLOGY, THE OFFICE OF SECURITY MANAGEMENT, AND THE 
+PUBLIC SERVICE COMMISSION, DETERMINING THE THREAT LEVEL TO THE STATE’S 
+CRITICAL INFRASTRUCTURE, FOCUSING ON FOREIGN ACTORS, DOMESTIC ACTORS, 
+AND INSIDER THREATS;  
+ 
+   (II) DETERMINING THE IMPA CTS TO THE STATE’S CRITICAL 
+INFRASTRUCTURE IN THE CASE OF A CYBERSECURITY OR PHYSICAL ATTACK; 
+ 
+   (III) UNDERSTANDING THE EFFECT THAT THE COMPRO MISE OF 
+ONE ASPECT OF CRITIC AL INFRASTRUCTURE MA Y HAVE ON ANOTHER AS PECT OF 
+CRITICAL INFRASTRUCTURE;  
+ 
+   (IV) ENGAGING AND COORDIN ATING WITH CRITICAL 
+INFRASTRUCTURE SECTOR LEADERS, MILITARY LEADERS, AND OTHER RELEVANT 
+STAKEHOLDERS;  
+ 
+   (V) IDENTIFYING THE STATE’S CRITICAL INFRASTRU CTURE 
+OPERATIONAL TECHNOLOGY SYSTEMS; AND 
+ 
+   (VI) STRENGTHENING SUPPORTING THE STATE’S CRITICAL 
+INFRASTRUCTURE PRIORITY ASSETS BY: 
+ 
+    1. CONNECTING PRIORITY ASSETS TO RESOURCES FOR 
+CONDUCTING INTEGRATE D ASSESSMENTS OF THE  STATE’S CRITICAL 
+INFRASTRUCTURE TO DE TECT AND DOCUMENT VU LNERABILITIES AND 
+OPERATIONAL DEPENDENCIES;  
+ 
+    2. SUPPORTING IDENTIFYING TECHNICA L AND GRANT 
+OPPORTUNITIES TO SUPPORT REMEDIATION OF IDENTIFIED VULNERABILITIES; AND 
+ 
+    3. ASSISTING IN THE COM PLETION OF VULNERABI LITY 
+REMEDIATION; AND ESTABLISHING MECHANISMS TO SUPPORT SHARE D LEARNING 
+AND BEST PRACTICES BETWEEN DIFFERENT CRITICAL INFRASTRUCTURE ASSETS.  
+ 
+    4. IMPLEMENTING OPERATIONA L TECHNOLOGY 
+ARCHITECTURE MONITORING THROUGH THE MARYLAND INFORMATION SHARING 
+AND ANALYSIS CENTER. 
+
+ WES MOORE, Governor Ch. 446 
+ 
+– 5 – 
+ 
+ (B) THE DEPARTMENT OF EMERGENCY MANAGEMENT, IN CONSULTATION 
+WITH THE CENTER, SHALL COORDINATE CON SEQUENCE MANAGEMENT EFFORTS 
+AND RESPOND TO CASCADING IMPACTS OF  AN ATTACK ON THE STATE’S CRITICAL 
+INFRASTRUCTURE, IN ACCORDANCE WITH THIS TITLE. 
+ 
+ (C) THE DEPARTMENT OF INFORMATION TECHNOLOGY, IN CONSULTATION 
+WITH THE CENTER, SHALL: 
+ 
+  (1) ALLOW THE OWNER OR O PERATOR OF CRITICAL 
+INFRASTRUCTURE TO BE COME A MEMBER OF THE  MARYLAND INFORMATION 
+SHARING AND ANALYSIS CENTER; AND 
+ 
+  (2) PROVIDE UP–TO–DATE CYBERSECURITY REPORTING STANDARDS 
+TO AN OWNER OR OPERATOR OF CRITICAL INFRASTRUCTURE; AND  
+ 
+  (3) DIRECT CRITICAL INFR ASTRUCTURE CYBERSECU RITY EFFORTS 
+ACROSS THE UNITS OF STATE GOVERNMENT. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That it is the intent of the General 
+Assembly that nothing in this Act shall be interpreted to supersede, abrogate, modify, limit, 
+or otherwise affect any cybersecurity regulation, requirement, or authority that is currently 
+in effect and that applies to critical infrastructure entities that are under federal, State, or 
+sector–specific regulatory frameworks.. 
+ 
+ SECTION 2. 3. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+July 1, 2026. 
+ 
+Approved by the Governor, May 12, 2026.
