@@ -1,0 +1,60 @@
+# Legislation - SB0974
+
+WES MOORE, Governor Ch. 833 
+ 
+– 1 – 
+Chapter 833 
+(Senate Bill 974) 
+ 
+AN ACT concerning 
+ 
+Caroline County – Alcoholic Beverages – Inspector 
+ 
+FOR the purpose of specifying that the inspector for the Board of License Commissioners 
+for Caroline County is the county codes administrator or an individual the Board 
+appoints as inspector; and generally relating to alcoholic beverages in Caroline 
+County. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+ Section 15–102 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Alcoholic Beverages and Cannabis 
+ Section 15–206 
+ Annotated Code of Maryland 
+ (2024 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Alcoholic Beverages and Cannabis 
+ 
+15–102. 
+ 
+ This title applies only in Caroline County. 
+ 
+15–206. 
+ 
+ (a) [The county codes administrator is the inspector for the Board. ] THE 
+INSPECTOR FOR THE BOARD IS: 
+ 
+  (1) THE COUNTY CODES ADMINISTRATOR; OR 
+ 
+  (2) AN INDIVIDUAL THE BOARD APPOINTS AS INSPECTOR. 
+ 
+ (b) The Board shall specify the duties of the inspector, including the 
+administration and enforcement of the alcoholic beverages laws of the county. 
+ 
+
+Ch. 833 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+ (c) The salary of the inspector shall be as provided in the county budget. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect July 
+1, 2026. 
+ 
+Approved by the Governor, May 26, 2026.
