@@ -1,0 +1,76 @@
+# Legislation - HB0668
+
+WES MOORE, Governor Ch. 587 
+ 
+– 1 – 
+Chapter 587 
+(House Bill 668) 
+ 
+AN ACT concerning 
+ 
+St. Mary’s County – Prohibition on Standing in Inherently Dangerous Highway 
+ 
+FOR the purpose of prohibiting a person in St. Mary’s County from standing in a roadway, 
+a shoulder, a median divide, or an intersection determined by the county or a 
+municipal corporation in the county in certain manners to be inherently dangerous; 
+prohibiting a police officer from issuing a citation for a violation of this Act unless 
+certain conditions are met; and generally relating to prohibiting standing in 
+inherently dangerous roadways, shoulders, median divides, or intersections in St. 
+Mary’s County. 
+ 
+BY adding to 
+ Article – Transportation 
+Section 21–507.1 
+ Annotated Code of Maryland 
+ (2020 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Transportation 
+ 
+21–507.1. 
+ 
+ (A) THIS SECTION APPLIES ONLY IN ST. MARY’S COUNTY. 
+ 
+ (B) IN THIS SECTION , “INHERENTLY DANGEROUS ” MEANS POSING A 
+SERIOUS RISK OF INJURY TO A PEDESTRIAN, A DRIVER OR PASSENGER IN A VEHICLE, 
+OR OTHER PERSONS THA T CANNOT BE MITIGAT ED WITH THE EXERCISE  OF 
+ORDINARY CARE. 
+ 
+ (C) (1) A SUBJECT TO PARAGRAPH (2) OF THIS SUBSECTION, A PERSON 
+MAY NOT STAND IN A R OADWAY, A SHOULDER , A MEDIAN DIVIDER , OR AN 
+INTERSECTION DETERMINED BY THE COUNTY OR  A MUNICIPAL CORPORAT ION IN 
+THE COUNTY TO BE INHERENTLY DANGEROUS. 
+ 
+  (2) THE COUNTY OR A MUNIC IPAL CORPORATION IN THE COUNTY 
+SHALL MAKE A DETERMI NATION ON WHETHER A STATE ROADWAY , SHOULDER, 
+MEDIAN DIVIDER , OR INTERSECTION IS I NHERENTLY DANGEROUS IN 
+CONSULTATION WITH THE STATE HIGHWAY ADMINISTRATION. 
+
+Ch. 587 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+ 
+ (D) (1) A POLICE OFFICER MAY NOT ISSUE A CITATION FOR A VIOLATION 
+OF THIS SECTION UNLESS: 
+ 
+  (1) (I) THE INHERENTLY DANGER OUS ROADWAY , SHOULDER, 
+MEDIAN DIVIDER, OR INTERSECTION HAS APPROPRIATE SIGNS INSTALLED BY THE 
+COUNTY OR MUNICIPAL CORPORATION THAT NOTIFY THE PUBLIC THAT  A PERSON 
+MAY NOT STAND IN VIOLATION OF THIS SECTION; AND 
+ 
+  (2) (II) THE SIGNS ARE INSTALL ED IN ACCORDANCE WIT H THE 
+MANUAL AND SPECIFICA TIONS FOR A UNIFORM SYSTEM OF TRAFFIC CO NTROL 
+DEVICES ADOPTED BY THE STATE HIGHWAY ADMINISTRATION UNDER § 25–104 OF 
+THIS ARTICLE. 
+ 
+  (2) ON A STATE HIGHWAY , THE COUNTY OR A MUNI CIPAL 
+CORPORATION IN THE C OUNTY MAY INSTALL TH E SIGNS REQUIRED UND ER 
+PARAGRAPH (1) OF THIS SUBSECTION O NLY WITH THE APPROVA L OF THE STATE 
+HIGHWAY ADMINISTRATION. 
+ 
+ SECTION 2. AND  BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2026. 
+ 
+Approved by the Governor, May 12, 2026.
