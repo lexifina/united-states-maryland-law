@@ -1,0 +1,189 @@
+# Legislation - HB0227
+
+WES MOORE, Governor Ch. 77 
+ 
+– 1 – 
+Chapter 77 
+(House Bill 227) 
+ 
+AN ACT concerning 
+ 
+Maryland Environmental Service – Authorizations and Requirements – 
+Alterations 
+ 
+FOR the purpose of expanding the authority of the Treasurer of the Maryland 
+Environmental Service to delegate certain functions to the Deputy Treasurer of the 
+Service; increasing the threshold amount for estimated contract costs under which 
+the Service may use the small procurement process; altering the p rocess for 
+providing notice of the establishment or adjustment of certain rates charged for 
+Service projects, products, or services; and generally relating to the Maryland 
+Environmental Service. 
+ 
+BY repealing and reenacting, without amendments, 
+ Article – Natural Resources 
+Section 3–103(a) and (b)(1) 
+ Annotated Code of Maryland 
+ (2023 Replacement Volume and 2025 Supplement) 
+ 
+BY repealing and reenacting, with amendments, 
+ Article – Natural Resources 
+ Section 3–103(e) and (g)(3) and 3–108(a)(4) 
+ Annotated Code of Maryland 
+ (2023 Replacement Volume and 2025 Supplement) 
+ 
+ SECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND, 
+That the Laws of Maryland read as follows: 
+ 
+Article – Natural Resources 
+ 
+3–103. 
+ 
+ (a) (1) There is a body politic and corporate known as the “Maryland 
+Environmental Service”. 
+ 
+  (2) The Service is an instrumentality of the State and a public corporation 
+by that name, style, and title, and the exercise by the Service of the powers conferred by 
+this subtitle is the performance of an essential governmental function of the State. 
+ 
+ (b) (1) There are four officers of the Service: 
+ 
+   (i) An Executive Director; 
+ 
+
+Ch. 77 2026 LAWS OF MARYLAND  
+ 
+– 2 – 
+   (ii) A Deputy Director; 
+ 
+   (iii) A Secretary; and 
+ 
+   (iv) A Treasurer. 
+ 
+ (e) (1) (i) The Treasurer shall: 
+ 
+    1. Develop and maintain a detailed and accurate accounting 
+system for all financial transactions of the Service; and 
+ 
+    2. Perform other duties relating to the financial affairs of the 
+Service as required by law or by a directive of the Board. 
+ 
+   (ii) Unless any money of the Service is otherwise held by or payable 
+to a trustee appointed pursuant to a resolution authorizing the issuance of bonds or notes 
+or under a trust agreement securing the bonds or notes, the Treasurer shall: 
+ 
+    1. Receive money of the Service until otherwise prescribed by 
+law; and 
+ 
+    2. Deposit the money as soon as it is received to the credit of 
+the Service in any financial institution in which the State Treasurer is authorized to deposit 
+State funds. 
+ 
+   (iii) The Treasurer shall disburse money for the purposes of the 
+Service according to law, only upon the Treasurer’s warrant. 
+ 
+   (iv) The Treasurer shall make arrangements for the payment of the 
+interest on and principal of the Service debt. 
+ 
+   (v) Upon entering the performance of official duties, the Treasurer 
+shall be covered by a surety bond or an insurance policy of the type and in the amount of 
+coverage determined by the State Treasurer under § 5–108 of the State Government Article. 
+ 
+  (2) (i) With the approval of the Board, the Treasurer may authorize an 
+employee of the Service to serve as Deputy Treasurer and to [disburse money for the 
+purposes of the Service as provided by law, and] PERFORM ANY OF THE FUNCTIONS SET 
+FORTH UNDER PARAGRAPH (1) OF THIS SUBSECTION, subject to restrictions and other 
+conditions that the Treasurer establishes. 
+ 
+   (ii) The Deputy Treasurer shall be covered by a surety bond or an 
+insurance policy of the type and in the amount of coverage determined by the State 
+Treasurer under § 5–108 of the State Government Article. 
+ 
+
+ WES MOORE, Governor Ch. 77 
+ 
+– 3 – 
+ (g) (3) (i) Except as otherwise provided in this paragraph, all 
+procurements by the Service for materials, equipment, services, or supplies performed or 
+furnished in connection with the planning, development, design, equipping, constructi on, 
+or operation of any project owned or controlled by the Service, shall be awarded in 
+accordance with rules and regulations adopted pursuant to the Administrative Procedure 
+Act. 
+ 
+   (ii) The Service may procure materials, equipment, services, or 
+supplies by utilizing: 
+ 
+    1. Competitive sealed bids; 
+ 
+    2. Competitive sealed proposals; 
+ 
+    3. Sole source procurement; 
+ 
+    4. Intergovernmental cooperative purchasing agreements; 
+ 
+    5. A small procurement process, if the procurement is 
+estimated by the Service to result in an expenditure of [$25,000] $50,000 or less; 
+ 
+    6. An emergency procurement process, if the procurement is 
+necessary to avoid or to mitigate serious damage to public health, safety, or welfare; or 
+ 
+    7. Pay–for–success contracting under § 13 –228 of the State 
+Finance and Procurement Article. 
+ 
+3–108. 
+ 
+ (a) (4) (i) [Before] AT LEAST 60 DAYS BEFORE establishing or adjusting 
+charges in a service district, the Service shall [publish notice] NOTIFY THE RESIDENTS 
+OF THE SERVICE DISTRICT BY: 
+ 
+    1. SUBJECT TO SUBPARAGRA PH (II) OF THIS 
+PARAGRAPH, PUBLISHING NOTICE of the proposed charges, at least once a week for 2 
+weeks, in at least one newspaper of general circulation in the municipality in which the 
+service district is located and hold a public hearing on the proposed charges; AND 
+ 
+    2. USING ONE OR MORE OF THE FOLLOWING METHODS: 
+ 
+    A. POSTING THE PROPOSED CHARGES ON THE 
+HOMEPAGE OF THE SERVICE WEBSITE FOR AT LEAST 2 CONSECUTIVE WEEKS; 
+ 
+    B. IF THE SERVICE DISTRICT IS ALREADY ESTABLISHED 
+AND THERE IS A PROPO SED ADJUSTMENT TO CH ARGES IN THE SERVICE  DISTRICT, 
+
+Ch. 77 2026 LAWS OF MARYLAND  
+ 
+– 4 – 
+SENDING AN E –MAIL OR A TEXT NOTIF ICATION OF THE PROPO SED CHARGES AT 
+LEAST ONCE A WEEK FO R 2 CONSECUTIVE WEEKS TO ALL AFFECTED RATEPAYERS 
+WHO HAVE PROVIDED CONTACT INFORMATION; OR 
+ 
+    C. PROVIDING NOTICE OF T HE PROPOSED CHARGES BY 
+MAIL THROUGH THE UNITED STATES POSTAL SERVICE TO EACH AFFEC TED 
+PROPERTY OWNER AND PHYSICAL ADDRESS AFFECTED. 
+ 
+   (ii) The published notice [shall be at least 1/4 page in size, and use 
+at least 18 point type. The notice may not be placed with legal notices or classified 
+advertisements. The headline of the notice shall be in bold print, with all letters capitalized. 
+The text of the notice, other than the headline, shall be in upper and lower case letters ] 
+UNDER SUBPARAGRAPH (I)1 OF THIS PARAGRAPH SHALL: 
+ 
+    1. BE PLACED WITH LEGAL NOTICES; 
+ 
+    2. HAVE THE HEADLINE OF THE NOTICE IN BOLD PRINT, 
+WITH ALL LETTERS CAPITALIZED; AND 
+ 
+    3. HAVE THE TEXT OF THE NOTICE, OTHER THAN THE 
+HEADLINE, IN UPPER AND LOWER CASE LETTERS. 
+ 
+   (iii) The charges shall become effective on the date set by the Service. 
+The Service may, by resolution of the Board, provide that the charges are chargeable 
+against all or part of the lots or parcels of land in the service district and constitute a first 
+lien on such property. The resolution may establish reasonable times and methods of 
+collection of the charges, which may be levied and collected by the Service and have the 
+same priority and rights and bear the same interest and penaltie s and in every respect be 
+treated the same as taxes of the State. The charges may be levied and collected 
+notwithstanding the absence of a contract between the Service and the municipality, 
+person, or property against whom the charge is imposed. 
+ 
+ SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect 
+October 1, 2026. 
+ 
+Approved by the Governor, April 14, 2026.
