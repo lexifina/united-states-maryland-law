@@ -1,0 +1,567 @@
+# COMAR 30.08.11 - Chapter 11 Designated Primary Stroke Center Standards
+
+Code of Maryland Regulations
+
+## Chapter 11 Designated Primary Stroke Center Standards
+
+### Administrative History
+
+Effective date: June 5, 2006 (33:11 Md. R. 952)
+
+Regulation .06B amended effective June 4, 2007 (34:11 Md. R. 973)
+
+——————
+
+Chapter revised effective July 1, 2021 (48:9 Md. R. 360)
+
+Regulation .01 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .01B amended effective July 21, 2025 (52:14 Md. R. 714)
+
+Regulation .02D amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .03 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .04 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .05 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .06A amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .07B amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .08 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .09 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .10 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .11B amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .13C amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .14A , C, E amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .15 repealed effective October 18, 2021 (48:21 Md. R. 892)
+
+### Authority
+
+Education Article, §13-509, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Designated Primary Stroke Center.
+
+A designated primary stroke center hospital shall:
+
+A. Be licensed as an acute care hospital by the hospital licensing authority in the jurisdiction in which it is located;
+
+B. Be a hospital accredited by an organization that has been granted deeming authority by the Centers for Medicare & Medicaid Services and approved by the Maryland Department of Health to accredit hospitals in the State;
+
+C. If located in Maryland, be a base station approved under COMAR 30.03.06 ;
+
+D. Provide assessment and management of the stroke patient consistent with the most current American Heart Association/American Stroke Association consensus based clinical practice guidelines to meet the needs of the patient;
+
+E. Have a stroke center medical director;
+
+F. Have a 1.0 full-time equivalent (FTE) dedicated stroke center nurse coordinator;
+
+G. Have sufficient personnel and resources needed to facilitate healthcare data management and concurrent review of quality metrics and program objectives;
+
+H. Meet the requirements of Regulations .02 — .14 of this chapter;
+
+I. Satisfy the MIEMSS requirements for designation as a primary stroke center; and
+
+J. Meet the requirements for a site review in COMAR 30.08.02.06 , which may be satisfied by completing either:
+
+(1) An on-site review by MIEMSS; or
+
+(2) A site survey as part of The Joint Commission Disease Specific Care Certification Program for certification as a primary stroke center if the hospital:
+
+(a) Authorizes The Joint Commission to provide MIEMSS with survey findings, certification reports, and other information related to The Joint Commission;
+
+(b) Allows MIEMSS to participate in the accreditation and certification site surveys; and
+
+(c) Provides MIEMSS any additional information required to determine it has satisfied the requirements for designation under this chapter.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Organization.
+
+The hospital's board of directors, administrators, and medical and nursing staffs shall demonstrate commitment to the hospital's designation as a primary stroke center by:
+
+A. A board of directors' resolution stating that the hospital agrees to meet the standards of this chapter for designation as a primary stroke center;
+
+B. An organizational chart showing key stroke center personnel including the stroke center medical director and stroke center nurse coordinator and their relationship within the hospital;
+
+C. Establishing mechanisms to guide and assure cooperative relationships with community and professional groups committed to increasing public awareness and improving acute stroke care;
+
+D. Maintaining documentation of stroke center leadership including:
+
+(1) An appointment letter for the stroke center medical director; and
+
+(2) Curricula vitae of core team personnel with training and expertise in cerebrovascular disease including:
+
+(a) Physicians;
+
+(b) A stroke center nurse coordinator; and
+
+(c) Other key health care personnel; and
+
+E. Maintaining bylaws, contracts, and budgets specific to acute stroke care, indicating the hospital's commitment to the financial, human, and physical resources necessary to support the hospital's designation as a primary stroke center.
+
+### Cross References
+
+30.08.11.01H
+
+---
+
+Code of Maryland Regulations
+
+## .03 Emergency Department.
+
+The hospital shall maintain an emergency department that:
+
+A. Has written documentation of the process used to notify the stroke team of a patient with an acute stroke; and
+
+B. Has sufficient emergency department clinical staff to meet the requirements of Regulation .05. of this chapter.
+
+---
+
+Code of Maryland Regulations
+
+## .04 Operating Room.
+
+The hospital shall have:
+
+A. Operating room neurosurgical services available at all times with appropriately trained support staff, and:
+
+(1) Necessary equipment and tools to aid in the care of acute stroke patients including equipment necessary for continuous hemodynamic monitoring; and
+
+(2) A written plan for neurosurgical procedures or evaluations to be performed within 2 hours of the determination they are clinically necessary which is approved by:
+
+(a) The neurosurgeons providing coverage; and
+
+(b) The stroke center medical director; or
+
+B. A written agreement with another hospital that:
+
+(1) Meets the requirements of this chapter;
+
+(2) Has operating room neurosurgical facilities that meet the requirements of this regulation; and
+
+(3) Is available to provide the required neurosurgical services to the patient.
+
+### Cross References
+
+30.08.17.07
+
+---
+
+Code of Maryland Regulations
+
+## .05 Stroke Team.
+
+A. The hospital shall establish one or more acute stroke teams that shall respond to the emergency department with coordinated services for the effective delivery of acute stroke treatment.
+
+B. Presence at Bedside.
+
+(1) A member of the emergency department clinical staff shall evaluate each patient with stroke-like symptoms within 10 minutes of the patient’s arrival at the emergency department.
+
+(2) At least one member of the acute stroke team shall be present at the patient's bedside to provide care and to treat an acute stroke patient within 15 minutes of notification.
+
+(3) The National Institutes of Health Stroke Scale (NIHSS) shall be used for the initial and serial assessment of patients with acute stroke. Clinicians performing an NIHSS will have documented training in the completion of the NIHSS.
+
+(4) Continuous neurological monitoring including frequent, documented serial assessments shall be performed on patients with acute stroke .
+
+C. The acute stroke team shall include at a minimum:
+
+(1) A physician with special competence in caring for the acute stroke patient who is Board certified or Board eligible in:
+
+(a) Neurology;
+
+(b) Critical care medicine;
+
+(c) Emergency medicine;
+
+(d) Family medicine; or
+
+(e) Internal medicine; and
+
+(2) At least one additional health care clinician with experience in caring for the acute stroke patient who may be:
+
+(a) An emergency physician;
+
+(b) A family medicine physician;
+
+(c) An internist;
+
+(d) A neurology resident or fellow;
+
+(e) A registered nurse;
+
+(f) A physician assistant; or
+
+(g) A nurse practitioner.
+
+D. If the physician who satisfies §C(1) of this regulation is not Board certified or Board eligible in neurology, a Board certified or Board eligible neurologist shall be available within 15 minutes for consultation under the terms of a written agreement by:
+
+(1) Telephone; or
+
+(2) Audio/visual communication.
+
+### Cross References
+
+30.08.17.06
+
+30.08.17.14
+
+30.08.18.03B
+
+---
+
+Code of Maryland Regulations
+
+## .06 Transfer of Stroke Patients in Need of Higher Level of Care.
+
+The hospital shall:
+
+A. Transfer the clinically appropriate stroke patient requiring a higher level of care after initial treatment and stabilization to a MIEMSS designated thrombectomy-capable primary stroke center or a MIEMSS designated comprehensive stroke center; and
+
+B. Maintain an agreement or agreements with a commercial ambulance service to:
+
+(1) Transfer stroke patients as clinically necessary;
+
+(2) Ensure the appropriate delivery of care during transport; and
+
+(3) Limit utilization of local emergency medical services (EMS) resources unless by pre-existing agreement.
+
+---
+
+Code of Maryland Regulations
+
+## .07 Stroke Unit.
+
+The hospital shall maintain a stroke unit that:
+
+A. Has designated beds for the care of acute stroke patients beyond the acute treatment period;
+
+B. Provides care to acute stroke patients through qualified clinical staff who meet the requirements in Regulation .10 of this chapter ;
+
+C. Develops a standardized process originating in clinical practice guidelines or evidence-based practice to deliver or facilitate the delivery of clinical care;
+
+D. Develops an individualized plan of care that is based on the patient’s assessed needs and reflects coordination of care with other programs as determined by patient comorbidities; and
+
+E. Maintains written documentation delineating the function of the stroke unit including:
+
+(1) Admission criteria;
+
+(2) Discharge criteria;
+
+(3) Acute stroke care protocols;
+
+(4) Interdisciplinary rounding;
+
+(5) Patient census;
+
+(6) Rehabilitation in the hospital;
+
+(7) Rehabilitation after discharge; and
+
+(8) Outcomes data.
+
+### Cross References
+
+30.08.17.05
+
+---
+
+Code of Maryland Regulations
+
+## .08 Laboratory/Diagnostic Services.
+
+The hospital shall have the ability at all times to perform laboratory and diagnostic services within 45 minutes of written order including, but not limited to:
+
+A. Complete blood count;
+
+B. Blood chemistries;
+
+C. Coagulation studies;
+
+D. Troponin;
+
+E. Electrocardiograms; and
+
+F. Chest radiographs.
+
+### Cross References
+
+30.08.17.10
+
+---
+
+Code of Maryland Regulations
+
+## .09 Neuroimaging Services.
+
+A. The hospital shall have the ability at all times, within 20 minutes of the patient’s arrival, to complete a brain CT scan:
+
+B. The hospital shall have the ability at all times, within 20 minutes of a written order to initiate:
+
+(1) CT Angiography; and
+
+(i) CT Perfusion; or
+
+(ii) Magnetic resonance imaging.
+
+C. The hospital shall have the ability at all times to have non-contrast CT images interpreted within 20 minutes of their completion by a physician experienced in interpreting CT studies.
+
+D. The hospital shall have the ability at all times to have the neuroimages referred to in this regulation interpreted within 30 minutes of their completion by a physician experienced in interpreting:
+
+(1) CT angiography;
+
+(2) CT Perfusion; and
+
+(3) Magnetic resonance imaging studies.
+
+E. The hospital shall:
+
+(1) Have the ability to upload emergent imaging scans into CRISP (Chesapeake Regional Information System for our Patients) to facilitate sharing of emergent imaging with the receiving center; and
+
+(2) Have the imaging ability to rapidly identify core, infarct versus penumbra.
+
+---
+
+Code of Maryland Regulations
+
+## .10 Qualifications of Stroke Center Director and Clinicians.
+
+A. The stroke center medical director shall be a physician with special competence in caring for acute stroke patients who is Board certified or Board eligible in:
+
+(1) Neurology;
+
+(2) Emergency medicine;
+
+(3) Neurosurgery;
+
+(4) Neuro interventional radiology; or
+
+(5) Internal medicine.
+
+B. The stroke center medical director’s qualifications shall include active engagement in the stroke Quality Improvement Council (QIC).
+
+C. The stroke center coordinator’s qualifications shall include active engagement in the stroke QIC.
+
+D. The stroke center shall provide the following training to non-physician staff:
+
+(1) Initial orientation, education, and training that is pertinent to the program-specific stroke policies and procedures and individual licensed practitioner’s roles and responsibilities on the stroke team;
+
+(2) Ongoing education and training activities that are pertinent to the licensed practitioner’s roles and responsibilities when:
+
+(a) Staff responsibilities change;
+
+(b) New or revised policies, procedures, or guidelines are implemented; or
+
+(c) Other critical changes as defined by the stroke center; and
+
+(3) Training for all staff in the hospital who interact with stroke patients about the recognition of clinical signs and symptoms that require timely notification according to hospital-specific policy and protocol.
+
+### Cross References
+
+30.08.11.07B
+
+30.08.17.11
+
+30.08.19.11
+
+---
+
+Code of Maryland Regulations
+
+## .11 Qualifications of Emergency Department Clinical Staff.
+
+A. Emergency department clinical staff shall participate in cerebrovascular disease educational activities at least two times a year if they:
+
+(1) Triage patients in the emergency department; or
+
+(2) Care for acute stroke patients.
+
+B. Emergency department clinical staff who triage patients in the emergency department or care for acute stroke patients shall be trained in:
+
+(1) The diagnosis of acute stroke;
+
+(2) Treatment of acute stroke; and
+
+(3) Use of clinically appropriate fibrinolytics and referral for endovascular therapy in acute ischemic stroke.
+
+### Cross References
+
+30.08.19.12
+
+---
+
+Code of Maryland Regulations
+
+## .12 Prevention/Public Education.
+
+A. Surviving acute stroke patients and their families shall receive instruction on:
+
+(1) Signs and symptoms of acute stroke, including the importance of activating EMS;
+
+(2) Effects and prognosis of acute stroke;
+
+(3) Potential complications of acute stroke;
+
+(4) Needs and rationales for treatment;
+
+(5) Patient compliance instructions for risk reduction of individual risk factors and secondary prevention programs; and
+
+(6) Post-stroke support services.
+
+B. The hospital shall support or participate, or both, in acute stroke educational activities developed for EMS personnel which are conducted at least once a year.
+
+C. The hospital shall conduct at least two times per year public education programs on:
+
+(1) Stroke prevention;
+
+(2) Recognition of signs and symptoms of acute stroke and the need to activate EMS;
+
+(3) Diagnosis of acute stroke; and
+
+(4) Treatment of acute stroke.
+
+### Cross References
+
+30.08.17.15
+
+30.08.19.13
+
+---
+
+Code of Maryland Regulations
+
+## .13 Policies, Protocols, Guidelines, and Agreements.
+
+The hospital shall develop and implement:
+
+A. A written policy which demonstrates that the hospital has established the stroke center to:
+
+(1) Monitor the care delivered to acute stroke patients;
+
+(2) Improve the quality of care delivered to acute stroke patients;
+
+(3) Move patients through the initial acute care phase of their hospital stay in a timely fashion; and
+
+(4) Ensure that all stroke patients will receive medical care commensurate with the hospital's designation as a primary stroke center;
+
+B. Written procedures for rapidly activating the stroke team to care for potentially eligible fibrinolytic and endovascular candidates within 15 minutes of notification; and
+
+C. Written care protocols for the treatment of acute stroke that:
+
+(1) Address:
+
+(a) Evaluation of each patient by a member of the emergency department clinical staff within 10 minutes of the patient's arrival at the hospital emergency department;
+
+(b) At least one member of the stroke team arriving at the acute stroke patient's bedside within 15 minutes of notification;
+
+(c) Ischemic stroke;
+
+(d) Hemorrhagic stroke;
+
+(e) Stabilization of vital functions;
+
+(f) Initial diagnostic tests;
+
+(g) The use of medications including fibrinolytics;
+
+(h) Care of the potential endovascular candidate;
+
+(i) Timely and safe patient transfer; and
+
+(j) The hospital's plan for updating the protocols at least annually;
+
+(2) Are maintained up-to-date in:
+
+(a) The emergency department;
+
+(b) The stroke unit;
+
+(c) The intensive care unit; and
+
+(d) All other locations where stroke care is provided.
+
+### Cross References
+
+30.08.17.16
+
+30.08.19.14
+
+---
+
+Code of Maryland Regulations
+
+## .14 Quality Management.
+
+A. The hospital shall participate, in a manner approved by the EMS Board, in a stroke registry that includes the data elements tracked by the Centers for Medicare and Medicaid Services and the American Heart Association/American Stroke Association Get With the Guidelines® — Stroke Registry, and enter the required data into the stroke registry within 45 days of the end of each quarter.
+
+B. The hospital shall authorize the stroke registry to provide the hospital's data to MIEMSS for health oversight activities in a manner approved by the EMS Board.
+
+C. Outcome Objectives.
+
+(1) The hospital shall establish at least 2 outcome objectives that are:
+
+(a) Time-specific;
+
+(b) Measurable;
+
+(c) Reflective of tracking and trending of performance measures and indicators; and
+
+(d) Reviewed in annual comparison studies.
+
+(2) The hospital shall monitor IV fibrinolytic complications, which include symptomatic intracerebral hemorrhage and serious life-threatening systemic bleeding.
+
+(3) The hospital shall monitor, track, and trend modified Rankin Scores (mRS) at premorbid, and at 90 days post-discharge for patients with stroke symptoms, a last-known-well-time within 24 hours, and diagnosis of acute ischemic stroke, regardless of intervention.
+
+(4) The hospital shall establish at least one stroke center quality assurance medical review committee which shall be a medical review committee under Health Occupations Article, §1-401, Annotated Code of Maryland , as a committee established in the Maryland Institute for Emergency Medical Services Systems which, at least three times a year:
+
+(a) Meets;
+
+(b) Reviews practice patterns; and
+
+(c) Modifies practice patterns as appropriate.
+
+(5) In cases where the administration of fibrinolytics is appropriate, the hospital shall administer fibrinolytics within 60 minutes from the time the patient arrives at the emergency department for greater than or equal to 50 percent of eligible patients.
+
+(6) The hospital shall demonstrate progress toward administering fibrinolytics within 60 minutes from the time the patient arrives at the emergency department for greater than or equal to 75 percent of eligible patients.
+
+(7) The hospital shall demonstrate progress toward demonstrating administering fibrinolytics within 45 minutes from the time the patient arrives at the emergency department for greater than or equal to 50 percent of eligible patients.
+
+D. The hospital shall incorporate into the hospital’s quality assurance process progress reports about:
+
+(1) Specific acute stroke treatment benchmarks;
+
+(2) Outcomes data on patients transferred for higher level of care; and
+
+(3) Stroke treatment quality improvement goals.
+
+E. The hospital shall provide MIEMSS with documentation about the quality management of the stroke program for review including, if appropriate:
+
+(1) Problem identification;
+
+(2) Problem analysis;
+
+(3) An action plan;
+
+(4) Implementation of the plan; and
+
+(5) Reevaluation of the plan.
+
+### Cross References
+
+30.08.11.01H
+
+30.08.17.17A
