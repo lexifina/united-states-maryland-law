@@ -1,0 +1,1387 @@
+# COMAR 30.08.05 - Chapter 05 Trauma Center Designation and Verification Standards
+
+Code of Maryland Regulations
+
+## Chapter 05 Trauma Center Designation and Verification Standards
+
+### Administrative History
+
+Effective date: March 24, 1997 (24:6 Md. R. 488)
+
+Regulation .03F amended effective June 4, 2007 (34:11 Md. R. 972)
+
+Regulation .13A amended effective July 1, 2002 (29:12 Md. R. 933)
+
+Regulation .13F amended as an emergency provision effective June 1, 2006 (33:15 Md. R. 1277); amended permanently effective October 23, 2006 (33:21 Md. R. 1679)
+
+Regulation .15A amended effective July 1, 2002 (29:12 Md. R. 933)
+
+Regulation .15B amended effective June 4, 2007 (34:11 Md. R. 972)
+
+Regulation .17A amended effective July 1, 2002 (29:12 Md. R. 933)
+
+Regulations .20 and .21 adopted as an emergency provision effective November 7, 1997 (24:25 Md. R. 1718); adopted permanently effective March 9, 1998 (25:5 Md. R. 371)
+
+Regulation .20 amended effective July 1, 2002 (29:12 Md. R. 933)
+
+Regulation .20D amended effective June 4, 2007 (34:11 Md. R. 972)
+
+——————
+
+Chapter revised effective July 1, 2018 (45:9 Md. R. 463)
+
+Regulation .03C amended effective July 21, 2025 (52:14 Md. R. 714)
+
+Regulation .13A, B amended effective April 17, 2023 (50:7 Md. R. 302)
+
+——————
+
+Chapter revised effective November 9, 2026 (53:22 Md. R. 1110)
+
+### Authority
+
+Education Article, §13-509, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Definitions.
+
+A. In this chapter, the following terms have the meanings indicated.
+
+B. Terms Defined.
+
+(1) “E” means the standard is essential.
+
+(2) “D” means the standard is desirable.
+
+(3) “NA” means the standard does not apply.
+
+### Cross References
+
+30.08.05.23C
+
+---
+
+Code of Maryland Regulations
+
+## .02 Types of Adult Trauma Centers.
+
+A. “PARC” is the Primary Adult Resource Center.
+
+B. “I” is a Level I trauma center.
+
+C. “II” is a Level II trauma center.
+
+D. “III” is a Level III trauma center.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Organization.
+
+ | PARC | I | II | III | 
+
+A. A hospital’s board of directors, administration, and medical and nursing staffs shall demonstrate commitment to the optimal care of injured patients by: |  |  |  |  | 
+
+(1) Formulating a board of directors’ resolution stating that: | E | E | E | E | 
+
+(a) The hospital agrees to meet the Trauma Center designation standards for the hospital’s specific level of designation; | E | E | E | E | 
+
+(b) The hospital has a commitment to the infrastructure and the financial, human, and physical resources necessary to support the hospital’s specific level of designation; and | E | E | E | E | 
+
+(c) The hospital has a commitment to the Quality Management (QM) process of the trauma patient; and | E | E | E | E | 
+
+(2) Establishing an identifiable program whose dedication to the care of the injured is shown in: |  |  |  |  | 
+
+(a) Its mission statement; | E | E | E | E | 
+
+(b) The configuration of its medical, administrative, and support staffs; | E | E | E | E | 
+
+(c) The configuration of its physical plant; | E | E | E | E | 
+
+(d) The demonstrated participation and involvement in state and regional trauma system planning, development, and operations required for all designated Trauma Centers; | E | E | E | E | 
+
+(e) Assurance that all trauma patients receive medical care commensurate with the level of the hospital’s designation; and | E | E | E | E | 
+
+(f) Commitment to the infrastructure and financial, human, and physical resources necessary to support the hospital’s level of trauma center designation through the hospital’s bylaws, contracts, and budget specific to the trauma program; | E | E | E | E | 
+
+B. A hospital shall be licensed by the Department of Health as an acute care hospital. | E | E | E | E | 
+
+C. A hospital shall be accredited by an organization that has been granted deeming authority by the Centers for Medicare & Medicaid Services, and approved by the Maryland Department of Health to accredit hospitals in the State. | E | E | E | E | 
+
+D. A hospital shall maintain current equipment and technology to support optimal trauma care for the level of the hospital’s Trauma Center designation. | E | E | E | E | 
+
+E. A hospital shall have a heliport or helipad positioned so there is a limited distance to the hospital at the closest safe location to minimize effects to patients. | E | E | E | E | 
+
+F. To administer the trauma program, a hospital shall have a trauma leadership team that includes: |  |  |  |  | 
+
+(1) A Trauma Medical Director (TMD) who: | E | E | E | E | 
+
+(a) Has administrative oversight for the trauma program; |  |  |  |  | 
+
+(b) With the Trauma Program Manager (TPM), has the authority and is empowered by the hospital’s governing body to lead the trauma program; |  |  |  |  | 
+
+(c) Has the authority and scope for administering all aspects of trauma care and is responsible for overall clinical coordination; |  |  |  |  | 
+
+(d) Is responsible for all trauma patients through the QM process; |  |  |  |  | 
+
+(e) Directs the Trauma QM Program and reports QM activity as directed by the institutional reporting structure; |  |  |  |  | 
+
+(f) Has a job description developed by the hospital to reflect the role and responsibilities as defined by COMAR; |  |  |  |  | 
+
+(g) Appears on the hospital’s organizational chart where the relationship between the medical director and other hospital services are depicted and delineated; and |  |  |  |  | 
+
+(h) Participates in regional and state education, QM, and injury prevention activities; |  |  |  |  | 
+
+(2) A full-time director of patient care services, who is a registered nurse, with direct authority for all nursing and ancillary trauma patient care services, operations, and the QM associated with these services; | E | NA | NA | NA | 
+
+(3) An in-house resource coordinator who is available 24 hours a day and is responsible for the timely coordination of trauma patient care resources, services, patient flow and throughput; | E | E | E | E | 
+
+(4) A TPM who is dedicated full-time to the management of the trauma program and in collaboration with the TMD and nursing management, has oversight for, monitors, and coordinates the components of the trauma program, including: | E | E | E | E | 
+
+(a) Patient care; |  |  |  |  | 
+
+(b) Clinician education; |  |  |  |  | 
+
+(c) Public education and prevention activities; |  |  |  |  | 
+
+(d) Program management; |  |  |  |  | 
+
+(e) The hospital’s participation in the Maryland State Trauma Registry; |  |  |  |  | 
+
+(f) QM for the trauma program; and |  |  |  |  | 
+
+(g) Obtaining 16 hours of  trauma-related CE per year and over a 2-year period  half of the CE hours shall be obtained outside the hospital and be recognized by a national accrediting body. |  |  |  |  | 
+
+G. The Trauma Center shall have one or more committees that provide expert input to the hospital’s management of trauma program issues that shall: |  |  |  |  | 
+
+(1) Under the leadership of the TMD and TPM or designee, provide trauma multidisciplinary peer review  and include representatives from general surgery, to address clinical care issues; | E | E | E | E | 
+
+(2) Conduct trauma multidisciplinary peer review that  includes Orthopedic surgery, Emergency Medicine, Critical Care, Anesthesia, Neurosurgery, Radiology and Nursing, to address clinical care issues; | E | E | E | E | 
+
+(3) Monitor trauma patient care among hospital departments, medical and nursing staffs, and representative disciplines across the trauma care continuum; and | E | E | E | E | 
+
+(4) Collaborate with the Emergency Department (ED) Committee to address trauma care issues. | NA | E | E | E | 
+
+H. The Trauma Resuscitation Team shall: |  |  |  |  | 
+
+(1) Be in the Trauma Resuscitation Unit on arrival for all trauma patients; | E | NA | NA | NA | 
+
+(2) Be in the trauma resuscitation area at the bedside within 15 minutes of being called for the highest level of activation; | NA | E | E | NA | 
+
+(3) Be activated by an emergency physician or nurse using clearly defined Trauma Center criteria for activation protocol; | NA | E | E | E | 
+
+(4) Be directed by an in-house emergency physician who has experience and training in trauma resuscitation until the patient is formally transferred to the care of the trauma surgeon; | NA | E | E | E | 
+
+(5) Be in the trauma resuscitation area at the bedside within 30 minutes of being called for the highest level of activation; | NA | NA | NA | E | 
+
+(6) Be oriented to the trauma care system; | E | E | E | E | 
+
+(7) Be required to complete annual continuing education and demonstrate competence for trauma care that is appropriate and specific to each member’s specialty roles; | E | E | E | E | 
+
+(8) Participate in: |  |  |  |  | 
+
+(a) Trauma Quality Management (QM); and | E | E | E | E | 
+
+(b) Ongoing medical education or continuing education in trauma; | E | E | E | E | 
+
+(9) Be oriented to the internal trauma patient clinical management protocols or clinical practice guidelines, and algorithms derived from evidenced-based validated resources; | E | E | E | E | 
+
+(10) Be defined in writing, specifying the roles and responsibilities of each member; and | E | E | E | E | 
+
+(11) Be accountable to the trauma surgeon who becomes the team leader upon arrival in the resuscitation area. | NA | E | E | E | 
+
+I. A hospital shall have written policies and procedures to direct the organized, safe, intra-hospital and inter-hospital transfer process of trauma patients. | E | E | E | E | 
+
+J. A hospital shall complete transfers to in-State hospitals, or to out-of-State hospitals listed in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual, in accordance with the guidelines contained in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual without the need for separate transfer agreements. | E | E | E | E | 
+
+K. A hospital shall have a written transfer agreement in place for transfer of a patient to an out-of-State hospital not listed in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual, if the hospital transfers to such out-of-State hospital more than five times a year. | E | E | E | E | 
+
+L. A hospital shall have a multidisciplinary plan of care specific to the needs of each trauma patient and address all phases of care, including discharge disposition, and rehabilitation needs. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .04 Medical Staff.
+
+ | PARC | I | II | III | 
+
+A. Credentialing Process.  Each physician and Advanced Practice Professional (APP) shall be credentialed by the hospital for the appropriate specialty, including trauma care. | E | E | E | E | 
+
+B. Delineation or Reevaluation of Privileges: | E | E | E | E | 
+
+(1) The trauma physicians and APPs shall be limited to those with demonstrated skills, commitment, experiences, and interest in trauma care. | E | E | E | E | 
+
+(2) The trauma medical director shall serve on the medical staff as the trauma chief of service. | E | E | E | E | 
+
+(3) Appointment and reappointment to the trauma admitting or consulting staff shall be coordinated by the trauma medical director and based on the following criteria: | E | E | E | E | 
+
+(a) Maintenance of good standing in the primary specialty; | E | E | E | E | 
+
+(b) Evidence of the required continuing medical education in trauma, including: |  |  |  |  | 
+
+(i) For general surgeons taking trauma calls evidence of 16 hours of trauma-related CME credits a year; | E | E | E | E | 
+
+(ii) Over a 2-year period, half of the CME hours shall be obtained outside the hospital and be recognized by a national accrediting body; | E | E | D | D | 
+
+(iii) ATLS® which may be counted toward required CME credits; and | E | E | E | E | 
+
+(iv) Physician CME credits shall be documented in accordance with hospital policy. | E | E | E | E | 
+
+(c) Documented attendance at Trauma QM meetings, as those meetings are institutionally defined, of no less than monthly averaged over 12 months; | E | NA | NA | NA | 
+
+(d) Documented attendance at Trauma multidisciplinary meetings, Morbidity and Mortality (MandM)  rounds, or hospital peer-review conference that deal with the care of injured patients; and | NA | E | E | E | 
+
+(e) Satisfactory performance in managing trauma patients based on performance assessment and outcome analysis. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .05 Trauma Service.
+
+ | PARC | I | II | III | 
+
+Trauma Service requirements are as follows: |  |  |  |  | 
+
+A. The Trauma Service shall be established by the medical staff and shall be responsible for the care of injured patients. | E | E | E | E | 
+
+B. Privileges for physicians on the trauma service shall be determined by the medical credentialing process. | E | E | E | E | 
+
+C. The trauma service attending surgeon shall retain responsibility for the patient and coordinate all therapeutic decisions while the patient is on the Trauma Service. | E | E | E | E | 
+
+D. Injured patients may be observed by or admitted to an individual surgeon, but the structure of the program shall allow the Trauma Medical Director to have oversight authority for the care of these patients. | E | E | E | E | 
+
+E. The Trauma Center shall have a clearly defined response requirement for the trauma surgical evaluation of injured patients. | E | E | E | E | 
+
+F. Patients with injuries having a high index of suspicion, such as a significant mechanism of injury, shall be evaluated by the trauma service in compliance with hospital protocol. | E | E | E | E | 
+
+G. The emergency physician may initially evaluate the trauma patient, but the Trauma Center shall have a clearly defined response requirement for the trauma surgical evaluation of those patients requiring observation or admission. | NA | E | E | E | 
+
+H. Patients with multiple system or complex single system injuries shall be evaluated by the trauma surgery service. | E | E | E | E | 
+
+I. The surgeon responsible for a patient’s care shall be identified. | E | E | E | E | 
+
+J. The hospital shall document: |  |  |  |  | 
+
+(1) Current certification as ATLS® instructors for all attending general trauma surgeons; | E | NA | NA | NA | 
+
+(2) Successful completion and continued certification of an ATLS® course for all general trauma surgeons; | E | E | E | D | 
+
+(3) Successful completion and continued certification of an ATLS® course for the TMD and all APP’s who provide initial evaluation of trauma patients, treatment and care; | E | E | E | E | 
+
+(4) Physicians, APP’s, nurses, and other trauma center health care professionals demonstrate through initial and periodic competency evaluations having the necessary knowledge, skills, and abilities in the emergency evaluation and treatment of pediatric patients of all ages; and | D | D | D | D | 
+
+(5) Current participation in the Pediatric Readiness Project Gap Analysis and a trauma center plan to address deficiencies within pediatric trauma care. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .06 Trauma Medical Director.
+
+ | PARC | I | II | III | 
+
+The Trauma Medical Director (TMD) shall: |  |  |  |  | 
+
+A. Be an expert in and committed to the care of the injured with a special interest in trauma care; | E | E | E | E | 
+
+B. Be board certified in general surgery or other surgical specialties; | E | E | E | E | 
+
+C. Be able to devote the time needed to fulfill the TMD responsibilities as delineated in COMAR; | E | E | E | D | 
+
+D. Have the following educational preparation and clinical experience: |  |  |  |  | 
+
+(1) Successful completion of advanced specialty training in trauma care or Trauma/Critical Care fellowship for at least 1 year; | E | E | E | D | 
+
+(2) Demonstrated experience at a designated Level I  Trauma Center in trauma systems management, trauma research, and quality management functions; and | E | D | NA | NA | 
+
+(3) Documented interest in trauma center or trauma system issues as evidenced by education, publications, professional experience, and involvement in planning and prevention efforts; | E | D | D | D | 
+
+E. Maintain membership and active participation in local, regional, state or national trauma-related activities and trauma organizations; | E | E | E | E | 
+
+F. Participate in trauma educational activities such as: |  |  |  |  | 
+
+(1) Trauma/Critical Care fellowship programs; | E | D | NA | NA | 
+
+(2) Undergraduate medical education; | E | E | NA | NA | 
+
+(3) Continuing education; and | E | E | E | E | 
+
+(4) ATLS® courses; | E | E | E | E | 
+
+G. Participate in trauma research and publication efforts; and | E | E | D | D | 
+
+H. Demonstrate active participation in the resuscitation of multi system trauma patients, or surgery of multi system trauma patients or both. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .07 Surgery Department.
+
+ | PARC | I | II | III | 
+
+A. General Surgery.  A hospital shall have a surgery department including: |  |  |  |  | 
+
+(1) For the “most critical patients” an in-house, fellowship trained attending trauma surgeon, trauma fellow or trauma fellow equivalent/PGY5+ general surgery resident should be at the bedside upon arrival, documented at least 80 percent of the time. | E | NA | NA | NA | 
+
+(2) Either: |  |  |  |  | 
+
+(a) A trauma or general surgeon trained in trauma care who shall be at the bedside within 15 minutes of being called for the highest level of activation and should be at the bedside within 15 minutes with compliance demonstrated at least 80 percent of the time; | NA | E | E | NA | 
+
+(b) An in-house PGY4 or more senior resident who shall be at the bedside with the attending trauma or general surgeon within 15 minutes of being called for the highest level of activation and should be at the bedside within 15 minutes with compliance demonstrated at least 80 percent of the time; or | NA | E | E | NA | 
+
+(c) An in-house APP trained in trauma care who shall be at the bedside with the attending trauma or general surgeon within 15 minutes of being called for the highest level of activation and should be at the bedside within 15 minutes with compliance demonstrated at least 80 percent of the time; | NA | E | E | D | 
+
+(3) An attending trauma surgeon taking trauma call who shall be at the bedside within 30 minutes from patient arrival for the highest level of activation with the surgeons’ presence with compliance demonstrated at least 80 percent of the time; | NA | NA | NA | E | 
+
+(4) Trauma or general surgeons who are board certified or board eligible, | E | E | E | E | 
+
+(5) Trauma or general surgeons who agree to actively participate in a defined continuing education program; | E | E | E | E | 
+
+(6) Criteria and protocols for the notification and response of a trauma or general surgeon; | E | E | E | E | 
+
+(7) General Surgery APPs taking trauma call who have evidence of average of 16 hours a year or 32 hours in 2 years of trauma-related education; and | E | E | E | E | 
+
+(8) A liaison to the trauma QM program with 50 percent attendance. | E | E | E | E | 
+
+B. Neurosurgery. Neurosurgery requirements are as follows: |  |  |  |  | 
+
+(1) Neurosurgeons who are board certified or board eligible; | E | E | E | E | 
+
+(2) A Board-certified or board-eligible, trauma fellowship-trained in-house neurosurgery attending or PGY2 or higher, dedicated at all times to trauma care with a Neurosurgery Attending on-call and who shall be at the patient bedside within 30 minutes after Emergent consultation has been requested by the trauma team leader for injured patients based on institution-specific criteria; | E | E | NA | NA | 
+
+(3) The neurosurgery attending on call shall be at the patient bedside within 30 minutes after Emergent consultation has been requested by the trauma team leader for injured patients based on institution-specific criteria; | NA | NA | E | E | 
+
+(4) If a neurosurgeon taking trauma call covers more than one hospital within the same geographic area, there shall be a written contingency plan in place for times in which a neurosurgeon is unavailable upon the arrival of a Neurotrauma case; | NA | NA | E | E | 
+
+(5) A qualified Neurosurgeon shall be regularly involved in the care of patients with neurologic injuries and shall be credentialed by the hospital with general neurosurgical privileges; | E | E | E | E | 
+
+(6) Neurosurgery APP or PGY2 or higher with attending on-call; | NA | NA | E | E | 
+
+(7) Neurosurgery APPs taking trauma call shall have evidence of average of 16 hours a year or 32 hours in 2 years of trauma-related education; and | E | E | E | E | 
+
+(8) A liaison to the trauma QM program with 50 percent attendance. | E | E | E | E | 
+
+C. Orthopedic Surgery. Orthopedic surgery requirements are as follows: |  |  |  |  | 
+
+(1) A Board-certified or board-eligible, trauma fellowship-trained in-house orthopedic attending or PGY2 or higher, dedicated at all times to trauma care with an Orthopedic Attending on-call and who shall be at the patient bedside within 30 minutes after Emergent consultation has been requested by the trauma team leader for injured patients based on institution-specific criteria; | E | E | NA | NA | 
+
+(2) Orthopedic team members shall have dedicated call at their institution or have an effective backup call system. If the on-call orthopedic surgeon is able to respond promptly, a backup consultant on-call surgeon shall be available; | E | E | E | E | 
+
+(3) Orthopedic surgery attending on-call shall be at the patient bedside within 30 minutes after emergent response is requested by the trauma team leader for injured patients based on institution-specific criteria; | NA | NA | E | E | 
+
+(4) Orthopedic APPs taking trauma call who have evidence of average of 16 hours a year or 32 hours in 2 years of trauma-related education; and | E | E | E | E | 
+
+(5) A liaison to the trauma QM program with 50 percent meeting attendance. | E | E | E | E | 
+
+### Cross References
+
+10.25.10.08B(1)
+
+---
+
+Code of Maryland Regulations
+
+## .08 Non-Surgical Specialty.
+
+ | PARC | I | II | III | 
+
+A. Anesthesia. Anesthesia requirements are as follows: |  |  |  |  | 
+
+(1) Board-certified, fellowship trained Anesthesiology Attending in-house, dedicated at all times to trauma care should be at the bedside upon arrival, and documented at least 80 percent of the time; | E | NA | NA | NA | 
+
+(2) Board-certified or board-eligible, in-house attending at all times; | NA | E | E | E | 
+
+(3) Attending anesthesiologist or CRNA taking trauma call shall be at the bedside within 15 minutes of being called with institution-specific criteria defining conditions requiring an immediate response, and present for all operations; and | NA | E | E | E | 
+
+(4) A liaison to the trauma QM program with at least 50 percent meeting attendance. | E | E | E | E | 
+
+B. Emergency Medicine. Emergency Medicine (EM) requirements are as follows: |  |  |  |  | 
+
+(1) Physician Director or designated Director of Trauma Services in Emergency Medicine who: |  |  |  |  | 
+
+(a) Is Board certified or board eligible in EM with evidence of active participation in daily emergency care; | NA | E | E | E | 
+
+(b) Has administrative duties in the Emergency Department (ED); | NA | E | E | E | 
+
+(c) Demonstrates the successful completion of the ATLS® course, at least once; and | NA | E | E | E | 
+
+(d) Maintains ATLS® certification; | NA | E | E | E | 
+
+(2) Emergency physician in-house 24 hours a day who is: |  |  |  |  | 
+
+(a) Board certified or board eligible in EM; | NA | E | E | E | 
+
+(b) If certified by a board other than EM and treating trauma patients, current ATLS® certification; | NA | NA | NA | E | 
+
+(3) Advanced Practice Professionals (APP) providing care to the trauma patient who have current ATLS® certification; and | NA | E | E | E | 
+
+(4) A liaison to the trauma QM program with at least 50 percent meeting attendance. | NA | E | E | E | 
+
+C. Critical Care. Critical care requirements are as follows: |  |  |  |  | 
+
+(1) Intensive care with a designated surgical director who is fellowship trained and board certified in surgery or critical care; | E | E | D | NA | 
+
+(2) A board certified surgeon who serves as director or co-director of the ICU and is actively involved in, and responsible for, setting policies and administrative decisions related to trauma ICU patients; | NA | NA | E | D | 
+
+(3) A trauma surgeon who retains responsibility for the patient and coordinates all therapeutic decisions; | NA | E | E | E | 
+
+(4) If Telemedicine is used, physician/s who have privileges in critical care and  be approved by the TMD; and | E | E | E | E | 
+
+(5) A liaison to the trauma QM program with at least 50 percent meeting attendance. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .09 Additional Surgical Specialties.
+
+The following surgical specialties shall be on call and available with a 30-minute response time: | PARC | I | II | III | 
+
+A. Cardiac; | E | E | D | NA | 
+
+B. Hand; | E | E | D | D | 
+
+C. Microvascular replant or flaps; | E | E | D | D | 
+
+D. Obstetric and gynecologic; | E | E | E | E | 
+
+E. Ophthalmic; | E | E | E | D | 
+
+F. Oral or maxillofacial; | E | E | E | D | 
+
+G. Otorhinolaryngologic; | E | E | E | D | 
+
+H. Pediatric; | E | E | D | D | 
+
+I. Plastic; | E | E | E | D | 
+
+J. Thoracic; | E | E | E | E | 
+
+K. Urologic; and | E | E | E | E | 
+
+L. Vascular. | E | E | E | D |
+
+---
+
+Code of Maryland Regulations
+
+## .10 Additional Non-Surgical Specialties.
+
+ | PARC | I | II | III | 
+
+The following non-surgical specialties shall be on-call and available at all times and shall be at the bedside within 60 minutes after Emergent consultation has been requested by the surgical trauma team leader based on institution-specific criteria: |  |  |  |  | 
+
+A. Cardiology; | E | E | E | E | 
+
+B. Pulmonary medicine; | E | E | E | E | 
+
+C. Interventional Radiology (perform complex imaging studies, or interventional procedures); | E | E | E | D | 
+
+D. Interventional Angiography; and | E | E | E | D | 
+
+E. Pediatrics. | E | E | D | D |
+
+---
+
+Code of Maryland Regulations
+
+## .11 Additional Non-Surgical Specialties.
+
+ | PARC | I | II | III | 
+
+The following non-surgical specialties shall be on-call: |  |  |  |  | 
+
+A. Gastroenterology; | E | E | E | D | 
+
+B. Infectious Disease; | E | E | E | D | 
+
+C. Internal Medicine; | E | E | E | E | 
+
+D. Nephrology; | E | E | E | E | 
+
+E. Neurology; | E | E | E | E | 
+
+F. Pathology; | E | E | E | E | 
+
+G. Physiatry; | D | D | D | D | 
+
+H. Psychiatry; | E | E | E | E | 
+
+I. Geriatrics; and | D | D | D | D | 
+
+J. Pain Management. | D | D | D | D | 
+
+### Cross References
+
+30.08.05.13
+
+---
+
+Code of Maryland Regulations
+
+## .12 Nursing Services.
+
+ | PARC | I | II | III | 
+
+A. Responsibility shall be assigned within the department of nursing for trauma care.  Oversight of trauma nursing care services shall be with the Department of Nursing. | NA | E | E | E | 
+
+B. A written plan shall exist and be approved by nursing that shall include the ability to immediately mobilize qualified staff for initial resuscitation. | E | E | E | E | 
+
+C. There shall be a written plan for providing adequate and appropriate nursing staff to meet the acuity needs of trauma patients in each unit. | E | E | E | E | 
+
+D. The nursing department shall participate in multidisciplinary quality management monitoring of trauma care. | E | E | E | E | 
+
+E. There shall be an introductory education program for all nurses caring for Trauma patients that addresses the learning outcomes approved by the Maryland Trauma Quality Improvement Committee (TQIC).  This introductory education program shall include 16 hours of content within 1 year of hire. | E | E | E | E | 
+
+F. After completion of the introductory education mandated in this regulation, continuing education shall be current, meeting the following requirements: | E | E | E | E | 
+
+(1) 8 hours of trauma-related education every year for emergency and critical care, OR, and PACU nurses caring for trauma patients; or |  |  |  |  | 
+
+(2) 4 hours of trauma-related education every year for nurses caring for trauma patients and are from other clinical areas. |  |  |  |  |
+
+---
+
+Code of Maryland Regulations
+
+## .13 Facility or Unit Capabilities.
+
+ | PARC | I | II | III | 
+
+A. Emergency Department.  Emergency Department (ED) requirements are as follows: |  |  |  |  | 
+
+(1) A designated ED physician director and nurse manager; | NA | E | E | E | 
+
+(2) Board-certified or board-eligible attending physician with demonstrated competence in the care of critically injured patients in-house 24 hours a day; | NA | E | E | E | 
+
+(3) A dedicated Trauma Resuscitation Unit (TRU) with dedicated staff, equipment and supplies at all times; | E | NA | NA | NA | 
+
+(4) Dedicated trauma resuscitation area with dedicated staff, equipment, and supplies at all times; | NA | E | E | E | 
+
+(5) Senior attending trauma surgeon available 24 hours a day through EMRC/SYSCOM as a resource for trauma consultation Statewide; | E | NA |  | NA | 
+
+(6) A sufficient number of registered nurses and other providers, who are competent to provide care during trauma resuscitation and present in sufficient numbers to manage projected case load, and a plan to reinforce the number of staff on immediate notice of multiple admissions; | E | E | E | E | 
+
+(7) Defined and agreed on roles and responsibilities approved by the TMD with the overall goal to have available  ED resources needed to care for patients; | NA | E | E | E | 
+
+(8) Verification of functioning life-safety emergency equipment and supplies organized for trauma resuscitation present and immediately available at all times; | E | E | E | E | 
+
+(9) Direct communication link to pre hospital clinicians and transport vehicles; | E | E | E | E | 
+
+(10) Designated as Base Station by MIEMSS; | E | E | E | E | 
+
+(11) Emergency Equipment located in the Resuscitation area/ED for: | E | E | E | E | 
+
+(a) Airway control or cricothyrotomy; | E | E | E | E | 
+
+(b) Difficult Airway Management; | E | E | E | E | 
+
+(c) Thoracotomy; | E | E | E | E | 
+
+(d) Vascular access; | E | E | E | E | 
+
+(e) Thoracostomy/Chest decompression; | E | E | E | E | 
+
+(f) Peritoneal Lavage; | E | E | E | E | 
+
+(g) Bedside Ultrasound; | E | E | E | E | 
+
+(h) Extremity Hemorrhage Control devises/Tourniquet; | E | E | E | E | 
+
+(i) Rapid Infuser and Warmer; and | E | E | E | E | 
+
+(j) Access to compartment pressure measurement device; | E | E | E | E | 
+
+(12) Policies and protocols for trauma team response and roles in ED trauma resuscitation in accordance with Regulation .11 of this chapter ; and | E | E | E | E | 
+
+(13) Drugs necessary for emergency care; | E | E | E | E | 
+
+B. Operating Room. Operating Room (OR) requirements are as follows: |  |  |  |  | 
+
+(1) OR rooms adequately staffed with in-house personnel dedicated to trauma at all times; | E | D | NA | NA | 
+
+(2) OR available within 15 minutes of notification with adequate in-house staff; | E | E | E | E | 
+
+(3) X-ray capability including C-arm image intensifier at all times; | E | E | E | E | 
+
+(4) Equipment and instrumentation appropriate for: |  |  |  |  | 
+
+(a) Neurosurgery; | E | E | E | E | 
+
+(b) Vascular surgery; | E | E | E | E | 
+
+(c) Pelvic and long-bone fracture fixation; and | E | E | E | E | 
+
+(d) Cardiopulmonary bypass: |  |  |  |  | 
+
+(i) Cardiopulmonary bypass; | E | E | D | NA | 
+
+(ii) If cardiopulmonary bypass equipment is not immediately available, a written contingency plan, including immediate patient transfer to an appropriate center with a 100 percent performance improvement review of all patients transferred; | NA | E | E | E | 
+
+(5) Rapid fluid infusers,  thermal control equipment for patients and resuscitation fluids, intraoperative radiologic capabilities, equipment for fracture fixation, and equipment for bronchoscopy and gastrointestinal endoscopy; | E | E | E | E | 
+
+(6) Equipment for continuous monitoring of temperature, hemodynamics, and gas exchange; and | E | E | E | E | 
+
+(7) Endoscopes. | E | E | E | E | 
+
+C. Post-Anesthesia Care Unit (PACU) requirements are as follows: |  |  |  |  | 
+
+(1) Dedicated to trauma and staffed at all times; | E | NA | NA | NA | 
+
+(2) PACU room/s available to trauma patients with registered nurses and other essential staff at all times; and | NA | E | E | E | 
+
+(3) The necessary equipment to monitor and resuscitate patients including equipment for continuous monitoring of temperature, hemodynamics, and gas exchange. | E | E | E | E | 
+
+D. Intensive Care Unit (ICU). Intensive care unit requirements are as follows: |  |  |  |  | 
+
+(1) Dedicated ICU for trauma with appropriately trained registered nurse staff; | E | NA | NA | NA | 
+
+(2) Designated ICU bed availability for trauma patients with appropriately trained trauma registered nurses in sufficient numbers based on patient acuity; | E | E | E | E | 
+
+(3) Written plan for triaging patients from the intensive care unit to free up beds for trauma patients when necessary or provision of alternate critical care beds for trauma patients with appropriately trained registered nurse staff; | E | E | E | E | 
+
+(4) The means to ensure that the trauma surgeon is kept informed and concurs with major therapeutic and management decisions made by the ICU team which can collaboratively manage many of the daily care requirements; | E | E | E | E | 
+
+(5) The means to ensure that trauma patients are not admitted or transferred by a primary care physician without the knowledge and consent of the trauma service; | E | E | E | E | 
+
+(6) The necessary equipment to monitor and resuscitate patients; | E | E | E | E | 
+
+(7) Support services with immediate access to clinical diagnostic services such as arterial blood gases, hematocrits, and chest X-rays available within 30 minutes; | E | E | E | E | 
+
+(8) A Respiratory Therapist available in the hospital at all times; | E | E | E | E | 
+
+(9) Nutrition support services available; and | E | E | E | E | 
+
+(10) Acute continuous hemodialysis capability. | E | E | E | E | 
+
+E. Acute Spinal Cord and Head Injury Management Capability.  Acute spinal cord or head injury management requirements are as follows: |  |  |  |  | 
+
+(1) Dedicated Neurotrauma units with dedicated, specialty trained nursing and support staff; | E | NA | NA | NA | 
+
+(2) Neuro-critical care services with intracranial pressure capabilities for trauma patients; | NA | E | D | D | 
+
+(3) Intracranial pressure monitoring equipment available with neurosurgical coverage; | E | E | E | E | 
+
+(4) Dedicated services to care for spinal cord injury and patient management;  and | E | NA | NA | NA | 
+
+(5) Orthopedics or Neurosurgery management of the spine patients with appropriate neuro monitoring consistent with current standards of care. | E | E | E | E | 
+
+F. Burn Care. Burn care requirements are as follows: |  |  |  |  | 
+
+(1) Ability to provide initial resuscitation for burn patients; | E | E | E | E | 
+
+(2) Proper equipment for the care of burned patients, prior to transfer to burn center; and | E | E | E | E | 
+
+(3) A hospital shall complete transfers to in-State hospitals, or to out-of-State hospitals listed in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual, in accordance with the guidelines contained in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual without the need for separate transfer agreements. | E | E | E | E | 
+
+(4) A hospital shall have a written transfer agreement in place for transfer of a patient to an out-of-State hospital not listed in the Maryland Emergency Medical Services Interhospital Transfer Resource Manual, if the hospital transfers to such out-of-State hospital more than five times a year. | E | E | E | E | 
+
+G. Radiological Special Capabilities.  Radiological special capabilities requirements are as follows: |  |  |  |  | 
+
+(1) Qualified radiologists and staff available within 60 minutes of consultation notification to perform complex imaging studies, or interventional procedures; | E | E | E | E | 
+
+(2) A Board-certified or board-eligible, in-house Radiology Attending on-call who shall provide interpretations of radiographs within 30 minutes; | E | NA | NA | NA | 
+
+(3) Qualified in-house Radiology or Teleradiology available at all times  for the interpretations of radiographs; | NA | E | E | E | 
+
+(4) Changes in interpretation between preliminary and final reports, as well as missed injuries, monitored through the QM program; | E | E | E | E | 
+
+(5) A mechanism in place for sharing diagnostic radiologic scans and imaging with other facilities and clinicians in a patient’s continuum of care; | E | E | E | E | 
+
+(6) In-house trauma-dedicated technicians at all times; | E | NA | NA | NA | 
+
+(7) In-house radiology technicians at all times; | E | E | E | E | 
+
+(8) Dedicated computed tomography (CT) scan and angiography facilities and staff at all times; | E | NA | NA | NA | 
+
+(9) Interventional Angiography; | E | E | E | D | 
+
+(10) Sonography; | E | E | E | E | 
+
+(11) Nuclear scanning; | E | E | E | E | 
+
+(12) Magnetic resonance imaging (MRI) capability available at all times; | E | E | E | D | 
+
+(13) An MRI technologist who may respond from outside the hospital with the QM program documenting and reviewing arrival within 60 minutes of being called; and | E | E | E | D | 
+
+(14) Computed tomography (CT): |  |  |  |  | 
+
+(a) Computed tomography (CT) in-house and available at all times; | E | E | E | E | 
+
+(b) In-house CT technician at all times; and | E | E | E | E | 
+
+(c) Back-up CT scan capabilities. | E | E | E | E | 
+
+H. Rehabilitation.  Rehabilitation requirements are as follows: |  |  |  |  | 
+
+(1) Rehabilitation services staffed by personnel trained in rehabilitative care and properly equipped for acute care of the critically injured patient; | E | E | D | D | 
+
+(2) Rehabilitation consultation services, occupational therapy, speech therapy, physical therapy, and social services available in the critical care phase as needed; | E | E | D | D | 
+
+(3) Full in-house service or transfer process in place to a rehabilitation service for Long-term care or sub-acute care; | E | E | E | E | 
+
+(4) Ongoing continuity of care for patients with traumatic brain, musculoskeletal, and soft tissue injuries provided in affiliated rehabilitation facility by attending trauma center specialists and sub-specialists; and | E | NA | NA | NA | 
+
+(5) Transfer agreements to Rehabilitation hospitals, for the primary three rehabilitation hospitals the trauma center utilizes which may be a joint transfer agreement if  the Trauma Center is a part of a health system that utilizes a particular rehabilitation center. | E | E | E | E | 
+
+I. Clinical Laboratory Service. |  |  |  |  | 
+
+(1) A clinical laboratory service shall be available at all times capable of providing: | E | E | E | E | 
+
+(a) Standard analysis of blood, urine, and other body fluids; |  |  |  |  | 
+
+(b) Blood-typing and cross-matching; |  |  |  |  | 
+
+(c) Comprehensive blood or access to a central blood bank in the community and adequate storage facilities with stock minimums for blood products set by protocol; |  |  |  |  | 
+
+(d) Blood gases and pH determinations; |  |  |  |  | 
+
+(e) Coagulation studies; |  |  |  |  | 
+
+(f) Microbiology; and |  |  |  |  | 
+
+(g) Drug and alcohol screening. |  |  |  |  | 
+
+(2) The blood bank shall have an adequate in-house supply of red blood cells, fresh frozen plasma, platelets, cryoprecipitate, and appropriate coagulation factors to meet the needs of injured patients. | E | E | E | E | 
+
+(3) A massive transfusion protocol developed collaboratively between the trauma service and the blood bank. | E | E | E | E | 
+
+(4) A dedicated satellite lab or Point-of-Care available near or in the trauma resuscitation area for essential lab studies. | E | E | D | D | 
+
+J. Equipment for Resuscitation.  Equipment for resuscitation of patients of all Ages in the ED, OR, PACU, and ICU shall be immediately available and include: |  |  |  |  | 
+
+(1)  Airway control and ventilation equipment, difficult airway equipment, including laryngoscopes and endotracheal tubes of all sizes, bag-mask resuscitator, pocket masks, and oxygen; | E | E | E | E | 
+
+(2) Suction devices; | E | E | E | E | 
+
+(3) Pulse oximetry; | E | E | E | E | 
+
+(4) Electrocardiograph-monitor-defibrillator; | E | E | E | E | 
+
+(5) Standard intravenous fluids and administration devices, including large-bore intravenous catheters; | E | E | E | E | 
+
+(6) End-tidal CO 2 detection and measurement; | E | E | E | E | 
+
+(7) Apparatus to establish hemodynamic monitoring; | E | E | E | E | 
+
+(8) Skeletal traction devices, including capabilities for cervical traction; | E | E | E | E | 
+
+(9) Arterial catheters; | E | E | E | E | 
+
+(10) Thermal control equipment for patient and fluids; | E | E | E | E | 
+
+(11) Rapid Infuser and Warmer; | E | E | E | E | 
+
+(12) Compartmental pressure measuring device; and | E | E | E | E | 
+
+(13) Portable ultrasound. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .14 Quality Management.
+
+ | PARC | I | II | III | 
+
+A. The ongoing Quality Management (QM) of the trauma program shall be: | E | E | E | E | 
+
+(1) Integrated into the hospital’s overall quality management program; and | E | E | E | E | 
+
+(2) Reported to the hospital’s governing body. | E | E | E | E | 
+
+B. Trauma Centers shall have: |  |  |  |  | 
+
+(1) A QM comprehensive written plan outlining the configuration and identifying both adequate personnel to implement that plan and an operational data management system: and | E | E | E | E | 
+
+(2) A dedicated QM Process Improvement (PI) position in Trauma Centers with a trauma registry volume greater than 1000 patients per year which is separate from the TPM position. This position should initiate the concurrent review process and, in conjunction with the TPM, facilitate the PI process to loop closure. This position should report directly to the TPM. | E | E | E | E | 
+
+C. The TMD shall have a leadership role in trauma center QM. | E | E | E | E | 
+
+D. The following shall be included in the QM of the trauma program: |  |  |  |  | 
+
+(1) Structure to ensure that defined program outcomes and performance measures are developed and monitored regularly; to include: | E | E | E | E | 
+
+(a) Trauma Patient Identification; | E | E | E | E | 
+
+(b) Peer Review; and | E | E | E | E | 
+
+(c) Audit filters; | E | E | E | E | 
+
+(2) A hospital trauma registry with participation in the State trauma registry; | E | E | E | E | 
+
+(3) Special audit of all trauma deaths; | E | E | E | E | 
+
+(4) Morbidity and Mortality reviews; | E | E | E | E | 
+
+(5) Evaluation of nursing care, medical care, utilization review, tissue review, and pre hospital care; | E | E | E | E | 
+
+(6) Trauma center by-pass status including, if applicable, both medevac fly-by and ground unit re-route statistics; and | E | E | E | E | 
+
+(7) Documentation of quality management available to demonstrate the multidisciplinary approach to the quality management program including and if appropriate: | E | E | E | E | 
+
+(a) Problem Identification; |  |  |  |  | 
+
+(b) Analysis; |  |  |  |  | 
+
+(c) Action plan; |  |  |  |  | 
+
+(d) Implementation; |  |  |  |  | 
+
+(e) Reevaluation; and |  |  |  |  | 
+
+(f) Loop Closure/Resolution. |  |  |  |  | 
+
+E. The liaisons on the multidisciplinary trauma peer review committee shall attend a minimum of 50 percent of those committee meetings. | E | E | E | E | 
+
+F. The TMD shall be involved in the development of the trauma center’s bypass (diversion) protocol. | E | E | E | E | 
+
+G. The trauma surgeon shall be involved in the decision regarding bypass (diversion) each time the center goes on bypass. | E | E | E | E | 
+
+H. The Trauma Center shall minimize trauma bypass hours with a goal of less than 5 percent per month of the total monthly hours. | E | E | E | E | 
+
+I. Trauma center diversion-bypass hours shall be routinely monitored, documented, and reported, including the reason for initiating the diversion policy. | E | E | E | E | 
+
+J. Monthly Review. |  |  |  |  | 
+
+(1) At one or more appropriate forums in the hospital, the trauma program shall be reviewed monthly, including both clinical care and administration. | E | E | E | E | 
+
+(2) When a resource is required to be within a specified period of time, the time the resource is requested and the time the resource is available shall be documented as part of the QM process and the response times shall be reviewed monthly. | E | E | E | E | 
+
+(3) The following aspects shall be addressed: | E | E | E | E | 
+
+(a) Trends; |  |  |  |  | 
+
+(b) All deaths; |  |  |  |  | 
+
+(c) All transfers; |  |  |  |  | 
+
+(d) Morbidities; |  |  |  |  | 
+
+(e) Problem identification and solution; |  |  |  |  | 
+
+(f) Issues identified from the quality management process; and |  |  |  |  | 
+
+(g) Other trauma system issues. |  |  |  |  | 
+
+(4) Minutes shall be maintained for all meetings and shall reflect the review of operational events and, when appropriate, the analysis and proposed corrective actions. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .15 Injury Prevention and Public Education.
+
+ | PARC | I | II | III | 
+
+A. The trauma center shall: |  |  |  |  | 
+
+(1) Collaborate closely with MIEMSS in developing, monitoring, and evaluating the effectiveness of prevention and public education programs; | E | E | E | E | 
+
+(2) Conduct epidemiology research concerning injury control; | E | E | NA | NA | 
+
+(3) Collaborate with other hospitals or agencies in research; and | E | E | E | E | 
+
+(4) Monitor progress of prevention programs in cooperation with State quality monitoring activities. | E | E | E | E | 
+
+B. The Trauma centers hall have: |  |  |  |  | 
+
+(1) An organized and effective approach to injury prevention that prioritizes those efforts based on local trauma registry and epidemiologic data; | E | E | E | E | 
+
+(2) A dedicated injury prevention coordinator in the trauma center, separate from the TPM position who, in conjunction with the TPM, facilitates outreach and injury prevention strategies specific to the population of the Trauma Center; | E | NA | NA | NA | 
+
+(3) A designated injury prevention individual in the trauma center, separate from the TPM position, who, in conjunction with the TPM, facilitates outreach and injury prevention strategies specific to the population of the Trauma Center; | NA | E | E | D | 
+
+(4) Outreach activities and program development that address one of the major causes of injury in the community; | E | E | E | E | 
+
+(5) Information resources; and | E | E | E | E | 
+
+(6) Collaboration with existing national, regional, state and local programs. | E | E | E | E | 
+
+### Cross References
+
+30.08.10.07F
+
+---
+
+Code of Maryland Regulations
+
+## .16 Trauma Research.
+
+ | PARC | I | II | III | 
+
+A. A trauma center shall have: | E | E | NA | NA | 
+
+(1) An organized trauma research program with a designated physician director and documented research plan; |  |  |  |  | 
+
+(2) Regular meetings of the research group; and |  |  |  |  | 
+
+(3) Evidence of productivity through peer review. |  |  |  |  | 
+
+B. The Trauma Center shall have: |  |  |  |  | 
+
+(1) Proposals reviewed by an institutional review board; | E | E | D | D | 
+
+(2) Presentations at local, regional, or national meetings; | E | E | D | D | 
+
+(3) Publications in peer-reviewed journals on an average of seven per year; and | E | E | D | D | 
+
+(4) Clinical research trials designed to enhance the trauma system’s ability to resuscitate, stabilize, and treat trauma patients in the most cost-effective manner. | E | E | D | D |
+
+---
+
+Code of Maryland Regulations
+
+## .17 Education.
+
+ | PARC | I | II | III | 
+
+A. A trauma center shall: |  |  |  |  | 
+
+(1) Assist MIEMSS with developing, monitoring, and evaluating the effectiveness of out-of-hospital training programs; and | E | E | E | E | 
+
+(2) Engage in public and professional education. | E | E | E | E | 
+
+B. The hospital shall offer: |  |  |  |  | 
+
+(1) Trauma education for: | E | E | E | E | 
+
+(a) Hospital Nurses and physicians; |  |  |  |  | 
+
+(b) Community Nurses and Physicians; |  |  |  |  | 
+
+(c) Pre-hospital personnel; and |  |  |  |  | 
+
+(d) Allied health personnel; |  |  |  |  | 
+
+(2) A trauma critical care fellowship training program; | E | NA | NA | NA | 
+
+(3) A surgical residency program accredited by the Accreditation Council for Graduate Medical Education; and | E | E | NA | NA | 
+
+(4) Participation in undergraduate medical education. | E | E | NA | NA |
+
+---
+
+Code of Maryland Regulations
+
+## .18 Continuing Education Programs.
+
+ | PARC | I | II | III | 
+
+A hospital shall have: |  |  |  |  | 
+
+A. Formal internal continuing education programs concerning the treatment and care of the trauma patients for: | E | E | E | E | 
+
+(1) Physicians; |  |  |  |  | 
+
+(2) Nurses; and |  |  |  |  | 
+
+(3) Allied health personnel; |  |  |  |  | 
+
+B. Special training for personnel exclusively on trauma protocols and trauma care for all new physicians, nurses, and allied health personnel assigned to units where trauma care is provided; and | E | E | E | E | 
+
+C. A continuing education program concerning the care and treatment of trauma patients for physicians, nurses, and allied health personnel in the region. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .19 Policies and Procedures.
+
+ | PARC | I | II | III | 
+
+The following patient treatment and care documents shall be written, distributed, and monitored for quality: | E | E | E | E | 
+
+A. Resuscitation policy; |  |  |  |  | 
+
+B. Transfusion and Massive Transfusion policy; |  |  |  |  | 
+
+C. Infection control plan(can utilize hospital plan); |  |  |  |  | 
+
+D. Trauma team activation policy that clearly identifies the criteria for tiered activations and includes the following criteria: |  |  |  |  | 
+
+(1) “Most critical patients” means those patients who: |  |  |  |  | 
+
+(a) Have confirmed systolic blood pressure <90 mmHg in adults or age-specific hypotension at any time; |  |  |  |  | 
+
+(b) Have acute gunshot wounds to the head, neck, chest, or abdomen; |  |  |  |  | 
+
+(c) Have a Glasgow Coma Scale <9 with mechanism attributed to trauma; |  |  |  |  | 
+
+(d) Are transferred from other hospitals receiving blood or vasoactive medications to maintain vital signs; |  |  |  |  | 
+
+(e) Are intubated; or |  |  |  |  | 
+
+(f) Have respiratory compromise or require emergent airway management; and |  |  |  |  | 
+
+(2) “Most critical patients” includes those patients who: |  |  |  |  | 
+
+(a) Are intubated and are currently stable from a respiratory standpoint; |  |  |  |  | 
+
+(b) Have a tourniquet or pelvic binder applied; |  |  |  |  | 
+
+(c) Are currently in cardiac arrest or receiving CPR; |  |  |  |  | 
+
+(d) Have presence of motor paralysis; |  |  |  |  | 
+
+(e) Have an acute amputation proximal to the ankle or wrist; |  |  |  |  | 
+
+(f) Have hypoxia as evidenced by blood oxygen saturation <90 percent; |  |  |  |  | 
+
+(g) Have uncontrolled external hemorrhage; or |  |  |  |  | 
+
+(h) Penetrating torso injury with evisceration; |  |  |  |  | 
+
+E. Physician call schedule; |  |  |  |  | 
+
+F. Subspecialty notification policy; |  |  |  |  | 
+
+G. Inter-hospital transfer policy; |  |  |  |  | 
+
+H. A policy providing that trauma patients may not be admitted or transferred by a primary care physician without the knowledge and consent of the trauma service, with monitoring of adherence by the QM program; |  |  |  |  | 
+
+I. Helicopter safety policy; |  |  |  |  | 
+
+J. Organ procurement policy; and |  |  |  |  | 
+
+K. Rapid Reversal Protocol for patients on anticoagulants. |  |  |  |  | 
+
+### Cross References
+
+30.08.05.23C
+
+30.08.10.13
+
+---
+
+Code of Maryland Regulations
+
+## .20 Trauma Program Manager.
+
+ | PARC | I | II | III | 
+
+A. There shall be a Trauma Program Manager (TPM) who is a registered nurse and who is responsible for the organization of services and systems necessary for a multidisciplinary approach to providing care to the injured patient in collaboration and conjunction with the Trauma Medical Director (TMD). | E | E | E | E | 
+
+B. There shall be a defined organizational structure which delineates the roles and responsibilities of the TPM. | E | E | E | E | 
+
+C. The TPM is a full-time (1.0 FTE) position dedicated to the management of the trauma program. | NA | E | E | E | 
+
+D. The institution’s organization shall define the structural role of the TPM to include responsibility, accountability, and authority. | NA | E | E | E | 
+
+E. The TPM shall: |  |  |  |  | 
+
+(1) Possess evidence of appropriate qualifications including academic and trauma-related education and clinical experience; | E | E | E | E | 
+
+(2) Have a job description developed by the hospital to reflect the role and responsibilities as defined by COMAR, and be shown on an organizational chart depicting the relationship between the TPM and other services, including the Department of Nursing; | E | E | E | E | 
+
+(3) Attend and participate in local, state and national trauma-related activities, including but are not limited to:  EMS advisory councils, State trauma-related committees and events, national trauma-related activities and events; | E | E | E | E | 
+
+(4) Participate in trauma educational activities external to the institution’s staff development programs; | E | E | E | E | 
+
+(5) As requested, participate in multidisciplinary trauma research; | E | E | D | D | 
+
+(6) Have sufficient administrative and budgetary commitment in order to support the needs of the Trauma Program inclusive of clerical and clinical nursing personnel that help fulfills needs of the concurrent performance Improvement, outreach and injury prevention; | E | E | E | E | 
+
+(7) Supervise the Trauma Registry staff and trauma clinical QM staff and have oversight for injury prevention and outreach; | NA | E | E | E | 
+
+(8) Identify an alternate supervisor to supervise the trauma registry if needed; and | E | NA | NA | NA | 
+
+(9) The TPM and/or TMD will have the oversight and approval of internal trauma-related education programs within the trauma center. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .21 Trauma Registry.
+
+ | PARC | I | II | III | 
+
+A. The Trauma Center shall maintain a Trauma Registry. | E | E | E | E | 
+
+B. The Trauma Registry shall include at a minimum, all of the data elements compliant with the Maryland Trauma Registry Data Dictionary for Adult Patients, including: | E | E | E | E | 
+
+(1) Demographic Data; | E | E | E | E | 
+
+(2) Pre-hospital Data; | E | E | E | E | 
+
+(3) Process of acute Care; | E | E | E | E | 
+
+(4) Clinical Data; | E | E | E | E | 
+
+(5) Outcome Data; | E | E | E | E | 
+
+(6) Final Anatomical Diagnosis; | E | E | E | E | 
+
+(7) Procedure Codes; | E | E | E | E | 
+
+(8) Quality Management Data; | E | E | E | E | 
+
+(9) Standard Report Utilization; and | E | E | E | E | 
+
+(10) Case Inclusion Criteria. | E | E | E | E | 
+
+C. The Trauma Registry shall support the Trauma Center with evidence of active interface with the institution and State QM process to improve the care of the injured patient across the continuum from injury prevention to outcomes measurement. | E | E | E | E | 
+
+D. The Trauma Registry may be under a separate department that provides support and conducts the registry data abstraction and ensures that: | E | NA | NA | NA | 
+
+(1) There is a reporting structure from the Trauma Registry to the TPM; and | NA | E | E | E | 
+
+(2) The trauma registry content staff will be under the direct supervision of the TPM/TMD. | NA | E | E | E | 
+
+E. The Trauma Program Manager shall have the authority, responsibility, accountability and oversight of the Trauma Registry inclusive of data submission as required by MIEMSS. | E | E | E | E | 
+
+F. The Trauma Registry shall have: |  |  |  |  | 
+
+(1) A staffing plan that includes workload analysis that defines personnel needs necessary to comply with the MIEMSS data submission requirements; and | E | E | E | E | 
+
+(2) Either: |  |  |  |  | 
+
+(a) One Trauma Registrar (1.0 FTE) dedicated to the trauma program for every 400-600 patients, subject to meeting performance standards and MIEMSS defined submissions per year; or | E | E | E | E | 
+
+(b) An electronic interfaced data-content mechanism. | E | D | D | D | 
+
+G. All discharged trauma patient records, with the minimum quarterly and annual data elements with the number of patients shall be verified no later than 6 weeks after the end of each quarter. | E | E | E | E | 
+
+H. All records shall be completed within 60 days of patient discharge; validation and NTDB checks shall be completed and the records shall be closed.  An exception to the completeness of the MTR record is when Medical Examiner (ME) autopsy results are delayed for registry record abstraction. | E | E | E | E | 
+
+I. The Trauma Registry shall have a plan to ensure Inter-rater reliability of the data entered into the MTR at the individual trauma centers. Ongoing review and evaluation shall ensure the quality, reliability and validity of the institution’s MTR registry data. | E | E | E | E | 
+
+J. The Trauma Center shall submit data to the National Trauma Data Bank. | E | E | E | E | 
+
+K. Trauma Registry Staff shall have: |  |  |  |  | 
+
+(1) A job description developed by the hospital to reflect the role and responsibilities as defined by COMAR; | E | E | E | E | 
+
+(2) A core set of knowledge requirements including: | E | E | E | E | 
+
+(a) Anatomy and Physiology; | E | E | E | E | 
+
+(b) Medical Terminology; | E | E | E | E | 
+
+(c) Education to be completed within 1 year of hire includes: | E | E | E | E | 
+
+(i) American Trauma Society Trauma Registrar Course; and | E | E | E | E | 
+
+(ii) Association of the Advancement of Automotive Medicine’s Injury Scaling Course; and | E | E | E | E | 
+
+(3) Job responsibilities to include: |  |  |  |  | 
+
+(a) Ensuring assigned cases are compliant with MD Data Dictionary Inclusion Criteria or other Trauma Center self-defined criteria; | E | E | E | E | 
+
+(b) Compiling abstracted data for MTR case from various sources; | E | E | E | E | 
+
+(c) Appropriately coding injuries, complications and procedures; and | E | E | E | E | 
+
+(d) Each trauma registrar shall obtain 8 hours of CE per year, internally or externally, in-person or online. | E | E | E | E | 
+
+L. The Trauma Registry staff liaison shall: |  |  |  |  | 
+
+(1) Attend a minimum of 50 percent all trauma multidisciplinary/peer review meetings that are held; and | E | E | E | E | 
+
+(2) Actively participate in the MD Trauma Quality Improvement Committee (TQIC) via attendance in person or remotely as specified by the individual institution. | E | E | E | E | 
+
+### Cross References
+
+30.08.05.23G(2)
+
+---
+
+Code of Maryland Regulations
+
+## .22 Emergency Preparedness.
+
+ | PARC | I | II | III | ED
+
+A. The Trauma Center shall have a hospital Emergency Preparedness/Disaster plan described in the hospital’s policy and procedure manual or equivalent. | E | E | E | E | 
+
+B. The hospital disaster plan shall have a hazards vulnerability analysis to guide the response plan. | E | E | E | E | 
+
+C. The Hospital Incident Command System (HICS) shall be used as a management system for incident command, planning logistics, operations and finance/administrative functions. | E | E | E | E | 
+
+D. A tiered – approach depending on the magnitude of the event and alternatives for care shall be identified. | E | E | E | E | 
+
+E. The Trauma Center shall be represented on the hospital’s Emergency Preparedness/Disaster Committee. | E | E | E | E | 
+
+F. The trauma surgeon liaison participating on the Disaster Committee must complete the Disaster Management and Emergency Preparedness (DEMP) course at least once. | E | E | E | E | 
+
+G. The Trauma Center hospital shall: | E | E | E | E | 
+
+(1) Participate in local, state and/or national disaster management meetings, plans and exercises; and |  |  |  |  | 
+
+(2) Conduct hospital drills that test the individual hospital’s disaster plan at least twice a year, including actual plan activations that can substitute for drills. | E | E | E | E | 
+
+H. A written plan for supporting Trauma Center incident debriefing shall be accessible for all staff members. | E | E | E | E |
+
+---
+
+Code of Maryland Regulations
+
+## .23 Criteria for the Number and Level of Trauma Centers To Be Designated or Reverified.
+
+A. MIEMSS shall use the following criteria when designating or reverifying trauma centers from among those applicant hospitals that apply for designation or reverification:
+
+(1) Standards in this chapter;
+
+(2) Patient volume;
+
+(3) Geographic coverage;
+
+(4) Population;
+
+(5) Competing applications; and
+
+(6) New applications.
+
+B. When applying the criteria, MIEMSS may consider:
+
+(1) Applicable guidelines and professional standards;
+
+(2) Trauma outcome standards; and
+
+(3) Published results of peer-reviewed trauma research.
+
+C. An applicant hospital shall comply with the applicable standards for trauma care in Regulations .01 — .19 of this chapter.
+
+D. Patient Volume.
+
+(1) When considering an applicant hospital for designation or reverification, MIEMSS shall take into account the number and distribution of trauma centers that allow designated trauma centers to:
+
+(a) Minimize duplication of services;
+
+(b) Achieve and sustain the volumes necessary for:
+
+(i) Optimal outcome;
+
+(ii) Cost efficiency;
+
+(iii) Maintenance of expertise;
+
+(iv) Quality care; and
+
+(v) Where applicable, research and physician and nurse education; and
+
+(c) Minimize the potential adverse effect on quality of care that may result if patient volumes are reduced.
+
+(2) Unless the patient volume criteria are waived under the geographic coverage criteria in §E of this regulation , the minimum acceptable annual volume of admissions for an applicant hospital requesting designation or reverification at the following levels is:
+
+(a) For PARC:
+
+(i) 2,000 total trauma hospital admissions; and
+
+(ii) 800 hospital admissions of patients with severe injury;
+
+(b) For Level I:
+
+(i) 800 total trauma hospital admissions; and
+
+(ii) 240 hospital admissions of patients with severe injury;
+
+(c) For Level II:
+
+(i) 400 total trauma hospital admissions; and
+
+(ii) 120 hospital admissions of patients with severe injury; and
+
+(d) For Level III:
+
+(i) 300 total trauma hospital admissions; and
+
+(ii) 75 hospital admissions of patients with severe injury.
+
+(3) In the volume criteria:
+
+(a) Total trauma hospital admissions include all trauma patients who meet the case inclusion criteria, as defined in the Maryland State Trauma Registry Data Dictionaries issued by MIEMSS, and who are treated at the hospital:
+
+(i) As an inpatient admission; or
+
+(ii) For trauma resuscitation, as an outpatient; and
+
+(b) Hospital admissions of patients with severe injury include only injured patients who:
+
+(i) Are admitted as inpatients; and
+
+(ii) Meet the injury severity criteria in Regulation .24 of this chapter .
+
+E. Geographic Coverage.
+
+(1) When considering an applicant hospital for designation or reverification, MIEMSS shall:
+
+(a) Ensure reasonable geographic access to the trauma system;
+
+(b) Minimize duplicative services within close proximity; and
+
+(c) Consider the number, geographic distribution, and resource capabilities of other hospitals and trauma centers within the Statewide trauma system.
+
+(2) An applicant hospital that is located within 30 linear miles of a same or higher level trauma center shall meet the volume requirements contained in §D of this regulation .
+
+(3) MIEMSS may waive the volume requirements contained in §D of this regulation for an applicant hospital that is located at a distance greater than 30 linear miles from an existing trauma center.
+
+F. Population. When considering an applicant hospital for designation or reverification, MIEMSS:
+
+(1) Shall take into account the applicant hospital's geographic trauma patient catchment area given the current and projected population density within that area;
+
+(2) Shall require a population base of approximately 1 million for designation or reverification as a PARC or Level I or Level II trauma center;
+
+(3) Shall utilize the most recent population data published by the State Data Center of the Maryland Office of Planning; and
+
+(4) May waive the population requirement contained in this section for an applicant hospital that meets the volume requirements contained in §D of this regulation .
+
+G. Competing Applications.
+
+(1) MIEMSS may give preference to an applicant hospital with a designated specialty referral center which may support or be supported by the presence of a trauma center.
+
+(2) If there are two or more applicants for the same level in the same geographic coverage area where patient volumes or population would likely be insufficient to support both applicants, based on the criteria in §§C—F of this regulation and Regulation .21 of this chapter , MIEMSS shall:
+
+(a) Give preference to the applicant with an established trauma program that can demonstrate that its past experience and performance:
+
+(i) Is indicative of quality patient care;
+
+(ii) Is consistent with professional standards; and
+
+(iii) Results in optimal patient outcome; and
+
+(b) Consider demonstrated patient outcomes and the recommendation of the site survey team to determine the most qualified applicant if both applicants have been verified through MIEMSS' inspection as meeting the standards for the requested level.
+
+(3) If two or more applicants for different levels in the same geographic coverage area meet all criteria, and patient volumes would likely be insufficient to support both applicants, MIEMSS may give preference to the applicant seeking the higher level trauma designation or reverification.
+
+H. New Applicants. A hospital applying for designation as a trauma center that has not been previously designated as a trauma center pursuant to this subtitle shall:
+
+(1) Meet the trauma designation criteria; and
+
+(2) Demonstrate that its proposed trauma center can generate sufficient patient volume without adversely affecting patient volumes at other existing, designated trauma centers.
+
+---
+
+Code of Maryland Regulations
+
+## .24 Injury Severity Criteria.
+
+For the purposes of Regulation .20D(2)—(3) of this chapter, a patient with severe injury shall have:
+
+A. An injury severity score (ISS) greater than or equal to 13;
+
+B. A penetrating injury with systolic blood pressure of less than or equal to 90 millimeters of mercury;
+
+C. An abbreviated injury severity score of 3 (Serious Injury), classified using the Association for the Advancement of Automotive Medicine (AAAM) Abbreviated Injury Scale (AIS©), to any of the following body areas:
+
+(1) Chest or thoracic cavity;
+
+(2) Abdomen;
+
+(3) Pelvis;
+
+(4) Spine; or
+
+(5) Two or more long-bone lower extremity ipsilateral or contralateral fractures; or
+
+D. A major surgical procedure, as defined in the Maryland Trauma Registry Data Dictionary, in the cranial, thoracic, vascular, abdominal, or spinal body regions, that is started within 12 hours of patient arrival.
+
+### Cross References
+
+30.08.05.23D(3)(b)(ii)
