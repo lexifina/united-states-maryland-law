@@ -1,0 +1,255 @@
+# COMAR 30.08.19 - Chapter 19 Designated Thrombectomy-Capable Primary Stroke Center Standards
+
+Code of Maryland Regulations
+
+## Chapter 19 Designated Thrombectomy-Capable Primary Stroke Center Standards
+
+### Administrative History
+
+Effective date: January 1, 2022 (48:22 Md. R. 939)
+
+Regulation .01 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .02 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .03 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .04 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .05 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .06 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .07 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .09 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .10 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .11 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .12 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .13 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .14 amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+Regulation .15C —E amended effective November 9, 2026 (53:22 Md. R. 1110)
+
+### Authority
+
+Education Article, §13-509, Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Designated Thrombectomy-Capable Primary Stroke Center.
+
+In addition to meeting the requirements of COMAR 30.08.11 , a designated thrombectomy-capable primary stroke center hospital shall:
+
+A. Be designated by MIEMSS as a primary stroke center at the time of application for designation as a thrombectomy-capable primary stroke center;
+
+B. Continue to meet the primary stroke center requirements in COMAR 30.08.11 to the extent such requirements are consistent with designation as a thrombectomy-capable primary stroke center;
+
+C. Require each physician who performs mechanical thrombectomy to have performed 15 mechanical thrombectomies over the past 12 months or 30 over the past 24 months. The total volume of cases may include procedures performed at other facilities;
+
+D. Have performed mechanical thrombectomy and have provided post-procedure care for a minimum of 15 patients in the past 12 months or at least 30 patients over the past 24 months;
+
+E. Meet the requirements of Regulations .01 — .15 of this chapter; and
+
+F. Meet the requirements for a site review in COMAR 30.08.02.06 , which may be satisfied by completing either:
+
+(1) An on-site review by MIEMSS; or
+
+(2) A site survey as part of The Joint Commission Disease Specific Care Certification Program for certification as a thrombectomy-capable primary stroke center if the hospital:
+
+(a) Authorizes The Joint Commission to provide MIEMSS with survey findings, certification reports, and other information related to The Joint Commission’s certification of the hospital as a thrombectomy-capable primary stroke center;
+
+(b) Allows MIEMSS to participate in the accreditation and certification site; and
+
+(c) Provides MIEMSS any additional information required to determine that the hospital has satisfied the requirements for designation under this chapter.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Organization.
+
+The hospital designated as a thrombectomy-capable primary stroke center shall meet the requirements of COMAR 30.08.11.02 .
+
+---
+
+Code of Maryland Regulations
+
+## .03 Emergency Department.
+
+The hospital shall meet the requirements of COMAR 30.08.11.03 .
+
+---
+
+Code of Maryland Regulations
+
+## .04 Operating Room.
+
+The hospital shall meet the requirements of COMAR 30.08.11.04 .
+
+---
+
+Code of Maryland Regulations
+
+## .05 Stroke Team.
+
+The hospital shall meet the requirements of COMAR 30.08.11.05 .
+
+---
+
+Code of Maryland Regulations
+
+## .06 Intensive Care Unit.
+
+The hospital shall maintain an intensive care unit that:
+
+A. Has designated beds for the care of the acute stroke patient;
+
+B. Has at all times on-site practitioners with critical care privileges (e.g., Attending Physicians, APNs, PAs, Fellows, or Residents);
+
+C. Provides care to acute stroke patients by qualified clinical staff who meet the requirements in Regulation .11 of this chapter ;
+
+D. Follows standardized processes derived from evidence-based clinical practice guidelines to facilitate clinical care;
+
+E. Incorporates individualized plans of care that are based on the patient’s assessed needs and that reflect coordination of care with other programs, as determined by patient comorbidities;
+
+F. Has a process to assess the abilities and resources of family members to be involved in post-acute care; and
+
+G. Maintains written documentation delineating the function of the intensive care unit, including:
+
+(1) Admission criteria;
+
+(2) Discharge criteria;
+
+(3) Acute stroke care protocols;
+
+(4) Interdisciplinary rounding;
+
+(5) Rehabilitation assessment and services in the hospital; and
+
+(6) Outcome data.
+
+---
+
+Code of Maryland Regulations
+
+## .07 Stroke Unit.
+
+The hospital shall meet the requirements of COMAR 30.08.11.07 .
+
+---
+
+Code of Maryland Regulations
+
+## .08 Laboratory/Diagnostic Services.
+
+The hospital shall meet the requirements of COMAR 30.08.11.08 .
+
+---
+
+Code of Maryland Regulations
+
+## .09 Neuroimaging Services.
+
+In addition to meeting the requirements of COMAR 30.08.11.09 , the hospital shall have the following diagnostic capability available when indicated:
+
+A. Carotid duplex ultrasound;
+
+B. Transcranial ultrasonography; and
+
+C. Transesophageal/transthoracic echocardiogram.
+
+---
+
+Code of Maryland Regulations
+
+## .10 Endovascular Interventional Services.
+
+A hospital designated as a thrombectomy-capable primary stroke center shall have:
+
+A. Interventional services promptly available at all times with appropriately trained support staff and necessary equipment;
+
+B. Interventional services that include:
+
+(1) Intra-arterial reperfusion therapy; and
+
+(2) Stenting/angioplasty of intracranial vessels;
+
+C. A neurointerventionalist who may be a Board-certified/Board-eligible neuroradiologist, neurologist, or neurosurgeon with hospital credential privileges on-call with a 30-minute arrival time to the hospital; and
+
+D. Written procedures or protocols demonstrating the ability to simultaneously meet the emergency needs of multiple complex stroke patients, including assessment and appropriate treatment.
+
+---
+
+Code of Maryland Regulations
+
+## .11 Qualifications of Stroke Center Director and Clinicians.
+
+In addition to meeting the requirements of COMAR 30.08.11.10 , qualifications for a neurointerventionalist include performance of 15 mechanical thrombectomies over the past 12 months or 30 over the past 24 months:
+
+### Cross References
+
+30.08.19.06C
+
+---
+
+Code of Maryland Regulations
+
+## .12 Qualifications of Emergency Department Clinical Staff.
+
+The hospital shall meet the requirements of COMAR 30.08.11.11 .
+
+---
+
+Code of Maryland Regulations
+
+## .13 Prevention/Public Education.
+
+The hospital designated as a thrombectomy-capable primary stroke center shall meet the requirements of COMAR 30.08.11.12 .
+
+---
+
+Code of Maryland Regulations
+
+## .14 Policies, Protocols, Guidelines, and Agreements.
+
+In addition to meeting the requirements of COMAR 30.08.11.13 , a hospital designated as a thrombectomy-capable primary stroke center shall:
+
+A. Have written policies ensuring that:
+
+(1) Transfer of patients from another facility is appropriate and patients are received in a timely manner; and
+
+(2) All stroke patients will receive medical care commensurate with the hospital’s designation as a thrombectomy-capable primary stroke center;
+
+B. Have written procedures demonstrating the ability to care for simultaneous complex interventional radiology stroke patients using appropriate clinical staff;
+
+C. Have written care protocols for advanced treatment of complex stroke patients, including, but not limited to, acute ischemic stroke patients and acute intra-arterial therapeutic interventions; and
+
+D. Document and review the scope of practice and the roles and responsibilities of nurse practitioners and physician assistants providing care to the acute stroke patient in the intensive care unit, the emergency department, and the stroke unit.
+
+---
+
+Code of Maryland Regulations
+
+## .15 Quality Management.
+
+In addition to meeting the requirements of COMAR 30.08.14 , a hospital designated as a thrombectomy-capable primary stroke center shall:
+
+A. Monitor and demonstrate 24-hour post-procedure stroke and death rates of less than or equal to 1 percent for diagnostic neuro-angiography;
+
+B. Monitor documentation of the reasons potentially eligible ischemic stroke patients did not receive mechanical thrombectomy;
+
+C. In cases where mechanical endovascular reperfusion therapy is appropriate, achieve door-to-device times, arrival to first pass of thrombectomy device, in 50 percent or more of eligible acute ischemic stroke patients within 90 minutes for direct arriving patients and within 60 minutes for inter-facility transfer patients treated with endovascular therapy; and
+
+D. Demonstrate progress towards reducing arrival to first pass of thrombectomy device to within 90 minutes for 75 percent or more of eligible acute ischemic stroke patients who arrive directly.
+
+### Cross References
+
+30.08.19.01E
