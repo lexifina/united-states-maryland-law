@@ -1,0 +1,93 @@
+# COMAR 09.09.02 - Chapter 02 Continuing Education
+
+Code of Maryland Regulations
+
+## Chapter 02 Continuing Education
+
+### Administrative History
+
+Effective date: July 22, 2013 (40:14 Md. R. 1173)
+
+Regulation .01 amended as an emergency provision effective July 15, 2021 (48:17 Md. R. 665); emergency provision expired December 1, 2021
+
+Regulation .01 amended effective December 27, 2021 (48:26 Md. R. 1110)
+
+Regulation .01 amended as an emergency provision effective August 31, 2023 (50:19 Md. R. 853); adopted permanently effective November 27, 2023 (50:23 Md. R. 1004)
+
+Regulation .01B amended effective September 2, 2024 (51:17 Md. R. 777)
+
+Regulation .02 amended as an emergency provision effective July 15, 2021 (48:17 Md. R. 665); emergency provision expired December 1, 2021
+
+Regulation .02 amended effective December 27, 2021 (48:26 Md. R. 1110)
+
+Regulation .02A , B amended effective July 21, 2025 (52:14 Md. R. 712)
+
+Regulation .02B amended effective November 9, 2026 (53:22 Md. R. 1108)
+
+Regulation .03 amended as an emergency provision effective July 15, 2021 (48:17 Md. R. 665); emergency provision expired December 1, 2021
+
+Regulation .03 amended effective December 27, 2021 (48:26 Md. R. 1110)
+
+### Authority
+
+Business Occupations and Professions Article, §§ 6-205 ( 2 )(ii), 6-310 (c)( 3 ) and (4), and 6-311(b)(3), Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Required Hours of Continuing Education.
+
+A. To be eligible for renewal of a license, as required by Business Occupations and Professions Article, §6-310(c)(3), Annotated Code of Maryland , an applicant shall have completed during the prior license term:
+
+(1) 10 hours of qualifying continuing education for renewal of a master license or uninsured status except as provided in §B(2) of this regulation ; and
+
+(2) 5 hours of qualifying continuing education for renewal of a journeyperson license or uninsured status except as provided in paragraph §B(2) of this regulation .
+
+B. A State licensed electrician on uninsured status who:
+
+(1) Has completed the continuing education required by §A of this regulation will be issued a license with the designation “authorized to work” in accordance with Business Occupations and Professions Article, §§ 6-311 (d)( 3 )(iv) and 6-604 (i), Annotated Code of Maryland; or
+
+(2) Has not completed the continuing education required by §A of this regulation will be issued a license with the designation “not authorized to work” in accordance with Business Occupations and Professions Article, §§ 6-311 (d)( 3 )(iv) and 6-604 (i), Annotated Code of Maryland.
+
+C. Acquisition of Qualifying Continuing Education.
+
+(1) The continuing education required by §A of this regulation must have been obtained during the 24 months immediately preceding license renewal.
+
+(2) Continuing education hours required by §A of this regulation obtained prior to the immediately preceding license term shall not be considered toward an applicant's eligibility for license renewal.
+
+D. The following standards will be used to measure the hours of credit to be given for acceptable continuing education programs completed by individual applicants.
+
+(1) Only participation hours or the equivalent, and not hours devoted to preparation, shall be counted.
+
+(2) Services as teacher, lecturer, or instructor of subject matter related to the provision of electrical services qualifying for continuing education credit shall be included to the extent that such services contribute to the licensee's occupational competence. Repetitious presentation, that is, those that are substantially the same subject material, may be included only once in each reporting cycle. Hours allowable in the capacity of teacher, lecturer, or instructor may not exceed 5 hours of the minimum requirements with no carry-over provision for excess hours.
+
+(3) A teacher, lecturer, or instructor of a qualifying continuing education program shall receive 1 hour of continuing education credit for every hour of presentation or instruction.
+
+### Cross References
+
+09.09.02.02
+
+09.09.02.03
+
+---
+
+Code of Maryland Regulations
+
+## .02 Subject Matter for Continuing Education.
+
+Continuing educational hours from a course or training satisfy the requirement of Regulation .01A of this chapter if the course or training is:
+
+A. Based on any article of or update to the National Electrical Code (NEC) or any local variants adopted by a local board in accordance with Business Occupations and Professions Article, §6-205(a)(3) and (b)(1), Annotated Code of Maryland; and
+
+B. Based on any code or standard of the National Fire Protection Association (NFPA) that relates to the provision of electrical services as defined in Business Occupations and Professions Article, §6-101(k), Annotated Code of Maryland ; or
+
+C. Compliant with the requirements set forth in Business Occupations and Professions Article, §6-205(b), Annotated Code of Maryland .
+
+---
+
+Code of Maryland Regulations
+
+## .03 Approved Methods for Completion of Required Continuing Education.
+
+At least 5 of the 10 hours of continuing education required by Regulation .01A(1) of this chapter for master license renewal shall be obtained in a classroom setting.
