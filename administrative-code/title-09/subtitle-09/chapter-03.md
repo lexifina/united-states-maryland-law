@@ -1,0 +1,59 @@
+# COMAR 09.09.03 - Chapter 03 General Regulations
+
+Code of Maryland Regulations
+
+## Chapter 03 General Regulations
+
+### Administrative History
+
+Effective date: December 31, 2018 (45:26 Md. R. 1240)
+
+Regulation .02 adopted as an emergency provision effective July 15, 2021 (48:17 Md. R. 665); emergency provision expired December 1, 2021
+
+Regulation .02 adopted effective December 27, 2021 (48:26 Md. R. 1110)
+
+Regulation .03 adopted effective April 17, 2023 (50:7 Md. R. 302)
+
+Regulation .04 adopted effective November 9, 2026 (53:22 Md. R. 1108)
+
+### Authority
+
+Business Occupations and Professions Article, §§ 6-205 (a)(3) and (b)(1), 6-307.1, 6-310(c)(iii), 6-314(2), 6-316(a)(9), and 6-604(c), Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Failure to Respond.
+
+A. If an applicant or licensee receives from the Board a written communication requesting a response, the applicant or licensee shall respond in writing within 30 days of the date of the mailing.
+
+B. The Board shall send a written communication by first-class mail to the last address furnished to the Board by the applicant or licensee.
+
+C. It is the responsibility of an applicant or licensee to notify the Board in writing if there has been a change in an applicant’s or licensee’s address.
+
+D. Failure to respond as required by this regulation may be considered by the Board to be a violation of Business Occupations and Professions Article, §6-316(a)(9), Annotated Code of Maryland .
+
+---
+
+Code of Maryland Regulations
+
+## .02 Apprentice License Required for Journeyperson License Eligibility.
+
+On or after July 1, 2024, to be eligible for a journeyperson license, an applicant shall have held, for a period of 4 years, a current apprentice license issued by the Board or a local board, and during that period shall have completed the 4-year work experience requirement pursuant to Business Occupations and Professions Article, §6-304(c), Annotated Code of Maryland , to receive credit toward eligibility for a journeyperson license.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Time for Submitting a License Application.
+
+An applicant for a license filed pursuant to Business Occupations and Professions Article, §6-307 .1(2), Annotated Code of Maryland, authorizing the Board to issue a journeyperson license to an applicant who has successfully completed an applicable electrician apprentice program approved by the Maryland Apprenticeship and Training Council or federal Office of Apprenticeship, shall have completed the apprentice program within 2 years of the date the journeyperson license application is filed.
+
+---
+
+Code of Maryland Regulations
+
+## .04 Enforcement of the National Electric Code.
+
+In compliance with Business Occupations and Professions Article, §6-205(a)(3), Annotated Code of Maryland , the Board will begin enforcing the 2026 edition of the National Fire Protection Association (NFPA) 70: National Electric Code (NEC) on August 31, 2026 and on August 31 every 3 years thereafter.
