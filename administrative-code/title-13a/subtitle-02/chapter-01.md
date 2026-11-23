@@ -1,0 +1,217 @@
+# COMAR 13A.02.01 - Chapter 01 Local Boards of Education
+
+Code of Maryland Regulations
+
+## Chapter 01 Local Boards of Education
+
+### Administrative History
+
+Effective date: January 27, 1971
+
+Regulation .02B adopted effective October 21, 1978 (5:21 Md. R. 1589)
+
+Regulation .03B amended effective July 1, 1987 (14:10 Md. R. 1172)
+
+Regulation .03E amended effective March 30, 1977 (4:7 Md. R. 580); June 15, 1979 (6:12 Md. R. 1052); May 2, 1980 (7:9 Md. R. 848); August 30, 1982 (9:17 Md. R. 1709)
+
+——————
+
+Chapter revised effective January 15, 1989 (15:27 Md. R. 3130)
+
+Regulation .01 amended effective July 31, 2017 (44:15 Md. R. 760); November 23, 2026 (53:23 Md. R. 1168)
+
+Regulation .02C amended effective December 16, 1996 (23:25 Md. R. 1786); November 2, 1998 (25:22 Md. R. 1652); October 19, 2009 (36:21 Md. R. 1592)
+
+Regulation .03B amended effective August 15, 1994 (21:16 Md. R. 1385)
+
+Regulation .04 amended effective September 24, 2018 (45:19 Md. R. 865)
+
+Regulation .04C amended effective September 25, 2017 (44:19 Md. R. 898)
+
+Regulation .05 adopted effective August 17, 2026 (53:16 Md. R. 687)
+
+### Authority
+
+Education Article, §§ 2-205 , 4-101 , 4-105 , 4-106 , 5-101 , 5-109 , and 7-103 , Annotated Code of Maryland
+
+---
+
+Code of Maryland Regulations
+
+## .01 Rules for Meetings.
+
+A. This regulation governs the requirements for any meeting of a local board of education (local board). A local board shall comply with the rules generally adopted by deliberative bodies for their governance to ensure that all meetings are conducted in an open and transparent manner and as required by this Chapter.
+
+B. Terms Defined. In this chapter, the following terms have the meaning indicated.
+
+(1) “Exceptional circumstances” means a temporary, unexpected event that makes an in-person meeting unfeasible or unsafe, such as a State or local government-declared public health emergency, severe weather event that closes schools and government offices, or an infrastructure failure that renders the designated meeting location unusable.
+
+(2) “In-person meeting” means the physical gathering of a quorum of a local board in a location to conduct public business.
+
+(3) “Open session” means a meeting or part of a meeting of the local board that is open to the public as required by the Maryland Open Meetings Act, General Provisions Article, Title 3, Annotated Code of Maryland .
+
+(4) “Regularly scheduled business meeting” means a recurring, pre-announced gathering of a quorum of the local board, conducted under a formal agenda for the purpose of conducting regular business.
+
+(5) “Special meetings” means any non-regularly scheduled meeting of a local board that is typically called to address urgent or specific matters that arise between regular meetings.
+
+C. Requirements for Regularly Scheduled Business Meetings.
+
+(1) In-Person Meetings Required. A local board shall meet in person for a monthly regularly scheduled business meeting that includes an open session. The open session in-person meeting requirement does not apply to committees and task forces of the local board.
+
+(2) Public Observation. Regularly scheduled business meetings shall be held in a physical location that:
+
+(a) Admits the public;
+
+(b) Is reasonably accessible to individuals who wish to attend; and
+
+(c) Permits the public to observe and hear the meeting.
+
+(3) Hybrid Meetings. Board members may participate remotely by video or telephone conference.
+
+(4) Virtual Meetings — Limited Exception.
+
+(a) A local board may only meet virtually for a regularly scheduled business meeting under exceptional circumstances or special meetings as defined in §B of this regulation .
+
+(b) A local board shall meet the notice, access, and transparency requirements of Maryland’s Open Meetings Act.
+
+D. Closed Session. This regulation permits a local board to meet virtually when convening in closed session, consistent with the requirements of the Maryland Open Meetings Act, General Provisions Article, Title 3, Annotated Code of Maryland .
+
+E. Public Comment.
+
+(1) Opportunity for Public Comment. The local board shall permit a period during at least one of its regularly scheduled business meetings each month to hear comments from members of the public.
+
+(2) Adoption of Policy. The local board shall adopt a written policy regarding the process, rules, and procedures for public comment, which shall include:
+
+(a) The rules for registering to speak;
+
+(b) Any reasonable limitations on the time allotted to each speaker; and
+
+(c) The subject matter that may be addressed during the public comment period.
+
+(3) The local board shall make its public comment policy readily available to the public on its official website.
+
+F. Motions and Resolutions.
+
+(1) A motion or resolution may not be declared adopted without the concurrence of a majority of the members of the local board.
+
+(2) A majority of members of the local board consists of three members when the board consists of five, four members when the board consists of six or seven, and five members when the board consists of eight or nine.
+
+---
+
+Code of Maryland Regulations
+
+## .02 Records and Reports.
+
+A. Minutes. The local superintendent shall keep accurate minutes of the proceedings of each meeting of the local board of education and, after the minutes have been duly approved at the first subsequent meeting, shall record the proceedings. This record shall be a public record.
+
+B. Record of Hearings.
+
+(1) An accurate record of all hearings, disputes, or controversies shall be kept by the local superintendent in order that, if an appeal is taken, the record shall be submitted.
+
+(2) Unless waived by all the parties, a stenographic record of that part of the proceedings which involves the presentation of evidence shall be made at the expense of the local board of education. The record need not be transcribed, however, unless requested by a party to the controversy, by the local superintendent, by the local board, by the State Superintendent, or by the State Board, as the case may be. The cost of any typewritten transcript of any proceedings, or part of proceedings, shall be paid by the party or entity requesting it unless as provided in COMAR 13A.01.01.03C(3) and D(2).
+
+C. Annual School Budget. The annual school budget shall be submitted by the local board of education to the board of county commissioners or county council or the city council according to the form and procedures adopted by the State Board of Education and set forth in the “Financial Reporting Manual for Maryland Public Schools Revised 2009”, which is incorporated by reference. The forms and procedures in the manual shall apply to the annual school budgets beginning with fiscal year 2010.
+
+D. Annual School Financial Report. The annual school financial report shall be submitted by the local board of education to the State Board of Education according to the form and procedures adopted by the State Board of Education.
+
+E. Other Reports. The local school system shall submit all reports required of the local board of education by the State Board of Education or the State Superintendent of Schools.
+
+---
+
+Code of Maryland Regulations
+
+## .03 Specific Responsibilities.
+
+A. Comprehensive Liability Insurance. The type and amount of liability insurance carried by the local boards of education shall conform to the requirements of Education Article, § 4-105, Annotated Code of Maryland .
+
+B. Absence of Principal. The local board of education may designate or give the principal authority to designate a person as the highest official of the school when the principal is to be absent from the school.
+
+---
+
+Code of Maryland Regulations
+
+## .04 Length of the School Year.
+
+A. Schools shall be open a minimum of 180 days per year. In implementing Education Article, §7-103, Annotated Code of Maryland , a waiver of the 180-day requirement will be granted by the State Board of Education to local school systems only when:
+
+(1) They demonstrate that sufficient effort has been made through calendar planning and modification; and
+
+(2) Natural or civil disasters or severe weather conditions are sufficiently significant to warrant waiver.
+
+B. The closing of individual schools does not require a waiver by the State Board of Education but may be granted by permission of the State Superintendent of Schools upon request of the local superintendent of schools.
+
+C. Whether or not a school system plans to apply for a waiver, after any school system closure, it must provide notice to the Maryland State Department of Education, within 10 days of reopening, of its plan to make up the missed school days, including the dates of the make-up days.
+
+D. Application for Waiver.
+
+(1) In the required written application for waiver of school days, it shall be demonstrated that:
+
+(a) The local school system developed a calendar which included days to be used to make up days lost. Depending upon past experience, this number could range from 3 to 10 days throughout the State. The local school system calendar shall have identified those potential make-up days which could have been used as student days when calendar modification becomes necessary; that is, make-up days, student vacation days, etc.
+
+(b) The local school system has modified its calendar by scheduling school on the make-up days provided in the original calendar and by extending the school year 3 days beyond the previously scheduled closing date.
+
+(2) In considering this application, the State Board of Education may waive:
+
+(a) The final day needed to complete the 180-day schedule if that day falls on a Monday;
+
+(b) Additional days beyond those specified in §D(1)(b) of this regulation that would have to be added to the calendar to complete a 180-day schedule.
+
+---
+
+Code of Maryland Regulations
+
+## .05 County Board Removal of a County Superintendent.
+
+A. Authority to Remove.
+
+(1) Pursuant to Education Article §4-201(e), Annotated Code of Maryland , a county board may remove its county superintendent for one or more of the following reasons:
+
+(a) Immorality;
+
+(b) Misconduct in office;
+
+(c) Insubordination;
+
+(d) Incompetency; or
+
+(e) Willful neglect of duty.
+
+(2) This regulation does not apply to Baltimore City.
+
+B. Notice and Opportunity for Hearing. Prior to removal, the county board shall provide the county superintendent with:
+
+(1) Written notice identifying the specific grounds for removal under §A of this regulation ;
+
+(2) Documentation supporting the proposed removal; and
+
+(3) An opportunity to request a hearing before the county board, provided the request is made within 10 calendar days of the date of the written notice of grounds for removal.
+
+C. Failure to Request a Hearing. If the county superintendent does not request a hearing within the 10-day period specified in §B(3) of this regulation :
+
+(1) The written notice and supporting documentation shall constitute the final written decision of removal; and
+
+(2) The date of the written notice shall be the effective date of the removal decision.
+
+D. Hearing Procedures. If the county superintendent timely requests a hearing under §B(3) of this regulation , the county board shall:
+
+(1) Schedule a hearing, which may not be held earlier than 10 calendar days after the date the hearing notice is issued;
+
+(2) Conduct the hearing in a manner that provides the county superintendent with the opportunity to:
+
+(a) Be heard in person or through legal counsel;
+
+(b) Call witnesses who shall be sworn or put under affirmation to tell the truth; and
+
+(c) Submit documents and other evidence; and
+
+(3) Issue a final written decision following the hearing.
+
+E. Appeal to State Board.
+
+(1) A county board decision to remove a county superintendent may be appealed to the State Board in accordance with COMAR 13A.01.05.01B(5)(a), within 30 calendar days of the date of the county board’s final written decision.
+
+(2) The appeal shall be governed by the procedures set forth in COMAR 13A.01.05, as applicable.
+
+(3) The decision of the county board shall be considered prima facie correct, and the State Board may not substitute its judgment for that of the county board unless the decision is arbitrary, unreasonable, or illegal.
+
+(4) The county superintendent shall have the burden of proof by a preponderance of the evidence.
