@@ -1,0 +1,857 @@
+# COMAR 01.01.2026 - Executive Orders 2026
+
+Code of Maryland Regulations
+
+## Executive Orders 2026
+
+---
+
+Code of Maryland Regulations
+
+## Executive Order 01.01.2026.17 Housing Innovation
+
+A. Maryland Housing Innovation Incubator.
+
+1. Establishment.
+
+a. There is hereby established as a unit within the Maryland Department of Housing and Community Development (“DHCD”), the Maryland Housing Innovation Incubator (“Incubator”).
+
+b. The Incubator shall serve as the State’s housing construction research, development, and innovation hub and shall identify, evaluate, test, and advance transformative solutions to address the underlying causes of Maryland's housing shortage.
+
+c. DHCD shall designate a Director of the Incubator who shall coordinate and oversee the Incubator’s activities pursuant to this Executive Order.
+
+d. DHCD may designate other State personnel or contractors to administer and support the Incubator’s activities.
+
+e. Subject to applicable law, the Incubator may:
+
+i. Pursue funding opportunities to support its’ programs and activities; and
+
+ii. Receive and administer funding from State appropriations, philanthropic contributions, grants, partnerships, and other lawful funding sources.
+
+2. Responsibilities. The Incubator shall:
+
+a. Conduct research and analysis concerning housing production, affordability, land use, permitting, infrastructure, supply chains, construction methods, housing finance, workforce development, and other factors affecting Maryland’s housing supply;
+
+b. In consultation with the Advisory Council established under Section B of this Executive Order, identify opportunities to modernize, simplify, and improve State and local regulations, policies, and administrative processes affecting housing production and affordability;
+
+c. Design, implement, and evaluate pilot projects intended to test innovative approaches to housing challenges, including:
+
+i. Emerging construction technologies;
+
+ii. Innovative construction methods and processes;
+
+iii. Policies or regulatory changes to support adoption of new technologies and methods; and
+
+iv. Innovative financial products and business models;
+
+d. Ensure pilot programs are designed to produce measurable outcomes and practical findings and recommendations for implementation by State and local governments;
+
+e. Develop and implement recommendations for scaling successful pilot programs and innovative practices throughout the State;
+
+f. Develop recommendations concerning regulatory reform, process improvement, administrative modernization, technological innovation, financing tools, workforce development strategies, and other actions intended to increase housing supply and improve housing outcomes;
+
+g. Subject to available resources and personnel, provide technical assistance, guidance, best practices, model policies, and implementation support to State agencies, local governments, housing providers, and other stakeholders; and
+
+h. Within six (6) months of the effective date of this Executive Order, launch an initiative to support the expanded deployment of factory-built and modular housing, as described in Section C below.
+
+3. Collaboration and Partnerships.
+
+a. The Incubator shall collaborate with the Governor’s Innovation Team and may partner with State agencies, local governments, institutions of higher education, nonprofit organizations, research institutions, foundations, industry organizations, private-sector entities, and any other entities or individuals determined to be appropriate.
+
+b. The Incubator shall provide opportunities for entrepreneurs, researchers, practitioners, and subject matter experts in the construction, real estate, design, technology, infrastructure, finance, planning, and related sectors to collaborate in identifying and advancing innovative housing solutions.
+
+c. The Incubator may convene or participate in working groups, advisory panels, stakeholder forums, innovation challenges, demonstration projects, and other collaborative initiatives to advance its mission.
+
+4. Research and Programs.
+
+a. The Incubator shall engage subject matter experts from a broad range of disciplines to explore innovative solutions to Maryland’s housing supply and affordability challenges.
+
+b. The Incubator may conduct research, feasibility studies, demonstrations, and pilot programs related to housing policy, development practices, financing tools, regulatory modernization, construction innovation, public-sector process improvement, and other housing-related topics.
+
+c. The Incubator shall prioritize the housing topics recommended by the Advisory Council established under Section B of this Executive Order, for focused research, policy development, and pilot program implementation.
+
+d. On at least a quarterly basis, the Incubator shall provide the Advisory Council with a report on its activities, findings, and recommendations for policy reform based on its research and findings.
+
+5. Reporting. On or before October 1, 2027, and annually thereafter, DHCD shall submit a report to the Governor summarizing the Incubator’s progress, including:
+
+a. Research activities;
+
+b. Partnerships and new funding sources established;
+
+c. Pilot programs launched or completed;
+
+d. Measurable outcomes of the pilot programs; and
+
+e. Findings and recommendations.
+
+B. Maryland Housing Innovation Advisory Council.
+
+1. Establishment.
+
+a. There is hereby established a Housing Innovation Advisory Council (“Advisory Council”) to:
+
+i. Identify sources of funding for the Incubator;
+
+ii. Advise and recommend priority topics of study to the Incubator; and
+
+iii. Based on the Incubator’s findings, recommendations, and other relevant information, formalize and advance recommendations for legislative, regulatory, and budgetary actions to address Maryland’s undersupply of housing and resulting high housing costs.
+
+b. The Advisory Council shall be administered by DHCD in consultation with the Office of the Governor.
+
+2. Membership.
+
+a. The Advisory Council shall consist of not fewer than twenty (20) and no more than thirty-two (32) members, as designated below:
+
+i. The Secretary of Housing and Community Development, or the Secretary's designee;
+
+ii. The Secretary of the Environment, or the Secretary's designee;
+
+iii. The Secretary of Labor, or the Secretary’s designee;
+
+iv. The Secretary of Transportation, or the Secretary's designee;
+
+v. The Secretary of Planning, or the Secretary's designee;
+
+vi. The Special Secretary of the Governor’s Office for Children, or the Secretary’s designee;
+
+vii. The Comptroller, or the Comptroller's designee;
+
+viii. Three (3) members of the Maryland House of Delegates, appointed by the Speaker of the House;
+
+ix. Three (3) members of the Maryland Senate, appointed by the President of the Senate; and
+
+x. Additional invitees, at the discretion of the Secretary of Housing and Community Development, to include:
+
+1. One (1) representative from the Maryland Association of Counties;
+
+2. One (1) representative from the Maryland Municipal League;
+
+3. Up to six (6) elected local government officials;
+
+4. Up to four (4) representatives from housing or construction trade associations;
+
+5. Up to two (2) representatives from labor unions or other worker-serving organizations;
+
+6. Up to two (2) representatives from housing advocacy organizations;
+
+7. Up to two (2) representatives from affordable housing developers;
+
+8. One (1) representative from a local planning department in the State;
+
+9. One (1) representative from a local health department in the State;
+
+10. One (1) representative from a financial institution in the State;
+
+11. One (1) representative from an institution of higher education in the State; and
+
+12. Up to two (2) representatives from community stakeholder organizations.
+
+b. The Secretary of Housing and Community Development shall designate the Chair of the Advisory Council.
+
+3. Administration.
+
+a. The Advisory Council shall meet as often as its duties require, but no less than quarterly, at the time and place determined by the Chair.
+
+b. The Chair shall convene and preside over the meetings of the Advisory Council.
+
+c. The Advisory Council shall hold its first meeting within one hundred twenty (120) calendar days of the effective date of this Executive Order.
+
+d. The Advisory Council may form ad hoc subcommittees to promote and advance specific legislative, regulatory, or budgetary reforms recommended by the Advisory Council.
+
+e. The Advisory Council’s ad hoc subcommittees may meet in between the full Advisory Council’s official meetings.
+
+f. The Advisory Council shall be staffed by DHCD.
+
+g. Members of the Advisory Council may not receive any compensation for their services but may be reimbursed for reasonable expenses incurred by travel for the performance of their duties, in accordance with the Standard State Travel Regulations, and as provided in the State budget.
+
+4. Duties. The Advisory Council shall:
+
+a. On a quarterly basis, identify and recommend to the Incubator potential sources of funding and priority topics for study, research, evaluation, and pilot programs;
+
+b. Based on the findings and recommendations of the Incubator, develop formal recommendations for legislative, regulatory, and budgetary actions to implement and support the findings and recommendations of the Incubator;
+
+c. Beginning on July 1, 2027, and biannually thereafter, report to the Governor and the General Assembly on the activities of the Advisory Council, including:
+
+i. Recommended priority topics for study, research, evaluation, and pilot programs by the Incubator;
+
+ii. The findings and recommendations of the Incubator; and
+
+iii. Any formal recommendations for legislative, regulatory, or budgetary actions resulting from the findings and recommendations of the Incubator; and
+
+d. Develop recommendations that may address regulatory reform, process improvement, administrative modernization, technological innovation, financing tools, workforce development strategies, and other actions intended to increase the supply of housing and improve housing outcomes in Maryland.
+
+C. Governor’s Initiative to Accelerate Factory-Built Housing Production.
+
+1. Establishment.
+
+a. There is hereby established the Governor's Initiative to Accelerate Factory-Built Housing Production (“Initiative”), to address housing affordability in Maryland by exploring and encouraging the adoption of innovative construction methods, financing tools, and technical assistance.
+
+b. The Initiative shall be initiated and implemented by DHCD under the auspices of the Maryland Housing Innovation Incubator and in consultation with the Office of the Governor.
+
+2. Factory-Built Housing Summit.
+
+a. Within six (6) months of the effective date of this Executive Order, DHCD shall provide funding and technical assistance to support a Factory-Built Housing Summit (“Summit”), to identify barriers to the production, financing, permitting, approval, shipping, and deployment of factory-built and modular housing in Maryland and develop recommendations to increase the use of these housing technologies.
+
+b. DHCD shall invite stakeholders from the housing, construction, manufacturing, finance, labor, and local government sectors to participate in the Summit.
+
+c. Within sixty (60) days after the Summit, DHCD shall prepare and publish an Action Plan that recommends:
+
+i. Administrative, regulatory, legislative, and programmatic actions to accelerate the production and adoption of factory-built and modular housing in Maryland: and
+
+ii. Studies and pilot programs that should be undertaken by the Maryland Housing Innovation Incubator.
+
+3. Technical Assistance and Support for Local Government.
+
+a. DHCD, in coordination with the Maryland Department of Planning, shall establish a pilot technical assistance program to assist local governments seeking to modernize zoning, permitting, inspection, and development review processes related to factory-built and modular housing.
+
+b. DHCD and the Maryland Department of Planning shall identify and disseminate best practices for local governments to streamline approval processes and remove barriers to factory-built and modular housing.
+
+c. To the extent permitted by law and subject to available funding, DHCD shall evaluate the use of Community Development Block Grant funds and other available grant programs to support local government initiatives that facilitate the production and deployment of factory-built and modular housing.
+
+4. Modernization of Regulatory Standards.
+
+a. DHCD, in coordination with the Maryland Department of Labor and other relevant State agencies, shall review existing regulations governing factory-built and modular housing and develop recommendations for amendments to the Code of Maryland Regulations to modernize and streamline standards, inspection procedures, certification requirements, and administrative processes, while maintaining public health, safety, and quality standards.
+
+b. DHCD shall submit its recommendations regarding the regulatory framework to the Governor by March 1, 2027.
+
+5. State Framework for Pre-Approved Plans.
+
+a. DHCD, in consultation with the Maryland Department of Planning, shall develop a framework for the review and approval of standardized modular housing plans that may be utilized throughout Maryland.
+
+b. The framework shall explore State-level pre-approval of modular housing designs and shall provide guidance to local jurisdictions regarding the recognition and use of approved plans.
+
+c. To develop the framework, DHCD shall consult with local governments, building officials, modular manufacturers, architects, engineers, and housing providers.
+
+6. Innovative Financing Strategies.
+
+a. DHCD shall evaluate and report on barriers, gaps, pain points, and opportunities related to financing and capital stacks for projects involving factory-built or modular housing and identify innovative financing tools and programs that may support the adoption and scaling of factory-built and modular housing in Maryland.
+
+b. The evaluation should consider financing mechanisms for manufacturers, developers, nonprofit housing providers, local governments, and homebuyers, as well as opportunities to leverage public-private partnerships and federal resources.
+
+c. DHCD shall identify any legislative, regulatory, or administrative actions necessary to facilitate implementation of viable financing tools and submit its recommendations to the Governor and General Assembly by March 1, 2027.
+
+7. Reporting. On or before July 1, 2028, DHCD shall submit to the Governor a report summarizing activities undertaken pursuant to this Executive Order including progress toward the objectives of the Initiative, the implementation of the Action Plan, and any additional recommendations to accelerate the production and adoption of factory-built and modular housing in Maryland.
+
+D. State Modular Workforce Partnership.
+
+1. Establishment.
+
+a. DHCD, in coordination with the Maryland Department of Labor, shall establish a Modular Workforce Partnership (“Partnership”) to strengthen and expand the workforce pipeline supporting factory-built and modular housing in Maryland.
+
+b. The Partnership shall include representatives from State agencies, institutions of higher education, community colleges, trade associations, labor organizations, modular manufacturers, housing developers, workforce development organizations, and other stakeholders as determined appropriate by DHCD and the Department of Labor.
+
+c. Within DHCD, the Partnership shall be initiated and implemented under the auspices of the Housing Innovation Incubator.
+
+2. Responsibilities. The Partnership shall:
+
+a. Evaluate current and projected workforce needs associated with factory-built and modular housing production and deployment in Maryland;
+
+b. Study and make recommendations regarding workforce training, credentialing, apprenticeship opportunities, and curriculum development necessary to support the growth of the modular housing sector;
+
+c. Identify opportunities to align existing workforce development programs with the needs of modular manufacturers, contractors, developers, and local governments;
+
+d. Develop strategies to expand outreach and recruitment for existing training and other workforce development programs related to housing construction; and
+
+e. Recommend strategies to recruit and retain workers in occupations supporting factory-built and modular housing.
+
+3. Modular Workforce Academy Framework.
+
+a. The Partnership shall develop a framework for the establishment of a Modular Workforce Academy to be administered through a participating Maryland institution of higher education including community colleges.
+
+b. The framework shall address:
+
+i. Curriculum design and industry-recognized credentials;
+
+ii. Apprenticeship and internship opportunities;
+
+iii. Partnerships with manufacturers, contractors, and housing providers;
+
+iv. Workforce recruitment strategies; and
+
+v. Opportunities for dual enrollment, continuing education, and incumbent worker training.
+
+c. The framework shall identify potential funding sources, implementation strategies, and opportunities to leverage existing State workforce development resources.
+
+4. Maryland Corps/Service Year Option Workforce Opportunities.
+
+a. DHCD, in collaboration with the Maryland Department of Service & Civic Innovation, and in consultation with the Maryland Department of Labor and other relevant State agencies, shall identify opportunities to incorporate factory-built and modular housing workforce development into the Maryland Corps/Service Year Option Programs.
+
+b. These efforts shall be coordinated with new and expanded high school-level registered apprenticeship programs and shall involve collaboration with manufacturers, educational institutions, nonprofit organizations, workforce development organizations, housing providers, labor unions, and other worker-serving organizations to create opportunities for participants to receive hands-on training and work experience in housing construction, manufacturing, rehabilitation, and related fields.
+
+5. Modular Solutions for Vacant Property Redevelopment.
+
+a. DHCD shall work with the Baltimore Vacants Reinvestment Council and other relevant entities to evaluate opportunities to incorporate factory-built and modular housing solutions into existing vacant-property revitalization initiatives.
+
+b. Such efforts may include incentives, pilot programs, workforce development initiatives, and demonstration projects supporting:
+
+i. Rehabilitation of vacant properties;
+
+ii. Infill development;
+
+iii. Scattered-site housing development; and
+
+iv. Other neighborhood revitalization efforts.
+
+c. Special consideration shall be given to projects that create workforce development opportunities for Maryland residents and support local hiring.
+
+6. Baltimore Modular Training Facility and Demonstration Site.
+
+a. DHCD shall collaborate with Baltimore City, educational institutions, industry partners, and other stakeholders to develop a plan to establish a modular construction training facility and demonstration site within Baltimore City.
+
+b. The plan shall identify potential locations, partnership structures, funding opportunities, workforce development benefits, and opportunities to coordinate with housing construction innovation initiatives operating within the State.
+
+c. DHCD shall report its findings and recommendations to the Governor, the General Assembly, and the Mayor and City Council of Baltimore.
+
+7. Employer and Training Program Assistance.
+
+a. DHCD, the Maryland Department of Labor, and Maryland Department of Planning shall identify opportunities to provide incentives, technical assistance, and other support to employers, educational institutions, apprenticeship programs, and workforce development providers seeking to expand or adapt training programs to support factory-built and modular housing occupations.
+
+c. Such assistance may include support related to:
+
+i. Manufacturing and construction skills;
+
+ii. Digital design and production technologies;
+
+iii. Supply chain and logistics management;
+
+iv. Building inspection and code compliance;
+
+v. Permitting and development review processes;
+
+vi. Land use planning and development administration; and
+
+vii. Other occupations necessary to support the factory-built and modular housing industry.
+
+8. Reporting. On or before July 1, 2028, DHCD and the Maryland Department of Labor shall submit a joint report to the Governor summarizing actions taken pursuant to this Executive Order including the progress of the Partnership, development of the Modular Workforce Academy, and recommending any additional measures necessary to strengthen Maryland's factory-built and modular housing workforce pipeline.
+
+E. General Provisions.
+
+1. This Executive Order shall be implemented in a manner that is consistent with all applicable statutes and regulations. Nothing in this Executive Order shall operate to contravene any State or federal law or to affect the State's receipt of federal funding.
+
+2. If any provision of this Executive Order or its application to any person, entity, or circumstance is held invalid by any court of competent jurisdiction, all other provisions or applications of the Executive Order shall remain in effect to the extent possible without the invalid provision or application. To achieve this purpose, the provisions of this Executive Order are severable.
+
+### Administrative History
+
+Effective Date: October 1, 2026
+
+---
+
+Code of Maryland Regulations
+
+## Executive Order 01.01.2026.16 Responsible Data Center Development in Maryland: Protecting Ratepayers, Empowering Communities, and Ensuring Transparency and Accountability
+
+A. PURPOSE AND POLICY.
+
+1. It is the policy of the State that data center development proceed in Maryland only in a manner consistent with the Maryland Data Center Framework established in Section D of this Order (the “Framework”), and that the State’s engagement with data center projects, including permits, approvals, incentives, and other discretionary support, be informed by each project’s demonstrated alignment with the Framework.
+
+2. It is further the policy of the State that its engagement with developers be conducted in the open, with expectations published in advance and every project’s commitments recorded publicly, so that projects that meet those expectations can proceed efficiently, projects that do not are identified early, and developers and the State alike are held accountable.
+
+B. DEFINITIONS.
+
+1. “Dashboard” means the Maryland Data Center Dashboard established in Section G of this Order.
+
+2.
+
+a. For purposes of this Order, “data center” means a facility, or campus of facilities, in the State principally used to house networked computing, data storage, and telecommunications equipment, together with associated power and cooling infrastructure, with a projected or actual peak electric demand of 25 megawatts or more, including an expansion of an existing facility that adds 25 megawatts or more of peak electric demand, or the definition of “Large Load Customer” defined at Md. Code Ann., Public Utilities §7-232 .
+
+b. For the purposes of this Order, “data center” does not include a facility owned or operated by, or principally dedicated to the research, clinical, or institutional mission of, an accredited institution of higher education, a health care institution, or a facility operated by or principally serving a State agency or the United States Department of Defense, as confirmed by the Chair on a project-by project basis upon the recommendation of the Task Force.
+
+3. “Developer” means any person or entity that proposes, owns, develops, or operates a data center, including any parent, affiliate, anchor tenant, or site-selection agent acting on its behalf.
+
+4. “Non-disclosure agreement (NDA)” means a legally binding contract between two or more parties to prevent the release of certain confidential information. An NDA does not include an agreement required to access confidential information needed to participate in an administrative, regulatory, or legal proceeding, an agreement by which State agency requesters access Critical Energy/Electric Infrastructure Information (CEII) pursuant to 18 C.F.R. § 388.113, or an agreement necessary to meet statutory or legal obligations.
+
+5. “Executive Department agency” means any unit of the Executive Branch under the direction of the Governor.
+
+6. “Framework Determination” means the Task Force’s written finding under Section E of this Order regarding a project’s alignment with the Framework set forth in Section D of this Order.
+
+7. “Host jurisdiction” means each county and municipality in which a data center is proposed to be located or that would provide water, wastewater, or emergency services to a data center.
+
+8.
+
+a. “State engagement” means any discretionary action by an Executive Department agency with respect to a data center project, including the review, timing, conditioning, and issuance of State permits and approvals; State incentives, tax credits, exemptions, grants, loans, and financing; State land, infrastructure, and site-selection assistance; letters of support; advocacy on a project’s behalf before PJM Interconnection, LLC (“PJM”), the Federal Energy Regulatory Commission (“FERC”), a utility, or any other body; and any other discretionary support.
+
+b. “State engagement” does not include participation in any proceeding or stakeholder process before the Public Service Commission, PJM, FERC, or any other body to protect the interests of the State or its ratepayers, including positions on rules, tariffs, market design, or planning matters of general applicability and positions adverse to, or seeking conditions on, a project; or communications with a developer, utility, PJM, FERC, or any other body to obtain information or to administer this Order.
+
+9. “Statement of Commitments” means the signed instrument described in Section E.3 of this Order.
+
+10. “Task Force” means the Maryland Data Center Accountability Task Force established in Section C of this Order.
+
+C. MARYLAND DATA CENTER ACCOUNTABILITY TASK FORCE.
+
+1. Establishment . There is a Maryland Data Center Accountability Task Force (“Task Force”), administered and staffed by the Governor’s Office (the “Office”), to coordinate the State’s review of data center projects, administer the Framework set forth in Section D of this Order, and serve as the State’s single point of contact on data center development.
+
+2. Membership . Members of the Task Force shall include:
+
+a. The Chair of the Task Force, designated by the Governor;
+
+b. Director of the Maryland Energy Administration, or the Director’s designee;
+
+c. Secretary of Commerce, or the Secretary’s designee;
+
+d. Secretary of Labor, or the Secretary’s designee;
+
+e. Secretary of the Environment, or the Secretary’s designee;
+
+f. Secretary of Natural Resources, or the Secretary’s designee;
+
+g. Secretary of Agriculture, or the Secretary’s designee;
+
+h. Secretary of Planning, or the Secretary’s designee; and
+
+i. Other members invited to participate at the discretion of the Chair.
+
+3. Cooperation . All Executive Department agencies shall cooperate with and assist the Task Force and the Office in carrying out this Order, including by designating a senior liaison within 30 days upon the Task Force’s request.
+
+4. Duties . The Task Force shall:
+
+a. Administer the Framework and the review process set forth in Section E of this Order;
+
+b. Publish Framework Guidance explaining how the criteria in Section D of this Order will be applied, what developers should submit, and the form of the Statement of Commitments, taking into account the Data Center Impact Analysis Report;
+
+c. Maintain the Maryland Data Center Dashboard established under Section G of this Order;
+
+d. Administer the Coordinated Review Pathway set forth under Section F of this Order;
+
+e. Support local governments under Section J of this Order;
+
+f. Coordinate the agency actions set forth in Sections H through K of this Order;
+
+g. Coordinate with neighboring states, including through the PJM Governors’ Collaborative; and
+
+h. Recommend to the Governor actions to strengthen the State’s data center standards and the enforceability of the Framework.
+
+D. THE MARYLAND DATA CENTER FRAMEWORK: PRINCIPLES AND EVALUATION CRITERIA .
+
+1. Structure and Application . The Framework consists of the five principles set forth in this Section and the criteria that accompany each. The principles articulate the outcomes the State expects every developer to achieve; the criteria are the considerations the Task Force may weigh, among other factors, in determining whether a project achieves them. No single criterion is dispositive, and the Task Force shall weigh the criteria holistically in light of the project’s scale, location, phase, and commitments; may consider any other relevant factor or alternative means of achieving a principle; and may amend, repeal, or establish criteria at the Chair’s discretion. The criteria supplement, and do not replace or excuse compliance with, any statutory or regulatory requirement, and the Task Force shall apply them consistently and explain in each Framework Determination how they were weighed.
+
+2. Principle 1: Ratepayer and Grid Protection . Marylanders must not bear increased energy costs or reliability risk resulting from data center energy consumption. In determining whether a project achieves this principle, the Task Force shall consider, among other factors:
+
+a. Whether the developer has an energy plan, consistent with guidance issued under Section H of this Order, that provides for: (1) the project’s full incremental energy needs without imposing costs on other ratepayers, whether through new generation co-located with or in the same Locational Deliverability Area as the project, demand response, or other approaches; (2) the extent to which the project relies on new, additional clean generation matched to the project’s consumption over time; and (3) the project’s consistency with the State’s clean energy and emissions commitments;
+
+b. Whether the developer bears the full cost of the infrastructure and services the project requires, consistent with the Next Generation Energy Act of 2025 and the Utility RELIEF Act of 2026, and accepts guarantee or collateral requirements, minimum-bill, exit-fee, or similar protections against stranded costs from default, downsizing, or departure;
+
+c. Whether the developer commits to curtailment or flexible-load participation during emergency and pre-emergency conditions and does not seek treatment as critical load, other than for a discrete portion of load that the Task Force finds directly supports public health, public safety, or national security functions; and
+
+d. Whether the developer has accurately reported the project’s load to its utility and the Task Force, and has registered the project with the Public Service Commission’s Large Load Registry once the Registry is established; whether the stated load is supported by an identified end user, executed agreements, or other evidence that the project is not speculative; and whether the developer has disclosed any duplicate or parallel interconnection or siting requests for the same project elsewhere.
+
+3. Principle 2: Economic Benefit for Marylanders . Marylanders must share in the economic benefits generated directly and indirectly by data center projects. In determining whether a project achieves this principle, the Task Force, informed by the Department of Commerce and the Department of Labor, shall consider, among other factors:
+
+a. The number and quality of construction and permanent jobs the project will create, including whether they pay family-sustaining wages and benefits, and the project’s contribution to the State’s lighthouse sectors;
+
+b. Whether the developer has a local hiring plan, uses Registered Apprenticeship programs and skilled construction labor, and invests in local workforce pipelines, including through the use of project labor agreements;
+
+c. Commitments that strengthen the State’s technology and research ecosystem, such as compute access for Maryland public research institutions, research partnerships, facility access for Maryland universities and startups, or purchasing and investment commitments supporting Maryland firms; and
+
+d. The net fiscal impact on the State and host jurisdiction after accounting for incentives and public costs, and whether economic commitments are measurable, time-bound, publicly reported, and subject to periodic review.
+
+4. Principle 3: Community Voice . Communities must have a decisive voice and remain central to decisions about whether and how data center projects proceed within their jurisdictions. In determining whether a project achieves this principle, the Task Force shall consider, among other factors:
+
+a. Whether the developer engaged the host jurisdiction and its residents early, before seeking any State approval or incentive, and continues to engage at significant milestones; provides accurate project information in plain language; maintains a point of contact for the host community for the life of the project; and has documented how community input shaped the project;
+
+b. Whether the developer has negotiated, or is negotiating in good faith, a community benefits agreement with the host jurisdiction addressing matters such as phasing, noise, lighting, traffic, air quality, buffers, emergency services, financial contributions measured against the benchmark in the Guide to Data Center Development for Maryland Local Governments under Section J of this Order, additional commitments upon expansion, binding employment commitments, reporting, successor obligations, remedies, decommissioning, and periodic review; and
+
+c. Whether the project is consistent with the host jurisdiction’s comprehensive plan and zoning and the developer has obtained, or has a credible path to obtaining, all required local approvals.
+
+5. Principle 4: Environmental Protection . Maryland’s water, air, land, and climate commitments must be protected. In determining whether a project achieves this principle, the Task Force, informed by the Department of the Environment and the Department of Natural Resources, shall consider, among other factors:
+
+a. Whether adequate water is available without adverse effect on existing users, water quality, or sensitive natural resources; whether the developer has analyzed cooling options to minimize consumption, including non-potable sources; and whether it publicly discloses water use and efficiency metrics;
+
+b. The project’s air quality impacts, including the number, fuel, emissions tier, and operating hours of backup generators and their cumulative impact with proximate facilities; the extent to which the developer minimizes diesel backup generation; and whether it commits to fence-line monitoring and, where warranted, buffers;
+
+c. Whether stormwater and discharges are managed to protect the Chesapeake Bay watershed; whether the project is sited on previously developed or brownfield land consistent with the State’s Smart Growth policies; and whether it avoids and mitigates impacts on overburdened communities;
+
+d. Whether the developer has a decommissioning plan, supported by financial assurance, for the removal of equipment, responsible disposal of electronic waste, and restoration or reuse of the site, and whether the project’s greenhouse gas emissions are consistent with the State’s statutory reduction requirements; and
+
+e. Whether the selected site contains prime soils or soils of statewide importance, is involved in active agricultural production, and whether there are nearby alternative placements that minimize agricultural impact.
+
+6. Principle 5: Transparency and Accountability . Data center development must be transparent to the public, and developers must be accountable for the commitments they make. In determining whether a project achieves this principle, the Task Force shall consider, among other factors:
+
+a. Whether the developer has disclosed its parent company, any person or entity that controls it, and, to the extent known, any anchor tenant that will use a majority of the facility’s capacity;
+
+b. Whether the developer has executed a Statement of Commitments, consented to its publication on the Dashboard, and committed to annual public reporting and verification under Section G of this Order; and
+
+c. Whether the developer has been accurate and complete in its representations to the State, host jurisdictions, and utilities, including on load, timing, end users, and jobs, and its record on commitments for other projects.
+
+E. PROJECT REVIEW AND FRAMERWORK DETERMINATIONS.
+
+1. Intake and Baseline Assessment . A project is subject to review under this Section upon the earliest of an application or written request by the developer for any State engagement; a referral by a member agency, the Public Service Commission, or a host jurisdiction; or a voluntary request by the developer for a Framework Determination, which may be made at any time. Within 60 days of intake, the Task Force shall complete a preliminary baseline assessment against each principle, notify the host jurisdiction, and list the project on the Dashboard.
+
+2. Developer Engagement . Within 30 days of notification and listing, the Task Force shall initiate contact to meet with the developer, to communicate expectations and identify the information and commitments necessary to achieve each principle.
+
+3. Statement of Commitments . The Task Force shall invite the developer to submit a Statement of Commitments, in the form prescribed in the Framework Guidance, that: (1) sets out for each principle the developer’s specific, measurable commitments, including to the host jurisdiction, and the milestone for each; (2) consents to publication on the Dashboard and to annual reporting under Section G of this Order; (3) provides that the commitments run with the life of the project and bind any successor or assignee; and (4) is signed by an officer authorized to bind the developer.
+
+4. Framework Determination . After receiving a complete Statement of Commitments, or after the developer’s declination to meet, the Task Force shall issue a written Framework Determination finding the project “Aligned,” where it achieves each principle; “Conditionally Aligned,” where it will achieve each principle upon fulfillment of specified commitments by specified milestones; or “Not Aligned,” where it does not achieve one or more principles or the developer has declined to submit a Statement of Commitments or necessary information. Each Determination shall state findings on each principle, explain how the criteria were weighed, and identify any conditions; the Task Force shall consider comments from the host jurisdiction and the public before issuing it; and the Determination and Statement of Commitments shall be published on the Dashboard, subject to Section G.5 of this Order.
+
+5. Reconsideration and Reassessment . A developer may request reconsideration within 30 days of a Determination by submitting additional information or commitments, and the Task Force shall act within 30 days. The Task Force may reassess each project at significant milestones, including security of necessary permits, commencement of construction, and commercial operation; upon any material change, including in ownership, anchor tenant, load, energy plan, water source, or site; annually upon receipt of the annual report; and upon credible information that a commitment has not been kept or a representation was materially inaccurate. Following reassessment, the Task Force may revise the Determination and shall publish a performance status of “Performing,” “Under Review,” or “Non-Performing.”
+
+6. Projects Not Seeking a Determination . A developer that does not seek a Framework Determination remains subject to all applicable law but is not eligible for the Coordinated Review Pathway or the other State engagement described in Section F.3 of this Order, and the Dashboard shall so indicate.
+
+F. FRAMEWORK COMPLIANCE AND COORDINATED REVIEW.
+
+1. Consideration by All Executive Department Agencies . To the fullest extent consistent with law, every Executive Department agency shall consider a project’s Framework Determination, Statement of Commitments, and performance status in exercising any discretion with respect to State engagement, including the priority, timing, sequencing, and conditions of State permits and approvals; eligibility for and the terms of State incentives, grants, loans, and financing; State land, infrastructure, and site-selection assistance; letters of support and advocacy on a project’s behalf before PJM, FERC, a utility, or any other body; and any other discretionary support. To the extent permitted by law, an agency may incorporate commitments in a Statement of Commitments as conditions of a permit, approval, or other State engagement within its authority.
+
+2. Coordinated Review Pathway . The Task Force shall establish a Coordinated Review Pathway available to any project with a Framework Determination of “Aligned” or “Conditionally Aligned.” Under the Coordinated Review Pathway, Executive Department agencies shall review their respective applications concurrently with local permit approvals and report their timelines and the status of each approval to the Dashboard.
+
+3. Projects Not Aligned . For a project with a Determination of “Not Aligned” or a status of “Non-Performing,” or for which no Determination has been sought, to the fullest extent consistent with law: no Executive Department agency shall provide the Coordinated Review Pathway, facilitation, letters of support, or advocacy on its behalf; agencies shall defer substantive review until the developer documents all required local land use approvals, consistency with the host jurisdiction’s comprehensive plan, and any required water appropriation or wastewater discharge authorization; the Department of Commerce shall not recommend, certify, or approve any discretionary State incentive for the project; and the Dashboard shall display the project’s status and the basis for it.
+
+4. Incentive Agreements . To the fullest extent consistent with law, the Department of Commerce and every other Executive Department agency that awards a discretionary incentive, grant, loan, or financing to a data center project shall require, as a condition of application, a Determination of “Aligned” or “Conditionally Aligned” and incorporate the Statement of Commitments into the incentive agreement as enforceable terms, with milestones, reporting, clawback provisions, successor assumption, and a performance review at least every five years; and report to the Task Force any failure to satisfy those terms.
+
+G. TRANSPARENCY, ACCOUNTABILITY, AND PUBLIC TRUST.
+
+1. Maryland Data Center Dashboard . The Task Force shall create and maintain a publicly accessible Maryland Data Center Dashboard (“Dashboard”) as the State’s public record of data center development, updated no less than monthly, and administered by the Office in consultation with the Department of Commerce and the Maryland Energy Administration. For every project subject to review under Section E of this Order, the Dashboard shall include the project’s location, host jurisdiction, and legislative districts; the developer, its parent company, and any disclosed anchor tenant; projected peak demand, water use, and a summary of the energy plan; its registry status with the Public Service Commission’s Large Load Registry, once established; each State engagement requested and its status, responsible agency, timeline, and decision; the baseline assessment, Determination, and any reassessment, with rationale; the Statement of Commitments and performance status; annual reports; any community benefits agreement the host jurisdiction elects to publish; the developer’s community point of contact; and a means for the public and host jurisdictions to comment. The Dashboard may also present aggregate statewide information on projects at each stage, their projected energy demand and water use, and performance against commitments, including aggregate Large Load Registry information published by the Public Service Commission, once established.
+
+2. Prohibition on NDAs . No Executive Department agency shall enter into, renew, or extend an NDA with a data center developer, operator, or site-selection agent concerning a proposed or existing data center project. An agreement executed before the effective date of this Order shall be honored but not renewed or extended.
+
+3. Developer Disclosure and Attestation . As a condition of a Determination of “Aligned” or “Conditionally Aligned” and, to the extent permitted by law, of any State engagement, a developer shall disclose to the Task Force, and consent to publication of, its identity, parent company, controlling entities, and anchor tenant; the project’s projected energy demand, water use, and energy plan; and any duplicate interconnection or siting requests for the same project, and shall attest to the accuracy and completeness of each submission.
+
+4. Annual Reporting by Data Centers . The Maryland Energy Administration and the Department of the Environment, in consultation with the Department of Commerce and the Department of Labor, shall establish a standard annual report form using standardized metrics, such as power usage effectiveness and water usage effectiveness, so that reported information can be compared across facilities and verified against what was represented at permitting. Each Statement of Commitments shall include a commitment to file the report on an annual basis, or more frequently as the Task Force specifies, and Executive Department agencies shall, to the extent permitted by law, require it as a condition of State engagement. The report shall include monthly electricity and fuel consumption, sources, peak demand, and backup-generator operating hours; monthly water withdrawal and consumption by source and use; construction and operations employment, wages, local hiring, and apprenticeship utilization; payments under any community benefits agreement; efficiency, on-site generation, and environmental protection measures; projected demand for the following year; any change in ownership, control, or anchor tenant; and progress against each commitment. The Maryland Energy Administration and the Department of the Environment may verify reports against utility, Public Service Commission, PJM, and permit records, and a determination by the Task Force of a material misstatement shall trigger reassessment under Section E.5 of this Order.
+
+5. Task Force Transparency and the Public Information Act . The Task Force shall publish on the Dashboard its meeting schedule and summaries, the Framework Guidance, every Determination, each agency’s performance against its timelines under the Coordinated Review Pathway, and the time elapsed for each project from intake to baseline assessment and to Determination. Task Force members and staff shall act consistent with the Maryland Public Ethics Law and shall not participate in reviewing a project in which they have a financial interest. The Dashboard and all publications under this Order shall be administered consistent with the Maryland Public Information Act, including its protections for trade secrets and confidential commercial information; a developer asserting protection shall identify the specific information and basis, and the Task Force shall note on the Dashboard where information has been withheld and why.
+
+6. Annual Report to the Governor . The Task Force shall submit to the Governor, and publish on the Dashboard, an annual report by December 1 of each year beginning in 2027, developed by the Maryland Energy Administration with the Departments of the Environment and Commerce, that includes the status, Determination, and performance of each data center project and, for operating facilities, actual energy and water consumption, employment, and environmental impacts; the aggregate impact of operational and pipeline data centers, to the extent practicable, on the State’s electric system, water resources, and economy; the Task Force’s performance in reviewing projects and performance improvement recommendations where necessary; and recommendations for legislative, budgetary, regulatory, or administrative actions, including any authority needed to strengthen the enforceability of the Framework and an evaluation of the State’s incentives supporting data center development. The Task Force shall also submit an interim report to the Governor on implementation of this Order.
+
+H. RATEPAYER AND GRID PROTECTION.
+
+1. Energy Plan Guidance . The Director of the Maryland Energy Administration, with the Task Force, shall issue guidance and a template for the developer energy plans considered under Section D of this Order, describing approaches by which a developer may provide for a project’s incremental energy needs without imposing costs on other ratepayers. The plan may include new clean generation, co-located or contracted within the same PJM Locational Deliverability Area and offered into PJM’s markets; the project’s own or aggregated demand response offered into PJM’s capacity market; on-site generation; and alternatives to diesel backup generation, with a written explanation if determined to be infeasible. The guidance shall make clear that these approaches are illustrative, that a developer may propose any alternative that achieves the principle, and that an energy plan will be evaluated by its outcome for ratepayers rather than its conformity to any approach. The Director may explore additional pathways to the same end with the Public Service Commission, PJM, institutions of higher education, and other stakeholders, reporting to the Energy Subcabinet and the Task Force.
+
+2. Advocacy Before the Public Service Commission and Regional Bodies . The Director shall, on behalf of the Administration and in coordination with the Task Force, engage with and advocate before the Public Service Commission, PJM, and FERC for rules, tariffs, and orders that, consistent with the Next Generation Energy Act of 2025 and the Utility RELIEF Act of 2026: ensure that data center customers pay the full cost of the infrastructure and services required to serve them, including through minimum-bill, exit-fee, creditworthiness, collateral, and minimum-term protections; allocate to the responsible data center customers the costs of any PJM Reliability Backstop Procurement, including upon insolvency or default; provide for curtailment of data center load before other customers during emergency conditions except to the extent its demand is covered by new capacity that qualifies under applicable Public Service Commission, PJM, and FERC rules, and prevent its classification as critical load, except for a discrete portion of load demonstrated to directly support public health, public safety, or national security functions; require accurate registration of large loads with the Large Load Registry and PJM and remove speculative projects from interconnection queues through fees, deposits, milestones, and disclosure of duplicate requests; advance flexible-load, demand-response, and clean-capacity participation; establish a ratepayer protection or grid investment mechanism funded by data center contributions, including a security pool against stranded costs from speculative or canceled loads; and require data centers to fund new clean generation or storage dedicated to their operations to the greatest extent feasible.
+
+3. Large-Load Interconnection Working Group . The Director shall convene a Large-Load Interconnection Working Group under the Energy Subcabinet, including the electric utilities and, at their election, the Public Service Commission, the Office of People’s Counsel, and PJM, to review the utilities’ practices and methodologies for studying the system impacts of data centers and other large loads, estimating and allocating the resulting costs, and screening speculative requests, and to identify and resolve issues that impede the efficient interconnection of projects that meet the Framework. The Working Group shall report its findings and recommendations to the Task Force.
+
+I. ECONOMIC BENEFIT FOR MARYLANDERS
+
+1. The Department of Commerce and the Department of Labor shall jointly issue guidance describing the information the Task Force will consider under Section D.3 of this Order, including standard methods for measuring jobs, wages, local hiring, Registered Apprenticeship utilization, and net fiscal impact, and model provisions for local hiring plans and workforce investment commitments. The Department of Labor shall coordinate with local workforce development boards, community colleges, and Registered Apprenticeship sponsors in each host jurisdiction to connect data center employment and training commitments to Maryland workers.
+
+2. In administering the sales and use tax exemption for qualified data center personal property and every other incentive for which a data center project may apply, the Department of Commerce shall, to the extent permitted by law, incorporate the requirements of this Order into its application and certification procedures, and shall report to the Task Force each application received and each certification issued.
+
+J. COMMUNITY VOICE AND SUPPORT FOR LOCAL GOVERNMENTS.
+
+1. Local Government Guide . Local governments are often the first public bodies a developer approaches and bear a data center project’s most direct consequences. The Task Force, through the Department of Planning and in coordination with the other member agencies, shall publish a Guide to Data Center Development for Maryland Local Governments focused on what counties and municipalities should consider when approached by a developer, including:
+
+a. How a jurisdiction can determine in advance whether, where, and under what conditions it will consider data center development; what to ask a developer at first contact, including questions about the end user, electricity demand and water needs, energy plan, and timeline; and how to identify speculative proposals, including through Transmission Security Agreements (TSAs);
+
+b. How data center load affects local ratepayers, utility infrastructure, and water supply, and how the Next Generation Energy Act of 2025, the Utility RELIEF Act of 2026, and Public Service Commission tariffs allocate costs;
+
+c. Land use tools, including model zoning provisions that define data centers as a distinct use, conditional-use review, setbacks, and standards for noise, lighting, and buffering, together with traffic, emergency-services, and environmental considerations;
+
+d. Fiscal considerations, including the interaction of State and local incentives, long-term analysis of any tax abatement, reopener terms, and service costs, together with a recommended community investment benchmark per megawatt of peak demand informed by other states, a model community investment fund, and eligible investments such as infrastructure, housing, workforce training, schools, childcare, and broadband;
+
+e. Community benefits agreements and Development Rights and Responsibilities Agreements, including model terms addressing measurable standards, binding employment commitments, reporting, successor obligations, remedies, decommissioning, and periodic review, and the risks of non-disclosure agreements and how to limit any such agreement to information protected under the Maryland Public Information Act;
+
+f. The State approvals a project will require, how local approvals interact with State review under Section F of this Order, and how to engage the Task Force; and
+
+g. Other information deemed relevant and necessary by the Task Force.
+
+2. The Task Force shall develop the Guide in consultation with the Maryland Association of Counties, the Maryland Municipal League, regional planning organizations, utilities, organized labor unions, community organizations, and the Office of People’s Counsel, and update it annually.
+
+3. Weight Given to Local Decisions . Consistent with Section F of this Order, the Task Force and Executive Department agencies shall give weight to the host jurisdiction’s land use decisions and comments. A project that has been denied a required local approval shall not receive a Determination of “Aligned” or “Conditionally Aligned” while that denial stands.
+
+K. ENVIRONMENTAL PROTECTION.
+
+1. Developer Guidance and Permit Review . The Department of the Environment shall issue guidance for developers describing the permits it administers that a data center may require; the information it will need to evaluate water supply, cooling alternatives, stormwater, discharges, and backup-generator emissions; and its expectations under Section D of this Order. In exercising its authority over water appropriation, discharge, stormwater, and air quality permits for data center projects, the Department shall, to the extent permitted by law, require demonstration that adequate water is available without adverse effect on existing users, system reliability, water quality, or sensitive natural resources; require analysis of cooling options, including closed-loop and air-cooled systems and reclaimed water, to reduce potable water use; require ongoing public disclosure of water withdrawal and consumption; ensure that stormwater and discharges protect the Chesapeake Bay watershed; encourage fence-line air quality monitoring and vegetative buffers; work with host jurisdictions and the State’s environmental justice bodies to identify stressors in overburdened communities; and ensure compliance with State greenhouse gas requirements.
+
+2. Regulatory Reviews and Brownfield Siting . The Department of the Environment shall evaluate, and report to the Task Force, whether its regulations governing backup-generator emissions should be updated to address newer technologies or emissions controls, including whether Tier 4 or equivalent standards should apply, the cumulative impact of multiple generators at a facility or proximate facilities, and the deployment of backup generators as grid resources; and shall assess whether its water appropriation regulations, reporting requirements, and guidance accurately reflect the water demands of data centers and other large users, including consumptive use, reuse, drought conditions, and cumulative effects on aquifers, surface waters, and public water systems, reporting to the Task Force the actions it identifies as necessary. The Department, with the Departments of Natural Resources and Commerce and the Maryland Energy Administration, shall identify mechanisms to expedite permitting for clean generation and storage that serve data centers on brownfield and previously developed sites, including through the Voluntary Cleanup Program.
+
+L. GENERAL PROVISIONS.
+
+1. This Order shall be implemented consistent with all applicable statutes and regulations, and shall not contravene any State or federal law or affect the State’s receipt of federal funding. Nothing in this Order shall be construed to supersede, modify, or contravene any statute or regulation; to require or authorize any agency to deny, delay, or condition a permit or approval on any ground not authorized by law, or to withhold any benefit to which a person is entitled to by law; or to direct any authority vested by law in the Public Service Commission, the Office of People’s Counsel, or any other independent unit.
+
+2. This Order does not create any right or benefit, substantive or procedural, enforceable as law or in equity by any party against the State, its agencies or units, or its officers, employees, or agents.
+
+3. This Order operates prospectively. A Framework Determination, Statement of Commitments, or performance status, or the absence of one, shall inform only State engagement for which a developer applies or makes a written request after the effective date of this Order, whether or not the project has other applications pending or approvals in hand on that date. An application for a State permit, approval, or authorization that was submitted to an Executive Department agency on or before the effective date, in a form the receiving agency determines was administratively complete, shall be governed by the laws and procedures in effect at the time it was submitted. A permit, approval, authorization, or incentive certification issued on or before the effective date of this Order is not affected by this Order, and its renewal, or a modification that does not increase the project’s peak electric demand, water use, or permitted emissions, is not a new application for the purposes of this paragraph. This paragraph does not limit the application of Section G.2 of this Order; the listing of any project on the Dashboard on the basis of publicly available information; or the application of any statute, regulation, tariff, or order. A developer may request a Framework Determination under Section E.1 of this Order at any time.
+
+4. If any provision of this Executive Order or its application to any person, entity, or circumstance is held invalid by any court of competent jurisdiction, all other provisions or applications of the Executive Order shall remain in effect to the extent possible without the invalid provision or application. To achieve this purpose, the provisions of this Executive Order are severable.
+
+### Administrative History
+
+Effective Date: September 23, 2026.
+
+---
+
+Code of Maryland Regulations
+
+## Executive Order 01.01.2026.15 State of Maryland Workplace Substance Misuse Policy
+
+(Rescinds Executive Order 01.01.2023.16)
+
+(Rescinds Executive Order 01.01.1991.16)
+
+A. Scope. This policy applies to all individuals employed by the Executive Branch of the Maryland State Government.
+
+B. Definitions. The following words have the meanings indicated:
+
+1. “Alcohol” means any form of ethanol, or any beverage or substance containing ethanol.
+
+2. “Alcohol-Related Offense” means a crime that requires alcohol possession or consumption as an element of the offense.
+
+3. “Cannabis” means the plant Cannabis Sativa L. and any part of the plant, including all derivatives, extracts, cannabinoids, isomers, acids, salts, and salts of isomers, whether growing or not, with a delta-9-tetrahydrocannabinol concentration greater than 0.3% on a dry weight basis. Cannabis includes cannabis products but does not include hemp or hemp products as defined by § 14–101 of the Agriculture Article.
+
+4. “Cannabis-Related Offense” means any crime that involves the use, sale, possession, distribution, dispensation, manufacture, or transfer of cannabis under Md. Code Ann., Crim. Law §§ 5-101 through 5-1101, excluding civil use offenses set forth in Crim. Law 5-601(c)(2)(ii).
+
+5. “Controlled Dangerous Substance” means any substance, excluding cannabis, that is controlled under the Federal Controlled Substances Act, 21 U.S.C. § 801, et seq., as amended, and/or the Maryland Controlled Dangerous Substances Act, Md. Code Ann., Crim. Law §§ 5-101 through 5-1101.
+
+6. “Controlled Dangerous Substance Offense” means:
+
+a. A controlled dangerous substance violation, under Md. Code Ann., Crim. Law §§ 5-101 through 5-1101;
+
+b. An offense of the law of any other jurisdiction if the prohibited conduct would be a controlled dangerous substance violation if committed in this State;
+
+c. Driving or attempting to drive while under the influence of a controlled dangerous substance under Md. Code Ann., Transp. § 21-902; or
+
+d. Operating or attempting to operate a vessel while impaired by a controlled dangerous substance under Md. Code Ann., Nat. Res. § 8-738.
+
+7. “Conviction” means:
+
+a. A judgment of conviction, whether entered upon a finding of guilt or acceptance of a guilty plea or plea of nolo contendere, and the imposition of sentence; or
+
+b. The staying of the entry of judgment and the placing of the defendant on probation after a finding of guilty or the acceptance of a plea of nolo contendere.
+
+8. “Drug” means any controlled dangerous substance, non-prescription drug, or prescription drug, taken into the body, which may impair one’s mental faculties and/or change one’s mood and/or physical performance.
+
+9. “Drug-Related Offenses” means:
+
+a. Crimes listed under the Maryland Controlled Dangerous Substances Act, Md. Code Ann., Crim. Law §§ 5-101 through 5-1101.
+
+b. Driving or attempting to drive while under the influence of drugs or drugs and alcohol under Md. Code Ann., Transp. § 21-902.
+
+c. Operating or attempting to operate a vessel while under the influence of drugs or drugs and alcohol under Md. Code Ann., Nat. Res. § 8-738.
+
+10. “Employee” means:
+
+a. A merit-protected (classified), at will (unclassified), contractual, key employee, or other employee or official in the Executive Branch;
+
+b. A volunteer who provides a service to or for a unit in the Executive Branch; or
+
+c. A member of a Board or Commission in the Executive Branch.
+
+11. “Impaired” means reduced cognitive or physical ability that results from use of drugs, alcohol, cannabis, or controlled dangerous substances.
+
+12. “Intoxicating Cannabinoid” means a product intended for human consumption or inhalation that contains more than 0.5 milligrams of tetrahydrocannabinol per serving.
+
+13. “Medical Cannabis” means all parts of any plant of the genus cannabis, whether growing or not, including:
+
+a. The seeds of the plant;
+
+b. The resin extracted from any part of the plant; and
+
+c. Any compound, manufacture, salt, derivative, mixture, or preparation of the plant, its seeds, or resin including tetrahydrocannabinol and all other naturally produced cannabinoid derivatives, whether produced directly or indirectly by extraction.
+
+d. Medical cannabis does not include:
+
+i. Hemp, as defined in Md. Code Ann., Agric. § 14-101;
+
+ii. Mature stalks of the plant or fiber produced from the mature stalks;
+
+iii. Oil or cake made from the seeds of the plant;
+
+iv. Any other compound, manufacture, salt, derivative, mixture, or preparation of the mature stalks, fiber, oil, or cake; or
+
+v. The sterilized seed of the plant that is incapable of germination.
+
+14. “Non-Prescription Drug” means any over-the-counter drug that is available without a written prescription by an authorized medical professional.
+
+15. “Prescription Drug” means a drug that may be dispensed only on the prescription of a health practitioner who is authorized by law to prescribe the drug
+
+16. “Safety-Sensitive Employee” means an employee who operates heavy machinery and includes, but are not limited to, an operator of a crane, winch, or top loader and a driver of hustler or forklift.
+
+17. “Sensitive Employee” means an employee whose classification or position has been designated sensitive by the Secretary of Budget and Management or the Secretary's designated representative, or the employee’s appointing authority.
+
+18. “Sensitive Classification” means a classification in which the Secretary of Budget and Management or the Secretary's designated representative has determined that any of the following conditions exists:
+
+a. An employee in the classification has a substantially significant degree of responsibility for the safety of others and there is a potential that impaired performance of the employee could result in death of or injury to the employee or others;
+
+b. An employee in the classification is required to carry a firearm;
+
+c. An employee in the classification is directly involved in efforts to interdict the flow of narcotics; or
+
+d. An employee in the classification is directly involved with narcotics law enforcement.
+
+19. “Sensitive Position” means a position for which an appointing authority has determined that any of the conditions listed in Section B (18) of this executive order exists, but which is not in a sensitive classification.
+
+20. “Substance” means alcohol, drugs, or cannabis.
+
+21. “Substance Misuse” means:
+
+a. The use of an illegal drug that results in workplace impairment and/or impaired job performance;
+
+b. The intentional misuse of any legal drug that results in workplace impairment and/or impaired job performance;
+
+c. The intentional use of any prescription drug in a manner inconsistent with its medically prescribed, intended use, or under circumstances where its use is not permitted, that results in workplace impairment and/or impaired job performance;
+
+d. The use of alcohol where such use results in workplace impairment and/or impairs job performance; or
+
+e. The use of cannabis where such use results in workplace impairment and/or impairs job performance.
+
+22. “Workplace” means any place where an employee is performing work for the State of Maryland.
+
+23. “Work Time” means time during which an employee:
+
+a. Is on duty, whether at the employee’s principal work site or at a remote location as part of the State's telework program;
+
+b. Participates in training activities as a job assignment;
+
+c. Is on the employer's premises and is on call and waiting for work;
+
+d. Is not on the employer's premises, but is on call and waiting for work, and the employee's personal activities are substantially restricted;
+
+e. Is changing into and removing program-specified clothing and equipment necessary for the performance of the job;
+
+f. Participates in activities that are job-related immediately before the beginning or immediately after the end of an assigned shift;
+
+g. Travels to and from work after being recalled to work by the appointing authority or the appointing authority's designated representative after the employee has completed the standard workday;
+
+h. Travels to and from work after being called to work by the appointing authority or the appointing authority's designated representative on the employee's scheduled day off if the employee works fewer than 8 hours as a result of being called on the employee's scheduled day off; or
+
+i. Travels between home and a work site other than the assigned office, in accordance with the Standard Travel Regulations.
+
+j. Work time includes any other time defined as work time under the Fair Labor Standards Act, 29 U.S.C. § 201 et seq., if applicable.
+
+C. General Policy. The State of Maryland establishes the following Substance Misuse Policy for the Executive Branch of State Government:
+
+1. All employees in the workplace must be capable of performing their duties. An employee shall not report to work, or spend any work time, in an unfit condition to perform their duties.
+
+2. Substance misuse by any employee is prohibited at all times.
+
+3. Employees experiencing substance use problems are encouraged to seek assistance through:
+
+a. Their employer;
+
+b. Self-referral to the state administered Employee Assistance Program (“EAP”);
+
+c. Self-referral to the MyMDCares program or similar state-sponsored assistance program; or
+
+d. Self-referral to an alternative certified rehabilitation program.
+
+D. Substance Misuse Policy.
+
+1. An employee shall not report to work, or spend any work time, under the influence of alcohol, cannabis, intoxicating cannabinoids or controlled dangerous substances. Any employee who reports to work, or spends any work time, with their mental or physical abilities impaired by alcohol, cannabis, or controlled dangerous substances, is in violation of this policy and shall be subject to disciplinary action.
+
+2. Employees may not consume alcohol or controlled dangerous substances or consume, smoke, or otherwise ingest cannabis or intoxicating cannabinoid or controlled substances on State property, at any worksite, or during work hours or while on work time. This conduct is also prohibited for employees on official business, whether on or off State Property.
+
+3. The unlawful manufacture, distribution, dispensation, possession, or use of cannabis, intoxicating cannabinoids or controlled substances is prohibited on State property, at any worksite, or during work hours or while on work time.
+
+4. Employees are prohibited from consuming and/or being under the influence of alcohol, cannabis, an intoxicating cannabinoid, or a controlled dangerous substance while operating State equipment, vehicles, or other property.
+
+5. Employees are prohibited from committing offenses related to alcohol, cannabis, intoxicating cannabinoids or controlled dangerous substances.
+
+6. Employees who plead guilty, accept a plea of nolo contendere, receive a probation before judgment, or are convicted of an offense relating to alcohol, cannabis, intoxicating cannabinoids or controlled dangerous substances are in violation of this policy and must report the disposition of the case to their supervisor and/or appointing authority no later than five (5) workdays after the disposition.
+
+7. Medical Cannabis. Employees who are registered and certified medical cannabis patients may not possess, consume, smoke, or otherwise ingest cannabis on State property, at any worksite or during work time.
+
+a. Employees who are registered and certified medical cannabis patients are responsible for consulting the certifying provider to ascertain whether the medical cannabis will interfere with the safe performance of their job duties.
+
+b. If the use of any medical cannabis could compromise an employee's performance or the safety of the employee, fellow employees, or the public, it is the employee's responsibility to notify their supervisor and/or appointing authority and use appropriate leave to avoid unsafe work practices.
+
+8. Prescription & Over-The-Counter Drugs. Prescription and over-the-counter drugs must be taken in standard dosage and/or according to a physician’s prescription.
+
+a. Employees who take prescribed or over-the-counter medications are responsible for consulting the prescribing physician and/or pharmacist to ascertain whether the medication will interfere with the safe performance of their job duties.
+
+b. If the use of any prescription or over-the counter drug could compromise an employee's performance or the safety of the employee, fellow employees, or the public, it is the employee's responsibility to notify their supervisor and/or appointing authority and use appropriate leave to avoid unsafe work practices.
+
+c. An employee shall not report to work, or spend any work time, under the inappropriate influence of prescription or over-the-counter drugs. Any employee who reports to work, or spends any work time, with their mental or physical abilities inappropriately impaired by prescription or over-the-counter drugs is in violation of this policy and shall be subject to disciplinary action.
+
+E. Sanctions for Non-Sensitive and Non-Safety Sensitive Employees.
+
+1. A non-sensitive or non-safety sensitive employee who violates the Substance Misuse Policy as described in Section D shall:
+
+a. On the first instance be referred to the state-administered EAP and subject to any other appropriate disciplinary actions;
+
+b. On the second instance, at a minimum, be suspended for at least five (5) days, be referred to the state-administered EAP, be required to participate successfully in a state-approved treatment program, and be subject to any other appropriate disciplinary actions, up to and including termination;
+
+c. On the third instance, be terminated.
+
+F. Sanctions for Sensitive and Safety-Sensitive Employees.
+
+1. A sensitive or safety-sensitive employee shall be suspended for fifteen (15) days and required to successfully participate in a state- approved substance use treatment program designated by the state- administered EAP the first time and subject to progressive action upon subsequent offenses where the employee is:
+
+a. Convicted of an at-the-workplace offense related to alcohol, cannabis or controlled dangerous substances; or
+
+b. Found under the influence of alcohol, cannabis or controlled dangerous substances while at the workplace.
+
+2. A sensitive or safety-sensitive employee convicted of an out-of-workplace offense related to alcohol, cannabis or controlled dangerous substances shall:
+
+a. On the first conviction be referred to the state-administered EAP and subject to any other appropriate disciplinary actions;
+
+b. On the second conviction, at a minimum, be suspended for at least five (5) days, be referred the state-administered EAP, be required to participate successfully in a state approved treatment program, and be subject to any other appropriate disciplinary actions, up to and including termination;
+
+c. On the third conviction, be terminated.
+
+3. A sensitive or safety-sensitive employee who tests positive for a controlled dangerous substance as a result of a random drug test shall be suspended for five (5) workdays and be required to successfully participate in a drug treatment program approved by the state, as provided for by the appointing authority's drug testing protocol. Employees may be subject to progressive discipline upon subsequent offenses.
+
+4. A sensitive or safety-sensitive employee who misuses, at work or on work time, a legally prescribed drug or an over-the-counter drug shall:
+
+a. On the first instance be referred to the state-administered EAP and subject to any other appropriate disciplinary actions;
+
+b. On the second instance, at a minimum, be suspended for at least five (5) days, be referred to the state-administered EAP, be required to participate successfully in a treatment program, and be subject to any other appropriate disciplinary actions, up to and including termination;
+
+c. On the third instance, be terminated.
+
+G. Assistance and Treatment.
+
+1. An employee may request referral to the state-administered EAP for access to confidential professional assistance for substance use problems or may self-refer to the MyMDCares program or similar state-sponsored assistance program to receive confidential professional assistance.
+
+2. Employees will not face disciplinary action solely for requesting referral to the state-administered EAP or voluntarily obtaining other assistance and/or treatment for a substance use problem. The State of Maryland encourages any employee who needs such assistance and treatment to seek and obtain it. However, participation in a treatment or recovery program will neither relieve employees from the requirement of satisfactory job performance, nor insulate them from termination or adverse personnel actions for failing to comply with any of the State’s policies and procedures.
+
+3. Substance misuse-related disciplinary actions, up to and including termination, may be, but do not have to be, held in abeyance pending an employee’s completion of an assistance and treatment program approved by the State. The option of holding a disciplinary action in abeyance is not an employee entitlement or right but is a privilege to be granted at the discretion of the appointing authority, in consultation with the Department of Budget and Management, or the individual responsible for Human Resources for the respective State agency under appropriate circumstances.
+
+H. Implementation.
+
+1. The Secretary of Budget and Management and the head of every other personnel system in the Executive Branch shall adopt such policies and regulations as are necessary or desirable for the implementation of this Executive Order.
+
+2. All appointing authorities and supervisory employees are responsible for implementing, enforcing, and monitoring compliance with the requirements of this Executive Order.
+
+3. All employees are required to acknowledge receipt of a copy of this Executive Order by returning an acknowledgement of receipt to their supervisor for insertion in their personnel file.
+
+4. Agencies with employees that are subject to other regulations or rules related to employee substance misuse and out of workplace use of drugs or cannabis are exempt from the conflicting requirements in this policy.
+
+I. Enforcement.
+
+1. If a supervisor or appointing authority observes any signs of possible substance misuse in any employee during working hours, this shall constitute reasonable grounds for an investigation.
+
+2. If a non-supervisory employee observes any signs of possible substance misuse in any employee during working hours and reports it to a supervisor or appointing authority, this shall constitute reasonable grounds for an investigation.
+
+3. A supervisor and/or appointing authority, on observing such signs or receiving a report, in consultation with the Department of Budget and Management, or the individual responsible for Human Resources for the respective State agency, should investigate by appropriate measures.
+
+4. If the supervisory investigation supports a conclusion of substance misuse by the investigated employee(s), the supervisor and/or appointing authority shall consult the Department of Budget and Management, the individual responsible for Human Resources for the respective State agency, or the State Medical Director to determine the appropriate next steps, which may include testing.
+
+5. When an appointing authority learns or based on observation or reliable information, suspects that an employee has committed an alcohol-related offense, cannabis-related offense, controlled dangerous substance offense, or other drug-related offense, the appointing authority shall refer the matter to the appropriate law enforcement authority for further investigation and prosecution.
+
+6. All employees shall cooperate fully with law enforcement authorities in the investigation and prosecution of suspected criminal violations.
+
+J. Employee Education. All appointing authorities shall educate and inform their employees about:
+
+1. The dangers of drug and alcohol misuse in the workplace;
+
+2. The State of Maryland's policy of maintaining a drug-free and recovery-friendly workplace;
+
+3. Any drug and alcohol misuse counseling, rehabilitation, and the state-administered EAP that is available; and
+
+4. The penalties that may be imposed upon employees for violations of this Executive Order.
+
+K. This policy does not constitute or create an express or implied contract. It is not intended to, and does not, create contractual obligations with respect to any matter it covers.
+
+L. This Executive Order shall be implemented in a manner that is consistent with all applicable statutes and regulations. Nothing in this Executive Order shall operate to contravene any State or federal law or to affect the State's receipt of federal funding.
+
+M. If a State entity is subject to a federal law or regulation that conflicts with this Executive Order, the federal law or regulation shall take precedence.
+
+N. If any provision of this Executive Order or its application to any person, entity, or circumstance is held invalid by any court of competent jurisdiction, all other provisions or applications of the Executive Order shall remain in effect to the extent possible without the invalid provision or application. To achieve this purpose, the provisions of this Executive Order are severable.
+
+### Administrative History
+
+Effective Date: September 4, 2026
+
+---
+
+Code of Maryland Regulations
+
+## Executive Order 01.01.2026.09 Standards of Conduct for Executive Branch Employees Use of Confidential Information and Prediction Markets
+
+A. The term "State employees" includes all Executive Branch employees, including political appointees, members of boards and commissions, and contractors and subcontractors of the State.
+
+B. State employees shall not engage in financial transactions, including transactions made on prediction markets, using nonpublic government information obtained through their State employment or contractual relationship with the State, to benefit themselves financially or to further any private interest.
+
+C. All departments and agencies shall immediately refer to the Principal Counsel or Assistant Attorney General of the department or agency or to the Deputy Attorney General with supervisory responsibility over the department or agency, any instance of a possible violation of this Executive Order or other unethical behavior, for such action as the Office of the Attorney General deems appropriate. All departments and agencies shall also immediately advise the Chief Legal Counsel to the Governor of any such referrals. D. Consistent with all applicable substantive and procedural laws, violation of this Executive Order is grounds for employee disciplinary action, including and up to termination from State employment and termination of any contractual relationship.
+
+### Administrative History
+
+Effective Date: April 24, 2026.
