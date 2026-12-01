@@ -57,7 +57,7 @@ Not-yet-effective alternatives and contingencies are catalogued in data/future-a
 
 ## Coverage limits
 
-Uncodified session laws and dated historical consolidations are outside this record. The three Constitution catalogue options without normative text are not separate acts.
+Since 2026-11-30 it also holds session laws from 1992 (`session-laws/`) and the Code of Maryland Regulations (`administrative-code/`); dated historical consolidations are outside this record. The three Constitution catalogue options without normative text are not separate acts.
 
 ## Checks
 

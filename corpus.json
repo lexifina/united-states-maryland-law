@@ -1,16 +1,18 @@
 {
   "corpus": "us/maryland/acts",
-  "path": "united-states/maryland",
-  "name": "Maryland Constitution and consolidated Code",
+  "path": "united-states/maryland/acts",
+  "name": "Maryland law: the constitution, the code, session laws, the administrative code, the register and city codes",
   "language": "en",
   "history": "current-only",
   "scope": "selected-acts",
-  "acts": 37,
-  "history_from": "2026-10-30",
-  "record_to": "2026-11-03",
-  "checked_on": "2026-11-03",
+  "history_from": "1945-10-10",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
   "in_force_trailer": "In-force",
   "future_branch": "future",
   "publisher": "Maryland General Assembly, Department of Legislative Services (mgaleg.maryland.gov)",
-  "record_note": "All 36 current Code articles and the Constitution in the official Statutes listing; uncodified session laws are outside this scope. Baseline capture dates are not whole-article commencement dates."
+  "record_note": "All 36 current Code articles and the Constitution in the official Statutes listing; uncodified session laws are outside this scope. Baseline capture dates are not whole-article commencement dates. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes.",
+  "label": "Maryland law",
+  "code": "US-MD",
+  "coverage": "17,929 dated versions of 57,698 files from 1945-10-10 to 2026-12-01: constitution 301 files; code 39,505 files; session laws 14,181 files, 1992-2026; administrative code 3,549 files; register 93 files; city codes (1 city) 69 files"
 }
